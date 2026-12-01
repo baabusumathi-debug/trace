@@ -1,0 +1,134 @@
+{
+ "verdict": "Pass with fixes. No factual error that would lose a mark; 13 fixes (4 outdated, 5 unclear, 4 style). The items the writer flagged as from memory all check out: THOTA board of four and 6-hour interval, FOUR scale, GCS motor scores, Maastricht I-IV, ERC-ESICM predictor list and two-or-more rule, cord syndromes, AO Spine 2024 numbers, bedside signs.",
+ "fixes": [
+  {
+   "card": "CB-06",
+   "field": "a",
+   "find": "**Positive** = no breath with PaCO₂ **60 mmHg or more, or 20 above baseline**.",
+   "replace": "**Positive** = no breath with PaCO₂ **60 mmHg or more, or 20 above baseline** (the rule DocT keys). AAN 2023 asks for **both**, with pH under 7.30.",
+   "severity": "outdated",
+   "source": "AAN/AAP/CNS/SCCM consensus guideline, Greer et al., Neurology 2023 (PaCO2 ≥60 and ≥20 above baseline, pH <7.30); AAN 2010 and DocT explanations of N8-Q016/Q024/Q035 (either)",
+   "reason": "The either-rule is what the bank keys (Q016 is positive on a 20 rise alone) and is kept as the scoring rule, but the current standard needs both plus pH <7.30. Naming it lets them recognise an option worded the 2023 way; all three library stems are answered the same under both."
+  },
+  {
+   "card": "CB-06",
+   "field": "a",
+   "find": "radionuclide scan and transcranial Doppler are alternatives.",
+   "replace": "radionuclide scan and transcranial Doppler are alternatives. EEG is the older ancillary test and DocT still lists it; AAN 2023 no longer accepts it.",
+   "severity": "unclear",
+   "source": "AAN 2023 consensus guideline (adults: conventional angiography, radionuclide perfusion, transcranial Doppler only); DocT explanations N8-Q016 option B, Q022, Q024",
+   "reason": "DocT options and explanations name EEG as an ancillary test (Q016, Q024). A reader taught only the three flow tests could mark EEG as 'not an ancillary test' and lose a bank-style item."
+  },
+  {
+   "card": "CB-06",
+   "field": "a",
+   "find": "Tests are done **twice, at least 6 hours apart**.",
+   "replace": "India certifies **brain-stem death**: the whole set, apnoea test included, is done **twice, at least 6 hours apart**, and recorded on **Form 10**.",
+   "severity": "unclear",
+   "source": "Transplantation of Human Organs and Tissues Rules 2014, Form 10 [rules 5(4)(c), 5(4)(d)], note II: minimum interval between first and second testing six hours in adults",
+   "reason": "Board of four and the 6-hour interval are verified correct against Form 10. The legal term (brain-stem death) and the form number are direct Indian MCQ facts, and the card did not say the apnoea test is part of the repeated set."
+  },
+  {
+   "card": "CB-06",
+   "field": "trap",
+   "find": "neither is required.",
+   "replace": "neither is required. India repeats the whole set at 6 hours, not 24.",
+   "severity": "unclear",
+   "source": "THOT Rules 2014, Form 10",
+   "reason": "As written, 'a repeat apnoea test is not required' clashes with step 7: in India the second set at 6 hours includes the apnoea test. The option is wrong on the 24-hour interval."
+  },
+  {
+   "card": "CB-07",
+   "field": "a",
+   "find": "**Triple flexion** of the legs,",
+   "replace": "**Triple flexion** of the legs (hip, knee and ankle bend when the sole is hurt),",
+   "severity": "style",
+   "source": "Standard neurology texts; AAN 2023 list of spinally mediated movements",
+   "reason": "Term used without being built; a fresh reader cannot picture it."
+  },
+  {
+   "card": "CB-08",
+   "field": "a",
+   "find": "in a patient whose motor score is still 3 or less.",
+   "replace": "in a patient who still does not obey commands (motor score under 6 in the 2025 update; 3 or less in 2021).",
+   "severity": "outdated",
+   "source": "ERC–ESICM Guidelines 2025: post-resuscitation care (Resuscitation Council UK 2025 text: 'not awake and obeying commands (GCS motor score < 6) at 72 h or later'); ERC–ESICM 2021 algorithm (M ≤3)",
+   "reason": "The October 2025 ERC–ESICM update widened who is prognosticated from M ≤3 to M <6. Timing (72 h or later), the six predictors and the 'two or more' rule are unchanged and were verified."
+  },
+  {
+   "card": "CB-08",
+   "field": "a",
+   "find": "(ERC–ESICM 2021)",
+   "replace": "(ERC–ESICM 2021, same in 2025)",
+   "severity": "outdated",
+   "source": "ERC–ESICM Guidelines 2025: post-resuscitation care",
+   "reason": "Names the current edition; the two-or-more rule and predictor list are identical in 2021 and 2025."
+  },
+  {
+   "card": "CB-10",
+   "field": "a",
+   "find": "e Arm fibres lie nearest the centre; leg and sacral fibres lie outermost.",
+   "replace": "e In the corticospinal and spinothalamic tracts, arm fibres lie nearest the centre; leg and sacral fibres lie outermost.",
+   "severity": "unclear",
+   "source": "Standard neuroanatomy (Snell; Gray's): lateral corticospinal and spinothalamic tracts are laminated cervical-medial, sacral-lateral; dorsal columns are the reverse",
+   "reason": "Unqualified, the line is false for the dorsal columns (sacral fibres medial there). The lamination itself is the traditional exam teaching and is kept."
+  },
+  {
+   "card": "CB-11",
+   "field": "a",
+   "find": "Vitamin B12 deficiency does the same.",
+   "replace": "Vitamin B12 deficiency hits the same columns, and adds weakness.",
+   "severity": "unclear",
+   "source": "Harrison 21e, subacute combined degeneration (dorsal columns plus lateral corticospinal tracts)",
+   "reason": "B12 deficiency is not a pure posterior cord picture: the corticospinal tracts go too, so strength is not kept."
+  },
+  {
+   "card": "CB-13",
+   "field": "a",
+   "find": "a **MAP 85–90 mmHg for 7 days** (ATLS; AANS/CNS 2013). No permissive hypotension.",
+   "replace": "a **MAP 85–90 mmHg for 7 days** (ATLS; AANS/CNS 2013): the keyed answer. AO Spine 2024 widens it: at least 75–80, not above 90–95, for 3–7 days. No permissive hypotension.",
+   "severity": "outdated",
+   "source": "AO Spine/Praxis clinical practice guideline on hemodynamic management of acute SCI, Kwon et al., Global Spine J 2024 (lower limit 75–80, upper limit 90–95, 3–7 days; weak recommendations); AANS/CNS 2013; DocT N8-Q006 citing ATLS 11e p.121",
+   "reason": "85–90 for 7 days stays the answer to mark (DocT key, ATLS, and it sits inside the 2024 range). But the current guideline was only in the trap; the answer line should carry both so neither wording surprises them."
+  },
+  {
+   "card": "CB-13",
+   "field": "trap",
+   "find": "The 2024 AO Spine update allows a floor of 75–80 and a ceiling of 90–95 for 3–7 days. 85–90 lies inside that range too;",
+   "replace": "85–90 also lies inside the AO Spine 2024 range;",
+   "severity": "style",
+   "source": "Same as above",
+   "reason": "Removes the duplicate once the 2024 numbers sit in the answer line."
+  },
+  {
+   "card": "CB-04",
+   "field": "trap",
+   "find": "akinetic mutism and unresponsive wakefulness were offered.",
+   "replace": "akinetic mutism and unresponsive wakefulness (both on the next card) were offered.",
+   "severity": "style",
+   "source": "Brief: no term used before it is built",
+   "reason": "Both states are first defined on CB-05, one card later."
+  },
+  {
+   "card": "CB-12",
+   "field": "q",
+   "find": "c ASIA grades A to E",
+   "replace": "c ASIA (American Spinal Injury Association) grades A to E",
+   "severity": "style",
+   "source": "ISNCSCI / ASIA Impairment Scale",
+   "reason": "Abbreviation never expanded anywhere in the section."
+  }
+ ],
+ "ok_cards": [
+  "CB-01",
+  "CB-02",
+  "CB-03",
+  "CB-05",
+  "CB-09",
+  "CB-14",
+  "CB-15",
+  "CB-16",
+  "CB-17"
+ ],
+ "notes": "VERIFIED AS WRITTEN. India: Form 10 (THOT Rules 2014, rules 5(4)(c) and (d)) lists four signatories: medical administrator in charge of the hospital, authorised specialist nominated from the Appropriate Authority's panel, neurologist or neurosurgeon, and the treating medical officer; minimum six hours between first and second testing in adults. Form 10 also allows a surgeon or physician plus an anaesthetist or intensivist when no neurologist or neurosurgeon is available; this is a plausible Indian MCQ fact and is the first line to add to CB-06 step 7 if space allows (left off to protect density). FOUR score (N8-Q004): the writer's overrule is correct. Wijdicks 2005: eyes open to pain = E1 (E2 is loud voice); breathes above ventilator rate = R1 (R3 is Cheyne-Stokes, not intubated). True total 1+3+4+1 = 9, not offered; DocT's 12 mis-scores two components. CB-03 teaches the real scale and names the key; 'mark 12 if the same options return' is the only sensible advice for a repeat and is left. APNOEA TEST decision: keep the either-rule (60 or more, or a rise of 20) as the scoring rule because every bank stem and explanation uses it and Q016 is keyed positive on a 20 rise alone; add the AAN 2023 both-plus-pH-under-7.30 standard in one clause. Q016, Q024 and Q035 are answered the same under either rule. The older HY4 NEU-13 card says 'and'; after this fix the two cards no longer contradict, they name the same two rules. POST-ARREST: ERC-ESICM published a 2025 edition (October 2025). Timing at 72 h or later, the six predictors (no pupillary and corneal reflexes at 72 h or later; bilaterally absent N20 at 24 h or later; highly malignant EEG after 24 h; NSE above 60 at 48 and/or 72 h; status myoclonus within 72 h; diffuse anoxic injury on CT/MRI) and 'two or more' are unchanged; only the entry criterion moved from M 3 or less to M under 6. I read this from the Resuscitation Council UK 2025 guideline text, which adopts ERC-ESICM 2025; PubMed and the journal page were not reachable. SCI MAP: AO Spine 2024 numbers confirmed from the guideline abstract (at least 75-80, not above 90-95, 3-7 days, weak recommendations). 85-90 for 7 days kept as the answer to mark. The ATLS 11th edition page citation is DocT's and was not independently checked. Methylprednisolone 'not routine' is right (AANS/CNS 2013 against; AO Spine 2017 only suggests a 24-h option within 8 h). TRAP SOURCES: every trap 'from' was matched to its question's source and cohort: CB-02 (Q042 PYQ-based, no cohort; Q033 50%), CB-03 (Q004, no cohort), CB-04 (Q010 GT4/GT5 64%; Q036 Group Grand Test 8, no cohort), CB-06 (Q024 Brain Death QBank + GT6 57%; Q027 is 87% and its % is not shown), CB-07 (Q016 59%, Q011 56%), CB-08 (Q007 75%, Naven wrong guess), CB-09 (Q041 50%), CB-11 (Q029 83%, HT right by guess), CB-13 (Q006 49%, Naven wrong guess), CB-14 (Q019 28%, Q030 36%). 'Group Grand Test N' is written 'DocT Group GT N', the same convention as the approved section 1. CB-05's trap cites question numbers taken from the existing card TU-NEURO SSC-23; those three questions are not in questions.json, so their stems could not be checked. OTHER CHECKS: no mnemonics; no answer goes beyond its stem; coverage map of 28 in-scope questions is correct and the 18 out-of-scope calls are right. Terms: EEG, burst-suppression, Cheyne-Stokes and spondylosis are used unexplained but are everyday words for an anaesthesia resident, so left. CB-01 d 'nothing above the spinal cord' is acceptable exam shorthand (some hypothalamic-pituitary function can persist in brain death). CB-07 'negative' for PaCO2 40 to 58 follows DocT's key; strictly it is an inconclusive test, and the card already says 'not diagnostic'. Arm-central lamination of the corticospinal tract is traditional teaching, disputed in modern anatomy, but it is what the bank explanation (Q029) and exams use. Section facts_line and why_here match the brief, cards.json and the coverage count."
+}

@@ -1,0 +1,796 @@
+{
+ "cards": [
+  {
+   "key": "HY4|NEU-05",
+   "section": "Stroke, ICH & SAH",
+   "q": "Acute ischaemic stroke:\na BP before and after IV thrombolysis\nb BP monitoring after the infusion\nc Absolute vs relative contraindications in the mini test\nd M1 occlusion, NIHSS 18, ASPECTS 8, 3 h, lysis already started",
+   "a": "**Below 185/110 before · below 180/105 for 24 h after**\na **Below 185/110** before; **below 180/105** for 24 h. No lysis: treat only above 220/120.\nb Every **15 min × 2 h**, every **30 min × 6 h**, then hourly to 24 h.\nc Platelets below **100,000** = exclude. Recent MI, seizure at onset with persistent deficit, high glucose = NOT absolute.\nd **Mechanical thrombectomy** — prior lysis does not preclude it.",
+   "why": "High BP after lysis drives haemorrhagic transformation; dropping it too low starves the penumbra.",
+   "watch": "BP targets (40%), monitoring at 5 h → every 30 min (34%), thrombectomy (44%). Wake-up stroke → imaging-based (MRI DWI–FLAIR mismatch) lysis (GT2 correct).\n*Neuro mini Mar Q4, Q7, Q14, Q15 · GT2 Q6, Q14 · GT4 Q12*",
+   "bank_lines": [
+    "DocT (×2) + DocT GT: Imaging beats the clock. Wake-up stroke: DWI-positive/FLAIR-negative dates the infarct to <4.5 h (WAKE-UP 2018: mRS 0–1 53% vs 42%), and a perfusion mismatch selects alteplase up to 9 h (EXTEND 2019). LVO (ICA/M1) at 6–24 h with a small core → thrombectomy by clinical–core mismatch (DAWN, 6–24 h) or perfusion mismatch (DEFUSE-3, 6–16 h); hemicraniectomy treats malignant oedema, not the occlusion.",
+    "Marrow + DocT GT: Non-contrast CT first to exclude haemorrhage before any lytic or antithrombotic; DWI MRI is the most sensitive test for hyperacute ischaemia (~90% vs ~40% for early CT), and CT perfusion misses small, lacunar and posterior-fossa infarcts. Amaurosis fugax → carotid duplex or CTA.",
+    "Marrow: Suspected basilar occlusion (coma, quadriplegia, locked-in) → straight to angiography for thrombectomy; premedicate a contrast allergy rather than waiting for MRI, because untreated basilar occlusion is nearly always fatal."
+   ],
+   "bank_counts": {
+    "marrow": 4,
+    "doct": 3,
+    "gt": 8
+   }
+  },
+  {
+   "key": "HY4|NEU-06",
+   "section": "Stroke, ICH & SAH",
+   "q": "Thunderclap headache, peak within seconds. Normal neuro exam. Non-contrast CT at 8–10 hours is normal. Next step?",
+   "a": "**CT after 6 h is negative → lumbar puncture**\n**Lumbar puncture** (ideally ≥ 12 h after onset) for **xanthochromia** and persistent red cells.",
+   "why": "CT done within 6 hours of onset (modern scanner, expert reader) is ~100% sensitive for SAH. After 6 hours blood is cleared and sensitivity falls — so a negative late CT must be followed by LP. Xanthochromia takes ~12 h to form, which separates SAH from a traumatic tap.",
+   "watch": "Distractors: start nimodipine, MRI, repeat CT at 24 h. Only 23–31% chose LP — you were among the misses.\n*INI-SS Q60 — lost · Neuro mini Mar Q6*",
+   "bank_lines": [
+    "DocT GT: Once LP confirms SAH (xanthochromia, persistent red cells) after a normal CT, find the cause by angiography: CTA usually first, DSA the gold standard and the next step if CTA is negative. MRI, serum bilirubin and repeat CT add nothing.",
+    "Recall25: Red cells that stay the same from tube 1 to tube 4 mean true SAH (a traumatic tap clears across the tubes). Xanthochromia takes about 12 h to form, so its absence 2 h after onset does not exclude SAH, and the opening pressure can be normal."
+   ],
+   "bank_counts": {
+    "recall": 1,
+    "gt": 3
+   }
+  },
+  {
+   "key": "HY4|NEU-07",
+   "section": "Stroke, ICH & SAH",
+   "q": "SAH grading:\na WFNS — GCS 13 with no motor deficit\nb Modified Fisher — thin SAH with intraventricular blood",
+   "a": "**WFNS = GCS + motor deficit · Fisher = thickness + IVH**\nWFNS | GCS | MOTOR DEFICIT\n**1** | 15 | No\n**2** | 13–14 | No\n**3** | 13–14 | Yes\n**4** | 7–12 | Either\n**5** | 3–6 | Either\nMOD. FISHER | CT | VASOSPASM RISK\n**0** | No blood | Lowest\n**1** | Thin SAH, no IVH | Low\n**2** | Thin SAH + IVH | Moderate\n**3** | Thick SAH (≥ 1 mm), no IVH | High\n**4** | Thick SAH + IVH | Highest",
+   "why": "",
+   "watch": "a = WFNS 2 (78%). b = modified Fisher 2 (57%).\n*Neuro mini Oct Q2, Q6*",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "HY4|NEU-08",
+   "section": "Stroke, ICH & SAH",
+   "q": "Aneurysmal SAH management:\na BP target before the aneurysm is secured\nb Nimodipine — dose and duration\nc Delayed cerebral ischaemia — when and how to treat\nd Hyponatraemia — SIADH or cerebral salt wasting? The key difference and treatment",
+   "a": "**Short-acting BP control until secured · nimodipine 60 mg 4-hourly × 21 days**\na **No set target** (AHA/ASA 2023): frequent monitoring, **short-acting** drugs, avoid hypotension and spikes. Older target **SBP below 160** (rebleeding risk), still the usual exam key. After securing, don't routinely lower it.\nb **60 mg orally every 4 h for 21 days**, clipped or coiled. Improves outcome (not by reversing angiographic spasm).\nc Days **4–14** (can start from day 3; peak ~7) → euvolaemia + **induced hypertension**; endovascular therapy if refractory. Triple-H is obsolete.\nd **Volume status**: SIADH euvolaemic → restrict; **CSW hypovolaemic → saline ± fludrocortisone**. Never fluid-restrict in SAH.",
+   "why": "",
+   "watch": "Nimodipine — 100% of the cohort got it and you skipped it at the end. SBP 160 (37%). 21 days (36%).\n*INI-SS Q74 — skipped · Neuro mini Mar Q5, Q10, Q13*",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 2
+   }
+  },
+  {
+   "key": "HY4|NEU-09",
+   "section": "Stroke, ICH & SAH",
+   "q": "Spontaneous intracerebral haemorrhage:\na BP target\nb On warfarin\nc On dabigatran\nd When to operate",
+   "a": "**ICH: SBP ~140, reverse anticoagulation fast**\na Lower SBP to **~140** (130–150) early; avoid big drops.\nb **4F-PCC + vitamin K 10 mg IV**.\nc **Idarucizumab 5 g IV**.\nd **Cerebellar haematoma ≥15 mL** (older keys: >3 cm), neurological deterioration, brainstem compression or hydrocephalus → evacuation; EVD for hydrocephalus.",
+   "why": "Haematoma expansion happens in the first hours — faster BP control and reversal limit it.",
+   "watch": "Warfarin ICH reversal correct in GT2.\n*GT2 Q35*",
+   "bank_lines": [],
+   "bank_counts": {
+    "doct": 1,
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-53",
+   "section": "Definitions",
+   "q": "**Define SAH and map its headline epidemiology figures.**",
+   "a": "Extravasation of blood into the **subarachnoid space**\n**50%** of all spontaneous, atraumatic intracranial bleeds\nStroke contribution: **2-5%** of all stroke cases (US)\nMore commonly affects **younger** patients\nOutcomes: **20-50% mortality**; **50% of survivors** suffer long-term morbidity",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO03|NEURO-54",
+   "section": "Aetiology",
+   "q": "**Rank the causes of non-traumatic SAH by proportion.**",
+   "a": "**Cause** | **%**\n**Aneurysm** | **72**\nCerebral haemorrhage | 12\nAV malformation | 10\nUnexplained | 6",
+   "why": "",
+   "watch": "The text on the same page states '80% are due to a ruptured aneurysm' while the pie chart gives 72%. Both figures appear in your notes - know that the discrepancy exists.",
+   "bank_lines": [
+    "DocT GT: Overall, trauma is the commonest cause of subarachnoid blood; a ruptured saccular aneurysm causes ~80% of NON-traumatic SAH and so is the second commonest overall."
+   ],
+   "bank_counts": {
+    "gt": 2
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-55",
+   "section": "Aneurysm",
+   "q": "**What is the pathophysiology of intracranial aneurysm formation? What is its prevalence and location?**",
+   "a": "**Developmental defect** in the media and elastica\n**Focal destruction** of the internal elastic membrane\n**Haemodynamic stress** - high BP, atherosclerosis\nPrevalence: **1-2%** of the population affected\nLocation: occurs at **branching points** of intracranial arteries",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO03|NEURO-56",
+   "section": "Aneurysm sites",
+   "q": "**Rank the common locations of intracranial aneurysms. Where do they rupture, and how thin is the wall?**",
+   "a": "**Location** | **%**\nDistal ICA / PComA | **41**\nAComA / ACA | 34\nMCA | 20\nVertebrobasilar arteries | 4\n**20%** of cases involve **multiple** aneurysms\nMost rupture at the **dome**, where the wall can be as thin as **0.3 mm**\nProbability of rupture relates to aneurysm **size and stress**",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO03|NEURO-57",
+   "section": "Risk factors",
+   "q": "**List the risk factors for SAH.**",
+   "a": "Family history\nAtherosclerosis\n**Hypertension**\nAdvancing age\n**Smoking / alcohol**\nAfrican race\nFemale sex",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO03|NEURO-58",
+   "section": "Headache",
+   "q": "**Separate thunderclap from sentinel headache in SAH.**",
+   "a": "**THUNDERCLAP** | **SENTINEL**\nSudden and severe, reaching **peak intensity in seconds** | A **warning** headache **before** the major event\nOccurs in **80%** | Occurs in **40%**\nTiming: typically occurs during **daytime activities** |",
+   "why": "",
+   "watch": "Sentinel headache is also a RISK FACTOR for rebleeding (NEURO-67) - it appears twice in this chapter with different significance.",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 2
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-59",
+   "section": "Symptoms",
+   "q": "**Map the associated symptoms of SAH with their frequencies.**",
+   "a": "**Symptom** | **%**\nNausea / vomiting | **70**\nLoss of consciousness | **53**\nNeck stiffness | **35**\nPhotophobia | -\nFocal neurologic deficits may be present",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO03|NEURO-60",
+   "section": "Ottawa rule",
+   "q": "**Build the Ottawa SAH rule - who it applies to, and the six criteria.**",
+   "a": "Applies to **alert patients >15 years** with new severe non-traumatic headache reaching maximum intensity **within 1 hour**\nRequires additional investigation if **ANY** of the following:\n1. Age ≥ **40** years\n2. Neck pain or stiffness\n3. **Witnessed** loss of consciousness\n4. Onset during **exertion**\n5. Thunderclap headache (instantly peaking pain)\n6. **Limited neck flexion** on examination",
+   "why": "",
+   "watch": "Two different age numbers in one rule: applies to patients >15 years, but age ≥40 is itself a criterion.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO03|NEURO-61",
+   "section": "Imaging",
+   "q": "**What is the sensitivity of NCCT for SAH over time? What are the other imaging modalities?**",
+   "a": "NCCT sensitivity: **close to 100% within the first 3 days**; truly **100% only within 6 h** on a modern scanner read by a radiologist (Perry 2011)\nDrops to **50% by one week**\nAdditional testing recommended if CT negative but clinical suspicion remains high\n**Test** | **Role**\nLumbar puncture | Detects blood or **xanthochromia** in CSF. Performed if CT negative but suspicion high (value is debated)\nMRI-FLAIR | Detects **heme** in CSF\nCTA | Detects aneurysms as small as **2 mm**\nDSA | **GOLD STANDARD** for diagnosing aneurysms",
+   "why": "",
+   "watch": "",
+   "bank_lines": [
+    "DocT: Blood in the basal cisterns, Sylvian fissures and sulci = SAH (~85% aneurysmal); blood only in the cisterns in front of the midbrain/pons = perimesencephalic non-aneurysmal SAH (CTA negative, rarely rebleeds). Parenchymal hyperdensity = ICH."
+   ],
+   "bank_counts": {
+    "doct": 1
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-62",
+   "section": "Diagnostic algorithm",
+   "q": "**Route the acute severe headache algorithm. What splits the two arms?**",
+   "a": "Apply Ottawa SAH rule at physician discretion (**Class 2b**)\nThe split: **<6 hours AND no new neurological deficit** vs **≥6 hours OR new neurological deficit**\n**Arm** | **Pathway**\n<6h, no deficit | Noncontrast head CT (**Class 2a**) → SAH? Yes → CTA/DSA. No → work-up at physician discretion\n≥6h or deficit | Noncontrast head CT (**Class 1**) → SAH? Yes → CTA/DSA (Class 1). No → **Lumbar puncture** (Class 1) → xanthochromia? Yes → CTA/DSA. No → work-up at discretion → CTA/DSA determine optimal treatment strategy",
+   "why": "",
+   "watch": "Same test, different recommendation strength: NCCT is Class 2a in the early/no-deficit arm but Class 1 in the late/deficit arm. LP only enters the LATE arm.",
+   "bank_lines": [],
+   "bank_counts": {
+    "marrow": 3,
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-63",
+   "section": "Class of recommendation",
+   "q": "**What does the AHA/ASA Class of Recommendation system mean? (Framework card for this chapter)**",
+   "a": "**Class** | **Meaning**\n**Class 1** | Strong - is recommended / is indicated\n**Class 2a** | Moderate - is reasonable / can be useful\n**Class 2b** | Weak - may be reasonable / may be considered\n**Class 3: Harm** | Strong against - **associated with harm**\nLevel of evidence appended separately (A, B, C)",
+   "why": "",
+   "watch": "This is a DIFFERENT grading system from the BTF Levels (I / IIA / IIB / III) used in the TBI decks. Don't map Class 2a onto Level IIA - they are unrelated schemes.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO03|NEURO-64",
+   "section": "Fisher grades",
+   "q": "**Separate the Fisher grade from the modified Fisher CT rating scale.**",
+   "a": "**Fisher grade** | **Modified Fisher**\n**1** | No blood detected | Minimal or diffuse thin SAH **without IVH**\n**2** | Diffuse or vertical layers **<1 mm** thick | Minimal or thin SAH **with IVH**\n**3** | Localized clot and/or vertical layers **≥1 mm** | **Thick** cisternal clot **without IVH**\n**4** | Intraparenchymal or intraventricular clot with diffuse or no SAH | **Thick** cisternal clot **with IVH**",
+   "why": "",
+   "watch": "Same name, same 1-4 range, entirely different criteria. Fisher keys on BLOOD THICKNESS (1 mm); modified Fisher keys on THICK vs THIN plus IVH PRESENCE. The single most confusable pair in this chapter.",
+   "bank_lines": [
+    "Marrow: Modified Fisher (CT) predicts VASOSPASM risk; Hunt & Hess (clinical) predicts MORTALITY. Match the scale to the outcome the stem asks about."
+   ],
+   "bank_counts": {
+    "marrow": 1,
+    "gt": 3
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-65",
+   "section": "WFNS",
+   "q": "**Build the WFNS clinical classification of SAH.**",
+   "a": "**Grade** | **GCS** | **Motor deficits**\n**I** | 15 | Absent\n**II** | 13-14 | Absent\n**III** | 13-14 | **Present**\n**IV** | 7-12 | Present or absent\n**V** | 3-6 | Present or absent",
+   "why": "",
+   "watch": "Grades II and III share the SAME GCS (13-14) - they are separated ONLY by the presence of motor deficit.",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 2
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-66",
+   "section": "Hunt and Hess",
+   "q": "**Build the Hunt and Hess clinical classification of SAH.**",
+   "a": "**Grade** | **Clinical picture**\n**1** | Asymptomatic, or mild headache and neck stiffness\n**2** | Moderate to severe headache and neck stiffness ± **cranial nerve palsy**\n**3** | Mild focal deficit, lethargy, or confusion\n**4** | **Stupor**, moderate to severe hemiparesis\n**5** | **Deep coma, extensor posturing**",
+   "why": "",
+   "watch": "Hunt & Hess is purely CLINICAL (symptoms); WFNS is GCS-BASED. Both run I-V and both grade the same patient - know which one the question is asking for.",
+   "bank_lines": [
+    "Marrow: Hunt & Hess mortality rises with grade: about I 30%, II 40%, III 50%, IV 80%, V 90% (figures vary by series; the 1968 original was lower for grades I–III)."
+   ],
+   "bank_counts": {
+    "marrow": 1,
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-67",
+   "section": "Rebleeding",
+   "q": "**What is the risk and risk factors for rebleeding in SAH?**",
+   "a": "Poor prognosis for survival and functional recovery\n**3-6% risk within 24 hours**\nRisk factors:\n- Longer **time to aneurysm treatment**\n- **Sentinel headache**\n- **Larger** aneurysm\n- SBP **>160 mmHg** (older guidelines)\nPrinciple: prevent sudden **transmural** changes across the aneurysm",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 2
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-68",
+   "section": "BP & antifibrinolytics",
+   "q": "**How is blood pressure managed in aSAH, and what is the role of tranexamic acid?**",
+   "a": "Optimal BP targets **not defined** (2023); needs to be individualized\nBalance **rebleed risk versus risk of cerebral ischaemia**\nIn aSAH with an **unsecured aneurysm**: frequent BP monitoring and control with **short-acting** medications recommended\n**ULTRA trial** (Lancet 2021): ultra-early, short-term TXA did **NOT improve** clinical outcomes at 6 months (modified Rankin scale)\nGuideline: routine use of **antifibrinolytic therapy is NOT recommended** for improving functional outcomes",
+   "why": "",
+   "watch": "TXA fails in aSAH (ULTRA), unlike its benefit in mild TBI (CRASH-3, NEURO-26) and polytrauma (CRASH-2). Same drug, opposite verdicts by condition.",
+   "bank_lines": [
+    "DocT GT: Short-course TXA (<72 h, before securing) does cut REBLEEDING in aSAH, which is why it is keyed for 'reduces rebleeding'; ULTRA showed no better functional outcome, so routine antifibrinolytics are not recommended (AHA 2023). Magnesium, fludrocortisone and an EVD do not prevent rebleeding (an EVD can provoke it)."
+   ],
+   "bank_counts": {
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-69",
+   "section": "Securing aneurysm",
+   "q": "**Route the surgical vs endovascular decision in aSAH, with recommendation classes.**",
+   "a": "**Recommendation** | **Class**\nTreat as early as feasible, preferably **within 24 hours** of onset | Class 1, B\n**Complete obliteration** recommended to prevent rebleeding | Class 1, B\n**Endovascular coiling preferred** over surgical clipping if feasible | Class 2a, B\nPosterior circulation aSAH: **coiling** preferred | Class 1, B\nAnterior circulation aSAH in patients **<40 years: clipping** may be considered | Class 2b\n**Flow diverters** for fusiform or blister aneurysms | Class 2b",
+   "why": "",
+   "watch": "Coiling is preferred generally AND for posterior circulation - but clipping re-enters for ANTERIOR circulation in patients under 40. The age and territory both matter.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO03|NEURO-70",
+   "section": "ISAT & hydrocephalus",
+   "q": "**What did ISAT show? And how is hydrocephalus in SAH managed?**",
+   "a": "**ISAT trial (n=1644)**: endovascular coiling had lower 1-year mortality **23% vs 30%** compared to clipping\nBetter **disability-free survival** with coiling\nBut a **slight increase in rebleed risk** with coiling\nHydrocephalus: occurs in up to **20%**; typically develops **within the first 24 hours**\nCause: obstruction by **blood degeneration products**\nEarly stage: **EVD** recommended (Class 1, A). Late stage: **VP shunt** (Class 1, C)\n**Precaution:** careful drainage essential - **rapid reduction in ICP can cause re-bleeding**",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {
+    "marrow": 1,
+    "doct": 1,
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-71",
+   "section": "Vasospasm",
+   "q": "**Define cerebral vasospasm in aSAH - its definition, timeline, and risk factors.**",
+   "a": "This is the definition of **delayed cerebral ischaemia (DCI)**: new focal neurological deficit **or** drop in GCS by **≥2 points lasting ≥1 hour**, with no other cause. Vasospasm itself is arterial narrowing on imaging\n**Most common complication** of aSAH and a major cause of death and disability\nTimeline: typically **days 4-14** after the initial haemorrhage\nRisk factors: **high Fisher grade** and **female sex**\nDiagnostic tools: **TCD, CT perfusion, cEEG** (Class 2a)",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 2
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-72",
+   "section": "TCD velocities",
+   "q": "**Map the TCD velocity thresholds for vasospasm, and give the accuracy of the moderate cut-off.**",
+   "a": "**Severity** | **Velocity**\nMild | >**120** cm/s\nModerate | >**160** cm/s\nSevere | >**200** cm/s\nCut-off for moderate vasospasm: **160 cm/s**\n≥200 cm/s: PPV **87%**; <120 cm/s: NPV **94%** (Vora 1999); 120–199 is indeterminate",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO03|NEURO-73",
+   "section": "Lindegaard ratio",
+   "q": "**What is the Lindegaard ratio, and how is it interpreted?**",
+   "a": "Distinguishes cerebral **vasospasm from hyperaemia** by comparing flow velocities in the **MCA** to the **extracranial ICA**\n**Ratio** | **Interpretation**\n**<3** | Hyperaemia or normal circulation\n**3-6** | Mild to moderate vasospasm\n**>6** | Strongly suggests **severe** cerebral vasospasm\ncEEG features of vasospasm: decreased **alpha:delta ratio**; alpha suppression; epileptiform discharges",
+   "why": "",
+   "watch": "Two separate TCD scales for the same condition - absolute velocity (NEURO-72, in cm/s) and the Lindegaard RATIO (unitless). A high velocity alone cannot distinguish vasospasm from hyperaemia; that is what the ratio is for.",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 3
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-74",
+   "section": "Nimodipine",
+   "q": "**Give the nimodipine regimen in aSAH, and what to do if hypotension develops.**",
+   "a": "Oral nimodipine (**Class 1, A**)\n**60 mg every 4 hours for 3 weeks**\nReduces symptomatic vasospasm and improves outcomes\nIf hypotension: manage with fluids, or decrease dose to **30 mg every 2 hours**",
+   "why": "",
+   "watch": "The hypotension adjustment halves the dose but doubles the frequency - the TOTAL daily dose is unchanged (360 mg/day either way).",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 2
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-75",
+   "section": "Volume & hypertension",
+   "q": "**How is volume managed in aSAH, and when is induced hypertension indicated?**",
+   "a": "**Prophylactic hypervolaemia is NOT recommended**\n**Euvolaemia** is beneficial for preventing DCI and improving functional outcomes (Class 2a, B-NR; AHA/ASA 2023)\n**Induced hypertension** indicated for patients with **delayed cerebral ischaemia (DCI)** - Class 2b, B-NR (AHA/ASA 2023: raising SBP 'may be reasonable')\nOptimal BP target **not defined**\nPreferred agents: **norepinephrine and phenylephrine**; adjust by neurological status; maintain **2-3 days**\nAlternative: **Milrinone IV** - inodilator. Loading **0.1–0.2 mg/kg** (Montreal protocol; the cardiac load is 50 mcg/kg), infusion **0.75-1.25 mcg/kg/min**. Maintain euvolaemia; if MAP falls, add norepinephrine",
+   "why": "",
+   "watch": "Induced hypertension is for ESTABLISHED DCI only. Prophylactic haemodynamic augmentation is Class 3: HARM.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO03|NEURO-76",
+   "section": "Refractory & negatives",
+   "q": "**What is done in refractory vasospasm, and what has NO role in cerebral vasospasm?**",
+   "a": "Refractory (unresponsive to HTN therapy): **cerebral angioplasty or intra-arterial vasodilator therapy** (Class 2b, B-NR; AHA/ASA 2023)\nCommon vasodilators used: **nicardipine, verapamil, nimodipine**\n**NO role in cerebral vasospasm:**\n- Endothelin-1 antagonists\n- Magnesium sulphate\n- Prophylactic hypervolaemia\n- Statins",
+   "why": "",
+   "watch": "This four-item NEGATIVE list is prime MRQ material - all four are plausible-sounding interventions that do NOT work.",
+   "bank_lines": [
+    "DocT GT (×2): New deficit on day 6 with MCA velocity >200 cm/s = symptomatic vasospasm → DSA, which confirms it and allows angioplasty or intra-arterial vasodilators in the same sitting, alongside induced hypertension. Repeat LP adds nothing, IV magnesium has no benefit (MASH-2), and nimodipine continues."
+   ],
+   "bank_counts": {
+    "gt": 3
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-77",
+   "section": "Seizures",
+   "q": "**What is the incidence of seizures in SAH, and which anticonvulsant is used?**",
+   "a": "Incidence: **early 2.3%**, **delayed 5.5%**\n**Prophylactic anticonvulsants recommended** for high seizure-risk features: ruptured **MCA** aneurysm, high-grade SAH, ICH, hydrocephalus, cortical infarction (Class II, B)\nRoutine **long-term** use not recommended (Class III, B)\n**Phenytoin should be AVOIDED** for seizure prophylaxis\n**Levetiracetam is the drug of choice**, given for **7 days**\nComatose patients: **cEEG** recommended",
+   "why": "",
+   "watch": "Opposite of the TBI recommendation - in TBI (NEURO-43) phenytoin IS recommended for early PTS. In SAH, phenytoin is avoided and levetiracetam preferred. Same two drugs, opposite verdicts by disease.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO03|NEURO-78",
+   "section": "ICP monitoring",
+   "q": "**What are the indications for ICP monitoring in SAH?**",
+   "a": "**GCS ≤8**\nNeurological deterioration\nAcute hydrocephalus\nCerebral oedema\nIntracranial mass lesions\nNeed for perioperative drainage of CSF\n**Early drain study:** prophylactic lumbar drainage after aSAH reduced secondary infarctions and the rate of unfavorable outcomes at 6 months",
+   "why": "",
+   "watch": "",
+   "bank_lines": [
+    "DocT: In aSAH the EVD is the ICP monitor of choice because it also drains CSF for hydrocephalus (up to 20%, often in the first 24 h), usually the reason to monitor; jugular oximetry and TCD give no ICP number. A GCS 13 patient without hydrocephalus needs no monitor."
+   ],
+   "bank_counts": {
+    "doct": 1
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-79",
+   "section": "Fever & anaemia",
+   "q": "**Map fever and anaemia in SAH - incidence, effects, and transfusion thresholds.**",
+   "a": "**Fever:** incidence **41-54%** - non-infectious **48%**, infectious **18%**\nWorsens cerebral oedema and ischaemic injury, increases vasospasm risk\nRecommendation: **avoid temperatures >37.6°C**\n**Anaemia:** Hb <9 g/dL observed in **36%** of patients\n**Hb (g/dL)** | **PRBC transfusion**\n>10 | **No**\n<7 | **Yes**\n7-10 | Yes, **IF** PbtO2 <20 mmHg OR rSO2 <60% OR cardiopulmonary reserve decreased",
+   "why": "",
+   "watch": "The 7-10 g/dL band is CONDITIONAL, not automatic - it depends on brain tissue oxygenation, not the Hb alone. Optimal Hb for transfusion remains undetermined (Class 2b, B).",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO03|NEURO-80",
+   "section": "Cardiopulmonary & electrolytes",
+   "q": "**Map the cardiac, pulmonary and electrolyte complications of SAH.**",
+   "a": "**Complication** | **Frequency**\nECG abnormalities | **92%**\nST segment changes | 15-67%\nT wave changes | 12-92%\nArrhythmias (incl. AF) | 8%\nMyocardial infarction | 6%\nTroponin I elevated | 20%\nPneumonia (aspiration) | 20%\nNeurogenic pulmonary oedema | 14%\n**Hyponatraemia** (SIADH / CSW) | **20-40%**\nHypomagnesaemia | 40%\nHypokalaemia | 25%\nHypernatraemia | 20%\n**Stunned myocardium** = most severe cardiac injury; echo shows regional wall motion abnormalities; caused by sympathetic nerve injury from **excessive catecholamine surge**\nHyponatraemia (natriuresis): **fludrocortisone and hypertonic saline** for prevention and correction (Class 2a, B)\nGlucose target: **80-120 mg/dL**; strictly avoid hypoglycaemia (Class 2b, B)",
+   "why": "",
+   "watch": "",
+   "bank_lines": [
+    "Marrow: Cerebral salt wasting = HYPOvolaemic (poor turgor, rising Hct, low CVP) → fluids + salt (fludrocortisone); SIADH = eu/hypervolaemic → fluid restriction. In SAH never fluid-restrict (vasospasm risk), so treat as CSW.",
+    "DocT GT: Neurogenic pulmonary oedema follows any sudden CNS insult (status epilepticus, SAH, TBI): a hypothalamic/medullary catecholamine surge raises pulmonary capillary pressure and damages endothelium → protein-rich oedema within minutes–hours, pink frothy sputum, bilateral infiltrates, normal LV filling pressure. Treat the brain cause plus PEEP and lung-protective ventilation; it usually clears in 48–72 h.",
+    "DocT GT: Post-SAH ECG: the catecholamine surge gives 'cerebral T waves' (deep symmetric T inversion, sometimes tall peaked T), QT prolongation, U waves and ST depression or elevation, with troponin rise and wall-motion loss that fits no coronary territory (neurogenic stunning, reversible). Correct K and Mg: long QT predisposes to torsades."
+   ],
+   "bank_counts": {
+    "marrow": 1,
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO03|NEURO-81",
+   "section": "Prognostic factors",
+   "q": "**What are the predictors of poor prognosis in SAH?**",
+   "a": "Loss of consciousness at onset\nPoor neurologic status on admission\nOlder age (**>50 years**)\nHistory of hypertension\n**Hematoma thickness >1 mm**\nPresence of cerebral oedema\nAneurysm located in the **basilar artery**\nSymptomatic vasospasm",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO03|NEURO-82",
+   "section": "Outcomes",
+   "q": "**What are the outcomes of SAH, and what proportion of deaths is attributable to each cause?**",
+   "a": "**20-40% mortality** in patients receiving medical attention\nPrimary factors influencing outcome: direct effect of the initial haemorrhage; **rebleeding**; **vasospasm**; associated medical conditions\n**Cause of death** | **% of deaths**\nMedical complications | 23\nVasospasm | 23\nRebleeding | 22\n**33%** of patients with poor-grade SAH (Fisher 3/4) achieve good neurological recovery\n**3%** annual risk of rebleeding without intervention\nLong-term outcome: **cognitive decline**",
+   "why": "",
+   "watch": "Medical complications kill as many patients as vasospasm does (23% each) - the systemic complications are not a minor footnote.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO04|NEURO-83",
+   "section": "Burden & Causes",
+   "q": "**Intracerebral haemorrhage: burden.**\na Share of strokes\nb Mortality\nc Independence\nd Injury mechanisms",
+   "a": "a Stroke is 80% ischaemic, 20% haemorrhagic: thrombotic\n50%, embolic 30%, **ICH 15%**, SAH 5%.\nb **40% at 7 days**, about **50% at 1 year**; **half of deaths within 48**\n**h**.\nc Under 40% regain functional independence.\nd **Primary**: mass effect and perihaematomal oedema raise ICP\nand cut CPP. **Secondary**: thrombin, haem and iron drive\ninflammation (microglia, MMPs, free radicals), BBB\nbreakdown and oedema.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO04|NEURO-84",
+   "section": "Burden & Causes",
+   "q": "**Causes of ICH:**",
+   "a": "**CAUSE** | **FEATURES**\n**Hypertension** (50–70%) | Fibrinoid necrosis; **microaneurysms at arteriolar** **bifurcations**; **deep**: basal ganglia, thalamus, pons, cerebellum. SBP over 160 or DBP over 110: 5.5 times the risk\n**AVM** | **Lobar** bleeds, subarachnoid or intraventricular extension; younger patients\n**Anticoagulants** | Rising; faster haematoma growth\n**Amyloid** **angiopathy** | **Lobar** bleeds in the elderly\n**Tumour, drugs** | Primary or metastatic; **cocaine**, sympathomimetics",
+   "why": "",
+   "watch": "Your notes call amyloid angiopathy rare; it is the commonest cause of lobar\nICH in the elderly *(standard teaching, not in your notes).*",
+   "bank_lines": [
+    "DocT: Strictly lobar/cortical microbleeds on GRE/SWI (± cortical superficial siderosis) at age ≥50 = probable cerebral amyloid angiopathy (Boston 2.0); deep microbleeds (basal ganglia, thalamus, pons) = hypertensive arteriolopathy. CAA predicts recurrent lobar ICH and makes antithrombotics and lysis riskier.",
+    "Marrow: Bilateral or parasagittal lobar haemorrhage in a young woman (OCP, pregnancy, puerperium) = cerebral venous thrombosis until proven otherwise; get CT/MR venography."
+   ],
+   "bank_counts": {
+    "marrow": 1,
+    "doct": 1,
+    "gt": 2
+   }
+  },
+  {
+   "key": "NEURO04|NEURO-85",
+   "section": "Burden & Causes",
+   "q": "**ICH by location:**",
+   "a": "**SITE (SHARE)** | **ARTERY** | **PICTURE**\n**Putamen**, basal ganglia (35–40%) | **Lenticulostriate** (MCA) | Hemiparesis, hemisensory loss; coma, decerebrate rigidity; ventricular extension = poor\n**Lobar** (25%) | Cortical branches of ACA, MCA, PCA | **Seizures**; less coma; **better** **outcome**\n**Thalamus** (20%) | **Thalamogeniculate** (PCA) | Gaze palsy; **hydrocephalus** from aqueduct clot: responds to EVD\n**Cerebellum** (5–10%) | PICA, AICA, SCA | **Vertigo, cannot walk without** **weakness**, ipsilateral ataxia, gaze palsy, facial palsy; **sudden coma**\n**Pons** (10%) | Paramedian basilar | Coma, quadriplegia, **pinpoint** **reactive pupils**, horizontal gaze palsy",
+   "why": "",
+   "watch": "Your notes list \"urgent decompression\" under pons; that belongs to\ncerebellar haemorrhage. Pontine bleeds are not surgical *(standard*\n*teaching, not in your notes).*",
+   "bank_lines": [
+    "DocT: Thalamic haemorrhage gives contralateral hemiparesis and hemisensory loss by compressing the adjacent posterior limb of the internal capsule. Homonymous hemianopia = occipital, ipsilateral ataxia = cerebellar, global aphasia = dominant MCA cortex.",
+    "DocT: Pinpoint but REACTIVE pupils localise to the pons (descending sympathetic fibres cut, parasympathetic intact): pontine haemorrhage or basilar occlusion. Opioids and organophosphates mimic it, so exclude drugs first.",
+    "DocT GT: Cerebellar haemorrhage usually starts in the dentate nucleus (superior cerebellar artery branches): sudden vertigo, vomiting, inability to walk, ipsilateral gaze and facial palsy in an awake patient, then sudden coma from brainstem compression or hydrocephalus. Evacuate if >3 cm, deteriorating, or with brainstem compression/hydrocephalus."
+   ],
+   "bank_counts": {
+    "doct": 2,
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO04|NEURO-86",
+   "section": "Assessment",
+   "q": "**ICH: presentation and first steps.**\na History\nb Examination\nc Airway and ventilation\nd Scales\ne History and labs",
+   "a": "a Symptoms progress over minutes to hours: **vomiting**\n**(40–50%)**, **headache (40%)**, **seizures (6–7%)**, focal deficit.\nb Hypertension, fever, arrhythmia; neck stiffness; **subhyaloid**\n**haemorrhages**; anisocoria; **reduced consciousness (grave**\n**sign)**.\nc Intubate if **GCS 8 or less**; **SpO₂ over 94%**; **PaCO₂ 35–45**.\nd **NIHSS, GCS** (FOUR score if comatose); repeat often.\ne Onset time, anticoagulants and antiplatelets,\nsympathomimetics; CBC, INR, APTT, glucose, troponin,\ntoxicology screen.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [
+    "DocT GT (×2): Bedside clues that favour ICH over infarct: headache, vomiting, early fall in consciousness, very high BP and progression over minutes–hours (haematoma expansion, raised ICP). Hemiparesis, sudden onset and field defects occur in both, so only CT separates them."
+   ],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO04|NEURO-87",
+   "section": "Assessment",
+   "q": "**The ICH score:**",
+   "a": "**COMPONENT** | **POINTS**\n**GCS** 3–4 / 5–12 / 13–15 | 2 / 1 / 0\n**Volume 30 mL or more** | 1\n**Intraventricular blood** | 1\n**Infratentorial** origin | 1\n**Age 80 or more** | 1\nTotal **0–6**; 30-day mortality climbs steeply with each point.",
+   "why": "",
+   "watch": "30-day mortality: 0 = 0%, 1 = 13%, 2 = 26%, 3 = 72%, 4 = 97%, 5–6 = 100%\n*(standard teaching, not in your notes).* GCS is the only item worth 2.",
+   "bank_lines": [],
+   "bank_counts": {
+    "marrow": 1,
+    "gt": 2
+   }
+  },
+  {
+   "key": "NEURO04|NEURO-88",
+   "section": "Assessment",
+   "q": "**Imaging and volume:**\na First test\nb Finding a cause\nc Volume formula\nd Volume, GCS and death",
+   "a": "a **Non-contrast CT**: fast, highly sensitive and specific. MRI\nequal, better for old bleeds.\nb **CTA, MRA, DSA**: underlying cause.\nc **ABC/2**: A = longest diameter, B = perpendicular to A, C =\nnumber of slices × thickness (cm).\nd **Over 60 mL with GCS 8 or less: 80–90% mortality**; under 30\nmL with GCS 9+: about 20%. Intraventricular blood and an\ninfratentorial site: worse.",
+   "why": "",
+   "watch": "Over 150 mL: uniformly fatal.",
+   "bank_lines": [],
+   "bank_counts": {
+    "doct": 1,
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO04|NEURO-89",
+   "section": "Assessment",
+   "q": "**Haematoma expansion:**\na Definition\nb How often\nc When\nd Imaging predictor\ne Prevention",
+   "a": "a Growth over **33%** of baseline volume.\nb Up to **30%**; independent predictor of death.\nc Mostly early: about **26% within 4 h**, 12% within 24 h; faster\non **warfarin**.\nd **Spot sign** on CTA (contrast leak): sensitivity 53%, specificity\n88%.\ne **BP control and rapid reversal of coagulopathy**.",
+   "why": "",
+   "watch": "Neurological worsening in the first 48 h (up to 40%) is mostly haematoma\ngrowth.",
+   "bank_lines": [
+    "DocT: Strongest predictors of haematoma expansion = early time from onset, baseline volume, CTA spot sign and anticoagulation/coagulopathy (INR >1.5). High SBP is a weak, inconsistent predictor (INTERACT2/ATACH-II lowered BP with little effect on growth)."
+   ],
+   "bank_counts": {
+    "doct": 3,
+    "gt": 2
+   }
+  },
+  {
+   "key": "NEURO04|NEURO-90",
+   "section": "Blood Pressure",
+   "q": "**Blood pressure trials in ICH:**",
+   "a": "**TRIAL** | **DESIGN** | **RESULT**\n**INTERACT** (pilot) | SBP under 140 vs under 180 | **1.7 mL less** haematoma growth\n**INTERACT2** | 2,839 patients within 6 h; **under 140 within 1 h** vs under 180 | Death or disability **52.0 vs** **55.6%** (OR 0.87, P = 0.06: not significant); **ordinal mRS better** (P = 0.04); mortality 11.9 vs 12.0%\n**ATACH-2** | 1,000 patients within 4.5 h; SBP 110–139 vs 140–179, target within 2 h *(standard* *teaching, not in your notes)* | **No difference**; more **renal** adverse events with intensive lowering\n**Pooled** | Individual patient data | Each 10 mmHg lower: better outcome, down to **140**",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {
+    "doct": 1
+   }
+  },
+  {
+   "key": "NEURO04|NEURO-91",
+   "section": "Blood Pressure",
+   "q": "**Lowering blood pressure in ICH:**",
+   "a": "**Target**: SBP **140 within 1 h**; acute lowering is safe.\n**Floor**: avoid **under 130** (complications, renal injury).\n**Drugs**: **labetalol** (first choice), **nicardipine**, hydralazine,\nenalaprilat, fenoldopam.\n**Avoid**: **nitroglycerin and nitroprusside**: venodilators that **raise**\n**ICP**.",
+   "why": "",
+   "watch": "AHA 2022: for SBP 150–220 a target of 140 is safe and may help *(standard*\n*teaching, not in your notes)*; your notes give \"150: do not lower further\".",
+   "bank_lines": [],
+   "bank_counts": {
+    "doct": 1
+   }
+  },
+  {
+   "key": "NEURO04|NEURO-92",
+   "section": "Reversal",
+   "q": "**Reversing anticoagulants in ICH:**",
+   "a": "**DRUG** | **REVERSAL**\n**Warfarin** | Stop; **vitamin K 10 mg IV** over 30 min + **4-factor PCC** (INR 1.3–1.9: 10–20 IU/kg; INR 2 or more: **25–50 IU/kg**); FFP only if PCC unavailable\n**Dabigatran** | **Idarucizumab**; else PCC or aPCC; haemodialysis\n**Xa inhibitors** | **Andexanet alfa** (withdrawn in the US Dec 2025); else **4F-PCC** or aPCC\n**Any DOAC under** **2 h** | **Activated charcoal**\n**Unfractionated** **heparin** | **Protamine 1 mg per 100 units** (dalteparin: 1 mg per 100 anti-Xa units)\n**Enoxaparin** | **Protamine 1 mg per 1 mg** if <8 h; **0.5 mg/mg** at 8-12 h; none after 12 h",
+   "why": "",
+   "watch": "PCC beats FFP (notes: FFP 10–40 mL/kg): faster, smaller volume.\nAntiplatelet drugs: platelet transfusion harms (PATCH) *(standard teaching,*\n*not in your notes).*",
+   "bank_lines": [
+    "DocT GT: Antiplatelet-related platelet dysfunction in SAH/ICH needing surgery → desmopressin 0.4 µg/kg IV (releases vWF and factor VIII, restores adhesion). Platelet transfusion is not routine (PATCH: worse outcome in ICH on antiplatelets); aspirin is withheld until the aneurysm is secured."
+   ],
+   "bank_counts": {
+    "doct": 2,
+    "gt": 3
+   }
+  },
+  {
+   "key": "NEURO04|NEURO-93",
+   "section": "Reversal",
+   "q": "**What does NOT help in ICH?**\na rFVIIa\nb TXA\nc Seizures\nd Oedema\ne Antiplatelets",
+   "a": "a **Recombinant factor VIIa**: not recommended; more\nthrombosis, no benefit (**FAST** trial).\nb **Tranexamic acid**: no functional benefit (**TICH-2**; less early\nexpansion and death *(standard teaching, not in your notes))*.)\nc **Seizure prophylaxis**.\nd **Corticosteroids** for raised ICP.\ne **Platelet transfusion** for antiplatelet users (PATCH *(standard*\n*teaching, not in your notes))*.)",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {
+    "doct": 1,
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO04|NEURO-94",
+   "section": "ICP, Surgery, Care",
+   "q": "**Intraventricular blood, hydrocephalus**\n**and ICP in ICH:**",
+   "a": "**IVH** in about **40%**: **EVD** for hydrocephalus (often blocks);\nintraventricular tPA or endoscopy: uncertain.\n**ICP monitoring** if **GCS 8 or less**, significant IVH or\nhydrocephalus, or herniation; **CPP 50–70**.\n**Measures**: head up, neck midline; treat fever; sedation;\nmannitol; hypothermia; decompressive surgery.\n**No steroids**.",
+   "why": "",
+   "watch": "Local mass effect matters more than global ICP in ICH; the true incidence of\nraised ICP is unclear.",
+   "bank_lines": [],
+   "bank_counts": {
+    "doct": 1,
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO04|NEURO-95",
+   "section": "ICP, Surgery, Care",
+   "q": "**Surgery in ICH:**",
+   "a": "**SITUATION** | **ACTION**\n**Cerebellar**: deteriorating, brainstem compression, hydrocephalus | **Urgent evacuation** (EVD alone not enough *(standard teaching, not in your notes))*\n**Supratentorial: comatose, big** **shift, refractory ICP** | Decompression (life-saving)\n**Supratentorial, 20–30 mL+,** **GCS 5–12** | **Minimally invasive** (endoscopic, stereotactic) aspiration\n**Obstructive hydrocephalus** | **EVD**",
+   "why": "",
+   "watch": "STICH (1,033 patients) and STICH II (601, superficial lobar): early surgery\ngave no clear overall benefit, slight trend in lobar *(standard teaching, not in*\n*your notes).* Your notes describe STICH as a 40-patient single-centre trial\nand STICH II as 300 patients.",
+   "bank_lines": [
+    "DocT: An alert (GCS 15) lobar ICH without shift or hydrocephalus is observed with supportive care; ENRICH (2024), which made minimally invasive evacuation of 30–80 mL lobar bleeds work, enrolled only GCS 5–14.",
+    "DocT: Haematoma growth on repeat CT WITHOUT clinical decline → tighter medical care (SBP ~140, reverse anticoagulant, frequent neuro checks) and a neurosurgical opinion, not automatic craniotomy (no functional benefit in supratentorial ICH; reserved as life-saving for deterioration)."
+   ],
+   "bank_counts": {
+    "doct": 2,
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO04|NEURO-96",
+   "section": "ICP, Surgery, Care",
+   "q": "**Preventing secondary brain injury:**\n**targets.**",
+   "a": "**VARIABLE** | **TARGET**\n**Head of bed** | **30°**\n**Temperature** | **Under 38 °C**\n**Glucose** | 80–100 mg/dL (notes); avoid hypo- and hyperglycaemia\n**Sodium / osmolality** | 145–155 / under 320\n**Haemoglobin** | Over 8–9 g/dL\n**SpO₂ / PaO₂** | Over 95% / 80–120 mmHg\n**PaCO₂** | **35–40**\n**MAP / CPP** | Over 80 / **over 60**\n**CVP** | Normovolaemia (CVP 7–11 mmHg)",
+   "why": "",
+   "watch": "Most guidelines target glucose 140–180 mg/dL; tight 80–100 risks\nhypoglycaemia *(standard teaching, not in your notes).*",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO04|NEURO-97",
+   "section": "ICP, Surgery, Care",
+   "q": "**Seizures, DVT and prognosis in ICH:**\na Seizures\nb DVT prophylaxis\nc Predictors of poor outcome",
+   "a": "a Treat **clinical seizures** or EEG seizures with altered mental\nstatus; **no prophylaxis**; **continuous EEG** if mental status is\ndepressed.\nb **Intermittent pneumatic compression from day 1**; LMWH or\nUFH after bleeding stops, at **1–4 days**, if immobile.\nc Mortality **35–50%**. Low GCS, large haematoma, age,\ninfratentorial site, **IVH**, midline shift, prior warfarin,\nhypertension, diabetes, hyperglycaemia, high ICH score.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO04|NEURO-98",
+   "section": "Sweep",
+   "q": "**True or false?**\na Thalamic ICH causes hydrocephalus via\naqueduct clot.\nb GCS 3–4 scores 1 point on the ICH score.\nc Nitroprusside is first choice for BP in ICH.\nd Enoxaparin is reversed with protamine 1 mg\nper mg.\ne rFVIIa improves outcome.\nf Seizure prophylaxis is routine after ICH.\ng INTERACT2 missed its primary end point\nbut improved ordinal mRS.\nh Pontine haemorrhage needs urgent surgical\ndecompression.",
+   "a": " | **T/F** | **REASON**\na | T |\nb | F | 2 points.\nc | F | Raise ICP: avoid.\nd | T |\ne | F | No benefit (FAST).\nf | F | Not recommended.\ng | T |\nh | F | Cerebellar.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-01",
+   "section": "Ischaemic stroke: reperfusion",
+   "q": "**Suspected acute ischaemic stroke: imaging to reperfusion.** Walk the decision path by time window.",
+   "a": "- 1. **NCCT** (± CTA) at once to exclude blood; only **glucose** must be back before lysis.\n- 2. Disabling deficit **≤4.5 h** → IV lysis: **tenecteplase 0.25 mg/kg** (max 25 mg) or alteplase 0.9 mg/kg. Mild non-disabling deficit → DAPT, not lysis.\n- 3. Unknown onset/wake-up → **MRI DWI+/FLAIR− mismatch** (≈ <4.5 h old), or perfusion mismatch up to 9 h (EXTEND) → lysis.\n- 4. **LVO** (ICA/M1), NIHSS **≥6**, ASPECTS **≥6**, **≤6 h** → **thrombectomy**; give lysis first if eligible, never delay EVT for it.\n- 5. **6–24 h** → CTA + **CT perfusion/MRI**: DAWN clinical–core mismatch or DEFUSE-3 (6–16 h, core **<70 mL**, mismatch ratio **≥1.8**) → thrombectomy.\n- 6. **Large core** (ASPECTS **3–5**) still benefits to 24 h (SELECT2, ANGEL-ASPECT); **basilar** occlusion, NIHSS ≥10 → thrombectomy to 24 h (ATTENTION, BAOCHE).\n- 7. Medium/distal vessel occlusion: routine thrombectomy **no benefit** (ESCAPE-MeVO, DISTAL 2025).\n- 8. After thrombectomy keep BP **≤180/105**: intensive SBP <140 worsened outcome (ENCHANTED2/MT, OPTIMAL-BP).",
+   "why": "Inside 4.5 h the clock alone predicts salvageable penumbra, so NCCT is enough; later, perfusion imaging replaces the clock with tissue, which is why late windows need CTP or MRI.",
+   "watch": "Tempting wrong moves: waiting for perfusion imaging before lysis inside 4.5 h, or skipping thrombectomy because lysis was given (prior lysis never precludes EVT). Intensive BP lowering after successful EVT is harmful, not protective.",
+   "src": "DocT GT GT2o Q50; DocT GT GT2 Q46; DocT GT GT4 Q96; Marrow QB43-Q07",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-02",
+   "section": "Ischaemic stroke: reperfusion",
+   "q": "**In-ICU stroke in a ventilated patient.** A 78-year-old intubated for pneumonia is, on ICU day 3, less arousable on sedation hold, with **left gaze preference** and little movement of the right side.\na Next step\nb Why not IV tPA now\nc Why not fosphenytoin",
+   "a": "a **Stat NCCT + CT angiography + CT perfusion** → thrombectomy if LVO with salvageable tissue (window counted from **last known well**, up to 24 h).\nb Onset is unknown in sedated patients, and recent procedures, lines and coagulopathy are common; lyse only if last known well **≤4.5 h** with no contraindication.\nc Gaze **toward** the lesion (left) with right weakness = destructive left-hemisphere lesion; a seizure drives gaze **away** from the focus.\n- Daily sedation holds are when ICU strokes are found; diagnosis is typically delayed by hours.",
+   "why": "Sedation masks deficits, so in-ICU strokes present late with unknown onset; perfusion imaging rescues these patients by showing tissue still at risk.",
+   "watch": "DocT tempts 'stat tPA' (onset unknown, unsafe) and 'fosphenytoin' (gaze preference misread as seizure). Gaze toward the lesion = stroke; gaze away from the lesion = irritative seizure focus.",
+   "src": "DocT GT GT2o Q50",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-03",
+   "section": "Ischaemic stroke: reperfusion",
+   "q": "**Early ischaemic stroke on imaging:** what does each sign mean?",
+   "a": "**Sign** | **Meaning**\n**Loss of grey–white differentiation**, insular ribbon, obscured lentiform | Cytotoxic oedema in ischaemic cortex/basal ganglia, from ~1–3 h\n**Sulcal effacement** | Swelling of ischaemic parenchyma = the 'early ischaemia' answer\n**Hyperdense MCA sign** | Thrombus in the artery, not ischaemic brain\n**ASPECTS** (10 points, minus 1 per involved region) | **≥6** = small core, thrombectomy-eligible; **3–5** = large core\n**MRI DWI** | Most sensitive (positive within minutes); FLAIR turns positive at ~4.5 h\n**Midline shift; ex vacuo ventricle** | Late: mass effect day 2–5; ventricular enlargement = old infarct",
+   "why": "Ischaemia stops the Na/K pump, water moves into cells, which lowers CT attenuation and restricts water motion; DWI sees it first because it measures diffusion, not density.",
+   "watch": "DocT GT GrandT1 Q114 (43% cohort): hyperdense MCA is an early sign but of clot, so the key is sulcal effacement. Midline shift and ventricular enlargement are late findings.",
+   "src": "DocT GT GrandT1 Q114; DocT GT GT2 Q64",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-04",
+   "section": "Ischaemic stroke: reperfusion",
+   "q": "**PROACT II (1999):** drug, route, window and results?",
+   "a": "- **Intra-arterial recombinant prourokinase** + heparin vs heparin alone, **M1/M2 MCA occlusion ≤6 h**.\n- Recanalisation **66% vs 18%**; mRS 0–2 at 90 days **40% vs 25%**.\n- Symptomatic ICH **10% vs 2%**; mortality unchanged; benefit similar across NIHSS strata.\n- First proof that intra-arterial reperfusion helps; **never FDA-approved**; superseded by stent-retriever thrombectomy (2015 trials).",
+   "why": "It proved the open-vessel hypothesis beyond the then 3 h IV window and became the foundation for the endovascular trials.",
+   "watch": "Wrong options tempt: alteplase/tenecteplase (IV agents), 'haemorrhage lower than IV tPA' (sICH was 10%), 'FDA-approved' (never). DocT GT GT8 Q3 keys 'equal benefit across risk strata' (21% cohort), a low-yield trial detail.",
+   "src": "DocT GT GT3 Q17; DocT GT GT8 Q3",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-05",
+   "section": "Ischaemic stroke: reperfusion",
+   "q": "**After IV thrombolysis:**\na New headache, vomiting or neurological decline\nb Glucose target\nc Antithrombotics",
+   "a": "a **Stop the infusion**, urgent **NCCT**; send fibrinogen, CBC, coagulation. If sICH: **cryoprecipitate 10 U** (target fibrinogen ≥150 mg/dL), consider TXA 1 g, neurosurgery. Day 2–3 headache (e.g. cerebellar infarct): NCCT for bleed or **oedema with hydrocephalus**.\nb **140–180 mg/dL**; treat <60. SHINE (2019): intensive **80–130** vs standard **80–179** → no better outcome, more severe hypoglycaemia.\nc No antiplatelet or anticoagulant for **24 h**; repeat CT before starting.",
+   "why": "sICH after lysis clusters in the first 24–36 h (~6% with alteplase); hyperglycaemia worsens penumbral lactic acidosis and haemorrhagic transformation, but hypoglycaemia injures neurons just as surely.",
+   "watch": "Marrow QB44-Q15: new headache after lysis = CT head first, not analgesia or LP. DocT GT GT8 Q132 keys SHINE's standard arm 80–179; the tempting 80–130 was the intensive arm that failed.",
+   "src": "Marrow QB44-Q15; DocT GT GT8 Q132",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-06",
+   "section": "Stroke syndromes, causes & TIA",
+   "q": "**Vertigo, dysarthria, hoarseness, left Horner, pain/temperature loss over left face and right body, left limb ataxia.**\na Syndrome and artery\nb Why no weakness\nc Imaging\nd ICU risk",
+   "a": "a **Lateral medullary (Wallenberg) syndrome**: **intracranial vertebral artery** most often; **PICA** = classic exam answer.\nb Pyramids and medial lemniscus lie **medially** (medial medullary syndrome = anterior spinal artery).\nc **MRI DWI + MRA/CTA**; CT misses most posterior-fossa infarcts and early DWI can still miss ~10–20%. HINTS exam beats early MRI for acute vertigo.\nd **Nucleus ambiguus** → dysphagia, weak cough → **aspiration**; hiccups; may herald **basilar occlusion** (thrombectomy up to 24 h).",
+   "why": "Crossed sensory loss arises because the spinal trigeminal nucleus (ipsilateral face) and the already-crossed spinothalamic tract (contralateral body) sit side by side in the lateral medulla.",
+   "watch": "Wrong options: anterior spinal artery (medial medulla, contralateral weakness), basilar or SCA (pons, cerebellum). For imaging Marrow wants MRI, not CT.",
+   "src": "DocT Stroke Q9; Marrow QB44-Q03, QB44-Q20",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-07",
+   "section": "Stroke syndromes, causes & TIA",
+   "q": "**Stroke and seizure mimics:** what gives each away?",
+   "a": "**Mimic** | **Clue**\n**Hypoglycaemia** | Focal deficit reversing within minutes of dextrose; glucose is the one test required before lysis\n**Todd's paresis** | Post-ictal deficit, average ~15 h, up to ~36–48 h; transient cortical CT/DWI change resolves\n**TIA** | Resolves **<24 h** (tissue definition: no infarct on DWI)\n**Syncope** | Trigger, pallor, **<15 s** stiffening or a few jerks, rapid full recovery, no post-ictal state\n**Seizure** | **Lateral tongue bite**, head/eye deviation, convulsion >30 s, post-ictal confusion; incontinence does not discriminate",
+   "why": "Low glucose and post-ictal neuronal exhaustion silence cortex just as ischaemia does; a reversible cause corrected in minutes beats lysis.",
+   "watch": "DocT Seizure Q14: the feature favouring syncope is brief stiffening (convulsive syncope); eye deviation and post-ictal confusion favour seizure, and incontinence is the trap. Marrow QB42-Q03: deficit resolving at ~34 h after a seizure = Todd's, not TIA.",
+   "src": "DocT Stroke Q10; DocT Seizure Q14, Q17; Marrow QB42-Q03",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-08",
+   "section": "Stroke syndromes, causes & TIA",
+   "q": "**Ischaemic stroke under 50:**\na Leading causes\nb Moyamoya: picture, treatment, how efficacy is judged\nc Anaesthetic rule in moyamoya",
+   "a": "a **Cardioembolism** (AF, PFO with paradoxical embolus, endocarditis, cardiomyopathy, rheumatic mitral stenosis) and **cervical artery dissection** (neck pain, minor trauma, Horner); then antiphospholipid syndrome, cocaine/amphetamine, vasculitis.\nb **Terminal ICA stenosis + 'puff of smoke' collaterals**; children get ischaemia, adults often bleed. Treat with **revascularisation** (direct STA–MCA or indirect bypass) + aspirin. Efficacy = **cerebrovascular reactivity** (acetazolamide or CO2 challenge with CT/MR/SPECT perfusion).\nc Keep **normocapnia** and normotension: hypocapnia constricts normal vessels and steals flow from collateral beds.",
+   "why": "Moyamoya collaterals are already maximally dilated; acetazolamide normally raises CBF by 30–60%, so an absent rise (or steal) shows exhausted reserve, and its return after bypass proves the graft works.",
+   "watch": "DocT Stroke Q13: AF on ECG = cardioembolic, not PFO or dissection (no trauma or neck pain). Marrow QB43-Q09: the efficacy test is an acetazolamide challenge, not plain angiography.",
+   "src": "DocT Stroke Q13; Marrow QB43-Q09",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-09",
+   "section": "Stroke syndromes, causes & TIA",
+   "q": "**ABCD2 score after TIA:** items, points and risk bands?",
+   "a": "**Item** | **Points**\n**A**ge ≥60 | 1\n**B**P ≥140/90 at first assessment | 1\n**C**linical: unilateral weakness / speech disturbance without weakness | 2 / 1\n**D**uration ≥60 min / 10–59 min | 2 / 1\n**D**iabetes | 1\n**Total 0–3 / 4–5 / 6–7** | Low ~1% / moderate ~4% / high ~8% 2-day stroke risk",
+   "why": "Motor weakness and long duration mark larger, more threatening ischaemia; the score triages urgency, though DWI and vessel imaging now steer management more than the number.",
+   "watch": "CHA2DS2-VASc predicts stroke in AF, not after TIA. Marrow's explanation misprints age as >50 (true ≥60). ABCD2 ≥4 = the 'high-risk TIA' entry criterion of the DAPT trials.",
+   "src": "Marrow QB01-Q04",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-10",
+   "section": "Stroke syndromes, causes & TIA",
+   "q": "**Mini case.** A 69-year-old has 30 min of left hemiparesis, recurring the next day; MRI shows no infarct; MRA shows **severe right MCA stenosis**.\na Best treatment\nb What stenting and heparin showed\nc DAPT for minor stroke or TIA of any cause",
+   "a": "a **Aspirin + clopidogrel for 90 days**, high-intensity statin (LDL <70 mg/dL), SBP **<140**, lifestyle = aggressive medical therapy (SAMMPRIS).\nb **Stenting worse**: 30-day stroke/death **14.7% vs 5.8%** (SAMMPRIS); IV heparin or warfarin: no benefit, more bleeding (WASID).\nc Minor stroke (**NIHSS ≤3**) or high-risk TIA (**ABCD2 ≥4**): start within 24 h, **DAPT for 21 days** then one agent (CHANCE/POINT); atherosclerotic stroke with NIHSS ≤5 up to 72 h also qualifies (INSPIRES).",
+   "why": "Early recurrence after TIA or minor stroke comes from platelet-rich emboli off an unstable plaque, maximal in the first 2–3 weeks; short intense antiplatelet therapy wins, while longer DAPT only adds bleeding.",
+   "watch": "DocT GT GT2o Q25 (25% cohort): 'stent' and 'heparin' tempt; DAPT is correct. GT8 Q41: benefit is concentrated in the first 21 days, not 90 (POINT ran 90 days but bleeding caught up after ~30).",
+   "src": "DocT GT GT2o Q25; DocT GT GT8 Q41",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-11",
+   "section": "Stroke syndromes, causes & TIA",
+   "q": "**Amaurosis fugax:** features, cause and work-up?",
+   "a": "- **Painless, monocular** 'curtain' descending; usually **1–5 min** (rarely >15 min).\n- **Spontaneous**, not positional: a retinal TIA.\n- Emboli from the **carotid** (commonest), aortic arch or heart; cholesterol (Hollenhorst) plaques at retinal bifurcations.\n- Urgent TIA work-up: carotid duplex/CTA, ECG/Holter, echo; **endarterectomy** within 2 weeks if symptomatic stenosis **70–99%** (50–69% selected).\n- Age >50 with headache or jaw claudication: **ESR/CRP** for giant-cell arteritis and steroids the same day.",
+   "why": "The ophthalmic artery is the first ICA branch, so carotid emboli lodge in the retina; vision returns within minutes as the embolus fragments.",
+   "watch": "DocT GT GT6 Q103 (15% cohort): binocular loss suggests occipital/posterior circulation, pain suggests GCA, glaucoma or optic neuritis, and >30 min is atypical. Loss on standing points to hypoperfusion from critical stenosis, the exception.",
+   "src": "DocT GT GT6 Q103",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-12",
+   "section": "After the stroke: ICU complications",
+   "q": "**Malignant MCA infarction:** coma on day 2 with midline shift. What saves life, in whom, and what does not help?",
+   "a": "- **Decompressive hemicraniectomy** (bone flap **≥12 cm** + duraplasty), ideally **within 48 h**, before herniation.\n- **Age ≤60** (DECIMAL/DESTINY/HAMLET pooled): 1-year mortality **~71% → 22%** (NNT 2); mRS ≤3 roughly doubles.\n- **Age >60** (DESTINY II): mortality **~70% → 33%**, but survivors are mostly mRS 4–5 → decide with the family.\n- Oedema peaks **day 2–5**; mannitol/hypertonic saline, brief hyperventilation and head-up 30° only **bridge**.\n- **Steroids, routine hypothermia, EVD** do not help (EVD only for hydrocephalus, e.g. cerebellar infarct).",
+   "why": "Cytotoxic plus vasogenic oedema in a closed skull compresses the opposite hemisphere and brainstem; removing bone turns a fixed box into an expandable one and stops herniation.",
+   "watch": "DocT Stroke Q4/Q17: mannitol, hyperventilation, steroids, hypothermia and EVD are temporising or useless; only hemicraniectomy cuts mortality. Predictors: NIHSS >15–20, >50% MCA territory or DWI core >145 mL, early vomiting.",
+   "src": "DocT Stroke Q4, Q17",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-13",
+   "section": "After the stroke: ICU complications",
+   "q": "**Haemorrhagic transformation after ischaemic stroke:**\na Risk factors\nb Mechanism\nc Types and management",
+   "a": "a **Large infarct**, high NIHSS, **cardioembolism**, hyperglycaemia, age, uncontrolled BP, lysis/thrombectomy, late recanalisation, anticoagulants.\nb **Reperfusion into ischaemic, necrotic vessels**: MMP-9, free radicals, BBB breakdown → blood leaks when flow returns.\n**Type** | **Management**\n**HI 1–2** (petechial, GRE blooming, no mass effect) | **Supportive**: BP control, hold anticoagulant briefly\n**PH 1** (<30% of infarct, mild mass effect) | Supportive; reverse lytic or anticoagulant if symptomatic\n**PH 2** (>30%, marked mass effect) | Manage as **ICH**: reverse, BP control, surgery if herniating",
+   "why": "Ischaemia digests the vessel basal lamina; when the clot lyses or fragments, normal pressure returns to vessels that cannot hold it, hence the peak at days 2–4 and after recanalisation.",
+   "watch": "DocT Stroke Q3: aspirin and controlled BP are distractors. Stroke-2 Q4: mechanism = reperfusion injury and vessel necrosis, not aneurysm or 'coagulopathy from infarction'. Stroke-2 Q19: GRE blooming in an infarct → supportive care, never heparin or tPA.",
+   "src": "DocT Stroke Q3; DocT Stroke-2 Q4, Q19",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-14",
+   "section": "After the stroke: ICU complications",
+   "q": "**New problem in the days after stroke or thrombectomy:** picture → cause?",
+   "a": "**Picture** | **Think**\n**New deficit, new hypodensity in another territory** just after thrombectomy | **Distal/new-territory embolisation** (~5–10%)\n**New hyperdensity** just after thrombectomy | **Contrast staining** vs blood: dual-energy CT; contrast clears by 24 h\nFalling GCS **day 2–5** with midline shift | Malignant oedema → hemicraniectomy\n**Fever + respiratory distress day 3–4** | **Aspiration pneumonia** (dysphagia in up to 50%): NBM until swallow screen, head-up 30°\nEnhancing lesion within the infarct, **day 3–7** | **Subacute infarct enhancement** (BBB breakdown, luxury perfusion); abscess is rare\nFever with AF/endocarditis, several territories | Septic emboli",
+   "why": "Each complication has a time signature: procedural emboli are immediate, oedema peaks at days 2–5, pneumonia follows days of dysphagia, and enhancement appears once the BBB breaks down.",
+   "watch": "DocT Stroke Q16 (29%): new contralateral hypodensity = embolic shower, not haemorrhage (hyperdense) or oedema (later). Q20: day-4 distress = aspiration, not neurogenic oedema (hours) or PE. Q19 keys 'brain abscess' from an image at day 3: biologically implausible, accept only as the image answer.",
+   "src": "DocT Stroke Q16, Q19, Q20",
+   "bank_lines": [],
+   "bank_counts": {}
+  }
+ ],
+ "real_neet": [
+  "2024: Anterior cerebral artery syndrome — contralateral leg > arm weakness, abulia, incontinence (MCA face/arm, aphasia/neglect; PCA field defect)"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "cards": [
+  {
+   "key": "HY4|NEU-10",
+   "section": "Seizures & neuromuscular",
+   "q": "Convulsive status epilepticus — the ladder by time, and the step after each failure.",
+   "a": "**Benzo → second-line ASM → anaesthetic infusion → ketamine/volatiles**\nTIME | STAGE | DRUG\n**0–5 min** | Stabilise | ABC, glucose, IV access\n**5–20 min** | First line | **Lorazepam 0.1 mg/kg** IV (max 4 mg/dose) or **midazolam 10 mg IM** or diazepam 0.2 mg/kg\n**20–40 min** | Second line | **Levetiracetam 60 mg/kg**, **fosphenytoin 20 PE/kg** or **valproate 40 mg/kg** (equal — ESETT)\n**40–60 min** | Refractory | **Midazolam / propofol / thiopental infusion** + intubation + continuous EEG\n**≥ 24 h** | Super-refractory | Ketamine, inhaled anaesthetics",
+   "why": "Each benzodiazepine dose works less as GABA-A receptors are internalised during prolonged seizures — so you move to drugs with other targets.",
+   "watch": "After TWO lorazepam doses → levetiracetam, NOT an anaesthetic (mini 50%). After benzo + fosphenytoin failed → midazolam infusion (GT4 lost). Super-refractory options (GT2 lost).\n*Neuro mini Mar Q12 · Oct Q9 · GT4 Q77 · GT2 Q64*",
+   "bank_lines": [
+    "Marrow + DocT GT (×2): Doses (options differ only by dose): levetiracetam 60 mg/kg, max 4500 mg (ESETT; renal, extra dose after HD, no levels); midazolam 0.2 mg/kg → 0.05–2 mg/kg/h; propofol 1–2 mg/kg → 20–200 µg/kg/min (≈1–10 mg/kg/h); pentobarbital 5–15 mg/kg → 0.5–5 mg/kg/h; ketamine up to ~5 mg/kg/h; phenobarbital 20 mg/kg at 50–75 mg/min.",
+    "DocT GT (×3): Systemic effects of GCSE: the seizure drives a catecholamine surge (hypertension, tachycardia, hyperthermia, lactic acidosis, hyperglycaemia) that settles once seizures stop, so don't chase the BP; the drugs (benzodiazepines, propofol, barbiturates, fosphenytoin) cause the hypotension. Prolonged GCSE adds arrhythmias, stress cardiomyopathy, NEUROGENIC PULMONARY OEDEMA, rhabdomyolysis, hyperkalaemia, AKI and aspiration; CPM, CVT and PRES cause seizures but are not their consequences.",
+    "DocT (×2) + DocT GT: Why other drugs still work: in prolonged seizures GABA-A receptors are internalised while NMDA receptors move to the synapse, so ketamine (NMDA antagonist) is added early in refractory SE; being sympathomimetic it supports BP and lowers vasopressor needs, and with controlled ventilation it does not meaningfully raise ICP. Levetiracetam acts on SV2A (unaffected by internalisation); phenytoin blocks voltage-gated Na+ channels."
+   ],
+   "bank_counts": {
+    "marrow": 1,
+    "doct": 5,
+    "gt": 8
+   }
+  },
+  {
+   "key": "TU-NEURO|SSC-18",
+   "section": "Seizures & status",
+   "q": "**NORSE:** a 34-year-old with no epilepsy has status refractory to benzodiazepine and phenytoin; MRI normal, CSF acellular. Definition, cause and treatment path?",
+   "a": "- 1. **Define**: new-onset refractory SE without active epilepsy and without an acute structural, toxic or metabolic cause; **FIRES** = NORSE after a febrile illness 24 h–2 weeks before.\n- 2. **Cause**: ~half **cryptogenic**; commonest identified = **autoimmune/paraneoplastic encephalitis** (anti-NMDAR, LGI1, GAD65), then infection; MRI and CSF often normal or mild.\n- 3. **Work-up**: serum + CSF autoimmune panels, infection PCR, **tumour screen** (ovarian teratoma, testicular tumour, SCLC), continuous EEG.\n- 4. **Seizure control**: usual SE ladder; ketamine (NMDA antagonist) as add-on.\n- 5. **First-line immunotherapy within 72 h**: methylprednisolone 1 g/day × 5 ± IVIG or plasma exchange.\n- 6. **Second line by day 7**: rituximab (antibody-positive), cyclophosphamide; **anakinra or tocilizumab** (cryptogenic, FIRES); **ketogenic diet** within the first week.",
+   "why": "Prolonged seizures without a structural cause point to an immune attack on synaptic receptors; immunotherapy started before neuronal loss is what changes outcome.",
+   "watch": "DocT Seizure Q2: viral encephalitis and TB meningitis tempt (CSF would show cells); paraneoplastic limbic encephalitis is only a subset, so 'autoimmune encephalitis' is the broad correct answer.",
+   "src": "DocT Seizure Q2, Q7",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-19",
+   "section": "Seizures & status",
+   "q": "**Seizures after stroke:**\na GTCS 48 h after an MCA infarct\nb Seizure 3 months after stroke\nc Primary prophylaxis\nd Stuporous on day 4, EEG shows lateralised periodic discharges, no clinical seizure",
+   "a": "a **Acute symptomatic** (≤7 days): recurrence ~10–30% → treat the episode, **no long-term ASM**.\nb **Late (>7 days)**: epileptogenic gliotic scar, recurrence ~70% → **long-term ASM** (levetiracetam or lamotrigine).\nc **Not recommended** after ischaemic stroke or ICH.\nd **LPDs**: supportive care + **continuous EEG**; treat as seizure if **>2.5 Hz**, evolving, with a clinical correlate, or improving on a benzodiazepine trial.",
+   "why": "Early seizures come from transient excitotoxic and metabolic disturbance in the penumbra, which settles; late seizures arise from permanently rewired scar, which keeps firing.",
+   "watch": "DocT Seizure Q4 (46%): levetiracetam 'prophylaxis' and 7-day phenytoin tempt. DocT GT GT2o Q150 (25%) keys supportive care for LPDs without clinical seizure; many would add cEEG ± an ASM trial if LPDs persist (debatable, but the key holds).",
+   "src": "DocT Seizure Q4; DocT GT GT2o Q150",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-20",
+   "section": "Seizures & status",
+   "q": "**Choosing an antiseizure drug in the ICU:** situation → choice?",
+   "a": "**Situation** | **Choice / avoid**\n**Liver failure** | **Levetiracetam** (renal, no CYP interactions); lacosamide at reduced dose. Avoid valproate, phenytoin, carbamazepine\n**ESRD / haemodialysis** | Levetiracetam 500–1000 mg/day + **supplemental dose after dialysis**\n**Low albumin on phenytoin** | Free fraction rises → toxicity at a 'normal' total level; measure free phenytoin\n**On a carbapenem** | Valproate levels fall 60–90% within 24 h → switch ASM\n**Mitochondrial disease** | Avoid valproate and prolonged propofol",
+   "why": "Levetiracetam binds SV2A, is ~66% excreted unchanged in urine, is barely protein-bound and induces no enzymes, so liver failure, interactions and albumin leave it unchanged; only renal clearance matters.",
+   "watch": "DocT Seizure Q10 (88%): phenytoin (hepatic, enzyme inducer, albumin-bound) and valproate (hepatotoxic, hyperammonaemia) are the traps.",
+   "src": "DocT Seizure Q10",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-21",
+   "section": "Seizures & status",
+   "q": "**Mini case.** A 28-year-old with severe TBI stays comatose after convulsive status was controlled.\na What to suspect\nb Its commonest sign\nc Monitoring and duration",
+   "a": "a **Non-convulsive status epilepticus**: **10–30%** of ICU patients with unexplained altered consciousness; after convulsive SE is controlled ~48% have electrographic seizures and ~14% NCSE.\nb **Altered mental status or coma**; subtle twitching, nystagmus or gaze deviation only sometimes.\nc **Continuous EEG ≥24 h, 48 h if comatose**; a 30-min routine EEG catches only about half.\n- Risk settings: after convulsive SE, TBI, stroke/ICH, SAH, CNS infection, sepsis, **cefepime** in renal failure.",
+   "why": "Seizures continue electrically after motor activity burns out or is masked by drugs; only EEG shows them, and comatose patients may first seize after 24 h, hence 48 h.",
+   "watch": "DocT GT GT8 Q140: routine 30-min EEG, TCD and NIRS tempt; cEEG is the answer. GT4 Q144 (47%): orofacial twitching and speech arrest are less common than altered mental status.",
+   "src": "DocT GT GT4 Q144; DocT GT GT8 Q140",
+   "bank_lines": [],
+   "bank_counts": {}
+  }
+ ],
+ "real_neet": [
+  "2025: Treatment-refractory epilepsy — mesial temporal sclerosis",
+  "2025: Why levetiracetam over phenytoin in TBI/SOL — phenytoin is a hepatic enzyme inducer (interactions); levetiracetam is not"
+ ]
+}

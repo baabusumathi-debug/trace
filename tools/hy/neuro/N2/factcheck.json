@@ -1,0 +1,138 @@
+{
+ "verdict": "Sound. No dose, duration, CSF value, CD4 cut-off, steroid rule or chemoprophylaxis regimen is wrong against current guidance. 13 small fixes: 2 errors (labetalol called short-acting; the hyponatraemia rule in TB meningitis), 7 clarity, 4 style. No bank key needs overruling beyond what the writer already qualified. All trap citations match the library's sources and cohort %. No mnemonics.",
+ "fixes": [
+  {
+   "card": "CN-24",
+   "field": "a",
+   "find": "short-acting labetalol or esmolol",
+   "replace": "labetalol or short-acting esmolol",
+   "severity": "error",
+   "source": "Labetalol pharmacology (half-life about 5 h, combined alpha and beta block); Harrison, tetanus chapter; Oh's Manual",
+   "reason": "Labetalol is not short-acting; only esmolol is. The warning against a long-acting beta-blocker alone stays."
+  },
+  {
+   "card": "CN-24",
+   "field": "a",
+   "find": "**Human tetanus immunoglobulin 500 IU IM** at once. It neutralises only toxin not yet bound.",
+   "replace": "**Human tetanus immunoglobulin 500 IU IM** at once (WHO, CDC; Harrison and older texts give 3000–6000 IU). It neutralises only toxin not yet bound.",
+   "severity": "unclear",
+   "source": "WHO tetanus guidance and CDC (500 IU); Harrison and older texts (3000–6000 IU)",
+   "reason": "500 IU is current, but an MCQ built from Harrison may offer only 3000–6000 IU; the reader must recognise both."
+  },
+  {
+   "card": "CN-09",
+   "field": "a",
+   "find": "e SIADH or cerebral salt wasting: both give **urine sodium over 40**. Urine sodium **under 20** means volume depletion: give saline.",
+   "replace": "e **SIADH** (excess ADH: water retained, volume normal) and **cerebral salt wasting** (kidney loses salt: volume low) both give **urine sodium over 40**. Urine sodium **under 20** means salt and water lost outside the kidney: give saline.",
+   "severity": "error",
+   "source": "Standard hyponatraemia approach (Harrison; Oh's Manual); TB meningitis hyponatraemia literature",
+   "reason": "Salt wasting is itself volume depletion, so 'under 20 means volume depletion' mis-sorted it; also SIADH and salt wasting were used without being built or told apart, which the stem asks for."
+  },
+  {
+   "card": "CN-04",
+   "field": "a",
+   "find": "germs that lie dormant inside cells wake up",
+   "replace": "germs that T cells hold in check inside cells break out",
+   "severity": "unclear",
+   "source": "Standard ID texts (Mandell): Listeria is a newly acquired food-borne intracellular germ, not a latent one",
+   "reason": "Listeria is not a dormant infection that reactivates; the T-cell link is intracellular control, which is true for the whole list."
+  },
+  {
+   "card": "CN-15",
+   "field": "a",
+   "find": "After craniotomy or head injury",
+   "replace": "After craniotomy or penetrating head injury",
+   "severity": "unclear",
+   "source": "IDSA 2004 bacterial meningitis table; IDSA 2017 healthcare-associated ventriculitis and meningitis",
+   "reason": "Only penetrating injury shares the hospital flora; base-of-skull fracture is community flora (CN-11 says ceftriaxone + vancomycin), so 'head injury' contradicts CN-11."
+  },
+  {
+   "card": "CN-15",
+   "field": "q",
+   "find": "after craniotomy or head injury",
+   "replace": "after craniotomy or penetrating head injury",
+   "severity": "unclear",
+   "source": "IDSA 2004; IDSA 2017",
+   "reason": "Keep the stem in step with the corrected column heading."
+  },
+  {
+   "card": "CN-02",
+   "field": "a",
+   "find": "All raise the cell count.",
+   "replace": "All usually raise the cell count.",
+   "severity": "unclear",
+   "source": "IDSA 2010 cryptococcal guideline; card's own trap",
+   "reason": "The same card teaches that cryptococcal CSF in AIDS can have almost no cells; 'all raise' contradicts it."
+  },
+  {
+   "card": "CN-03",
+   "field": "trap",
+   "find": "drowsy, no fever:",
+   "replace": "drowsy, fever not mentioned:",
+   "severity": "unclear",
+   "source": "cns_questions.json C29 stem",
+   "reason": "The stem never says 'no fever'; it only omits fever."
+  },
+  {
+   "card": "CN-08",
+   "field": "a",
+   "find": "A negative result excludes nothing.",
+   "replace": "A negative result does not exclude TB meningitis.",
+   "severity": "unclear",
+   "source": "WHO consolidated TB guidelines (Xpert Ultra for CSF)",
+   "reason": "Overstated; the point is that a negative Xpert Ultra cannot rule the disease out."
+  },
+  {
+   "card": "CN-11",
+   "field": "q",
+   "find": "which empiric antibiotics, at what dose, for each patient group?",
+   "replace": "which empiric antibiotics, at what dose, for each patient group? Add the durations for meningococcus, pneumococcus and Listeria.",
+   "severity": "style",
+   "source": "BRIEF_N2.md card rules",
+   "reason": "Answer rows give durations (7, 10–14, 21 days) that the stem did not ask for."
+  },
+  {
+   "card": "CN-22",
+   "field": "q",
+   "find": "name the likely germ and the antibiotic.",
+   "replace": "name the likely germ and the antibiotic. Then give the size that needs drainage, the duration and the place of steroids.",
+   "severity": "style",
+   "source": "BRIEF_N2.md card rules",
+   "reason": "Last row gives drainage size, duration and steroids, which the stem did not ask for."
+  },
+  {
+   "card": "CN-14",
+   "field": "q",
+   "find": "d Timing",
+   "replace": "d Timing, and isolation of the case",
+   "severity": "style",
+   "source": "BRIEF_N2.md card rules",
+   "reason": "Answer d adds droplet isolation of the patient, which the stem did not ask for."
+  },
+  {
+   "card": "CN-07",
+   "field": "a",
+   "find": "biopsy: tachyzoites, bradyzoites in cysts",
+   "replace": "biopsy shows the parasite's forms: tachyzoites, or bradyzoites in cysts",
+   "severity": "style",
+   "source": "BRIEF_N2.md (no term before it is built)",
+   "reason": "Tachyzoite and bradyzoite were used without saying what they are."
+  }
+ ],
+ "ok_cards": [
+  "CN-01",
+  "CN-05",
+  "CN-06",
+  "CN-10",
+  "CN-12",
+  "CN-13",
+  "CN-16",
+  "CN-17",
+  "CN-18",
+  "CN-19",
+  "CN-20",
+  "CN-21",
+  "CN-23"
+ ],
+ "notes": "CHECKED AND CORRECT (no change): ceftriaxone 2 g 12-hourly, cefotaxime 2 g 4-6-hourly, vancomycin 15-20 mg/kg 8-12-hourly with trough 15-20 mg/L, ampicillin/amoxicillin 2 g 4-hourly (ESCMID 2016, IDSA 2004/2017); durations meningococcus 7, pneumococcus 10-14, Listeria 21 days; dexamethasone 0.15 mg/kg (10 mg) 6-hourly for 4 days, before or with the first dose, up to 4 h after, stopped unless pneumococcus or H. influenzae (ESCMID 2016); CT-before-LP list and GCS under 10; CSF lactate 3.9 mmol/L (35 mg/dL, Sakushima meta-analysis); cryptococcal induction liposomal amphotericin B 3-4 mg/kg + flucytosine 25 mg/kg four times daily for 2 weeks, WHO 2022 single 10 mg/kg dose + 14 days flucytosine and fluconazole 1200 mg, consolidation 400-800 mg for 8 weeks, maintenance 200 mg for at least 1 year, LP at 25 cmH2O draining to under 20 or by half, ART at 4-6 weeks; toxoplasma regimen and 6 weeks; TB meningitis 12 months and dexamethasone 0.4 mg/kg/day over 6-8 weeks (Thwaites, WHO); meningococcal prophylaxis ciprofloxacin 500 mg once, rifampicin 600 mg 12-hourly for 2 days, ceftriaxone 250 mg IM once; eculizumab 1000-2000-fold risk; intraventricular vancomycin 5-20 mg, gentamicin 4-8 mg, amikacin 30 mg, clamp 15-60 min, durations 10 and 10-14 (21) days (IDSA 2017); aciclovir 10 mg/kg 8-hourly for 14-21 days with repeat PCR rules (IDSA 2008, UK guideline); Lyme ceftriaxone 2 g daily 2-3 weeks; abscess drainage over 2.5 cm and 6-8 weeks; tetanus immunoglobulin 500 IU and metronidazole 500 mg 6-hourly 7-10 days. ALL EIGHT 'KEPT BUT QUALIFIED' BANK KEYS in the writer's notes are handled correctly; none needs overruling. LEFT AS WRITTEN ON PURPOSE: (1) CN-02 TB glucose 'very low, under 0.3' against bacterial 'low, under 0.4' copies the Oh's Manual table that Marrow and DocT use; other texts give TB under 0.5 and bacterial as the lowest, so do not treat 'TB lower than bacterial' as a firm rule, but the table values are the ones the bank will key. (2) CN-20 Listeria brainstem encephalitis 'older or immunosuppressed' follows the DocT line; the classic series describe it in previously healthy adults too. (3) CN-22 metronidazole in the post-neurosurgical abscess regimen follows Marrow; IDSA-style tables often omit it. (4) CN-21 'CT with contrast first' is the Oh's/DocT key; MRI with diffusion is the better test in practice and the card says so. NOT ON THE CARDS, NO ACTION NEEDED: the ACT HIV trial (2023) found no survival benefit from dexamethasone in HIV-positive TB meningitis, but guidelines still give it to all; CDC (2024) avoids ciprofloxacin prophylaxis where ciprofloxacin-resistant meningococcus circulates, which does not change the Indian exam answer. TRAP CITATIONS: every 'from' names a real source of the question and the right cohort %; some questions have extra sources not listed (C01 also All India Mock 1; C02 also Group Grand Test 1; C31 also All India Mock 2; C13, C15, C17 also Group GT 7), which is harmless. CN-06 cites 'NEET-SS 2025 recall' for cryptococcal induction on the brief's authority; no library question carries that source. STEM/ANSWER FIT: three stems widened (CN-11, CN-14, CN-22) so no answer part is unasked. Find strings for CN-02, CN-04, CN-07, CN-08, CN-09, CN-15 (a) and CN-24 are substrings of json.dumps(field, ensure_ascii=False); each was verified to occur exactly once."
+}

@@ -1,0 +1,88 @@
+{
+ "verdict": "pass with minor fixes: no factual errors and nothing outdated; 6 clarity fixes and 2 style fixes",
+ "fixes": [
+  {
+   "card": "SZ-02",
+   "field": "a",
+   "find": "**fosphenytoin 20 mg PE/kg**",
+   "replace": "**fosphenytoin 20 mg PE/kg** (PE = phenytoin equivalents)",
+   "severity": "style",
+   "source": "Brief rule: no term before it is built",
+   "reason": "PE is first explained in SZ-05, three cards after the ladder uses it."
+  },
+  {
+   "card": "SZ-05",
+   "field": "a",
+   "find": "raises GABA.\", \"a Fosphenytoin is phenytoin",
+   "replace": "raises GABA. Fosphenytoin is phenytoin",
+   "severity": "style",
+   "source": "Brief rule: lettered lines match the stem's parts",
+   "reason": "Two answer lines carried the letter a; merged so each stem part has one line."
+  },
+  {
+   "card": "SZ-06",
+   "field": "a",
+   "find": "**Levetiracetam is the only one cleared by the kidney**: full load",
+   "replace": "**Levetiracetam is the only one cleared by the kidney**, so it alone needs a dose change: full load",
+   "severity": "unclear",
+   "source": "Levetiracetam prescribing information; N4-Q015, N4-Q096 explanations",
+   "reason": "Row did not say what renal clearance means for the choice; the drug is still used, with adjusted maintenance."
+  },
+  {
+   "card": "SZ-06",
+   "field": "a",
+   "find": "**Phenytoin and fosphenytoin often fail.**",
+   "replace": "**Phenytoin and fosphenytoin often fail and can worsen it.**",
+   "severity": "unclear",
+   "source": "ILAE/NICE: sodium channel blockers (phenytoin, carbamazepine) aggravate absence and myoclonic seizures",
+   "reason": "Gives the reason phenytoin is the wrong option, not just weaker."
+  },
+  {
+   "card": "SZ-07",
+   "field": "trap",
+   "find": "most blamed low albumin. Low albumin",
+   "replace": "low albumin and the raised creatinine tempt. Low albumin",
+   "severity": "unclear",
+   "source": "N4-Q043 (cohort 20% right; option split not in the library)",
+   "reason": "The library gives only the % right, not which wrong option was most chosen."
+  },
+  {
+   "card": "SZ-11",
+   "field": "a",
+   "find": "repeated until seizures stop",
+   "replace": "repeated up to three times until seizures stop",
+   "severity": "unclear",
+   "source": "US/European hyponatraemia guidance 2013-14: 100 mL x3 or 150 mL x2, aim 4-6 mmol/L rise",
+   "reason": "Open-ended repeat invites over-correction; guidelines cap the boluses."
+  },
+  {
+   "card": "SZ-12",
+   "field": "a",
+   "find": "In a seizure patient choose **ceftazidime**.",
+   "replace": "In a seizure patient avoid it: **ceftazidime** (DocT key) or meropenem.",
+   "severity": "unclear",
+   "source": "IDSA 2017 healthcare-associated ventriculitis/meningitis; N4-Q032 explanation",
+   "reason": "Guideline lists cefepime, ceftazidime or meropenem; the rule is avoid cefepime, and meropenem is equally valid if offered without ceftazidime."
+  },
+  {
+   "card": "SZ-03",
+   "field": "a",
+   "find": "solvent toxicity: hypotension, liver and kidney failure",
+   "replace": "solvent toxicity: lactic acidosis with a high osmolar gap, hypotension, liver and kidney failure",
+   "severity": "unclear",
+   "source": "Standard toxicology (propylene glycol: hyperosmolar anion-gap lactic acidosis, AKI); N4-Q016",
+   "reason": "The laboratory signature is how other stems present propylene glycol toxicity (also from lorazepam and phenytoin infusions)."
+  }
+ ],
+ "ok_cards": [
+  "SZ-01",
+  "SZ-04",
+  "SZ-08",
+  "SZ-09",
+  "SZ-10",
+  "SZ-13",
+  "SZ-14",
+  "SZ-15"
+ ],
+ "notes": "Checked against AES 2016, NCS 2012, ESETT 2019, ILAE 2015 definition, NORSE/FIRES 2022 consensus, BTF 4th edition, AHA/ASA ICH 2022, ILAE 2010 drug resistance, ACNS 2021 terminology (2.5 Hz rule): all ladder timings, doses and maxima, anaesthetic infusion ranges, propofol infusion syndrome threshold, NORSE/FIRES definitions and 72 h / 7 day treatment timing, pyridoxine dosing, carbapenem-valproate, TBI 7-day prophylaxis and mesial temporal sclerosis are correct. Every trap 'from' matches its question's source and cohort % in questions.json; the two cards.json-only citations (SZ-09 GT 4 at 47%, SZ-10 Group GT 2 Open at 25%) match the watch lines; coverage has 64 entries, matching the facts line. The absence-status 'both missed it' claim is accepted as instructed. Bank keys qualified by the writer (pyridoxine 1 g/min, FIRES ketogenic diet vs steroids, PLEDs = NCSE vs supportive care, fosphenytoin 15 mg/kg, amiodarone + magnesium) are handled soundly; none needed overruling. Not changed, for the writer to know: GPDs are not named anywhere (triphasic waves are now 'GPDs with triphasic morphology'; left out to avoid clashing with the row's 'no epileptiform discharges'); the 40 kg cut-off for midazolam 10 mg IM and the fosphenytoin and valproate maxima (1500 mg PE, 3000 mg) are on the cut list, not the card; PRES in SZ-13 relies on section N3 having built it; SZ-11 alcohol row and SZ-06 pregnancy row carry one fact beyond the stem each, kept because N4-Q060 and N4-Q077 need them. No mnemonics found."
+}

@@ -1,0 +1,611 @@
+{
+ "section": {
+  "code": "N3",
+  "title": "Encephalopathies and mimics",
+  "why_here": "Encephalopathies and their mimics were 13 of the 78 neuro questions in the four recent DocT papers. Naven lost 4 of 10 (high ammonia after bariatric surgery, pituitary apoplexy, tumour oedema); HT lost 3 of 7 (PRES on ciclosporin, communicating hydrocephalus). The real NEET-SS 2025 asked Wernicke: thiamine first and in high dose. The library had only 3 cards here, so this section builds the metabolic brain once, then gives one rule for each confusion the papers repeat.",
+  "inside": [
+   "Toxic-metabolic encephalopathy: the foundation",
+   "Wernicke and osmotic demyelination",
+   "Ammonia: hepatic encephalopathy and its mimics",
+   "Pressure and vessels",
+   "Drug- and toxin-induced encephalopathy"
+  ],
+  "facts_line": "13 of 78 DocT neuro questions · real NEET-SS 2025: Wernicke thiamine dose, and venous thrombosis imaging · 42 library questions covered"
+ },
+ "blocks": [
+  {
+   "title": "Toxic-metabolic encephalopathy: the foundation",
+   "cards": [
+    {
+     "id": "EN-01",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "The whole brain slows at once",
+     "q": "Toxic-metabolic encephalopathy.\na What is it?\nb How does the patient look?\nc Which movements go with it?\nd What do CT and EEG show?\ne What points to a structural lesion instead, such as a brainstem stroke?",
+     "a": [
+      "a Brain cells **everywhere** work badly because their surroundings are wrong: fuel, salts, toxins or drugs. There is no single damaged spot.",
+      "b Attention fails first. Alertness **fluctuates** over hours. The examination is **non-focal**: no one-sided weakness. Pupils stay equal and reactive.",
+      "c On both sides: **asterixis** (outstretched hands flap, because posture is lost for an instant), **myoclonus** (sudden jerks), tremor.",
+      "d CT is normal. EEG shows **diffuse slowing**, sometimes **triphasic waves** (large three-phase waves, mainly frontal).",
+      "e Sudden onset and **focal signs**. Brainstem stroke adds cranial nerve palsies, pupil changes and **unstable pulse, pressure and breathing**."
+     ],
+     "click": "A metabolic brain is slow all over but symmetric, with reactive pupils; a focal sign or unstable vital signs means look for a structural lesion.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "EN-02",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Which metabolic cause?",
+     "q": "Metabolic encephalopathy in a ward or ICU patient. Which cause does each stem clue point to?",
+     "a": {
+      "rows": [
+       [
+        "\"**Most common** metabolic cause in hospital patients\"",
+        "**Hyponatraemia**"
+       ],
+       [
+        "\"**Least likely** to cause encephalopathy\"",
+        "**Hyperkalaemia**: it hits heart and muscle. Sodium, calcium, phosphate and glucose disorders all reach the brain."
+       ],
+       [
+        "Low glucose, high calcium and dehydration in one septic patient",
+        "**All of them** contribute; \"all of the above\" is the keyed answer."
+       ],
+       [
+        "**Pancreatitis** with confusion and seizures",
+        "**Hypocalcaemia** (calcium binds to necrotic fat). Encephalopathy belongs to **severe acute** pancreatitis, not mild or chronic."
+       ],
+       [
+        "**Kidney failure** with myoclonus and tremor",
+        "**Uraemic** encephalopathy. Keyed mechanism: **GABA (inhibitory) transmission is blocked**, so the brain is over-excitable."
+       ],
+       [
+        "Several sedating drugs, all tests normal",
+        "**Polypharmacy**: added effects of the drugs, not one opioid alone."
+       ]
+      ]
+     },
+     "why": "Each is a way of spoiling the neuron's surroundings. All give the same non-focal, fluctuating picture, so the stem's setting names the cause.",
+     "trap": {
+      "text": "Brainstem stroke against metabolic encephalopathy: the keyed distinguishing feature is **autonomic dysfunction** (unstable pressure, pulse, breathing). Most chose \"rapid deterioration\" or \"non-focal examination\".",
+      "from": "DocT QBank · Metabolic Encephalopathy · 41% right"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Wernicke and osmotic demyelination",
+   "cards": [
+    {
+     "id": "EN-03",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Wernicke encephalopathy: thiamine first",
+     "q": "Wernicke encephalopathy.\na Cause and who gets it\nb Classic triad\nc MRI finding\nd Thiamine dose\ne Order with glucose\nf If missed",
+     "a": [
+      "a **Thiamine (vitamin B1) deficiency**: alcohol dependence, starvation, repeated vomiting (pregnancy), weight-loss surgery, refeeding.",
+      "b **Confusion, eye signs** (nystagmus, paralysed eye movements) and **ataxia**. All three are present in under a fifth: treat on suspicion.",
+      "c Symmetric signal around the **aqueduct and third and fourth ventricles**, and in the medial thalami; the **mammillary bodies enhance**.",
+      "d **500 mg IV three times a day for 3 days**, then 250 mg daily. Replace magnesium: thiamine needs it to work.",
+      "e **Thiamine before or with glucose.** Never delay glucose in hypoglycaemia; give both together.",
+      "f **Korsakoff syndrome**: lasting memory loss with invented answers."
+     ],
+     "why": "Thiamine is the helper for the enzymes that burn glucose. The deep grey matter around the ventricles burns the most, so it fails first. A glucose load uses up the last thiamine.",
+     "trap": {
+      "text": "NEET 2025 asked the dose: **aggressive thiamine, up to 500 mg three times daily for 3 days, before glucose**. Oral or 100 mg doses are the wrong options. In an alcoholic with eye signs, periaqueductal change with mammillary enhancement is Wernicke, not brainstem stroke or osmotic demyelination.",
+      "from": "NEET-SS 2025 recall · DocT Group GT 1 Dec · 93% right · Naven got it"
+     },
+     "plus": false
+    },
+    {
+     "id": "EN-04",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Osmotic demyelination",
+     "q": "Osmotic demyelination syndrome (central pontine myelinolysis).\na Cause\nb Why the brain is hurt\nc Maximum sodium rise in 24 hours\nd Who is at highest risk\ne Timing and picture\nf If sodium rises too fast",
+     "a": [
+      "a Chronic hyponatraemia (over 48 hours) **corrected too fast**.",
+      "b Brain cells adapted to low sodium by shedding their own solutes. A fast rise then **shrinks** them; myelin-making cells die, most in the **central pons**.",
+      "c **8–10 mmol/L**; no more than **8** in high-risk patients. Aim for 4–6.",
+      "d Sodium under 105–110, **alcohol dependence, malnutrition, low potassium**, liver disease.",
+      "e **Two phases**: better as sodium rises, then worse **2–6 days later**. Slurred speech, swallowing failure, flaccid quadriparesis, **locked-in** state; catatonia or parkinsonism if outside the pons.",
+      "f **Desmopressin plus 5% dextrose** to bring the sodium back down."
+     ],
+     "why": "The injury is the speed of the rise, not the low sodium itself. Early improvement does not prove the correction was safe.",
+     "trap": {
+      "text": "Alcoholic, sodium 108 raised to 130 in 36 hours, better, then catatonic and paralysed on day 6: the cause is the **saline infusion**. \"Thiamine before glucose\" is correct practice, not a cause. Refeeding gives low phosphate, not high.",
+      "from": "DocT Group GT 2 (Open for All) · 51% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Ammonia: hepatic encephalopathy and its mimics",
+   "cards": [
+    {
+     "id": "EN-05",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Ammonia: from gut to astrocyte",
+     "q": "Ammonia and the brain.\na Where does ammonia come from?\nb What clears it?\nc Why does it rise in liver disease?\nd What does it do in the brain?\ne Fast rise or slow rise: what differs?\nf What is the T1-bright globus pallidus on MRI in cirrhosis?",
+     "a": [
+      "a Gut bacteria make it from **protein, blood and urea** in the bowel.",
+      "b The **liver** turns it into urea through the urea cycle.",
+      "c Liver cells fail, or **portosystemic shunts** carry gut blood past the liver. A shunt may be natural (collaterals) or placed (TIPS).",
+      "d **Astrocytes** (support cells) turn ammonia into **glutamine**. Glutamine draws in water: they swell and signalling slows.",
+      "e Fast (acute liver failure, urea cycle block): **brain oedema and raised pressure**. Slow (cirrhosis): fluctuating encephalopathy, rarely herniation.",
+      "f **Manganese.** Bile normally removes it; shunted blood carries it to the brain. It is not ammonia and not Wilson disease."
+     ],
+     "click": "Ammonia is a gut product the liver should remove; when it bypasses the liver, astrocytes soak it up as glutamine and swell.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "EN-06",
+     "type": "ladder",
+     "verb": "SEQUENCE",
+     "title": "West Haven grades",
+     "q": "Hepatic encephalopathy: what does the patient look like at each West Haven grade, from mildest to worst?",
+     "a": {
+      "steps": [
+       "**Minimal**: normal at the bedside; only paper tests are abnormal.",
+       "**Grade 1**: awake and oriented. Short attention, poor sums, euphoria or anxiety, reversed sleep.",
+       "**Grade 2**: awake but **lethargic or apathetic**. Disoriented, inappropriate behaviour, personality change, slurred speech, **asterixis**.",
+       "**Grade 3**: **somnolent** or semi-stuporous but **rouses to voice**. Marked confusion.",
+       "**Grade 4**: **coma**.",
+       "Grades 2–4 are called **overt**. Grades 3–4 need airway protection."
+      ]
+     },
+     "why": "The grade follows alertness: as astrocytes swell more, the patient moves from slow, to sleepy, to coma.",
+     "trap": {
+      "text": "Awake, disoriented to time and place, slurred speech, asterixis: DocT keys **grade 2**. \"Lethargic, **somnolent**, disoriented but responds to verbal commands\": DocT keys **grade 3**. The word somnolent decides. Strict guideline tables put loss of orientation to place at grade 3; DocT keeps the awake patient at 2.",
+      "from": "DocT Group GT 7 · 54% right (grade 2) · DocT Group GT 1 · 31% right (grade 3)"
+     },
+     "plus": false
+    },
+    {
+     "id": "EN-07",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Hepatic encephalopathy: triggers and treatment",
+     "q": "Hepatic encephalopathy in cirrhosis.\na Precipitants\nb First treatment\nc Add-on to prevent recurrence, and its trial\nd EEG finding\ne What does not treat it",
+     "a": [
+      "a **Infection** (including infected ascites), **GI bleeding**, diuretics causing **low sodium** or low potassium, constipation, **sedatives**, dehydration, a new shunt.",
+      "b **Lactulose**: 25 mL every 1–2 hours until the bowels move, then enough for 2–3 soft stools a day. Treat the precipitant.",
+      "c **Rifaximin** 550 mg twice daily, added to lactulose. **Bass, NEJM 2010**: fewer recurrences and admissions.",
+      "d **Triphasic waves**: frontal, symmetric. They mean metabolic encephalopathy, not seizures. Uraemia and cefepime give them too.",
+      "e Vitamin K, plasma, protein restriction. Rifaximin alone is not first-line."
+     ],
+     "why": "Lactulose acidifies the colon, which traps ammonia as ammonium, and purges it. Rifaximin kills the gut bacteria that make ammonia.",
+     "trap": {
+      "text": "Cirrhotic on furosemide, sodium 122: DocT keys **hyponatraemia**, not furosemide; the drug acts through the low sodium. \"Elevated ammonia\" is the result, not a precipitant. Guidelines rank infection as the most frequent trigger; when GI bleed and infected ascites are both offered, DocT keys **GI bleed**.",
+      "from": "DocT QBank · Hepatic Encephalopathy · 25% right · DocT GT 2 · 80% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "EN-08",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "High ammonia with a normal liver",
+     "q": "Encephalopathy with high ammonia but normal liver tests. Which cause does each clue point to, and what is the specific step?",
+     "a": {
+      "rows": [
+       [
+        "Weeks to years after **gastric bypass**; poor intake, low zinc and albumin; often a woman",
+        "**Bypass-related hyperammonaemia**: malnutrition unmasks a weak urea cycle. Treat as in the last row; replace zinc and amino acids."
+       ],
+       [
+        "Adult in coma after a protein load, steroids, childbirth or fasting; **respiratory alkalosis, low urea**",
+        "**Urea cycle disorder**, usually OTC deficiency (X-linked; women are carriers). Send plasma amino acids and urine orotic acid."
+       ],
+       [
+        "On **valproate**; drug level and liver tests may be normal",
+        "Valproate lowers carnitine and blocks the urea cycle. Stop it; give **L-carnitine**."
+       ],
+       [
+        "**Urea-splitting infection**: Proteus in an obstructed bladder; Ureaplasma after lung transplant",
+        "Bacteria turn urea into ammonia. Drain the bladder; antibiotics (doxycycline for Ureaplasma)."
+       ],
+       [
+        "Any cause, ammonia **over 200 µmol/L** or coma deepening",
+        "**Haemodialysis.** Also stop protein for 24–48 hours, give IV glucose, **sodium benzoate or phenylacetate**, and arginine."
+       ]
+      ]
+     },
+     "why": "Normal liver tests do not prove a working urea cycle. The fast rise swells astrocytes, so brain oedema and herniation are the danger, as in acute liver failure.",
+     "trap": null,
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Pressure and vessels",
+   "cards": [
+    {
+     "id": "EN-09",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Three kinds of brain oedema",
+     "q": "Brain oedema.\na What is vasogenic oedema, and how does it look on MRI?\nb What is cytotoxic oedema, and how does it look?\nc What is interstitial oedema?\nd Which one responds to dexamethasone, and at what dose?\ne Where do steroids not help?",
+     "a": [
+      "a The **blood-brain barrier leaks** plasma between the cells. It spreads through **white matter and spares the cortex**: bright on T2/FLAIR, **no diffusion restriction**. Tumour, abscess, PRES.",
+      "b **Cells swell** because their pumps have no energy. Grey and white matter; **diffusion is restricted** (bright on DWI). Infarct, cardiac arrest.",
+      "c CSF is pushed through the ventricle wall: a rim **around the ventricles** in hydrocephalus.",
+      "d **Vasogenic oedema around a tumour.** Dexamethasone 10 mg IV, then 4 mg every 6 hours. It seals the barrier for days; mannitol only buys hours.",
+      "e Infarct, haemorrhage, head injury: no benefit, and harm in head injury."
+     ],
+     "click": "Leaky vessels give white-matter oedema that a steroid can seal; swollen cells give restricted diffusion that no steroid can fix.",
+     "why": null,
+     "trap": {
+      "text": "Metastasis with headache, vomiting and hemiparesis: the medical mainstay is **dexamethasone**, not mannitol or hypertonic saline (short bridges) and not acetazolamide. Vasogenic oedema on MRI is **white-matter T2/FLAIR signal sparing cortex**; diffusion restriction is cytotoxic, periventricular signal is hydrocephalus.",
+      "from": "DocT Group GT 6 and GT 7 · DocT GT 4 · 63% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "EN-10",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "PRES",
+     "q": "Posterior reversible encephalopathy syndrome (PRES).\na Clinical picture\nb MRI finding\nc The two mechanisms and their causes\nd Treatment\ne Blood pressure drug",
+     "a": [
+      "a Headache, **seizures, visual loss** (even cortical blindness), confusion. Blood pressure is high in about 70%, not all.",
+      "b **Symmetric vasogenic oedema in the posterior white matter** (parietal and occipital); usually no diffusion restriction.",
+      "c **Pressure above the autoregulation limit**: hypertensive emergency, eclampsia, kidney failure. **Endothelial injury**: **ciclosporin, tacrolimus**, chemotherapy, sepsis, autoimmune disease.",
+      "d Lower mean pressure by **no more than 25%** in the first hours. **Stop or reduce the drug.** Treat seizures; magnesium and delivery in eclampsia. It clears in days to weeks.",
+      "e IV nicardipine or labetalol. Nitroprusside's cyanide builds up in kidney failure: DocT keys **fenoldopam** as the alternative."
+     ],
+     "why": "Posterior brain vessels have the fewest sympathetic nerves, so they give way first. Plasma leaks into white matter: vasogenic oedema, which is why it reverses.",
+     "trap": {
+      "text": "Stem cell transplant on ciclosporin with seizures, hypertension, cortical blindness and posterior oedema: **reduce or stop the ciclosporin and control pressure**. Not decompression, aciclovir or anticoagulation. Tacrolimus levels rise with diltiazem, azoles, macrolides and grapefruit juice. When the stem gives the posterior MRI pattern, answer PRES, not \"hypertensive encephalopathy\".",
+      "from": "DocT Group GT 9 · HT guessed wrong · DocT Group GT 8 · DocT Group GT 1 (Open for All) · 57% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "EN-11",
+     "type": "map",
+     "verb": "LOCATE",
+     "title": "CSF path: where it blocks",
+     "q": "Follow CSF from where it is made to where it is absorbed. At each station, what blocks it, and is that hydrocephalus obstructive or communicating?",
+     "a": {
+      "stations": [
+       {
+        "name": "Choroid plexus, lateral ventricles",
+        "features": "Makes about **20 mL an hour**; total CSF volume 150 mL."
+       },
+       {
+        "name": "Foramen of Monro → third ventricle",
+        "features": "Colloid cyst, tumour, clot. **Obstructive.**"
+       },
+       {
+        "name": "Aqueduct (narrowest point)",
+        "features": "Aqueduct stenosis, pineal tumour, blood. **Obstructive**: lateral and third ventricles large, fourth normal."
+       },
+       {
+        "name": "Fourth ventricle and its outlets",
+        "features": "Posterior fossa tumour, cerebellar haemorrhage or infarct. **Obstructive.**"
+       },
+       {
+        "name": "Subarachnoid space",
+        "features": "**Blood, infection, high CSF protein** clog the flow. **Communicating**: all four ventricles large."
+       },
+       {
+        "name": "Arachnoid granulations → venous sinus",
+        "features": "Absorption fails after haemorrhage or meningitis. **Communicating.**"
+       }
+      ]
+     },
+     "why": "A block inside the ventricles stops CSF reaching the subarachnoid space: obstructive. If CSF leaves the ventricles but is not absorbed, the ventricles still communicate.",
+     "trap": {
+      "text": "\"Causes of communicating hydrocephalus, except\": infection, haemorrhage and raised CSF protein are communicating. **A lesion in the ventricle is obstructive.**",
+      "from": "DocT Group GT 9 · HT guessed wrong"
+     },
+     "plus": false
+    },
+    {
+     "id": "EN-12",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Hydrocephalus: tests and drains",
+     "q": "Hydrocephalus.\na First-line imaging\nb When is lumbar puncture useful, and when dangerous?\nc Emergency drainage and its main risks\nd Endoscopic third ventriculostomy (ETV)\ne Cerebellar haemorrhage with hydrocephalus\nf Two look-alikes",
+     "a": [
+      "a **CT**, not MRI.",
+      "b **Communicating**: it confirms raised pressure and relieves it for a time. Obstructive: risk of herniation.",
+      "c **External ventricular drain (EVD)**, a catheter in the lateral ventricle. **Flushing a blocked EVD risks ventriculitis.** Over-drainage causes subdural haematoma.",
+      "d For obstructive hydrocephalus: a hole in the third ventricle floor, **between the infundibular recess and the mammillary bodies**. Otherwise a ventriculoperitoneal shunt.",
+      "e Over 3 cm, or brainstem compression, or hydrocephalus: **surgical evacuation**.",
+      "f **Normal pressure hydrocephalus**: gait, incontinence, dementia; reversible. **Idiopathic intracranial hypertension**: high pressure, ventricles not enlarged."
+     ],
+     "why": "Drainage must match the block. ETV lets CSF bypass a block inside the ventricles; a shunt is needed when absorption itself has failed.",
+     "trap": {
+      "text": "\"All correct about hydrocephalus except\": the false statement is **MRI as first-line investigation**; it is CT. Flushing an EVD: the main risk keyed is **ventriculitis**, not raised pressure or rebleeding.",
+      "from": "DocT Group GT 7 · 48% right · DocT GT 4 · 74% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "EN-13",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Pituitary apoplexy",
+     "q": "Pituitary apoplexy.\na What is it?\nb Clinical picture\nc Precipitants\nd What kills\ne Treatment",
+     "a": [
+      "a Sudden **bleeding or infarction of the pituitary**, usually in an adenoma nobody knew about. After postpartum haemorrhage it is called Sheehan syndrome.",
+      "b **Thunderclap headache**, vomiting, **visual loss, paralysed eye movements**, falling consciousness. Blood can reach the subarachnoid space: it mimics aneurysm rupture and meningitis.",
+      "c **Hypertension, diabetes, sickle cell disease**, anticoagulants, major surgery, pregnancy, dopamine agonists, pituitary stimulation tests.",
+      "d **Sudden cortisol lack**: hypotension, low sodium, low glucose.",
+      "e **Hydrocortisone 100 mg IV at once**, then 50 mg every 6 hours. MRI. Urgent surgery through the nose for severe visual loss or falling consciousness."
+     ],
+     "why": "The gland swells in a bony box. It presses up on the optic chiasm and sideways on the eye-movement nerves, and it stops making ACTH.",
+     "trap": {
+      "text": "\"Associated with pituitary apoplexy, except\": **hyperthyroidism** is the exception; diabetes, sickle cell and hypertension are all linked. Coma, ophthalmoplegia, subarachnoid blood and a **sellar mass** after postpartum haemorrhage is apoplexy, not aneurysm.",
+      "from": "DocT Group GT 7 · 39% right · DocT Group GT 1 Dec · 87% right · Naven guessed wrong"
+     },
+     "plus": false
+    },
+    {
+     "id": "EN-14",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Cerebral venous thrombosis",
+     "q": "Cerebral venous sinus thrombosis.\na Who and how it presents\nb CT clues\nc Confirming test\nd Treatment\ne If the patient worsens",
+     "a": [
+      "a Young woman on the pill, pregnant or just delivered; dehydration, clotting disorder, ear or sinus infection. **Headache, seizures, papilloedema**, focal signs.",
+      "b **Bleeds that fit no artery**: both sides near the midline (superior sagittal sinus) or temporal lobe (transverse sinus). Dense clot in a sinus; **empty delta sign** with contrast.",
+      "c **MRI with MR venography**; CT venography if MRI is not available. CSF, skull X-ray and D-dimer do not diagnose it.",
+      "d **Heparin at once, even with haemorrhage**; low molecular weight heparin preferred. Then warfarin or dabigatran for 3–12 months. No steroids.",
+      "e Clot removal through a catheter; **decompressive craniectomy** for herniation."
+     ],
+     "why": "The blocked vein raises pressure behind it: first vasogenic oedema, then the tissue bleeds. Heparin reopens the outflow, so it treats the bleed.",
+     "trap": {
+      "text": "NEET 2025 recall asked the test: **MR venography**, not lumbar puncture or skull X-ray. Marrow asks the treatment: **heparin despite the haemorrhage**; \"avoid anticoagulation\" is the tempting wrong answer.",
+      "from": "NEET-SS 2025 recall Q50 · Marrow QB43-Q03"
+     },
+     "plus": false
+    },
+    {
+     "id": "EN-15",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "MELAS",
+     "q": "MELAS (mitochondrial encephalopathy, lactic acidosis and stroke-like episodes).\na Cause and inheritance\nb Clinical picture\nc MRI\nd Confirming tests\ne Acute treatment\nf Drugs to avoid",
+     "a": [
+      "a A **mitochondrial DNA** mutation (m.3243A>G in 80%), passed on by the **mother**.",
+      "b Under 40: **stroke-like episodes, seizures, high lactate**, deafness, short stature, diabetes.",
+      "c Lesions in the back of the brain that **cross arterial territories** and shift with time.",
+      "d **Muscle biopsy: ragged-red fibres**; gene test; lactate raised in blood and CSF.",
+      "e **IV L-arginine**. No thrombolysis: no artery is blocked.",
+      "f **Valproate** (stop it; use levetiracetam). Avoid long propofol infusions and lactate-containing fluid boluses."
+     ],
+     "why": "Mitochondria cannot make enough energy, so the busiest cortex fails where demand is highest, not where an artery ends. Valproate poisons mitochondria further.",
+     "trap": {
+      "text": "MELAS with seizures, just switched from phenytoin to valproate, lactate high: next step is **stop the valproate**. Thrombolysis, a Ringer's lactate bolus and antibiotics are the wrong options.",
+      "from": "DocT Group GT 1 (Open for All) · 22% right"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Drug- and toxin-induced encephalopathy",
+   "cards": [
+    {
+     "id": "EN-16",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Drug and toxin encephalopathies",
+     "q": "A patient becomes confused on treatment. Which drug or toxin does each clue point to, and what is the specific step?",
+     "a": {
+      "rows": [
+       [
+        "**Ifosfamide** (chemotherapy): confusion, hallucinations, seizures 2–96 hours after the infusion; normal imaging",
+        "Stop it. **Methylene blue 50 mg IV every 4 hours.** The culprit is a toxic metabolite, chloroacetaldehyde."
+       ],
+       [
+        "**Cefepime** in kidney failure: confusion, myoclonus, triphasic waves or non-convulsive seizures on EEG",
+        "Stop it; EEG; dialysis if severe."
+       ],
+       [
+        "**Lithium**: confusion, tremor and ataxia **worsening while the serum level falls**",
+        "**Lithium leaves neurons slowly**, so the level misleads. Haemodialysis for coma, seizures or a very high level. Deficits can be permanent."
+       ],
+       [
+        "**Carbon monoxide**: recovery, then new confusion or parkinsonism days to weeks later",
+        "Delayed neurotoxicity. MRI: **lesions in both globus pallidi**."
+       ],
+       [
+        "Several sedatives together, tests normal",
+        "Polypharmacy: stop what can be stopped."
+       ]
+      ]
+     },
+     "why": "Each drug spoils the neuron's surroundings, so the picture is the non-focal one from the foundation card. The timing and the drug chart make the diagnosis.",
+     "trap": {
+      "text": "Ifosfamide encephalopathy: the specific treatment is **methylene blue**. Lithium toxicity worsening as the level falls: **slow neuronal redistribution**, not increased gut absorption or renal secretion.",
+      "from": "DocT Group GT 1 Dec · 57% right · Naven got it · DocT Group GT 8"
+     },
+     "plus": false
+    },
+    {
+     "id": "EN-17",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "After CAR-T: CRS vs ICANS",
+     "q": "CAR-T therapy uses the patient's own T cells, engineered to attack lymphoma or myeloma. Compare its two toxicities: cytokine release syndrome (CRS) and neurotoxicity (ICANS).",
+     "a": {
+      "cols": [
+       "",
+       "CRS",
+       "ICANS"
+      ],
+      "same": "Both come from activated T cells and macrophages releasing cytokines, mainly **IL-6 and IL-1**. ICANS usually follows CRS.",
+      "rows": [
+       [
+        "Onset",
+        "Days 1–7",
+        "Days 4–10, often as CRS settles"
+       ],
+       [
+        "Picture",
+        "**Fever**, hypotension, hypoxia",
+        "**Word-finding trouble**, poor handwriting, tremor, confusion; then seizures, brain oedema"
+       ],
+       [
+        "Graded by",
+        "Fever, pressor need, oxygen need",
+        "**ICE score** (10 points: orientation, naming, commands, writing, attention), alertness, seizures"
+       ],
+       [
+        "Treatment",
+        "**Tocilizumab** (antibody to the IL-6 receptor), then steroids",
+        "**Dexamethasone** 10 mg IV every 6 hours; anakinra if refractory"
+       ],
+       [
+        "Tocilizumab",
+        "Works",
+        "**Does not help; may worsen**"
+       ]
+      ]
+     },
+     "why": "Tocilizumab is too large to cross the blood-brain barrier. Blocking receptors outside the brain leaves more free IL-6 in blood, and that IL-6 enters the brain.",
+     "trap": {
+      "text": "Confusion worsening after tocilizumab: the keyed mechanism is **IL-6 increased in the CNS**. Tocilizumab does not cross the barrier, and central IL-6 signalling is not blocked.",
+      "from": "DocT Group GT 1 Dec · DocT Group GT 9 · 60% right · Naven and HT both guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "EN-18",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Hot, confused and on drugs",
+     "q": "Compare serotonin syndrome, neuroleptic malignant syndrome (NMS) and anticholinergic poisoning.",
+     "a": {
+      "cols": [
+       "",
+       "Serotonin syndrome",
+       "NMS",
+       "Anticholinergic"
+      ],
+      "same": "All give **fever, confusion and tachycardia**. Stop the drug and cool the patient in each.",
+      "rows": [
+       [
+        "Drug",
+        "SSRI, tramadol, linezolid, MAO inhibitor; often two together",
+        "Dopamine blocker (haloperidol), or levodopa stopped",
+        "Atropine, antihistamines, tricyclics, datura"
+       ],
+       [
+        "Onset",
+        "**Hours**",
+        "**Days**",
+        "Hours"
+       ],
+       [
+        "Muscle, reflexes",
+        "**Clonus, brisk reflexes**, tremor; legs most",
+        "**Lead-pipe rigidity**, slow reflexes; CK high",
+        "Normal"
+       ],
+       [
+        "Skin",
+        "Sweating",
+        "Sweating",
+        "**Dry, hot, flushed**"
+       ],
+       [
+        "Pupils, gut",
+        "Dilated; diarrhoea",
+        "Normal",
+        "Dilated; silent gut, urinary retention"
+       ],
+       [
+        "Specific drug",
+        "Cyproheptadine; benzodiazepines",
+        "Bromocriptine, dantrolene",
+        "Physostigmine"
+       ]
+      ]
+     },
+     "why": "Serotonin excess over-excites the cord; dopamine block stiffens muscle slowly; muscarinic block switches off sweat glands and gut.",
+     "trap": {
+      "text": "Asked which finding separates anticholinergic poisoning from serotonin, sympathomimetic and neuroleptic syndromes: **dry skin**. Fever and confusion occur in all; dilated pupils occur with sympathomimetics too.",
+      "from": "DocT QBank · Substance-Related Disorders · 51% right"
+     },
+     "plus": true
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "N3-Q003": "EN-12",
+  "N3-Q007": "EN-04",
+  "N3-Q008": "EN-17",
+  "N3-Q009": "EN-03",
+  "N3-Q010": "EN-16",
+  "N3-Q012": "EN-09",
+  "N3-Q013": "EN-12",
+  "N3-Q018": "EN-04",
+  "N3-Q019": "EN-07",
+  "N3-Q025": "EN-15",
+  "N3-Q027": "EN-16",
+  "N3-Q029": "EN-06",
+  "N3-Q030": "EN-07",
+  "N3-Q031": "EN-07",
+  "N3-Q032": "EN-07",
+  "N3-Q033": "EN-02",
+  "N3-Q034": "EN-01",
+  "N3-Q035": "EN-02",
+  "N3-Q036": "EN-01",
+  "N3-Q037": "EN-01",
+  "N3-Q038": "EN-02",
+  "N3-Q039": "EN-02",
+  "N3-Q040": "EN-05",
+  "N3-Q041": "EN-02",
+  "N3-Q042": "EN-02",
+  "N3-Q043": "EN-07",
+  "N3-Q044": "EN-02",
+  "N3-Q048": "EN-07",
+  "N3-Q049": "EN-06",
+  "N3-Q050": "EN-09",
+  "N3-Q052": "EN-05",
+  "N3-Q053": "EN-06",
+  "N3-Q055": "EN-16",
+  "N3-Q056": "EN-10",
+  "N3-Q059": "EN-11",
+  "N3-Q060": "EN-13",
+  "N3-Q061": "EN-12",
+  "N3-Q062": "EN-06",
+  "N3-Q068": "EN-10",
+  "N3-Q072": "EN-12",
+  "N3-Q074": "EN-12",
+  "N3-Q076": "EN-18"
+ },
+ "cut": [
+  "Acute liver failure (paracetamol, King's College criteria, aetiologies, ventilation): 20 keyword hits; belongs to the liver deck. Only the ammonia-oedema link is kept (EN-05, EN-08).",
+  "Separate tumour-oedema card: folded into the oedema foundation EN-09 (dose and trap kept) to save a card.",
+  "Separate 'alcoholic who is confused' compare (Wernicke vs hepatic vs osmotic demyelination vs withdrawal): the MRI discriminator is in the EN-03 trap instead.",
+  "Delirium tremens and alcohol withdrawal drugs (N3-Q075): toxicology/sedation topic, and the bank's own explanation contradicts its key.",
+  "Lead encephalopathy (N3-Q071): the tested point is 'no routine hyperventilation to PaCO2 25–30', which is section 5 (ICP) material.",
+  "Caine criteria for Wernicke, Korsakoff detail, thiamine oral maintenance doses: not asked.",
+  "Osmotic demyelination MRI timing and extrapontine site list, hypertonic saline bolus dosing: not asked; belongs with sodium disorders.",
+  "Hepatic encephalopathy extras: L-ornithine L-aspartate, polyethylene glycol, branched-chain amino acids, protein target, minimal-HE psychometric tests, cirrhosis phase names (N3-Q045).",
+  "Metronidazole, cyclosporine tremor, checkpoint-inhibitor encephalitis, baclofen and other drug encephalopathies: no question asks them.",
+  "ICE score item-by-item points, ASTCT grade tables, anti-seizure prophylaxis after CAR-T: grading principle only.",
+  "Malignant hyperthermia and sympathomimetic columns in EN-18: table would exceed 4 columns; sympathomimetic is in the trap.",
+  "PRES: atypical patterns, haemorrhage and restricted-diffusion prognosis, switch to mTOR inhibitor: not asked.",
+  "Hydrocephalus: shunt complications, ETV success score, Evans index, NPH tap test, IIH treatment: not asked.",
+  "Pituitary apoplexy score, hormone work-up list; cavernous sinus thrombosis and isolated cortical vein thrombosis (were on the old CVT card).",
+  "Tacrolimus interaction detail and switch to an mTOR inhibitor (old PRES card): trimmed to one trap line in EN-10.",
+  "Septic encephalopathy and delirium (CAM-ICU, drugs): assumed to sit with sedation/delirium, not this section."
+ ],
+ "notes": "CARD COUNT 18 (budget was about 10): coverage of 42 in-scope questions plus the three GT-loss topics needed it. If the cap bites, the three 'plus' cards (EN-02, EN-15, EN-18) go first, giving 15. FOUNDATIONS: EN-01 serves blocks 1, 2 and 5 (all are the same non-focal metabolic picture); EN-05 opens the ammonia block; EN-09 opens pressure and vessels. EN-09 is the only foundation carrying a trap, because the tumour-oedema card was folded into it. BLOCK ORDER: foundation, then the real-NEET topic (Wernicke), then by library weight: ammonia 12 questions, pressure and vessels 11 plus four GT losses, drugs 5. TRAP 'from' uses source name and cohort %; cohort 0 means no data so % is omitted. Traps on EN-10 and EN-13 cite two questions that sit in other sections' pulls (N4-Q042 tacrolimus/diltiazem, N4-Q052 ciclosporin PRES, N5-Q024 = N7-Q020 apoplexy after postpartum haemorrhage) because they are the GT losses named in the brief. EN-14's trap comes from the existing card's watch line (Recall25 Q50, Marrow QB43-Q03); cards.json real_neet lists only thiamine, so the checker should confirm Recall25 Q50 is a true 2025 recall before the divider claims it. EN-08 has no trap: the bariatric-surgery ammonia question Naven lost is not in any questions.json, so its wording could not be cited. BANK KEY OVERRULED: N3-Q019 (DocT GT 2/3/4) keys GI haemorrhage as the commonest precipitant of hepatic encephalopathy over spontaneous bacterial peritonitis. AASLD/EASL 2014 lists infection first in frequency, then GI bleeding. EN-07 teaches the guideline order and names the DocT key. BANK KEYS KEPT BUT QUALIFIED: (1) West Haven: N3-Q029/Q062 key grade 2 for 'disoriented to time and place + asterixis' while AASLD/EASL puts disorientation for place at grade 3; N3-Q049 keys grade 3 for 'lethargic, somnolent, disoriented, responds to voice'. EN-06 teaches alertness as the deciding axis (awake = 2, somnolent = 3) and states the mismatch. (2) N3-Q007 keys 8–10 mmol/L per 24 h; N3-Q018's explanation says under 8. EN-04 teaches 8–10 with 8 for high-risk (US expert panel 2013, European 2014). (3) N3-Q012 gives dexamethasone 10–20 mg then 4–6 mg every 4–6 h; EN-09 teaches the standard 10 mg then 4 mg six-hourly. (4) N3-Q068 keys fenoldopam as the nitroprusside alternative in renal failure; current first-line agents are nicardipine or labetalol, so EN-10 names those and the DocT key. (5) N3-Q043 keys 'all of the above' including a high-fat meal, which is not a recognised precipitant; EN-07 lists the true precipitants and EN-02 notes that 'all of the above' lists are keyed as such. (6) N3-Q038 keys 'inhibition of GABAergic transmission' for uraemic encephalopathy; taught as the keyed mechanism in EN-02. (7) N3-Q037's stem is a brainstem stroke with the 'distinguishing feature' keyed as autonomic dysfunction; taught in EN-01 line e and EN-02 trap. CARD FACTS UPDATED FROM THE OLD CARDS: PRES pressure target kept (no more than 25% in the first hours); CVT anticoagulant after heparin given as warfarin or dabigatran; thiamine written as 500 mg three times daily for 3 days to match the 2025 recall. OUT OF SCOPE (34): N3-Q001, N3-Q002, N3-Q004, N3-Q005, N3-Q006, N3-Q011, N3-Q014, N3-Q015, N3-Q016, N3-Q017, N3-Q020, N3-Q021, N3-Q022, N3-Q023, N3-Q024, N3-Q026, N3-Q028, N3-Q045, N3-Q046, N3-Q047, N3-Q051, N3-Q054, N3-Q057, N3-Q058, N3-Q063, N3-Q064, N3-Q065, N3-Q066, N3-Q067, N3-Q069, N3-Q070, N3-Q071, N3-Q073, N3-Q075. Reasons: acute liver failure and cirrhosis staging (Q001, 002, 005, 006, 011, 020, 021, 045, 046, 047, 051, 057, 063, 064, 065, 066, 069, 070, 073); candiduria, candidaemia, liver abscess and other infection questions (Q004, 014, 015, 023, 026, 028, 058); haemodynamics (Q022); subarachnoid and intracerebral haemorrhage (Q016, 024); ICP waveform (Q017, section 5); engraftment syndrome (Q054); cobra venom (Q067, section 1); lead encephalopathy hyperventilation (Q071, section 5); delirium tremens trial (Q075, toxicology; its explanation says the named trial did not study this)."
+}

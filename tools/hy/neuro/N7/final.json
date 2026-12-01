@@ -1,0 +1,620 @@
+{
+ "section": {
+  "code": "N7",
+  "title": "Stroke, haemorrhage and SAH",
+  "why_here": "Stroke, intracerebral haemorrhage and SAH were 15 of the 78 neuro questions in the four recent DocT papers. Both of you lost SAH grading (Hunt and Hess, WFNS); Naven lost the ICH blood pressure drug and seizure risk; HT lost SAH monitoring. The real NEET-SS 2024 asked the anterior cerebral artery syndrome; it is the only verified real item here. The library holds 65 cards on these three; this section keeps only what is asked, built on one idea: blocked or burst.",
+  "inside": [
+   "Blocked or burst: the foundation",
+   "Where is the stroke?",
+   "Ischaemic stroke: reperfusion",
+   "Intracerebral haemorrhage",
+   "Subarachnoid haemorrhage"
+  ],
+  "facts_line": "15 of 78 DocT neuro questions · 1 real NEET-SS item (2024, ACA syndrome) · 63 library questions covered · 16 cards"
+ },
+ "blocks": [
+  {
+   "title": "Blocked or burst: the foundation",
+   "cards": [
+    {
+     "id": "ST-01",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Blocked or burst",
+     "q": "Stroke: build the three kinds.\na Ischaemic stroke: what happens, and what is the penumbra?\nb Intracerebral haemorrhage (ICH)\nc Subarachnoid haemorrhage (SAH)\nd Which bedside features favour a bleed over an infarct?\ne What does plain CT show in each?",
+     "a": [
+      "a An artery is **blocked**. The core dies in minutes. Around it lies the **penumbra**: silent but alive for hours, fed by side vessels that depend on blood pressure.",
+      "b A small artery **bursts inside the brain**. The clot (haematoma) can keep growing for hours and presses on the brain.",
+      "c An aneurysm (a weak bulge on an artery) **bursts into the fluid space around the brain**. Blood coats the arteries at the base.",
+      "d **Headache, vomiting and early drowsiness**. Hemiparesis, sudden onset and visual field loss occur in both.",
+      "e Fresh blood is **white (hyperdense)** with a dark rim of oedema. An infarct is **dark (hypodense)**, often invisible in the first hours."
+     ],
+     "click": "A blocked artery needs pressure kept up and the clot removed; a burst vessel needs pressure down and clotting restored. Only CT tells them apart.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Where is the stroke?",
+   "cards": [
+    {
+     "id": "ST-02",
+     "type": "map",
+     "verb": "LOCATE",
+     "title": "Stroke territories",
+     "q": "For each artery territory, give the signature deficit. (Motor and sensory loss are on the side opposite the lesion unless stated.)",
+     "a": {
+      "stations": [
+       {
+        "name": "Anterior cerebral artery (ACA)",
+        "features": "**Leg weaker than arm**, face spared. **Abulia** (no drive: sits silent, does not start anything). **Urinary incontinence**. Supplies the inner (medial) surface of the frontal lobe."
+       },
+       {
+        "name": "Middle cerebral artery (MCA)",
+        "features": "**Face and arm weaker than leg**. **Aphasia** if the dominant (usually left) side; **neglect** of the left side if the right. Eyes look toward the lesion. Half-field visual loss."
+       },
+       {
+        "name": "Posterior cerebral artery (PCA)",
+        "features": "**Visual field defect**: loss of the same half-field in both eyes (homonymous hemianopia). Little or no weakness. Sensory loss if the thalamus is included."
+       },
+       {
+        "name": "Lacunar (small deep perforating artery)",
+        "features": "**Pure motor** hemiparesis (internal capsule) or pure sensory loss (thalamus). Face, arm and leg equal. **No cortical signs**: no aphasia, neglect or field loss."
+       },
+       {
+        "name": "Lateral medulla (vertebral artery or PICA, its cerebellar branch)",
+        "features": "Vertigo, hoarseness, poor swallow. **Same side**: facial pain-temperature loss, Horner syndrome (small pupil, drooping lid), ataxia. **Opposite body**: pain-temperature loss. **No weakness.**"
+       },
+       {
+        "name": "Basilar artery (pons)",
+        "features": "Coma or **locked-in syndrome**: awake but quadriplegic and mute; only blinking and up-down eye movement remain. **Pinpoint, reactive pupils.**"
+       }
+      ]
+     },
+     "why": "The leg area of the motor strip lies on the inner surface of the hemisphere (ACA). Face and arm lie on the outer surface (MCA). The visual cortex is PCA.",
+     "trap": {
+      "text": "Real NEET-SS 2024: **leg more than arm, abulia, incontinence = ACA**. The MCA option gives face and arm with aphasia or neglect; the PCA option gives a field defect.",
+      "from": "NEET-SS 2024 recall"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Ischaemic stroke: reperfusion",
+   "cards": [
+    {
+     "id": "ST-03",
+     "type": "ladder",
+     "verb": "SEQUENCE",
+     "title": "Reperfusion by the clock",
+     "q": "Suspected acute ischaemic stroke: walk from imaging to reperfusion by time window, then the antiplatelet rule if no thrombolysis is given.",
+     "a": {
+      "steps": [
+       "**Plain CT at once** to exclude blood. Only **glucose** must be back before treatment.",
+       "Disabling deficit **within 4.5 h**: IV thrombolysis. **Alteplase 0.9 mg/kg** (max 90 mg): **10% as bolus, the rest over 60 min**. Or tenecteplase **0.25 mg/kg** as one bolus.",
+       "Woke up with it, onset unknown: MRI. Lesion bright on diffusion (DWI) but **not yet on FLAIR** (an MRI sequence that turns bright later) means under 4.5 h old: thrombolyse (**WAKE-UP** trial).",
+       "Large artery blocked (internal carotid or first part of MCA), **within 6 h**: **mechanical thrombectomy**, a catheter pulls the clot out. Thrombolyse first if eligible; do not wait.",
+       "**6 to 24 h**: thrombectomy if perfusion imaging shows a **small dead core and a large penumbra** (**DAWN** to 24 h, **DEFUSE-3** to 16 h).",
+       "Minor stroke or high-risk TIA (transient ischaemic attack: deficit that clears fully), not thrombolysed: **aspirin + clopidogrel for 21 days**, then one drug (CHANCE, POINT)."
+      ]
+     },
+     "why": "Early on, the clock predicts a living penumbra. Later, imaging must show the penumbra directly, so tissue replaces time.",
+     "trap": {
+      "text": "MCA occlusion at 10 h, small core, large penumbra: half got it wrong; the lure is \"window has passed\". **Thrombectomy, on imaging mismatch.** Dual antiplatelet benefit is in the **first 21 days**, not 90: bleeding catches up later.",
+      "from": "DocT QBank, Stroke (Part 1) · 49% right · DocT Group GT 8 (21 days) · 41% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "ST-04",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Ischaemic stroke: pressure, sugar, exclusions",
+     "q": "Acute ischaemic stroke: what is the rule in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Blood pressure **before** thrombolysis",
+        "Below **185/110**, or no thrombolysis"
+       ],
+       [
+        "Blood pressure for 24 h **after** thrombolysis",
+        "Below **180/105**"
+       ],
+       [
+        "**No** thrombolysis or thrombectomy",
+        "Leave it alone unless above **220/120** (permissive hypertension)"
+       ],
+       [
+        "Hypotension after fluids",
+        "Noradrenaline. With **fast atrial fibrillation**, DocT keys **phenylephrine**: pure alpha, no rate rise"
+       ],
+       [
+        "Glucose",
+        "**140–180 mg/dL**. SHINE trial: standard **80–179** was as good as intensive 80–130, with less hypoglycaemia"
+       ],
+       [
+        "Thrombolysis excluded",
+        "Platelets under **100,000**; INR over **1.7**; stroke or severe head injury within **3 months**; any past brain bleed; **arterial puncture at a non-compressible site within 7 days**"
+       ]
+      ]
+     },
+     "why": "The penumbra lives on pressure-dependent side vessels, so a high pressure is tolerated. After thrombolysis the reperfused vessels can bleed, so the ceiling drops.",
+     "trap": {
+      "text": "SHINE target: many chose 80–130. That was the **intensive arm, which failed**; the answer is **80–179**. Femoral puncture above the groin ligament 5 days ago excludes thrombolysis; a radial puncture is compressible and does not.",
+      "from": "DocT Group GT 8 (SHINE) · 71% right · DocT Group GT 5 (puncture)"
+     },
+     "plus": false
+    },
+    {
+     "id": "ST-05",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "After reperfusion: what went wrong",
+     "q": "After thrombolysis or thrombectomy: for each new problem or decision, what is it and what do you do?",
+     "a": {
+      "rows": [
+       [
+        "Headache, vomiting or worsening during or after alteplase",
+        "**Stop the infusion; urgent plain CT.** Never aspirin or mannitol first"
+       ],
+       [
+        "CT shows bleeding into the infarct (haemorrhagic transformation)",
+        "Stop antithrombotics. Replace fibrinogen with **cryoprecipitate**; tranexamic acid. PCC (a clotting-factor concentrate) reverses warfarin, not alteplase, yet DocT keys \"stop antiplatelets and give PCC\""
+       ],
+       [
+        "When to start aspirin after alteplase",
+        "**After 24 h, once repeat CT shows no bleed**"
+       ],
+       [
+        "New weakness on the **other** side just after thrombectomy; new dark area on CT",
+        "**Embolic shower**: clot fragments sent to a new territory"
+       ],
+       [
+        "Coma on **day 2** after a large MCA infarct, midline shift",
+        "Malignant swelling: **decompressive hemicraniectomy** (a large skull flap is removed) **within 48 h**. Mannitol and hyperventilation only buy time"
+       ],
+       [
+        "Fever and breathlessness on **day 3–4**",
+        "**Aspiration pneumonia** (weak swallow). With an image of an enhancing lesion inside the infarct, DocT keys brain abscess"
+       ]
+      ]
+     },
+     "why": "Dead vessel walls leak when flow returns. So the largest infarcts bleed most (the main risk factor for transformation) and swell most.",
+     "trap": {
+      "text": "Aspirin after alteplase: the printed key letter is \"after 48 hours\", but DocT's own explanation says **after 24 hours, post repeat imaging**. Answer 24 hours.",
+      "from": "DocT QBank, Stroke (Part 1) · 13% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "ST-06",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Old intra-arterial trials: PROACT II and Merci",
+     "q": "Two early clot-directed treatments that the bank still asks.\na PROACT II: drug, route, window\nb PROACT II: results\nc Merci retriever\nd What is used today",
+     "a": [
+      "a **Pro-urokinase** (a clot-dissolving drug) infused through a catheter **into the artery**, for MCA occlusion **within 6 h**.",
+      "b Better recovery than heparin alone, with **equal benefit across severity groups**. Brain bleeding **10%**, higher than with IV alteplase. **Never FDA-approved.**",
+      "c The **first clot-retrieval device** (a corkscrew wire). DocT keys it for clot retrieval at 6 h; the aspiration option there is wrong only because it says \"for distal perforators\".",
+      "d **Stent retrievers or aspiration catheters.** Balloon angioplasty catheters and aortic balloon pumps are not clot retrievers."
+     ],
+     "why": "These trials proved that opening the blocked artery saves the penumbra beyond the IV window. Modern thrombectomy grew from them.",
+     "trap": {
+      "text": "Pro-urokinase at 5.5 h: most chose \"lower haemorrhage than IV tPA (alteplase)\" or \"best under 3 hours\". The keyed truth is **equal benefit across risk strata**.",
+      "from": "DocT Group GT 8 · DocT Group GT 3 · 21% right"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Intracerebral haemorrhage",
+   "cards": [
+    {
+     "id": "ST-07",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "ICH: the clot keeps growing",
+     "q": "Intracerebral haemorrhage (ICH).\na Where does it bleed, and why?\nb What is the commonest cause of worsening in the first 24 hours?\nc What predicts it?\nd What are the two levers to stop it?",
+     "a": [
+      "a **Hypertension** bursts small deep arteries: putamen, thalamus, pons, cerebellum. Bleeds in a lobe (lobar) in the elderly are often amyloid, a protein that weakens cortical vessels.",
+      "b **Haematoma expansion**: the clot grows in up to a third of patients, mostly in the first hours. Oedema and hydrocephalus come later.",
+      "c The **spot sign**: a dot of contrast inside the clot on CT angiography, showing active leak. Also early arrival, a large clot and anticoagulants.",
+      "c DocT keys **systolic BP over 180** as the best clinical predictor. Evidence ranks it below the spot sign and anticoagulation (INR over 1.5).",
+      "d **Lower the blood pressure** and **reverse any anticoagulant**, both within the first hour."
+     ],
+     "click": "The bleed is still growing when the patient arrives, so early ICH care has one aim: stop the growth by lowering pressure and restoring clotting.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "ST-08",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "ICH: blood pressure target and drug",
+     "q": "Blood pressure in acute ICH.\na Target\nb Preferred drugs\nc Drugs to avoid, and why\nd INTERACT2\ne ATACH-II",
+     "a": [
+      "a Systolic **140** (keep 130–150), reached within 1 hour, lowered smoothly. **Not below 130.**",
+      "b **Labetalol** (a beta-blocker with added alpha block) or **IV nicardipine** (a titratable calcium-channel blocker). Neither raises intracranial pressure (ICP).",
+      "c **Nitroprusside and nitroglycerin**: they dilate brain vessels, so ICP rises. **Hydralazine** bolus: unpredictable falls.",
+      "d Under 140 vs under 180: main result **not significant**; disability scores slightly better.",
+      "e 110–139 vs 140–179: **no benefit**, more **kidney injury**."
+     ],
+     "why": "Lower pressure slows clot growth. Dilating brain vessels adds blood volume to a skull that is already full.",
+     "trap": {
+      "text": "Beta-blocker not enough, which drug does not raise ICP: **nicardipine**, not nitroprusside or nitroglycerin. The trial showing no benefit of under 140 vs under 180 is **ATACH-II**; many chose INTERACT2.",
+      "from": "DocT Group GT 1 Dec · 73% right · Naven guessed wrong · DocT QBank, Stroke (Part 2) (ATACH-II) · 40% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "ST-09",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "ICH: what to reverse, what not to give",
+     "q": "A patient with ICH is on a drug that affects clotting, or the options offer an add-on. What do you give?",
+     "a": {
+      "rows": [
+       [
+        "On **warfarin** (raised INR)",
+        "**4-factor PCC + IV vitamin K.** PCC is concentrated clotting factors: works in minutes. Plasma is slower and bulky"
+       ],
+       [
+        "On **dabigatran** (thrombin inhibitor)",
+        "**Idarucizumab**: an antibody fragment that binds the drug"
+       ],
+       [
+        "On **apixaban or rivaroxaban** (factor Xa inhibitors)",
+        "**Andexanet alfa**: a decoy factor Xa. 4-factor PCC if it is not available"
+       ],
+       [
+        "On **aspirin or clopidogrel**, platelet count normal",
+        "**No platelet transfusion**: more death and dependence (PATCH trial). Observe; transfuse only if count is under 50,000"
+       ],
+       [
+        "Option: antiseizure drug to prevent seizures",
+        "**No.** Treat only seizures that occur; phenytoin worsens outcome"
+       ],
+       [
+        "Option: dexamethasone for oedema",
+        "**No benefit, more complications.** Hypertonic saline, mannitol or a ventricular drain are acceptable"
+       ]
+      ]
+     },
+     "why": "Only a real clotting defect helps the clot grow, so only that is corrected. Extra platelets, steroids and preventive antiseizure drugs add harm without slowing growth.",
+     "trap": {
+      "text": "ICH on aspirin, BP 124/68, no seizure: most added platelets, levetiracetam or labetalol. The key is **no additional medication**: pressure is already under 140.",
+      "from": "DocT Group GT 2 (Open for All) · 57% right · DocT Group GT 8 (seizure prophylaxis) · 44% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "ST-10",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "The ICH score",
+     "q": "ICH score (predicts 30-day mortality).\na Glasgow Coma Scale points\nb The four one-point items\nc Range and meaning\nd Worked traps",
+     "a": [
+      "a GCS **3–4 = 2**; 5–12 = 1; 13–15 = 0.",
+      "b Volume **30 mL or more**; blood in the ventricles (**IVH**); origin **below the tentorium** (brainstem or cerebellum); age **80 or more**.",
+      "c **0 to 6.** Score 0: about 0% mortality. Score 3: about 70%. Score 5–6: nearly 100%.",
+      "d Age 79, GCS 14, 25 mL, above the tentorium, no IVH = **0**. Age 82, GCS 4, 40 mL, below the tentorium, IVH = **6**."
+     ],
+     "why": "Each item measures how much brain the clot has destroyed or will compress, the same growth problem as the foundation.",
+     "trap": {
+      "text": "Age 79 and 25 mL both sit just under their cut-offs (80 years, 30 mL). Most gave 1 or 2 points; the score is **0**.",
+      "from": "DocT Group GT 8 · DocT Group GT 3 · All India Mock 2 · 29% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "ST-11",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "ICH by site: seizures, death, surgery",
+     "q": "Compare ICH by site: the bedside clue, the seizure risk, and the outcome or surgery.",
+     "a": {
+      "cols": [
+       "",
+       "Bedside clue",
+       "Seizures",
+       "Outcome and surgery"
+      ],
+      "same": "Deep bleeds are usually hypertensive. Mortality order: **pons > cerebellum > basal ganglia > lobar**.",
+      "rows": [
+       [
+        "Putamen (basal ganglia), commonest",
+        "Hemiparesis, sensory loss",
+        "No",
+        "Middle. No routine surgery"
+       ],
+       [
+        "Thalamus",
+        "Sensory loss, hemiparesis; blood enters ventricles",
+        "No",
+        "Hydrocephalus: ventricular drain"
+       ],
+       [
+        "Lobar (reaches cortex)",
+        "Less coma",
+        "**Yes: cortical involvement** is the risk",
+        "**Best** survival"
+       ],
+       [
+        "Cerebellum",
+        "Vertigo, vomiting, cannot walk; then sudden coma",
+        "No",
+        "**Evacuate** if over 3 cm (15 mL or more), worsening, brainstem squeezed or hydrocephalus"
+       ],
+       [
+        "Pons",
+        "Coma, quadriplegia, pinpoint reactive pupils",
+        "No",
+        "**Highest mortality.** Not operated"
+       ],
+       [
+        "Any site: clot larger on repeat CT",
+        "—",
+        "—",
+        "Tighten BP, reverse, call neurosurgery. DocT keys \"plan surgery\""
+       ]
+      ]
+     },
+     "why": "Seizures start in cortex, so only blood touching cortex causes them. The pons holds the centres for consciousness and breathing, so a small bleed there kills.",
+     "trap": {
+      "text": "No seizure at onset, which feature raises later seizure risk: **cortical involvement**. Not thalamic or putaminal site, and **not ventricular extension**.",
+      "from": "DocT Group GT 1 Dec · 41% right · Naven guessed wrong"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Subarachnoid haemorrhage",
+   "cards": [
+    {
+     "id": "ST-12",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "SAH: three clocks",
+     "q": "Subarachnoid haemorrhage (SAH).\na Commonest causes\nb How it presents\nc Which complication strikes in the first 24 hours?\nd Which in the first days?\ne Which from day 3–4 onward?",
+     "a": [
+      "a Overall: **trauma**. Spontaneous: **ruptured saccular (berry) aneurysm**, 80–85%, at branch points of the circle of Willis. So aneurysm is second overall.",
+      "b **Thunderclap headache** (worst ever, peak within 1 minute), vomiting, brief blackout, stiff neck.",
+      "c **Rebleeding**: the clot sealing the aneurysm gives way. Highest risk in the first 24 h, above all the first 6.",
+      "d **Hydrocephalus**: blood blocks the flow of cerebrospinal fluid (CSF). Drowsiness within 24–48 h.",
+      "e **Vasospasm**: arteries bathed in blood narrow and cause **delayed cerebral ischaemia (DCI)** in about 30%. Starts day 3–4, peaks day 7–10, usually ends by day 14, at latest day 21."
+     ],
+     "click": "In SAH the day of worsening names the cause: day 1 rebleed, days 1–2 hydrocephalus, days 4–14 delayed ischaemia from vasospasm.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "ST-13",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "SAH: CT, lumbar puncture, angiography",
+     "q": "Diagnosing SAH.\na Plain CT: how reliable, and when?\nb When is lumbar puncture needed?\nc CSF findings of true SAH\nd How a traumatic tap differs\ne Next test once SAH is confirmed\nf A mimic with a mass in the pituitary fossa",
+     "a": [
+      "a Nearly **100% within 6 h** of onset; it falls after that as blood clears.",
+      "b **CT negative** but suspicion remains, especially after 6 h.",
+      "c **Red cells equally high in every tube.** **Xanthochromia** (yellow CSF from broken-down red cells) takes 6–12 h, so it can be absent early; the puncture is most reliable from 12 h and stays positive about 2 weeks. Opening pressure can be normal.",
+      "d Red cells **fall from tube 1 to tube 4**; no xanthochromia.",
+      "e **CT angiography**; catheter angiography (DSA) is the gold standard.",
+      "f **Pituitary apoplexy**: bleed into the pituitary. Coma, eye-movement palsy, subarachnoid blood; after postpartum haemorrhage or with an adenoma."
+     ],
+     "why": "Blood thins out in the CSF within hours, so CT fades. The yellow pigment needs hours to form, so the puncture improves with time.",
+     "trap": {
+      "text": "CT negative, 12,000 red cells in all tubes, no xanthochromia at 2 h, normal pressure: this is **SAH**, not a traumatic tap. Subarachnoid blood with a sellar mass after obstetric bleeding is **pituitary apoplexy**, not aneurysm.",
+      "from": "DocT Group 2025 Recall · DocT Group GT 1 Dec (apoplexy) · 87% right · Naven guessed wrong"
+     },
+     "plus": false
+    },
+    {
+     "id": "ST-14",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "SAH grading: Hunt and Hess, WFNS, modified Fisher",
+     "q": "Compare the three SAH scales, grade by grade: Hunt and Hess, WFNS and modified Fisher.",
+     "a": {
+      "cols": [
+       "Grade",
+       "Hunt and Hess (bedside picture)",
+       "WFNS (GCS + motor deficit)",
+       "Modified Fisher (CT)"
+      ],
+      "same": "Hunt and Hess and WFNS grade the **patient** and predict death. Modified Fisher grades the **blood on CT** and predicts vasospasm; its grade 0 is no blood.",
+      "rows": [
+       [
+        "1",
+        "No symptoms or mild headache, slight neck stiffness",
+        "GCS **15**, no deficit",
+        "**Thin** blood, **no** ventricular blood (IVH)"
+       ],
+       [
+        "2",
+        "Moderate to severe headache, stiff neck; cranial nerve palsy only",
+        "GCS **13–14, no** deficit",
+        "**Thin + IVH**"
+       ],
+       [
+        "3",
+        "**Drowsy or confused, or mild** focal deficit",
+        "GCS **13–14 + motor deficit**",
+        "**Thick, no** IVH"
+       ],
+       [
+        "4",
+        "**Stupor, moderate to severe hemiparesis**",
+        "GCS **7–12**, with or without deficit",
+        "**Thick + IVH**"
+       ],
+       [
+        "5",
+        "**Deep coma**, extensor posturing",
+        "GCS **3–6**, with or without deficit",
+        "—"
+       ]
+      ]
+     },
+     "why": "Worse consciousness means more brain injury, so higher clinical grades die more. More blood around the arteries means more spasm, so thick clot with IVH is the highest Fisher risk.",
+     "trap": {
+      "text": "Stupor with moderate hemiparesis is Hunt and Hess **IV**; lethargy with mild weakness is **III**. In WFNS, GCS 13–14 is grade **2 without** a motor deficit and **3 with** one.",
+      "from": "DocT Group GT 1 Dec · Hunt and Hess IV 67% right, WFNS 3 55% right · Naven left both blank · DocT Group GT 9 (WFNS 2) · 72% right · HT wrong"
+     },
+     "plus": false
+    },
+    {
+     "id": "ST-15",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "SAH: early care",
+     "q": "Aneurysmal SAH in the first days: what do you do in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Aneurysm not yet secured",
+        "Coil or clip **within 24 h**. Short-acting drugs to avoid pressure surges; older key: systolic under 160"
+       ],
+       [
+        "Asked: what reduces **rebleeding** before repair",
+        "**Short-course tranexamic acid** (DocT key). It did not improve outcome (ULTRA trial), so it is no longer routine"
+       ],
+       [
+        "Every patient, from day 1",
+        "**Nimodipine 60 mg orally every 4 h for 21 days**: the only treatment with Level I evidence"
+       ],
+       [
+        "Hydrocephalus, falling GCS, or ICP monitoring needed",
+        "**External ventricular drain (EVD)**: an intraventricular catheter that measures ICP and drains CSF. Bolts and probes cannot drain"
+       ],
+       [
+        "Low sodium",
+        "Usually salt wasting with volume loss: **saline, fludrocortisone**. **Never restrict fluid**: low volume worsens vasospasm"
+       ],
+       [
+        "Lung oedema within days (neurogenic), cause unclear",
+        "**Transpulmonary thermodilution**: measures lung water and vessel leak, separating heart failure from leaky capillaries"
+       ]
+      ]
+     },
+     "why": "Each row answers one clock: secure the aneurysm against rebleeding, drain against hydrocephalus, nimodipine and normal volume against delayed ischaemia.",
+     "trap": {
+      "text": "Lung oedema on day 4 of SAH, best test to find the cause: most chose lung ultrasound or CT. Neither separates cardiac from leak oedema; **transpulmonary thermodilution** does.",
+      "from": "DocT Group GT 2 (Open for All) · 28% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "ST-16",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Vasospasm: Doppler numbers and treatment",
+     "q": "Delayed cerebral ischaemia after SAH.\na Bedside definition\nb Transcranial Doppler (TCD) velocity\nc Lindegaard ratio\nd Treatment\ne What has no role",
+     "a": [
+      "a New focal deficit, or GCS down by 2 or more for over 1 hour, with no other cause.",
+      "b TCD is ultrasound through the temple. Mean MCA velocity over **120 cm/s** suggests spasm; over **200** is severe.",
+      "c **MCA velocity ÷ internal carotid velocity in the neck.** Under **3**: hyperaemia (both fast). **3–6**: mild to moderate spasm. Over **6**: severe.",
+      "d Normal volume, **raise blood pressure** with noradrenaline or phenylephrine. If no response: balloon angioplasty or intra-arterial vasodilator. Continue nimodipine.",
+      "e **Triple-H** (hypervolaemia, hypertension, haemodilution), **magnesium**, statins, preventive hypervolaemia."
+     ],
+     "why": "A narrowed artery speeds flow only inside the skull, so the ratio rises. High flow everywhere speeds both vessels, so the ratio stays low.",
+     "trap": {
+      "text": "MCA 215 cm/s, neck carotid 55: ratio **3.9 = moderate vasospasm**, not hyperaemia. One DocT explanation miscalculates it as 9; the key is still moderate. Nimodipine improves outcome without reliably widening the arteries.",
+      "from": "DocT Group GT 9 · 86% right · HT guessed it · DocT GT 4 · 76% right"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "N7-Q001": "ST-06",
+  "N7-Q002": "ST-16",
+  "N7-Q003": "ST-12",
+  "N7-Q004": "ST-09",
+  "N7-Q005": "ST-07",
+  "N7-Q006": "ST-03",
+  "N7-Q007": "ST-07",
+  "N7-Q008": "ST-06",
+  "N7-Q010": "ST-14",
+  "N7-Q011": "ST-14",
+  "N7-Q012": "ST-04",
+  "N7-Q013": "ST-15",
+  "N7-Q014": "ST-10",
+  "N7-Q015": "ST-01",
+  "N7-Q016": "ST-12",
+  "N7-Q017": "ST-12",
+  "N7-Q018": "ST-12",
+  "N7-Q019": "ST-12",
+  "N7-Q020": "ST-13",
+  "N7-Q021": "ST-08",
+  "N7-Q022": "ST-11",
+  "N7-Q023": "ST-11",
+  "N7-Q024": "ST-14",
+  "N7-Q025": "ST-14",
+  "N7-Q029": "ST-09",
+  "N7-Q032": "ST-15",
+  "N7-Q036": "ST-01",
+  "N7-Q041": "ST-15",
+  "N7-Q042": "ST-15",
+  "N7-Q043": "ST-15",
+  "N7-Q044": "ST-09",
+  "N7-Q045": "ST-09",
+  "N7-Q046": "ST-08",
+  "N7-Q047": "ST-07",
+  "N7-Q048": "ST-11",
+  "N7-Q054": "ST-13",
+  "N7-Q055": "ST-04",
+  "N7-Q056": "ST-05",
+  "N7-Q057": "ST-03",
+  "N7-Q058": "ST-05",
+  "N7-Q059": "ST-05",
+  "N7-Q060": "ST-03",
+  "N7-Q061": "ST-05",
+  "N7-Q062": "ST-05",
+  "N7-Q063": "ST-05",
+  "N7-Q064": "ST-05",
+  "N7-Q065": "ST-05",
+  "N7-Q068": "ST-09",
+  "N7-Q071": "ST-14",
+  "N7-Q072": "ST-14",
+  "N7-Q074": "ST-10",
+  "N7-Q080": "ST-12",
+  "N7-Q082": "ST-12",
+  "N7-Q085": "ST-04",
+  "N7-Q086": "ST-09",
+  "N7-Q087": "ST-04",
+  "N7-Q088": "ST-03",
+  "N7-Q091": "ST-04",
+  "N7-Q092": "ST-15",
+  "N7-Q093": "ST-16",
+  "N7-Q094": "ST-14",
+  "N7-Q095": "ST-01",
+  "N7-Q096": "ST-09"
+ },
+ "cut": [
+  "SAH heart and electrolyte detail (ECG changes in 92%, cerebral T waves, stunned myocardium with wall-motion loss outside a coronary territory, troponin, low magnesium/potassium). No library question; only the pulmonary oedema test is asked and sits in ST-15. First card to restore if budget allows.",
+  "SAH epidemiology, aneurysm sites and percentages, risk factors, sentinel headache, Ottawa SAH rule, AHA class-of-recommendation table. No library question.",
+  "Original Fisher scale (vs modified). Only modified Fisher is asked (2 questions).",
+  "Coiling vs clipping detail (ISAT 23% vs 30%, posterior circulation, under-40 clipping, flow diverters). No library question; 'coil or clip within 24 h' kept in ST-15.",
+  "SAH seizure prophylaxis (levetiracetam 7 days for high-risk features, avoid phenytoin), fever and transfusion thresholds, prognostic factors, causes of death. No library question.",
+  "Milrinone doses, nimodipine dose change for hypotension (30 mg every 2 h), TCD 160 cm/s moderate cut-off and its predictive values, continuous EEG signs of spasm. No library question; 120/200 and the Lindegaard bands kept.",
+  "Hunt and Hess mortality figures by grade (bank quotes 71% for grade IV; series vary) and WFNS outcome percentages. Not asked as the answer.",
+  "ICH burden figures, injury mechanisms, causes table (AVM, tumour, cocaine, venous thrombosis), amyloid microbleed criteria. No library question; hypertension vs amyloid kept in ST-07.",
+  "ABC/2 volume formula, volume-GCS mortality pairs, expansion definition (over 33%), spot sign sensitivity/specificity. No library question.",
+  "ICH general targets table (head up, temperature, sodium, PaCO2, CPP 50–70), DVT prophylaxis timing, intraventricular alteplase, minimally invasive surgery (ENRICH), STICH trials, rFVIIa (FAST) and tranexamic acid (TICH-2). No library question; STICH and SPARCL appear only as wrong options.",
+  "Heparin and enoxaparin reversal with protamine, activated charcoal under 2 h, PCC dosing by INR, desmopressin for antiplatelet drugs before surgery. Appear only as wrong options or not at all.",
+  "Thrombolysis fine print: BP monitoring schedule after infusion, tenecteplase maximum, EXTEND 9 h perfusion window, ASPECTS and NIHSS thresholds, large-core trials, basilar thrombectomy trials, medium-vessel trials, BP after thrombectomy. No library question in this pull (the terms would also need building).",
+  "Early CT signs of infarct (sulcal effacement, hyperdense MCA), in-ICU stroke on sedation hold and gaze direction, stroke mimics (Todd, hypoglycaemia, syncope), stroke under 50 and moyamoya, ABCD2 score, intracranial stenosis (SAMMPRIS), amaurosis fugax. Existing top-up cards; no question in this pull asks them.",
+  "Hemicraniectomy trial detail (age 60 cut-off, DESTINY II, flap size, mortality figures) and haemorrhagic transformation grading (HI/PH). One question each, answered by a row in ST-05.",
+  "Brainstem syndromes beyond lateral medullary and locked-in (medial medullary, top of basilar, Weber), lacunar subtypes (ataxic hemiparesis, clumsy hand). No library question; the map keeps one line per territory."
+ ],
+ "notes": "CARD COUNT: 16 against a budget of about 13; coverage won. 63 in-scope questions, all answerable. Three cards exist only for coverage or the floor and could be argued: ST-06 (plus; PROACT II and Merci, 2 questions incl. a 21%-right GT item), ST-10 (ICH score, 2 questions incl. a 29%-right item) and ST-02 (the real-NEET map). BLOCK ORDER follows the brief's arc (teaching order), not raw yield: SAH is the heaviest block by questions (25), then ICH (17), ischaemic stroke (19), foundation (3). ST-01 is the foundation for blocks 1–3 (penumbra); blocks 4 and 5 open with their own. Foundation cards carry no trap, as in section 1. NO LIBRARY QUESTION asks a localisation syndrome; ST-02 rests on the real NEET-SS 2024 item and the scope hint. Q054 is tagged 'Group 2025 Recall' and is treated as a second real-NEET item (ST-13). 'from' lines use the source name and cohort %; cohort 0 = no data, % omitted. No question numbers exist in the library. BANK KEY OVERRULED: (1) Q058 aspirin after alteplase: printed key letter C = 'after 48 hours', but DocT's explanation and all guidelines say after 24 h once repeat imaging excludes bleeding (option B); 13% cohort 'right' reflects the misprint. ST-05 teaches 24 h and names the printed key. (2) Q047 predictor of haematoma expansion: DocT keys SBP >180 over INR >1.5. Evidence and prediction scores rank spot sign, early presentation, baseline volume and anticoagulation above BP (INTERACT2/ATACH-II lowered BP with little effect on growth). ST-07 teaches the evidence order and names the DocT key so it is recognised. BANK KEYS KEPT BUT QUALIFIED: (3) Q048 keys craniotomy for a 3 to 5 cm expansion with no clinical decline; current practice is tighter medical care plus neurosurgical review, surgery for deterioration. It is still the best of the four options (no change / platelets / mannitol), so ST-11 row 6 gives the real rule and names the key. (4) Q063 keys 'stop antiplatelets and administer PCC' for post-alteplase haemorrhage; guideline reversal is cryoprecipitate (fibrinogen) ± tranexamic acid, PCC is for warfarin. No better option is offered; ST-05 teaches cryoprecipitate and names the key. (5) Q013 keys short-course tranexamic acid to reduce rebleeding; true for rebleeding, but ULTRA showed no outcome benefit and AHA/ASA 2023 does not recommend it routinely. ST-15 says both. (6) Q008 keys the first-generation Merci retriever; obsolete, stent retrievers/aspiration are standard. Its printed explanation is the PROACT II text pasted by mistake. ST-06 names both. (7) Q064 keys brain abscess on day 3 after thrombectomy from an image; subacute infarct enhancement is far likelier. Taught only as the image answer in ST-05. (8) Q087 keys phenylephrine for hypotension with fast AF in stroke; bank logic, not a guideline. ST-04 gives noradrenaline as default and names the key. (9) Q042 keys an intraventricular catheter as the ICP monitor in ischaemic stroke, where ICP monitoring is not routine; ST-15 teaches the device rule (only the ventricular catheter drains) under SAH. (10) Q080 keys DCI 'days 3–21'; AHA wording is days 4–14. ST-12 gives start day 3–4, peak 7–10, usually over by 14, at latest 21, so both keys (Q016/Q018 '3–14', Q080 '3–21') are recognisable. (11) Q002 explanation computes 215/55 as 9 (it is 3.9); key 'moderate' is right and ST-16 says so. Note 215 cm/s alone is 'severe' by velocity; the keyed answer follows the ratio. (12) Q021 calls beta-blockers the agents of choice with nicardipine the alternative; AHA 2022 treats labetalol and nicardipine as equals. ST-08 lists both. CURRENT-PRACTICE NOTES: tenecteplase 0.25 mg/kg is given as the alternative thrombolytic (the Q088 distractor is 0.4 mg/kg); andexanet alfa is taught as the exam answer with 4-factor PCC as the substitute, since its availability is now limited. OUT OF SCOPE (43 questions, pulled by keyword): N7-Q009 aortic stenosis; N7-Q026 STEMI fibrinolysis; N7-Q027 oesophageal Doppler; N7-Q028 cholesterol embolism; N7-Q030 ICP waveform (ICP section); N7-Q031 osmolar gap on mannitol (ICP section); N7-Q033 renal tubular acidosis; N7-Q034 periodic discharges on EEG after stroke (seizure/EEG section); N7-Q035 stress hyperglycaemia; N7-Q037 PE fibrinolysis; N7-Q038 aspiration pneumonia vs pneumonitis; N7-Q039 aortic stenosis; N7-Q040 massive PE; N7-Q049 uncal herniation on CT (ICP/herniation section); N7-Q050 brain death; N7-Q051 air embolism and shunts; N7-Q052 polycythaemia vera; N7-Q053 palliative care trigger; N7-Q066 heat stroke; N7-Q067 hypertensive encephalopathy; N7-Q069 brain death; N7-Q070 brain death; N7-Q073 cholesterol embolism; N7-Q075 EVD ventriculitis (CNS infection section); N7-Q076 passive leg raise; N7-Q077 donation after circulatory death; N7-Q078 brain death; N7-Q079 GFAP biomarker (coma/TBI); N7-Q081 STEMI fibrinolysis; N7-Q083 hypertensive emergency; N7-Q084 prasugrel after TIA (cardiology); N7-Q089 PEEP and LV; N7-Q090 botulism vs brainstem stroke (answered by section 1, NM-28); N7-Q097 antiphospholipid syndrome; N7-Q098 heat stroke; N7-Q099 heat stroke; N7-Q100 heat stroke; N7-Q101 heat stroke; N7-Q102 heat stroke; N7-Q103 heat stroke; N7-Q104 heat stroke; N7-Q105 heat stroke; N7-Q106 APACHE II. Of these, Q030, Q031, Q034, Q049, Q075 and Q079 have neuro content and need a home in the ICP, seizure/EEG, CNS-infection or coma/TBI sections; Q090 is answered by section 1 (NM-28)."
+}

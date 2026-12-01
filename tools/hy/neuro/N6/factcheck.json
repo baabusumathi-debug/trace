@@ -1,0 +1,177 @@
+{
+ "verdict": "pass with fixes",
+ "fixes": [
+  {
+   "card": "SD-09",
+   "field": "a",
+   "find": "severe ARDS (PaO₂/FiO₂ under 150)",
+   "replace": "early moderate-to-severe ARDS (PaO₂/FiO₂ under 150)",
+   "severity": "error",
+   "source": "Berlin definition 2012 (severe = PaO₂/FiO₂ ≤100); ACURASYS 2010 enrolled PaO₂/FiO₂ <150; N6-Q035 explanation says 'moderate–severe ARDS (<150)'",
+   "reason": "PaO₂/FiO₂ under 150 is moderate-to-severe ARDS; calling it 'severe' clashes with the Berlin cut-off of 100, itself a common MCQ."
+  },
+  {
+   "card": "SD-13",
+   "field": "trap.text",
+   "find": "half chose haloperidol for treatment; the key is",
+   "replace": "half missed it. Haloperidol for treatment is the tempting wrong option; the key is",
+   "severity": "error",
+   "source": "questions.json N6-Q021: only cohort 49% right is recorded, no option-wise split",
+   "reason": "The source gives no option distribution, so 'half chose haloperidol' is not supported; 51% were wrong across three options."
+  },
+  {
+   "card": "SD-13",
+   "field": "a",
+   "find": "MIND-USA: no better than placebo.",
+   "replace": "MIND-USA (haloperidol, ziprasidone): no better than placebo. The 2025 PADIS update gives no recommendation for or against antipsychotics.",
+   "severity": "outdated",
+   "source": "MIND-USA (Girard, NEJM 2018); PADIS 2018 (statin advice rests on a rosuvastatin trial); SCCM 2025 PADIS focused update (Lewis et al., Crit Care Med 2025)",
+   "reason": "MIND-USA tested haloperidol and ziprasidone, not statins, and the line read as if it covered all three. The 2025 update moved from 'suggest against routine use' to no recommendation; the reader should recognise both."
+  },
+  {
+   "card": "SD-09",
+   "field": "a",
+   "find": "PADIS 2025 leans to dexmedetomidine when light sedation or less delirium matters most.",
+   "replace": "The 2025 PADIS update suggests dexmedetomidine over propofol when light sedation or less delirium matters most.",
+   "severity": "unclear",
+   "source": "SCCM 2025 PADIS focused update (conditional recommendation: dexmedetomidine over propofol)",
+   "reason": "SD-01 defines PADIS as the 2018 guideline, so 'PADIS 2025' is an unbuilt term; the comparator (propofol) was missing."
+  },
+  {
+   "card": "SD-09",
+   "field": "a",
+   "find": "Longer courses cause ICU-acquired weakness.",
+   "replace": "Longer courses raise the risk of ICU-acquired weakness.",
+   "severity": "unclear",
+   "source": "ACURASYS 2010 and ROSE 2019 (no excess weakness with 48 h); SCCM NMBA guideline 2016",
+   "reason": "The link is a risk with prolonged use, not a certain effect."
+  },
+  {
+   "card": "SD-13",
+   "field": "trap.text",
+   "find": "That trial was about psychotherapy; the support is from other studies. Without phenobarbital in the options, choose benzodiazepines.",
+   "replace": "That trial was about psychotherapy. No trial shows phenobarbital lowers mortality; smaller studies support it as an add-on or alternative. Asked the first-line drug, choose benzodiazepines, even beside phenobarbital.",
+   "severity": "unclear",
+   "source": "Project MATCH (J Stud Alcohol 1997: CBT, motivational enhancement, twelve-step); ASAM alcohol withdrawal guideline 2020 (benzodiazepines first line; phenobarbital alternative or adjunct); Rosenson 2013",
+   "reason": "The old last line gave no rule for a stem that lists both drugs (as Q057 does), and 'the support' left the unproven mortality claim standing."
+  },
+  {
+   "card": "SD-13",
+   "field": "why",
+   "find": "it replaces the GABA sedatives that feed delirium",
+   "replace": "it calms without the benzodiazepines that feed delirium",
+   "severity": "unclear",
+   "source": "PADIS 2018 (Devlin et al., Crit Care Med 2018) (benzodiazepines are the modifiable drug risk factor); N6-Q045 key propofol",
+   "reason": "'GABA sedatives' includes propofol, which the same card keys as not linked to delirium."
+  },
+  {
+   "card": "SD-06",
+   "field": "why",
+   "find": "GABA drugs depress breathing and BP and feed delirium.",
+   "replace": "GABA drugs depress breathing and BP; the benzodiazepines also feed delirium.",
+   "severity": "unclear",
+   "source": "PADIS 2018 (Devlin et al., Crit Care Med 2018); MENDS2 (NEJM 2021: propofol vs dexmedetomidine, no delirium difference); N6-Q045",
+   "reason": "Same contradiction with SD-13 and Q045: delirium risk is established for benzodiazepines, not propofol."
+  },
+  {
+   "card": "SD-06",
+   "field": "a",
+   "find": "NMDA blocker",
+   "replace": "NMDA blocker. Liver; active metabolite norketamine",
+   "severity": "unclear",
+   "source": "Standard pharmacology (Miller's Anesthesia; Stoelting)",
+   "reason": "The stem asks how each drug is cleared; the ketamine row gave no clearance."
+  },
+  {
+   "card": "SD-06",
+   "field": "a",
+   "find": "GABA-A. On and off in minutes.",
+   "replace": "GABA-A. Liver; on and off in minutes.",
+   "severity": "unclear",
+   "source": "Standard pharmacology (Miller's Anesthesia)",
+   "reason": "The stem asks clearance; the propofol row gave only speed of offset."
+  },
+  {
+   "card": "SD-03",
+   "field": "a",
+   "find": "Target **−2 to +1** (light sedation).",
+   "replace": "Target **−2 to +1** (light sedation; older texts give −2 to 0).",
+   "severity": "unclear",
+   "source": "PADIS 2018 (Devlin et al., Crit Care Med 2018) (light sedation in trials = RASS −2 to +1); PAD 2013 and older decks (HY4 NEU-14) give −2 to 0",
+   "reason": "Both ranges appear in banks and options; the reader must recognise the older one as the same answer."
+  },
+  {
+   "card": "SD-10",
+   "field": "a",
+   "find": "Naloxone would trigger withdrawal.",
+   "replace": "Naloxone would trigger withdrawal. Methadone or a slow opioid taper is the usual alternative.",
+   "severity": "unclear",
+   "source": "No verifiable ICU 'START' trial exists; PADIS 2018 makes no drug recommendation for iatrogenic opioid withdrawal; standard practice is taper, methadone or clonidine",
+   "reason": "The row names the bank key but gave no current practice, which the brief requires when a key rests on an unverifiable source. The card correctly names no trial."
+  },
+  {
+   "card": "SD-04",
+   "field": "a",
+   "find": "**CAM-ICU or ICDSC.**",
+   "replace": "**CAM-ICU** (Confusion Assessment Method for the ICU) **or ICDSC** (Intensive Care Delirium Screening Checklist).",
+   "severity": "unclear",
+   "source": "Ely 2001; Bergeron 2001",
+   "reason": "Neither abbreviation is expanded anywhere in the section, here or in SD-12."
+  },
+  {
+   "card": "SD-04",
+   "field": "a",
+   "find": "The Riker **SAS** (1 to 7,",
+   "replace": "The Riker **SAS** (Sedation-Agitation Scale: 1 to 7,",
+   "severity": "style",
+   "source": "Riker 1999",
+   "reason": "Abbreviation used without being built."
+  },
+  {
+   "card": "SD-04",
+   "field": "a",
+   "find": "The options offer Ramsay, MAAS or MSAT",
+   "replace": "The options offer Ramsay, MAAS (Motor Activity Assessment Scale) or MSAT (Minnesota Sedation Assessment Tool)",
+   "severity": "style",
+   "source": "N6-Q016 options",
+   "reason": "Abbreviations used without being built."
+  },
+  {
+   "card": "SD-04",
+   "field": "a",
+   "find": "use **BIS** (processed EEG)",
+   "replace": "use **BIS** (bispectral index, a processed EEG number)",
+   "severity": "style",
+   "source": "PADIS 2018 (Devlin et al., Crit Care Med 2018)",
+   "reason": "Abbreviation used without being built."
+  },
+  {
+   "card": "SD-04",
+   "field": "trap.from",
+   "find": "DocT GT 4 and GT 5 · 94% right",
+   "replace": "DocT GT 4 and GT 5 (RASS +1 question, ICDSC as an option) · 94% right",
+   "severity": "style",
+   "source": "questions.json: N6-Q052 (best scale) has no cohort figure; 94% belongs to N6-Q016",
+   "reason": "The 94% is for the 'which scale scores +1 restless' question, not the best-scale question the trap text opens with."
+  },
+  {
+   "card": "SD-06",
+   "field": "a",
+   "find": "stops shivering during cooling",
+   "replace": "reduces shivering during cooling",
+   "severity": "style",
+   "source": "N6-Q025 explanation (effective for mild to moderate shivering)",
+   "reason": "Dexmedetomidine lowers the shivering threshold; it does not abolish severe shivering."
+  }
+ ],
+ "ok_cards": [
+  "SD-01",
+  "SD-02",
+  "SD-05",
+  "SD-07",
+  "SD-08",
+  "SD-11",
+  "SD-12"
+ ],
+ "notes": "No card asserts a wrong key or an unverifiable trial. Core facts verified: BPS 3–12 with pain over 5 and item wording; CPOT 0–8 with pain over 2, no vital signs; RASS levels and −2 to +1; SAS 1–7, Ramsay 1–6; CAM-ICU 1+2+(3 or 4), needs RASS −3 or above; ICDSC 8 items, 4 or more, 1–3 subsyndromal; PRIS over 4 mg/kg/h for over 48 h with fatty-acid oxidation and electron-transport block; propofol 1.1 kcal/mL; midazolam CYP3A4 with renally cleared active metabolite; lorazepam propylene glycol with raised osmolar gap; oxazepam/lorazepam/temazepam by glucuronidation; fentanyl and remifentanil in renal failure, morphine M6G; tramadol sparing NK and T cells; PADIS 2018 modifiable delirium risks (benzodiazepines, transfusion); dexmedetomidine as the only drug PADIS 2018 suggests for agitated delirium blocking extubation; MIND-USA; ABCDEF bundle wording; neuromuscular blocker 24–48 h. Six qualified bank keys: (1) Q002 statins: handled correctly; PADIS 2018 advises against statins. (2) Q057 phenobarbital 'MATCH': Project MATCH was a psychotherapy trial, so the card's correction is right; wording tightened. (3) Q055/Q056 buprenorphine: no verifiable ICU 'START' trial; the card names no trial, which is right; current practice added. (4) Q044 BPS over 6 vs over 5: correct, key 9 unaffected. (5) Q045 propofol not linked to delirium: acceptable, but two 'why' lines said GABA drugs feed delirium, contradicting it; fixed. (6) Q053 nitroglycerin propylene glycol: acceptable; IV nitroglycerin is formulated in propylene glycol. Trap sources and cohort figures all match questions.json and the HY4 card (Neuro mini Oct Q3, 20%). facts_line checks out: 24 library cards, 52 hits, 34 in-scope plus 24 out-of-scope = 58 questions. No mnemonics; ABCDEF is the bundle's own name. Left unchanged by decision: SD-13 'No drug' for prevention, although the 2025 update conditionally suggests melatonin for sleep with possible delirium benefit (2018 answer is the exam answer; sleep is in the cut list). SD-11 'about twice the mortality' follows standard texts and meta-analysis (RR about 2.2), though PADIS 2018 itself calls the mortality link inconsistent. SD-01 runs 101 words, acceptable for a foundation card. The 2025 update details were confirmed from a secondary summary (AACN), not the full text."
+}

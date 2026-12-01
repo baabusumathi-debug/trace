@@ -1,0 +1,816 @@
+{
+ "section": {
+  "code": "N2",
+  "title": "CNS infection",
+  "why_here": "CNS infection was the biggest shared loss in the four recent DocT papers: 13 questions, of which Naven lost 5 of 12 and HT lost 5 of 8. The misses were decision points: the ceftriaxone dose and its partner drug, the first step in HSV encephalitis, Lyme facial palsy, tetanus, meningococcus on eculizumab, meningitis after neurosurgery, and cryptococcal induction. The real NEET-SS 2025 asked cryptococcal disease. These cards used to sit in the infection deck (CCM08); you both chose to learn them here, as one block inside neuro, so the infection day stays lighter. The section builds the CSF once, then turns each repeated question into a rule.",
+  "inside": [
+   "Reading the CSF",
+   "The immunocompromised brain: cryptococcus, toxoplasma, PML, TB",
+   "Bacterial meningitis: empiric treatment and steroids",
+   "Meningitis after surgery, shunts and drains",
+   "Encephalitis: HSV first, then the look-alikes",
+   "Brain abscess and tetanus"
+  ],
+  "facts_line": "13 questions in the four recent DocT papers · 1 real NEET-SS 2025 concept (cryptococcus) · 48 of 51 library questions covered, 3 out of scope"
+ },
+ "blocks": [
+  {
+   "title": "Reading the CSF",
+   "cards": [
+    {
+     "id": "CN-01",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Three compartments, one fluid",
+     "q": "CNS infection.\na Which three compartments get infected, and what is each infection called?\nb What is CSF, and how is it sampled?\nc Which four things does a CSF sample report?\nd Why does infection here kill quickly?",
+     "a": [
+      "a The **meninges and the fluid space** around the brain: meningitis. The **brain tissue**: encephalitis. A **walled pocket of pus**: abscess.",
+      "b Cerebrospinal fluid (CSF) is the clear fluid in the ventricles and around the brain and cord. A **lumbar puncture (LP)** samples it. The first reading is the **opening pressure**: normal 10–20 cmH₂O.",
+      "c **Cells**: normal is under 5 lymphocytes/mm³; a raised count is called pleocytosis. **Glucose**: normal is about two-thirds of blood glucose. **Protein**: normal is under 0.45 g/L. **The germ**: stain, culture, antigen, or PCR (a test for the germ's DNA).",
+      "d CSF holds almost no antibody or complement, so germs multiply freely. The skull is a closed box, so any swelling raises pressure."
+     ],
+     "click": "Neutrophils mean bacteria and lymphocytes mean virus, TB or fungus; glucose falls in bacterial, TB and fungal infection, and stays normal in viral.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "CN-02",
+     "type": "compare",
+     "verb": "READ",
+     "title": "CSF patterns",
+     "q": "Compare the CSF in bacterial, viral, tuberculous and cryptococcal meningitis: cells, glucose and protein.",
+     "a": {
+      "cols": [
+       "",
+       "Cells per mm³",
+       "Glucose (CSF ÷ blood)",
+       "Protein"
+      ],
+      "same": "All raise the cell count. Opening pressure is high in bacterial, tuberculous and cryptococcal disease, and highest in cryptococcal.",
+      "rows": [
+       [
+        "Normal",
+        "Under 5, lymphocytes",
+        "0.6 or more",
+        "Under 0.45 g/L"
+       ],
+       [
+        "**Bacterial**",
+        "**Over 1000, neutrophils**; cloudy",
+        "**Low**, under 0.4",
+        "High, over 1 g/L"
+       ],
+       [
+        "**Viral**",
+        "5–1000, **lymphocytes**; clear",
+        "**Normal**",
+        "Normal or slightly high"
+       ],
+       [
+        "**Tuberculous**",
+        "Under 500, lymphocytes",
+        "**Very low**, under 0.3",
+        "**Very high**, 1–5 g/L"
+       ],
+       [
+        "**Cryptococcal**",
+        "Lymphocytes; **under 20 in AIDS**",
+        "Normal or low",
+        "Normal or high"
+       ]
+      ]
+     },
+     "why": "The cell type follows the germ (CN-01). TB and bacteria drive glucose lowest. CSF lactate over 3.9 mmol/L also favours bacteria, if no antibiotic was given first.",
+     "trap": {
+      "text": "Advanced HIV, subacute headache, CSF with few cells and normal protein and glucose: this still fits **cryptococcus**. With no T cells there is no reaction to count. Send the antigen test.",
+      "from": "DocT GT 2 · DocT Group GT 8 · 43% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "CN-03",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "CT, LP or antibiotics first",
+     "q": "Suspected meningitis: what comes first in each situation, CT, lumbar puncture or treatment?",
+     "a": {
+      "rows": [
+       [
+        "Bacterial meningitis suspected and LP will be delayed for any reason (CT planned, fundus unclear)",
+        "**Blood cultures, then dexamethasone and antibiotics at once.** CT and LP follow."
+       ],
+       [
+        "Focal deficit, papilloedema, new seizures, GCS under 10 (European guideline; the US guideline says any drowsiness) or severe immunosuppression",
+        "**CT before LP**, to exclude a mass or brain shift."
+       ],
+       [
+        "None of these",
+        "**LP straight away**; no CT needed."
+       ],
+       [
+        "CT done and normal",
+        "**LP next.** Not MRI, not CT angiogram, not steroids and wait."
+       ],
+       [
+        "Headache that peaked within seconds, with neck stiffness",
+        "**CT first**: subarachnoid haemorrhage until proven otherwise."
+       ],
+       [
+        "Platelets under 50,000 or INR over 1.5",
+        "**Correct first** with platelets and plasma, then LP. The risk is a spinal haematoma. Asked in the NEET-SS 2025 recall."
+       ]
+      ]
+     },
+     "why": "LP removes fluid from below. If a mass has raised pressure above, the brain is pushed down through the skull base (herniation). Antibiotics never wait for a scan.",
+     "trap": {
+      "text": "Sudden severe headache, stiff neck, drowsy, no fever: DocT keys **CT brain**, not antibiotics, because sudden onset means a bleed. With fever and suspected bacterial meningitis and a CT planned, the key is **antibiotics immediately**.",
+      "from": "DocT QBank, Metabolic Encephalopathy · 30% right · DocT Group GT 2"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "The immunocompromised brain: cryptococcus, toxoplasma, PML, TB",
+   "cards": [
+    {
+     "id": "CN-04",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "The missing defence names the germ",
+     "q": "The immunocompromised brain.\na Which germs follow loss of T cells?\nb Which germs follow loss of the other defences?\nc Why are the patient and the CSF so quiet?\nd How is the diagnosis made, then?\ne What happens when immunity returns?",
+     "a": [
+      "a **T cells** lost (HIV with CD4 under 100, transplant drugs, long steroid courses): germs that lie dormant inside cells wake up. **Cryptococcus, Toxoplasma, TB, Listeria, JC virus, CMV.**",
+      "b **Terminal complement**: meningococcus. **Spleen or antibody**: pneumococcus. **Neutrophils**: Aspergillus and Gram-negative rods.",
+      "c Symptoms and CSF cells come from inflammation. Without T cells there is little inflammation.",
+      "d Test for the **germ itself**: antigen or PCR. Do not wait for a reaction.",
+      "e Antiretroviral therapy (ART) restores T cells. Inflammation returns: fever recurs and old lesions swell although the germ is dying. This is **IRIS**, immune reconstitution inflammatory syndrome. Continue both treatments; give steroids if severe."
+     ],
+     "click": "No T cells means a large germ load with a quiet patient and quiet CSF, so test for the germ; when T cells return, the inflammation arrives late as IRIS.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "CN-05",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Cryptococcal meningitis: finding it",
+     "q": "Cryptococcal meningitis.\na The organism and its route\nb Who gets it\nc Presentation\nd CSF\ne Best test\nf Other tests",
+     "a": [
+      "a **Cryptococcus neoformans**: a yeast with a thick sugar **capsule**, from soil and pigeon droppings. Inhaled; lung → blood → meninges.",
+      "b **CD4 under 100**; transplant; long steroid courses.",
+      "c **Subacute** headache and fever over 1–2 weeks, vomiting, blurred vision. Neck stiffness is often absent.",
+      "d **High opening pressure**; few lymphocytes; glucose and protein near normal in AIDS.",
+      "e **Cryptococcal antigen (CrAg)** in serum or CSF: over 95% sensitive and specific. Serum turns positive weeks before meningitis.",
+      "f **India ink** shows the capsule but misses 20–50%. **Culture** confirms, after days."
+     ],
+     "why": "The capsule sheds antigen into blood and CSF, so the test is positive even when cells are few (CN-04). Capsule material also blocks CSF drainage: pressure rises.",
+     "trap": {
+      "text": "Asked the most sensitive and specific test: **serum cryptococcal antigen**. India ink is specific but misses cases; culture is slow.",
+      "from": "DocT GT 2 · DocT Group GT 8 · 43% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "CN-06",
+     "type": "ladder",
+     "verb": "SEQUENCE",
+     "title": "Cryptococcal meningitis: treatment in order",
+     "q": "Cryptococcal meningitis: list the treatment steps in order, with drugs and durations.",
+     "a": {
+      "steps": [
+       "**Induction, 2 weeks**: liposomal amphotericin B 3–4 mg/kg IV daily **+ flucytosine** 25 mg/kg four times daily.",
+       "WHO 2022 option: **one dose** of liposomal amphotericin B 10 mg/kg, with 14 days of flucytosine and fluconazole 1200 mg daily.",
+       "**Consolidation, 8 weeks**: fluconazole 400–800 mg daily.",
+       "**Maintenance, at least 1 year**: fluconazole 200 mg daily, until CD4 is over 100 on ART.",
+       "**Pressure**: opening pressure 25 cmH₂O or more → **daily LP**, draining to under 20 or to half. No acetazolamide, mannitol or steroids.",
+       "**Start ART after 4–6 weeks**: earlier ART brings IRIS inside a closed skull.",
+       "Watch amphotericin (kidney, low potassium, low magnesium) and flucytosine (bone marrow)."
+      ]
+     },
+     "why": "Amphotericin kills the yeast and flucytosine adds kill inside the CSF. Fluconazole only holds growth, so it follows induction and never leads.",
+     "trap": {
+      "text": "NEET-SS 2025 asked it: induction is **amphotericin B + flucytosine**, then fluconazole. Wrong options: fluconazole alone, amphotericin alone, itraconazole (poor CSF entry), caspofungin or micafungin (no action on cryptococcus).",
+      "from": "NEET-SS 2025 recall · DocT Group GT 2 (Open for All) · 85% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "CN-07",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Focal brain lesions in AIDS",
+     "q": "Compare the three focal brain diseases of advanced HIV: toxoplasmosis, primary CNS lymphoma and PML (progressive multifocal leukoencephalopathy).",
+     "a": {
+      "cols": [
+       "",
+       "Toxoplasmosis",
+       "Primary CNS lymphoma",
+       "PML"
+      ],
+      "same": "CD4 under 100, focal deficits, lesions on MRI. Imaging leads; LP may be unsafe with mass effect.",
+      "rows": [
+       [
+        "Cause",
+        "**Toxoplasma gondii**, a parasite waking from tissue cysts",
+        "B-cell tumour driven by **EBV**",
+        "**JC virus** kills the cells that make myelin"
+       ],
+       [
+        "MRI",
+        "**Many ring-enhancing** lesions with oedema; basal ganglia, grey–white junction",
+        "One or few enhancing lesions beside the ventricles",
+        "White-matter patches: **no enhancement, no oedema**"
+       ],
+       [
+        "Proof",
+        "Serum **IgG positive**; biopsy: tachyzoites, bradyzoites in cysts",
+        "CSF **EBV PCR**; biopsy",
+        "CSF **JC virus PCR**"
+       ],
+       [
+        "Treatment",
+        "**Pyrimethamine + sulfadiazine + leucovorin**, 6 weeks; co-trimoxazole is the alternative",
+        "ART, high-dose methotrexate",
+        "**ART only**"
+       ],
+       [
+        "Rule",
+        "Treat on suspicion; **better within 1–2 weeks**",
+        "No response at 2 weeks: biopsy for lymphoma",
+        "Slow decline, **no fever**, no headache"
+       ]
+      ]
+     },
+     "why": "All three are dormant germs released by T-cell loss (CN-04). Leucovorin (folinic acid) protects human marrow from pyrimethamine; the parasite cannot use it.",
+     "trap": {
+      "text": "CD4 20, fever, diffuse oedema, lymphocytic CSF with high protein and low glucose: DocT keys **EBV, by CSF PCR**. The CMV option named an antigen test (CMV is proved by PCR). JC virus gives no fever or oedema. In practice, EBV DNA in CSF points to lymphoma.",
+      "from": "DocT QBank, Infections · 27% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "CN-08",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "TB meningitis: recognising it",
+     "q": "Tuberculous meningitis.\na Presentation\nb CSF\nc Imaging\nd What a tuberculoma is\ne Tests and their weakness",
+     "a": [
+      "a Fever and headache for **2–3 weeks**, then cranial nerve palsies (sixth nerve most often), drowsiness, stroke.",
+      "b Lymphocytes under 500; **protein very high**; **glucose very low**; ADA (adenosine deaminase) raised, over about 10 U/L.",
+      "c **Basal meningeal enhancement, hydrocephalus, infarcts.** Thick exudate at the skull base traps nerves and vessels.",
+      "d A **granuloma inside the brain**: a ring-enhancing mass. With basal meningitis, it is the hallmark of CNS TB.",
+      "e Smear and culture miss over half; culture takes weeks. **Xpert Ultra** (a rapid PCR) is the best quick test. A negative result excludes nothing."
+     ],
+     "why": "TB provokes a slow, sticky lymphocyte reaction (CN-02). The exudate settles at the skull base, where the cranial nerves, arteries and CSF outlets lie.",
+     "trap": {
+      "text": "HIV, basal enhancement, ring lesions, upper-lobe shadows: the feature that most supports CNS TB is **tuberculomas**. Raised alkaline phosphatase, haemoptysis and lymph nodes show TB elsewhere, not in the brain.",
+      "from": "DocT Group GT 5"
+     },
+     "plus": false
+    },
+    {
+     "id": "CN-09",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "TB meningitis: treating it",
+     "q": "Tuberculous meningitis.\na When to start treatment\nb Drugs and duration\nc Which first-line drug is not bactericidal\nd Steroid: dose and reason\ne Low sodium: the causes and how to tell them apart",
+     "a": [
+      "a **At once on suspicion**, after sending samples. Never wait for culture.",
+      "b Rifampicin, isoniazid, pyrazinamide, ethambutol for 2 months; then continuation. **12 months in all.**",
+      "c **Ethambutol**: bacteriostatic at usual doses. Rifampicin, isoniazid and amikacin kill.",
+      "d **Dexamethasone 0.4 mg/kg/day, tapered over 6–8 weeks.** It lowers deaths.",
+      "e SIADH or cerebral salt wasting: both give **urine sodium over 40**. Urine sodium **under 20** means volume depletion: give saline."
+     ],
+     "why": "The basal exudate, not the bacillus count, causes the strokes and hydrocephalus (CN-08). Steroid quietens it. The 4-day course of bacterial meningitis is a different regimen.",
+     "trap": {
+      "text": "TB meningitis, sodium 118, urine osmolality 150, urine sodium 10: DocT keys **hypovolaemic hyponatraemia**. Most chose SIADH or salt wasting; both need a high urine sodium.",
+      "from": "DocT QBank, SIADH & Diabetes Insipidus · 17% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Bacterial meningitis: empiric treatment and steroids",
+   "cards": [
+    {
+     "id": "CN-10",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Bacterial meningitis: inflammation does the damage",
+     "q": "Acute bacterial meningitis.\na How do bacteria reach the CSF?\nb Why do they grow unchecked?\nc What happens when the first antibiotic dose bursts them?\nd What does the inflammation cause?\ne Which germs at which age?",
+     "a": [
+      "a From the **nose and throat** through the blood: pneumococcus, meningococcus. Or directly: ear, sinus, skull fracture, surgery.",
+      "b CSF has almost no antibody or complement (CN-01).",
+      "c Cell-wall fragments spill out. They trigger a **cytokine surge** (TNF, IL-1) within hours of the first dose.",
+      "d A leaky blood–brain barrier, brain swelling and raised pressure; inflamed vessels with **stroke**; **deafness**; hydrocephalus.",
+      "e **2–50 years**: pneumococcus, meningococcus. **Over 50 or weak T cells**: add **Listeria**. **Under 1 month**: group B streptococcus, E. coli, Listeria."
+     ],
+     "click": "Bacteria multiply unopposed and the worst swelling follows their death, so antibiotics go in at once, at full dose, with the steroid already on board.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "CN-11",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Empiric antibiotics by age and setting",
+     "q": "Suspected bacterial meningitis: which empiric antibiotics, at what dose, for each patient group?",
+     "a": {
+      "rows": [
+       [
+        "Adult under 50, community",
+        "**Ceftriaxone 2 g IV 12-hourly** (or cefotaxime 2 g 4–6-hourly). Add **vancomycin** 15–20 mg/kg 8–12-hourly where resistant pneumococcus is possible; US guidance (IDSA) adds it for all."
+       ],
+       [
+        "**Over 50**, or weak T cells: diabetes, alcohol, steroids, cancer, pregnancy",
+        "Add **ampicillin or amoxicillin 2 g IV 4-hourly** for Listeria. Proven Listeria: 21 days."
+       ],
+       [
+        "Under 1 month",
+        "**Ampicillin + cefotaxime.**"
+       ],
+       [
+        "Base-of-skull fracture or CSF leak",
+        "Community germs from the nose: **ceftriaxone + vancomycin**."
+       ],
+       [
+        "After neurosurgery, penetrating injury, shunt or drain",
+        "**Vancomycin + ceftazidime** (or cefepime or meropenem). See CN-15."
+       ],
+       [
+        "Gram-negative diplococci on stain (meningococcus)",
+        "**Ceftriaxone**, 7 days. Pneumococcus needs 10–14 days."
+       ]
+      ]
+     },
+     "why": "Age and T-cell state decide whether Listeria is possible; no cephalosporin kills it. The setting decides whether hospital germs are possible (CN-10).",
+     "trap": {
+      "text": "Diabetic, 62, on ceftriaxone 2 g 12-hourly, no resistant-pneumococcus risk: the added drug is **amoxicillin**, not vancomycin. If no option pairs ampicillin with a cephalosporin, pick **vancomycin + third-generation cephalosporin**. Piperacillin-tazobactam and gentamicin enter CSF poorly.",
+      "from": "DocT Group GT 1 Dec · 30% right · Naven guessed wrong · DocT GT 2 · 69% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "CN-12",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Dexamethasone in bacterial meningitis",
+     "q": "Dexamethasone in bacterial meningitis.\na Dose and duration\nb Timing\nc Which germs show benefit\nd When to stop it\ne Where it is not given",
+     "a": [
+      "a **0.15 mg/kg (10 mg) IV 6-hourly for 4 days.**",
+      "b **Just before or with the first antibiotic dose.** European guidance accepts up to 4 hours after; later brings no benefit.",
+      "c **Pneumococcus** in adults: fewer deaths. **H. influenzae** in children: less deafness.",
+      "d When another germ is identified, such as meningococcus or Listeria.",
+      "e HSV encephalitis, cryptococcal meningitis, meningitis after neurosurgery, newborns. TB meningitis has its own long course (CN-09)."
+     ],
+     "why": "The steroid blunts the cytokine surge set off by dying bacteria (CN-10). Once that surge has passed, it has nothing left to prevent.",
+     "trap": {
+      "text": "Asked when to give it: **before the first antibiotic**, not after cultures or PCR. With Gram-negative diplococci on stain, DocT still keys **ceftriaxone + dexamethasone**: start both, then stop the steroid once meningococcus is confirmed.",
+      "from": "DocT Group GT 6 · DocT QBank, Antimicrobials · 74% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "CN-13",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Meningococcus, complement and eculizumab",
+     "q": "Meningococcus and complement.\na How does the body kill meningococcus?\nb Which inherited defect gives recurrent meningococcal disease?\nc What does eculizumab do?\nd How large is the risk, and does vaccination remove it?\ne What follows in practice?",
+     "a": [
+      "a With the **membrane attack complex (MAC)**: complement proteins C5b to C9 punch holes in the bacterial wall.",
+      "b **Terminal complement (C5–C9) deficiency.** C3 deficiency is rarer and gives pus-forming infections of all kinds.",
+      "c It is an antibody that blocks **C5**, so no MAC forms. Used for complement-driven haemolysis and for myasthenia.",
+      "d **1000–2000-fold** higher. Disease occurs **despite vaccination**.",
+      "e Vaccinate 2 weeks before the first dose; many add penicillin. Fever on eculizumab: **ceftriaxone at once**."
+     ],
+     "why": "Neisseria resists being eaten by white cells, so lysis by MAC is the main defence against it. Other bacteria are cleared by C3 coating and phagocytes.",
+     "trap": {
+      "text": "Vaccinated patient on eculizumab with fever, petechiae and shock: the defect is **terminal complement blockade**, not asplenia or neutrophil failure. Recurrent meningococcal meningitis in a young adult: **MAC deficiency**, not C1, C3 or C4.",
+      "from": "DocT Group GT 7 · DocT Group GT 8"
+     },
+     "plus": false
+    },
+    {
+     "id": "CN-14",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Meningococcal chemoprophylaxis",
+     "q": "Chemoprophylaxis after a case of meningococcal disease.\na What it achieves\nb Who needs it\nc The three regimens for an adult\nd Timing",
+     "a": [
+      "a It clears carriage in the **nose and throat** and prevents second cases.",
+      "b **Household, room-mate and kissing contacts** in the last 7 days. Staff only after unmasked contact with airway secretions: intubation, suction, mouth-to-mouth.",
+      "c **Ciprofloxacin 500 mg by mouth, one dose.** Rifampicin 600 mg 12-hourly for **2 days**. Ceftriaxone 250 mg IM, **one dose**; the choice in pregnancy.",
+      "d As soon as the case is recognised, ideally within 24 hours. The patient stays in droplet isolation for 24 hours of antibiotic."
+     ],
+     "why": "Meningococcus spreads by droplets from carriers and reaches the CSF through the blood (CN-10). Clearing carriage in contacts breaks the chain.",
+     "trap": {
+      "text": "Options alter the durations: rifampicin for 7 days and ceftriaxone for 5 days are wrong; azithromycin is not standard. Pick **ciprofloxacin, single dose**.",
+      "from": "DocT Group GT 5"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Meningitis after surgery, shunts and drains",
+   "cards": [
+    {
+     "id": "CN-15",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Meningitis after surgery, shunts and drains",
+     "q": "Compare meningitis from the community, after craniotomy or head injury, and with a CSF shunt or external ventricular drain: germs, empiric drugs, sampling and the device.",
+     "a": {
+      "cols": [
+       "",
+       "Community",
+       "After craniotomy or head injury",
+       "Shunt or external drain"
+      ],
+      "same": "Fever, drowsiness, CSF with neutrophils and low glucose. All need high-dose drugs that kill and that enter CSF.",
+      "rows": [
+       [
+        "Germs",
+        "Pneumococcus, meningococcus, Listeria",
+        "**Gram-negative rods including Pseudomonas**; Staph aureus",
+        "**Coagulase-negative staphylococci**; Staph aureus; Cutibacterium acnes; Gram-negative rods"
+       ],
+       [
+        "Empiric drugs",
+        "Ceftriaxone ± vancomycin ± ampicillin",
+        "**Vancomycin + ceftazidime** (or cefepime or meropenem)",
+        "Same: vancomycin + ceftazidime, cefepime or meropenem"
+       ],
+       [
+        "CSF sample",
+        "LP",
+        "LP",
+        "**Tap the shunt or drain**; LP can miss it"
+       ],
+       [
+        "Reading CSF",
+        "Usual rules (CN-02)",
+        "Surgery and blood alone raise cells and protein: **low glucose, high lactate and culture** decide",
+        "Cells may be few; **culture** decides"
+       ],
+       [
+        "Device",
+        "—",
+        "Remove infected bone flap or implant",
+        "**Remove it**; external drain meanwhile; new shunt once cultures are sterile"
+       ]
+      ]
+     },
+     "why": "Skin and hospital germs enter through the wound and form a slime layer (biofilm) on plastic. Antibiotics cannot clear biofilm, so the device comes out.",
+     "trap": {
+      "text": "After craniotomy, aged 76 with kidney disease and seizures: cefepime and ceftazidime both cover Pseudomonas. DocT keys **ceftazidime + vancomycin**, because cefepime causes seizures when kidneys fail. Ceftriaxone + ampicillin is the community regimen.",
+      "from": "DocT Group GT 2 (Open for All) · 21% right · DocT Group GT 9 · 47% right · HT guessed wrong"
+     },
+     "plus": false
+    },
+    {
+     "id": "CN-16",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Ventriculitis: when IV drugs are not enough",
+     "q": "Ventriculitis.\na Definition and usual setting\nb Why it is missed\nc Vancomycin target\nd When to give antibiotics into the ventricle, and the daily doses\ne Duration",
+     "a": [
+      "a Infection of the **lining of the ventricles**, usually around a shunt or drain.",
+      "b Neck stiffness is often absent: only fever and falling consciousness.",
+      "c Trough **15–20 mg/L**.",
+      "d When CSF stays culture-positive on IV drugs. **Vancomycin 5–20 mg, gentamicin 4–8 mg, amikacin 30 mg**; clamp the drain for 15–60 minutes after each dose.",
+      "e Coagulase-negative staphylococci: **10 days**. Staph aureus or Gram-negative rods: **10–14 days**, some give 21."
+     ],
+     "why": "The ventricles are a reservoir with slow drug entry and a biofilm-coated tube (CN-15). Direct dosing bypasses the barrier; the CSF volume is small, so doses are tiny.",
+     "trap": null,
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Encephalitis: HSV first, then the look-alikes",
+   "cards": [
+    {
+     "id": "CN-17",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "HSV encephalitis: the temporal lobe",
+     "q": "Encephalitis.\na How does it differ from meningitis at the bedside?\nb Commonest sporadic cause\nc Why does HSV strike the temporal lobes, and what does that produce?\nd What do CSF, MRI and EEG show?",
+     "a": [
+      "a The brain tissue is inflamed (CN-01): **altered mind, seizures and focal signs** come early. Pure meningitis gives headache and neck stiffness with a clear mind at first.",
+      "b **Herpes simplex virus type 1 (HSV-1).**",
+      "c The virus lies dormant in the nerve ganglion of the face. It spreads to the **inner temporal and lower frontal lobes**: odd behaviour, memory loss, speech failure, **temporal lobe seizures**. The tissue bleeds and dies.",
+      "d CSF: lymphocytes, **normal glucose**, often **red cells**; **HSV PCR** is the test. MRI: temporal lobes, both sides but unequal. EEG: repeating sharp waves over one temporal lobe."
+     ],
+     "click": "HSV destroys temporal lobe by the hour and aciclovir saves only what is still alive, so treatment starts on suspicion, never on proof.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "CN-18",
+     "type": "ladder",
+     "verb": "SEQUENCE",
+     "title": "HSV encephalitis: what to do, in order",
+     "q": "Suspected HSV encephalitis: list the management steps in order, with dose and duration.",
+     "a": {
+      "steps": [
+       "**Suspect it**: fever with altered mind, new seizures, or a change in behaviour or speech.",
+       "**IV aciclovir 10 mg/kg 8-hourly at once.** Do not wait for PCR, MRI or LP.",
+       "Cover bacterial meningitis as well until the CSF is known.",
+       "Then LP for **HSV PCR**, MRI and EEG.",
+       "PCR negative in the first 72 hours but the picture fits: **continue**, and repeat the LP in 3–7 days.",
+       "Treat for **14–21 days**: 21 if severe, slow to recover or immunosuppressed. Hydrate and adjust the dose to kidney function.",
+       "Still encephalopathic at the end: **repeat CSF HSV PCR** before stopping. Positive: continue aciclovir."
+      ]
+     },
+     "why": "Every hour untreated costs temporal lobe (CN-17). Early PCR can be falsely negative, so a negative test does not stop the drug.",
+     "trap": {
+      "text": "First step asked: **IV aciclovir**, not waiting for PCR, dexamethasone or biopsy. Duration asked as one number: DocT keys **21 days**; most chose 14. After 14 days and still confused: **repeat PCR**, not ganciclovir or biopsy.",
+      "from": "DocT Group GT 1 Dec · 86% right · Naven guessed wrong · DocT QBank, Infections · 25% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "CN-19",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Encephalitis and its two immune look-alikes",
+     "q": "Compare HSV encephalitis with anti-NMDA receptor encephalitis and ADEM (acute disseminated encephalomyelitis).",
+     "a": {
+      "cols": [
+       "",
+       "HSV encephalitis",
+       "Anti-NMDA receptor encephalitis",
+       "ADEM"
+      ],
+      "same": "Fever or a recent infection, altered mind, seizures; CSF with a few lymphocytes and sterile cultures.",
+      "rows": [
+       [
+        "Cause",
+        "Virus in the brain",
+        "**Antibody** to the NMDA receptor on neurons, often raised by an **ovarian teratoma**",
+        "Immune attack on **myelin**, 1–3 weeks after an infection or vaccine"
+       ],
+       [
+        "Who",
+        "Any age",
+        "**Young woman**",
+        "**Child**"
+       ],
+       [
+        "Clue",
+        "Temporal seizures, speech failure",
+        "Psychiatric change, **mouth and face movements**, seizures; HSV PCR negative",
+        "Drowsy with many deficits at once: ataxia, weakness; one single episode"
+       ],
+       [
+        "MRI",
+        "Temporal, unequal",
+        "Often **normal**",
+        "**Large lesions on both sides: white matter and thalami**"
+       ],
+       [
+        "Next step",
+        "Aciclovir",
+        "**Pelvic ultrasound** for teratoma; remove it; steroids, IVIG or plasma exchange",
+        "**High-dose methylprednisolone**"
+       ]
+      ]
+     },
+     "why": "In the two look-alikes the immune system, not a germ, attacks the brain. PCR is negative, antivirals fail and immune treatment works.",
+     "trap": {
+      "text": "Anti-NMDA antibody already positive, MRI normal: the next step is **pelvic ultrasound for ovarian teratoma**. Repeat MRI, lymphoma cytology and lupus antibodies are wrong. Child with thalamic and white-matter lesions two weeks after a virus: **ADEM**, not multiple sclerosis.",
+      "from": "DocT Group GT 2 (Open for All) · 32% right · DocT Group GT 8 · 56% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "CN-20",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "The clue names the germ",
+     "q": "Meningitis or encephalitis with an unusual clue: which germ, which test, which treatment?",
+     "a": {
+      "rows": [
+       [
+        "Swam in **warm fresh water** days ago; neutrophils in CSF; coma within days",
+        "**Naegleria fowleri**, an amoeba that enters through the nose. **CSF wet mount** shows moving trophozoites, **often mistaken for white cells**. Amphotericin B + miltefosine."
+       ],
+       [
+        "**Facial palsy + shooting nerve-root pain** + lymphocytes in CSF; woodland visit, no tick or rash recalled",
+        "**Lyme neuroborreliosis** (Borrelia, a tick-borne spirochaete). Borrelia antibody made inside the CSF. Ceftriaxone 2 g daily for 2–3 weeks."
+       ],
+       [
+        "Older or immunosuppressed; vomiting, then one-sided cranial nerve palsies and ataxia",
+        "**Listeria brainstem encephalitis.** CSF near normal; blood culture often positive. Ampicillin + gentamicin."
+       ],
+       [
+        "Child in a rice-growing area; stiffness, tremor; MRI shows **both thalami**",
+        "**Japanese encephalitis**, mosquito-borne. IgM in CSF. Supportive care."
+       ],
+       [
+        "CD4 under 50; **neutrophils and low glucose** but no bacteria",
+        "**CMV.** CSF PCR. Ganciclovir + foscarnet."
+       ]
+      ]
+     },
+     "why": "Each germ has one habitat or one favourite site. The exposure or the lesion site names it before any culture does.",
+     "trap": {
+      "text": "Facial palsy, root pain, lymphocytic CSF: **Lyme**, even with no tick bite recalled. GBS was the tempting option, but its CSF has no cells. Freshwater swimmer: the test is **wet mount**, and the pitfall is trophozoites read as leukocytes.",
+      "from": "DocT Group GT 1 Dec · 80% right · Naven got it wrong · DocT Group GT 5 · DocT Group GT 6"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Brain abscess and tetanus",
+   "cards": [
+    {
+     "id": "CN-21",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Brain abscess: pus behind a wall",
+     "q": "Brain abscess.\na How does it form?\nb By which routes do germs arrive, and how does each look?\nc Presentation\nd Type of oedema around it\ne Imaging\nf Why is LP avoided?",
+     "a": [
+      "a Infected brain softens first: **cerebritis**. After about 10–14 days a **capsule** walls off the pus.",
+      "b **From next door** (ear, sinus, tooth): one abscess. **Through the blood** (endocarditis, lung, heart shunts): many, at the grey–white junction. **Injury or surgery.**",
+      "c Headache; low fever, in only half; focal deficit; seizures; confusion. Blood markers are often normal.",
+      "d **Vasogenic**: the blood–brain barrier leaks and fluid collects between cells. It responds to steroids.",
+      "e **CT with contrast** first. Cerebritis is a dark, swollen patch; the mature abscess is a **smooth, thin, enhancing ring**. On diffusion MRI pus is bright; a tumour's centre is not.",
+      "f It rarely shows the germ, and the mass can cause herniation (CN-03)."
+     ],
+     "click": "An abscess is a mass that happens to be infected: it shows itself by pressure and focal signs, so image with contrast and keep the needle out of the back.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "CN-22",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Brain abscess: source, germ, drug",
+     "q": "Brain abscess: for each source or host, name the likely germ and the antibiotic.",
+     "a": {
+      "rows": [
+       [
+        "Ear, sinus or dental source; single lesion",
+        "Streptococci + anaerobes (Bacteroides): **ceftriaxone + metronidazole**."
+       ],
+       [
+        "**Bacteroides fragilis** or another anaerobe grown",
+        "**Metronidazole**: enters brain and pus well; resistance is rare."
+       ],
+       [
+        "IV drug use, fever, **multiple** lesions",
+        "**Septic emboli from endocarditis** (Staph aureus): blood cultures, echocardiogram, add vancomycin."
+       ],
+       [
+        "Transplant or long steroid course",
+        "**Nocardia**: a branching, partly acid-fast rod, often with lung nodules. Ask the lab for it. Co-trimoxazole. Also Toxoplasma (CN-07) and Aspergillus (voriconazole)."
+       ],
+       [
+        "After neurosurgery or penetrating injury",
+        "Vancomycin + ceftazidime or cefepime, + metronidazole."
+       ],
+       [
+        "Source unknown",
+        "**Vancomycin + ceftriaxone + metronidazole.** All: drain if over 2.5 cm; treat **6–8 weeks**; steroids only for mass effect."
+       ]
+      ]
+     },
+     "why": "The route in (CN-21) fixes the flora: mouth and ear carry streptococci and anaerobes, blood carries staphylococci, and weak T cells let Nocardia through.",
+     "trap": {
+      "text": "Asked the most reliable drug for a B. fragilis abscess: **metronidazole**. Clindamycin enters the CNS poorly, tinidazole is unproven there, and oral vancomycin is not absorbed. Asked the false statement: 'CT **without** contrast is the first imaging'.",
+      "from": "DocT All India Mock 2 · 56% right · DocT Group GT 7 · 45% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "CN-23",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Tetanus: the brakes are cut",
+     "q": "Tetanus.\na Where does the toxin come from, and where does it go?\nb What does it do?\nc What does the patient show?\nd What is spared?\ne What is the late danger?\nf How does strychnine poisoning differ?",
+     "a": [
+      "a **Clostridium tetani** spores in a dirty wound make the toxin tetanospasmin. It travels up the motor nerves to the cord and brainstem.",
+      "b It stops inhibitory nerve cells releasing **GABA and glycine**. Motor neurons fire unchecked.",
+      "c **Lockjaw (trismus)** first; stiff neck, fixed grin, board-hard abdomen. Then painful spasms set off by noise or touch. **Opisthotonus**: the whole body arches backward.",
+      "d **Consciousness and sensation.** The patient is awake and in pain. Diagnosis is clinical.",
+      "e **Autonomic dysfunction** from the second week: swinging blood pressure, fast heart, arrhythmias, arrest.",
+      "f Strychnine blocks the glycine receptor. The spasms look alike, but the muscles **relax completely between them**."
+     ],
+     "click": "Tetanus cuts the brakes and leaves the engine: muscles and sympathetic nerves fire unchecked while the mind stays clear.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "CN-24",
+     "type": "ladder",
+     "verb": "SEQUENCE",
+     "title": "Tetanus: ICU care in order",
+     "q": "Generalised tetanus: list the ICU management steps in order.",
+     "a": {
+      "steps": [
+       "**Quiet, dark room.** Secure the airway early: throat spasm obstructs it. Plan a tracheostomy.",
+       "**Human tetanus immunoglobulin 500 IU IM** at once. It neutralises only toxin not yet bound.",
+       "**Clean the wound. Metronidazole** 500 mg 6-hourly for 7–10 days.",
+       "**Spasms**: large doses of a benzodiazepine (diazepam or midazolam); add a **magnesium sulfate** infusion; then a non-depolarising relaxant with ventilation.",
+       "**Autonomic swings**: magnesium, deep sedation with morphine, short-acting labetalol or esmolol. Never a long-acting beta-blocker alone: sudden death.",
+       "**Vaccinate** with toxoid at a separate site: the disease leaves no immunity.",
+       "Expect 3–6 weeks of support, until new nerve endings grow."
+      ]
+     },
+     "why": "Bound toxin cannot be removed (CN-23). Benzodiazepines and magnesium replace the lost inhibition until the nerve endings recover.",
+     "trap": {
+      "text": "Ventilated tetanus, day 10, swinging pressure and arrhythmias: **autonomic dysfunction**, not septic cardiomyopathy or myocardial invasion. Tetanus against strychnine: **complete relaxation between spasms** means strychnine; persistent trismus means tetanus.",
+      "from": "DocT Group GT 5 · DocT Group GT 6 · DocT Group GT 7"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "C01": "CN-05",
+  "C02": "CN-19",
+  "C03": "CN-09",
+  "C04": "CN-06",
+  "C05": "CN-18",
+  "C06": "CN-21",
+  "C07": "CN-03",
+  "C08": "CN-07",
+  "C09": "CN-18",
+  "C10": "CN-23",
+  "C11": "CN-20",
+  "C12": "CN-11",
+  "C13": "CN-23",
+  "C14": "CN-04",
+  "C15": "CN-18",
+  "C16": "CN-12",
+  "C17": "CN-20",
+  "C18": "CN-03",
+  "C19": "out of scope (GBS treatment; neuromuscular section N1)",
+  "C20": "CN-19",
+  "C21": "CN-15",
+  "C22": "CN-06",
+  "C23": "CN-07",
+  "C24": "CN-06",
+  "C25": "CN-07",
+  "C26": "CN-13",
+  "C27": "CN-09",
+  "C28": "CN-03",
+  "C29": "CN-03",
+  "C30": "CN-22",
+  "C31": "CN-15",
+  "C32": "CN-11",
+  "C33": "CN-03",
+  "C34": "CN-17",
+  "C35": "CN-06",
+  "C36": "CN-13",
+  "C37": "CN-11",
+  "C38": "CN-06",
+  "C39": "out of scope (ethanol poisoning, osmolar gap)",
+  "C40": "CN-12",
+  "C41": "CN-07",
+  "C42": "CN-21",
+  "C43": "CN-09",
+  "C44": "CN-22",
+  "C45": "out of scope (sentinel subarachnoid haemorrhage)",
+  "C46": "CN-08",
+  "C47": "CN-20",
+  "C48": "CN-14",
+  "C49": "CN-22",
+  "C50": "CN-24",
+  "C51": "CN-22"
+ },
+ "cut": [
+  "Routes of spread and the full cytokine cascade (CNS-01, CNS-02): kept only as the lines of CN-10 that explain steroid timing; the rest is not asked.",
+  "Febrile encephalopathy cause list and the 120-case series percentages (CNS-03, CNS-04): epidemiology, no library question.",
+  "History and examination lists, Kernig and Brudzinski, the 44% triad and 95% two-of-four figures, encephalitis symptom percentages (CNS-05 to CNS-08): no question asks them.",
+  "Chronic meningitis definition and cause list (CNS-09): TB and cryptococcus are taught in their own cards.",
+  "Full pathogen-by-age and pathogen-by-trauma tables (CNS-10, CNS-11): reduced to the lines that change the empiric drug (CN-10, CN-11, CN-15).",
+  "Organism-specific drug table and the full duration table (CNS-24, CNS-25): only the asked durations kept (meningococcus 7, pneumococcus 10–14, Listeria 21 days in CN-11). Chloramphenicol, moxifloxacin and rifampicin-for-resistant-pneumococcus alternatives dropped.",
+  "Outbreak and rare viruses: Chandipura, Nipah, measles/SSPE, enterovirus 71, HHV-6/7 (CNS-12, CNS-13): no question; brief says only if asked. Japanese encephalitis kept as one row (CN-20); its season, age band and minocycline (CNS-30, CNS-31) dropped.",
+  "Initial blood work-up list, procalcitonin/CRP comparison table and CSF lactate sensitivity/specificity (CNS-14, CNS-18, CNS-19): only the lactate cut-off kept in CN-02.",
+  "One-hour delay halves CSF neutrophils and the PCR panel sensitivity (CNS-15): laboratory detail, not asked.",
+  "CT versus MRI role table and general ICU management (MAP target, no routine ICP monitoring, EEG) (CNS-21, CNS-23): generic, no question.",
+  "HSV outcome distribution and paediatric aciclovir doses (CNS-28, CNS-29): brief excludes outcome percentages; adult dose kept.",
+  "Cranial epidural abscess versus subdural empyema (CNS-33): no library question.",
+  "Cerebral malaria and artesunate dosing (CNS-36): no question in this library; it belongs with the infection deck.",
+  "Sepsis-associated encephalopathy, central diabetes insipidus after meningitis, iron-overload and Listeria, CNS aspergillosis detail (bank lines only): no library question in this set; aspergillosis kept as one phrase in CN-22.",
+  "Toxoplasma prophylaxis, pyrimethamine and sulfadiazine doses, lymphoma treatment detail: beyond what any question asks.",
+  "Cryptococcus gattii, cryptococcoma, and fluconazole-based induction for settings without amphotericin: not asked.",
+  "TB meningitis staging (MRC grades), second-line drugs, and shunt surgery for hydrocephalus: not asked.",
+  "Tetanus severity scores, incubation and onset periods, intrathecal baclofen and neonatal or cephalic tetanus: not asked; three questions are fully covered by CN-23 and CN-24.",
+  "West Nile paralysis and the GBS CSF pattern: already taught in N1 (NM-07, NM-26); not repeated."
+ ],
+ "notes": "Block order: CSF foundation first, then by yield. The immunocompromised block goes second because it holds the real NEET-SS 2025 concept (cryptococcus) and the most library questions (17: C01, C03, C04, C08, C14, C22–C25, C27, C35, C38, C41, C43, C46 plus C28 in CN-03); bacterial meningitis (12 questions and the largest shared losses) is third, with its surgical continuation fourth. Foundations: CN-01 (compartments and CSF) serves blocks 1, 5 and 6; CN-04 serves block 2; CN-10 serves blocks 3 and 4; CN-17, CN-21 and CN-23 open their own topics. Foundations carry no trap, as in N1. Trap 'from' uses the question's source and cohort %; cohort 0 means no data, so the % is omitted. No question numbers exist in the library. Reader results are written with the name. OUT OF SCOPE: C19 (GBS treatment, plasma exchange vs IVIG; belongs to N1), C39 (ethanol poisoning by osmolar gap), C45 (sentinel subarachnoid haemorrhage). C29 is a subarachnoid-flavoured stem but tests CT before LP, so it is covered in CN-03. C43 (ethambutol bacteriostatic) and C03 (sodium in TB meningitis) are not strictly CNS infection but are covered by one line each in CN-09. C02 and C20 (ADEM, anti-NMDA encephalitis) are covered as look-alikes in CN-19. BANK KEYS OVERRULED: none. BANK KEYS KEPT BUT QUALIFIED: (1) C05 keys 21 days of aciclovir as a flat answer; IDSA 2008 and UK guidance give 14–21 days (14 if immunocompetent and PCR negative at the end, 21 if immunosuppressed). CN-18 teaches 14–21 and names 21 as DocT's single-number key. (2) C23 keys EBV encephalitis by CSF PCR for a CD4-20 patient with high protein and low glucose. That CSF is classically CMV, and CSF EBV DNA mainly marks primary CNS lymphoma; the key holds only because the CMV option names an antigen test. CN-07's trap says so. (3) C40 keys ceftriaxone + dexamethasone for Gram-negative diplococci; ESCMID 2016 stops dexamethasone once meningococcus is confirmed. CN-12 teaches start then stop. (4) C12 and C37 (Oh's, UK practice) add only amoxicillin/ampicillin to ceftriaxone, while C32 (IDSA) keys vancomycin + third-generation cephalosporin for a 62-year-old. CN-11 resolves it as a rule: ceftriaxone base; ampicillin for age over 50 or weak T cells; vancomycin where resistant pneumococcus is possible (IDSA gives it to all); choose by what the options offer. (5) C03 keys hypovolaemic hyponatraemia with urine osmolality 150; the osmolality is odd for volume depletion, but urine sodium 10 excludes SIADH and salt wasting, so the key is kept and the card teaches the urine-sodium rule only. (6) C29 keys CT before antibiotics; kept because the stem is a sudden-onset headache without fever (bleed first), and CN-03 contrasts it with C07. (7) C28 thresholds: DocT uses platelets over 50,000 and INR under 1.5 before LP; the card uses the same. (8) C01 keys serum CrAg as most sensitive and specific; CSF CrAg is at least as good but was not an option. CURRENT-GUIDELINE CHOICES: cryptococcal induction taught as IDSA 2010 (liposomal amphotericin B + flucytosine, 2 weeks) with the WHO 2022 single high-dose regimen as step 2; consolidation written 400–800 mg (IDSA 400, WHO 800). CT-before-LP criteria follow ESCMID 2016 (GCS under 10) with the IDSA variant named. Post-neurosurgical regimen follows IDSA 2017. TB meningitis dexamethasone follows Thwaites/WHO (6–8 weeks); ICMR's 8–12 weeks was dropped. Tetanus immunoglobulin 500 IU follows WHO and CDC; older texts give 3000–6000 IU. CN-16 is the only plus card (no library question asks intraventricular dosing; it is in the brief's breadth list). Table shape: CSF table is transposed (diseases as rows) to stay within 4 columns."
+}

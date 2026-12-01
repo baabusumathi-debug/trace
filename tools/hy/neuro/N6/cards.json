@@ -1,0 +1,313 @@
+{
+ "cards": [
+  {
+   "key": "HY4|NEU-14",
+   "section": "Spine, brain death & sedation",
+   "q": "Sedation and pain in the ICU (PADIS):\na The four CPOT domains — and what is NOT in it\nb Which dexmedetomidine effect is absent?\nc Sedation target",
+   "a": "**CPOT has no vital signs · dexmedetomidine doesn't depress breathing**\na Facial expression, body movement, muscle tension, ventilator compliance (or vocalisation). **No vital signs**.\nb **Respiratory depression** — it mimics natural sleep. Side effects: bradycardia, hypotension.\nc **Light sedation** (RASS −2 to 0), analgesia-first.",
+   "why": "Vital signs change for many reasons in the ICU, so they don't validate a pain score.",
+   "watch": "Vital signs not in CPOT — only 20% got it.\n*Neuro mini Oct Q3, Q5*",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO06A|PADIS-01",
+   "section": "What & Who",
+   "q": "**Delirium:**\na DSM-5 definition\nb Place in ICU\nc Mechanism\nd Systemic triggers",
+   "a": "a Disturbed **attention and awareness**, developing over **hours**\n**to days**, **fluctuating**; often an extra disturbance in cognition;\nnot explained by a prior neurocognitive disorder; caused by\nillness, drugs, intoxication or withdrawal.\nb The **commonest form of acute encephalopathy** in the\ncritically ill.\nc **Neuroinflammation** (microglia, astrocytes: IL-1, TNF, NO),\n**BBB and endothelial injury**, impaired neurovascular coupling,\n**neurotransmitter imbalance** (low acetylcholine; GABAergic\nsedatives and anticholinergics push it).\nd Inflammation, **hypoxaemia**, low perfusion, metabolic upset\n(sodium, glucose).",
+   "why": "",
+   "watch": "",
+   "bank_lines": [
+    "DocT GT: Delirium neurochemistry = relative acetylcholine deficiency + dopamine (and noradrenaline) excess: anticholinergics provoke it and D2 blockade (haloperidol) calms hyperactive delirium. High noradrenaline tracks with hyperactive delirium after trauma or withdrawal."
+   ],
+   "bank_counts": {
+    "marrow": 1,
+    "gt": 2
+   }
+  },
+  {
+   "key": "NEURO06A|PADIS-02",
+   "section": "What & Who",
+   "q": "**Delirium subtypes:**",
+   "a": "**SUBTYPE** | **PICTURE** | **POINT**\n**Hyperactive** | Agitation, restlessness,\nemotional lability | **Easiest to spot**\n**Commonest (about 45%)**;\n**Hypoactive** | Quiet, withdrawn, less\nresponsive | easily missed; worse\nprognosis\n**Mixed** | Swings between the two |",
+   "why": "",
+   "watch": "Hypoactive delirium is why screening tools exist: a calm patient may be\ndelirious. Hyperactive being least common and hypoactive having the\n*worse prognosis are (standard teaching, not in your notes).*",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO06A|PADIS-03",
+   "section": "What & Who",
+   "q": "**Delirium: how common and how\nharmful.**\na Incidence\nb Ventilation\nc Mortality\nd ICU stay\ne After discharge",
+   "a": "a **20–80%** overall; **60–80% of ventilated**; 20–50% of\nnon-ventilated (age, admission type, ventilation).\nb **Longer mechanical ventilation**.\nc **Higher hospital mortality** (risk ratio about 2.2).\nd **Longer ICU stay**.\ne **Long-term cognitive impairment** *(standard teaching, not in*\n*your notes).*",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO06A|PADIS-04",
+   "section": "What & Who",
+   "q": "**Risk factors for ICU delirium:**",
+   "a": "**NON-MODIFIABLE** | **MODIFIABLE**\n**Age** | **Benzodiazepines**\n**Pre-existing dementia**, prior delirium,\ndepression | **Blood transfusion**\n**Comorbidity, CNS disease, prior\nstroke** | Uncontrolled pain, **restraints**,\npolypharmacy, lines\n**Emergency surgery or trauma** before\nICU; severity (APACHE) | Sleep deprivation, sensory\nimpairment (no glasses or hearing\naids)\n**Coma before ICU** | Hypoxaemia, metabolic and\nelectrolyte disturbance, dehydration,\ninfection\n**Genetic predisposition, terminal\nillness** | Alcohol, malnutrition, thoracic or\naortic surgery, long anaesthesia,\nblood loss",
+   "why": "",
+   "watch": "PADIS 2018 list: non-modifiable age, dementia, pre-ICU coma, pre-ICU\nemergency surgery or trauma, APACHE; modifiable only **benzodiazepines**\n**and blood transfusion** *(standard teaching, not in your notes).*",
+   "bank_lines": [],
+   "bank_counts": {
+    "doct": 1
+   }
+  },
+  {
+   "key": "NEURO06A|PADIS-05",
+   "section": "What & Who",
+   "q": "**PRE-DELIRIC model:**\na What it does\nb Variables\nc Risk bands",
+   "a": "a Risk of ICU delirium from **10 variables in the first 24 h**.\nb **Age, APACHE II**, coma (drug-induced, other, combined),\nadmission group (surgical, medical, **trauma, neuro**),\n**infection**, **metabolic acidosis**, **morphine dose**, **sedatives**,\n**urea**, urgent admission.\nc Low 0–20%, moderate 20–40%, high 40–60%, very high\nover 60%.",
+   "why": "",
+   "watch": "It predicts risk to target prevention; it does not diagnose delirium.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO06A|PADIS-06",
+   "section": "Diagnosis",
+   "q": "**RASS:**",
+   "a": "**SCORE** | **LABEL** | **DESCRIPTION**\n**+4** | Combative | Violent, danger to staff\n**+3** | Very agitated | Pulls tubes; aggressive\n**+2** | Agitated | Non-purposeful movement; fights ventilator\n**+1** | Restless | Anxious, not aggressive\n**0** | Alert, calm\n**−1** | Drowsy | Sustained eye contact to voice **over 10 s**\n**−2** | Light sedation | Brief eye contact to voice **under 10 s**\n**−3** | Moderate | Movement to voice, **no eye contact**\n**−4** | Deep | No response to voice; moves to **physical**\nstimulus\n**−5** | Unarousable | No response to voice or touch",
+   "why": "",
+   "watch": "Step 1 assesses arousal with RASS; CAM-ICU can be done only at RASS −3\nto +4. At −4 or −5 the patient is comatose: reassess later.",
+   "bank_lines": [
+    "Marrow: Ramsay scale (older alternative to RASS): 1 anxious/agitated, 2 cooperative and tranquil, 3 responds to commands only, 4 asleep with brisk response to glabellar tap or loud noise, 5 sluggish response, 6 no response."
+   ],
+   "bank_counts": {
+    "marrow": 1,
+    "gt": 2
+   }
+  },
+  {
+   "key": "NEURO06A|PADIS-07",
+   "section": "Diagnosis",
+   "q": "**CAM-ICU:**",
+   "a": "**Feature 1**: acute change or **fluctuating** mental status (past 24\nh).\n**Feature 2**: **inattention**: squeeze on the letter A\n(SAVEAHAART); **more than 2 errors**.\n**Feature 3**: **altered level of consciousness**: RASS anything\nother than 0.\n**Feature 4**: **disorganised thinking**: 4 yes/no questions (stone\nfloat? fish in sea? 1 lb heavier than 2? hammer a nail?) + a\ncommand; **more than 1 error**.\n**Delirium = 1 + 2 + (3 or 4)**.",
+   "why": "",
+   "watch": "Features 1 and 2 are both mandatory. A RASS of 0 sends you on to feature\n4.",
+   "bank_lines": [],
+   "bank_counts": {
+    "marrow": 1
+   }
+  },
+  {
+   "key": "NEURO06A|PADIS-08",
+   "section": "Diagnosis",
+   "q": "**ICDSC:**",
+   "a": "**8 items, 1 point each**: altered consciousness, **inattention**,\ndisorientation, hallucinations or delusions, psychomotor\nagitation or retardation, inappropriate speech or mood,\n**sleep-wake disturbance**, **symptom fluctuation**.\n**4 or more**: delirium. **1–3**: **subsyndromal delirium**.\nScored over a shift (8–24 h), from routine observation.\nNot scored if response only to noxious stimuli (coma).",
+   "why": "",
+   "watch": "A higher score does not mean more severe delirium.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO06A|PADIS-09",
+   "section": "Diagnosis",
+   "q": "**CAM-ICU vs ICDSC:**",
+   "a": " | **CAM-ICU** | **ICDSC**\n**Format** | **Point-in-time** bedside test | **Checklist over a shift**\n**Result** | Positive or negative | 0–8; **subsyndromal**\ncategory\n**Needs** | RASS −3 or above; patient\ncooperation | Observation only\n**Key feature** | Inattention (letters) | Fluctuation, sleep,\nbehaviour",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO06A|PADIS-10",
+   "section": "Diagnosis",
+   "q": "**Other tests in delirium:**\na Imaging\nb EEG\nc Why EEG\nd Always hunt",
+   "a": "a To **exclude other causes** (stroke, bleed).\nb **Generalised slowing**, theta and delta waves, anteriorisation;\nnon-specific.\nc Look for **non-convulsive status** in fluctuating\nconsciousness.\nd Drugs, sepsis, hypoxia, metabolic, withdrawal.",
+   "why": "",
+   "watch": "*Items (c) and (d) are (standard teaching, not in your notes).*",
+   "bank_lines": [
+    "DocT + DocT GT: NCSE = impaired consciousness without convulsions + epileptiform EEG. Salzburg: discharges >2.5 Hz, or ≤2.5 Hz/rhythmic delta with clinical or EEG improvement after IV benzodiazepine, subtle ictal signs or evolution. Found in 8–10% of comatose and 10–30% of unexplained altered-consciousness ICU patients; twitching is a minority sign, so only (continuous 24–48 h) EEG finds it.",
+    "DocT: EEG patterns: NCSE = rhythmic/periodic discharges >2.5 Hz or evolving, improving after benzodiazepine; metabolic encephalopathy = diffuse theta–delta slowing ± triphasic waves without evolution; brain death = electrocerebral silence; absence = generalised 3-Hz spike-and-wave lasting seconds (children)."
+   ],
+   "bank_counts": {
+    "marrow": 1,
+    "doct": 3,
+    "gt": 2
+   }
+  },
+  {
+   "key": "NEURO06A|PADIS-11",
+   "section": "Prevention & Treatment",
+   "q": "**Preventing delirium without drugs:**",
+   "a": "**Environment**: limit noise, confusing stimuli and constant light;\nprotect **sleep** and the **circadian rhythm**.\n**Reorientation**, cognitive stimulation; **family** involvement;\nmusic.\n**Early mobility**; restore **hearing aids and glasses**.\nPADIS 2018: **multicomponent non-drug strategy** (conditional,\nlow quality).\n**ABCDEF bundle**: **A**ssess, prevent, manage pain; **B**oth SAT and\nSBT; **C**hoice of analgesia and sedation; **D**elirium: assess,\nprevent, manage; **E**arly mobility and exercise; **F**amily\nengagement.",
+   "why": "",
+   "watch": "Avoid deliriogenic drugs: benzodiazepines, anticholinergics (atropine,\nantihistamines), high-dose steroids; avoid sudden withdrawal of opioids,\nbenzodiazepines, propofol.",
+   "bank_lines": [
+    "Marrow: Continue home baclofen, antipsychotics and anxiolytics in ICU: abrupt withdrawal mimics a failed SAT or delirium (baclofen withdrawal can also cause seizures and hyperthermia)."
+   ],
+   "bank_counts": {
+    "marrow": 2
+   }
+  },
+  {
+   "key": "NEURO06A|PADIS-12",
+   "section": "Prevention & Treatment",
+   "q": "**Drugs for delirium: what PADIS says.**",
+   "a": "**QUESTION** | **PADIS 2018**\n**Prevent** delirium in all ICU\nadults | **Don't use** haloperidol, atypical antipsychotics,\ndexmedetomidine, statins, ketamine\n**Treat subsyndromal delirium** | **Don't use** haloperidol or atypicals\n**Treat delirium routinely** | **Don't use** haloperidol, atypicals, statins\n**Ventilated**, agitation stopping\nweaning or extubation | **Use dexmedetomidine**",
+   "why": "",
+   "watch": "2025 update: no recommendation for or against antipsychotics over usual\ncare. All conditional, low-quality evidence. Haloperidol may still be used\n*short-term for distressing symptoms (hallucinations, danger) (standard*\n*teaching, not in your notes).*",
+   "bank_lines": [
+    "DocT GT: Observational data (Morandi 2014, Page 2014) linked statin use in early sepsis with less delirium, so in a 'which drug lowers delirium' MCQ against deliriogenic options the answer is statins. The RCT (MoDUS, simvastatin) was negative, so PADIS advises against starting statins for delirium."
+   ],
+   "bank_counts": {
+    "marrow": 1,
+    "gt": 2
+   }
+  },
+  {
+   "key": "NEURO06A|PADIS-13",
+   "section": "Prevention & Treatment",
+   "q": "**Drugs tried for delirium:**\na Antipsychotics\nb The one with a niche\nc GABA drugs\nd Others",
+   "a": "a Haloperidol (typical); olanzapine, risperidone, quetiapine,\naripiprazole (atypical).\nb **Dexmedetomidine** (α2 agonist): sedation without GABA,\npreserves arousal.\nc **Benzodiazepines worsen** delirium (except alcohol or\nbenzodiazepine withdrawal); propofol is GABAergic too but\npreferred over benzodiazepines.\nd Cholinesterase inhibitors (donepezil, galantamine), melatonin\nand ramelteon, statins (rosuvastatin): no proven benefit.",
+   "why": "",
+   "watch": "*Rivastigmine raised mortality in one trial (standard teaching, not in your*\n*notes).*",
+   "bank_lines": [],
+   "bank_counts": {
+    "marrow": 2,
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO06B|PADIS-14",
+   "section": "Pain",
+   "q": "**Pain in the ICU:**\na When it happens\nb Harms\nc Best assessment\nd If the patient cannot report",
+   "a": "a Present at rest and during **procedures**: arterial line insertion,\n**chest tube removal** (most painful), wound drain removal,\n**turning**, suctioning.\nb Tachycardia or bradycardia, hypertension or hypotension,\ndesaturation, ventilator asynchrony; **delirium**.\nc **Self-report** if possible: **numerical rating scale** (0–10), verbal\nor visual.\nd **BPS** or **CPOT**.",
+   "why": "",
+   "watch": "Vital signs alone are not valid pain measures; use them only as a cue to\nassess.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO06B|PADIS-15",
+   "section": "Pain",
+   "q": "**BPS vs CPOT:**",
+   "a": " | **BEHAVIOURAL PAIN SCALE** | **CRITICAL-CARE PAIN OBSERVATION TOOL**\n**Domains** | **Facial expression, upper limb movement, ventilator compliance** | **Face, body movement, muscle tension, ventilator compliance or vocalisation**\n**Points** | **1–4 each**; total 3–12 | **0–2 each**; total 0–8\n**Pain if** | **Over 5** | **Over 2**\n**Extubated** | *BPS-NI version (standard teaching, not in your notes)* | Vocalisation replaces ventilator item",
+   "why": "",
+   "watch": "The lowest BPS is 3 (no pain), not 0.",
+   "bank_lines": [
+    "DocT GT (×3): BPS anchors (1–4 each): face relaxed 1, partly tightened 2, fully tightened 3, grimacing 4; upper limbs none 1, partly bent 2, fully bent with finger flexion 3, permanently retracted 4; ventilator tolerating 1, coughing but tolerating most of the time 2, fighting 3, unable to control 4. Grimace + fully bent + coughing = 4+3+2 = 9; partly tightened + partly bent + coughing = 6 (>5 = pain)."
+   ],
+   "bank_counts": {
+    "gt": 3
+   }
+  },
+  {
+   "key": "NEURO06B|PADIS-16",
+   "section": "Pain",
+   "q": "**Treating pain (PADIS):**",
+   "a": "**Analgesia first**; **opioids** are the mainstay (watch respiratory\ndepression, ileus, tolerance, withdrawal, immunosuppression).\n**Opioid-sparing**: **paracetamol**, **nefopam** (reuptake inhibitor;\nspares kidney and gut), **low-dose ketamine** (post-surgical),\n**gabapentin, pregabalin, carbamazepine** for neuropathic pain;\nregional anaesthesia in trauma and surgery.\n**Don't routinely use**: IV lidocaine, NSAIDs (kidney, gut).\n**Non-drug**: *massage, music, relaxation; cold therapy (standard\nteaching, not in your notes).*\n**No role**: hypnosis, volatile agents for analgesia.",
+   "why": "",
+   "watch": "Pre-empt procedural pain: give the opioid (or NSAID) before chest tube\nremoval.",
+   "bank_lines": [
+    "Marrow: Respiratory depression (low RR) is the most specific sign of opioid toxicity; miosis is unreliable (mixed ingestions, hypoxia). Naloxone reverses it, titrated in small doses to breathing, not to full alertness.",
+    "Recall25: After major surgery (e.g. open AAA repair in a patient with CKD and IHD) the cornerstone is multimodal analgesia: opioid + paracetamol + a regional technique (epidural or plane block) where feasible, cutting opioid dose and side effects. A high-dose morphine infusion accumulates in CKD, NSAIDs are unsafe in CKD, and ketamine is an adjunct, not first line."
+   ],
+   "bank_counts": {
+    "recall": 1,
+    "marrow": 1,
+    "gt": 1
+   }
+  },
+  {
+   "key": "NEURO06B|PADIS-17",
+   "section": "Sedation",
+   "q": "**ICU sedatives and opioids:**",
+   "a": "**DRUG** | **KEY PK** | **PROBLEM**\n**Midazolam** | Active metabolite (renal) | **Accumulates**; **delirium**\n**Lorazepam** | Glucuronidation, no active metabolite | **Propylene glycol** toxicity\n**Propofol** | Fast on and off; 1.1 kcal/mL | Hypotension; **PRIS** (over 4–5 mg/kg/h for days); triglycerides, pancreatitis\n**Dexmedetomidine** | α2 agonist; 0.2–1.4 µg/kg/h (EU label; US 0.2–0.7); hepatic | **Bradycardia**, hypotension (transient hypertension with a load); **no respiratory depression**\n**Remifentanil** | **Non-specific blood and tissue esterases**: no accumulation, organ-independent | Rigidity, hyperalgesia\n**Fentanyl** | Lipophilic; accumulates with infusion | Rigidity\n**Morphine** | Active metabolite M6G (renal) | **Histamine**: hypotension; accumulates in AKI\n**Hydromorphone** | 5–10 × morphine |\n**Diazepam** | Long half-life, active metabolites | Prolonged effect",
+   "why": "",
+   "watch": "Propylene glycol, propofol calories and remifentanil rigidity and\n*hyperalgesia are (standard teaching, not in your notes). Your notes list*\nremifentanil effects as nausea, constipation, respiratory depression,\nbradycardia.",
+   "bank_lines": [
+    "DocT + DocT GT: PRIS = failure of mitochondrial fatty-acid oxidation: lactic acidosis, hyperkalaemia, rhabdomyolysis, high triglycerides, AKI, Brugada-like ECG, bradycardia → asystole. Risk: propofol >4 mg/kg/h for >48 h, catecholamines, steroids, sepsis, TBI, youth and LOW carbohydrate intake ('excess carbohydrate' is the trap). Stop propofol; support (RRT, VA-ECMO).",
+    "DocT + DocT GT: In CKD/AKI fentanyl (or remifentanil) is the safest IV opioid: hepatic CYP3A4 → inactive norfentanyl. Renal traps: morphine (M6G sedation/respiratory depression, M3G neuroexcitation), hydromorphone (H3G myoclonus, seizures) and tramadol (seizures, serotonin toxicity).",
+    "DocT GT (×3): Lorazepam is glucuronidated (phase II, preserved in cirrhosis: 'OLT' = Oxazepam, Lorazepam, Temazepam), unlike diazepam, clonazepam and chlordiazepoxide. Its propylene glycol diluent (also in IV diazepam, phenobarbital and some IV nitroglycerin preparations) is metabolised to lactate: prolonged high-dose infusion → high-anion-gap lactic acidosis with osmolal gap >10–12, delirium, hypotension, AKI and haemolysis; stop or switch (cyanide and coronary steal belong to nitroprusside)."
+   ],
+   "bank_counts": {
+    "marrow": 1,
+    "doct": 2,
+    "gt": 15
+   }
+  },
+  {
+   "key": "NEURO06B|PADIS-18",
+   "section": "Sedation",
+   "q": "**Sedation principles (PADIS):**",
+   "a": "**Analgesia-first** (analgosedation); then minimal sedation.\n**Light sedation**: RASS **−2 to +1** (Riker SAS 3–4); **daily**\n**interruption** or nurse-protocolised targets.\n**Propofol or dexmedetomidine over benzodiazepines**\n(especially after cardiac surgery).\nObjective brain monitoring (**BIS**) when scales cannot be used\n(paralysed patients).\n**Physical restraints**: not recommended (cause delirium, injury);\nonly if absolutely necessary.",
+   "why": "",
+   "watch": "PADIS 2025 (conditional): dexmedetomidine suggested over propofol when\nlight sedation or less delirium is the priority; insufficient evidence on\nbenzodiazepines for anxiety.",
+   "bank_lines": [
+    "DocT GT: Analgosedation (analgesic first, sedative added only if still needed) reduces sedative exposure and shortens ventilation and ICU stay without more delirium (Strøm 2010 no-sedation trial: more ventilator-free days). It does not abolish sedatives; many patients still need one."
+   ],
+   "bank_counts": {
+    "gt": 3
+   }
+  },
+  {
+   "key": "NEURO06B|PADIS-19",
+   "section": "Sedation",
+   "q": "**Riker Sedation-Agitation Scale (SAS):**",
+   "a": "**SCORE** | **LABEL** | **DESCRIPTION**\n**7** | Dangerous agitation | Pulls at ETT, climbs over rails, strikes staff\n**6** | Very agitated | Needs restraint, bites ETT; does not calm\n**5** | Agitated | Anxious; calms to verbal instruction\n**4** | Calm, cooperative | Easily roused, follows commands\n**3** | Sedated | Rouses to voice or gentle shaking, drifts off\n**2** | Very sedated | Rouses to physical stimuli, no commands\n**1** | Unarousable | Minimal or no response to noxious stimuli",
+   "why": "",
+   "watch": "Target SAS 3–4. RASS centres on 0 (−5 to +4); SAS centres on 4 (1 to 7).",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO06B|PADIS-20",
+   "section": "Immobility & Sleep",
+   "q": "**Early mobilisation:**\na The problem\nb Benefits\nc Contraindications?\nd Guideline",
+   "a": "a **ICU-acquired weakness** in 25–50%; bed rest and delayed\nmobility; pressure sores, prolonged ventilation.\nb Less ICU-AW and **delirium**, better quality of life, shorter stay.\nc **Low-dose vasopressors or mechanical ventilation are not**\n**contraindications**; stop if new instability.\nd PADIS 2025: **enhanced mobilisation** over usual care\n(conditional).",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO06B|PADIS-21",
+   "section": "Immobility & Sleep",
+   "q": "**Safety criteria for mobilising:**",
+   "a": "**SYSTEM** | **START IF ALL** | **STOP IF ANY**\n**Heart rate** | **60–130** | Under 60 or over 130\n**BP** | **SBP 90–180** | SBP under 90 or over 180; MAP under 60 or over 100\n**Breathing** | **RR 5–40**, **SpO₂ 88%+**, **FiO₂** **under 0.6, PEEP under 10**; airway secured | SpO₂ under 88%; RR out of range; asynchrony; airway concern\n**Neuro** | Opens eyes to voice; no arrhythmia, chest pain, unstable spine or fracture, GI bleeding | Confusion, combativeness, light-headedness\n**Other** | | New arrhythmia, chest pain, unstable spine or fracture, active GI bleeding, fall, device removal",
+   "why": "",
+   "watch": "Avoid hip mobilisation with femoral sheaths. CRRT and vasoactive infusions\nare not absolute barriers.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO06B|PADIS-22",
+   "section": "Immobility & Sleep",
+   "q": "**Sleep in the ICU:**\na What changes\nb Risk factors\nc PADIS 2018\nd Melatonin trial",
+   "a": "a **Fragmented**; abnormal circadian rhythm; **more light sleep**\n**(N1, N2)**; **less slow-wave (N3)** (and REM {STD}).\nb Poor prior sleep or hypnotic use, noise and light, care\ninterruptions, anxiety, ventilator asynchrony, drugs.\nc *Assist-control ventilation at night (standard teaching, not in\nyour notes); NIV via * **either a dedicated NIV or an ICU**\n**ventilator**; **noise and light reduction** (earplugs, eye masks);\nno propofol for sleep, no melatonin recommendation\n*(standard teaching, not in your notes).*\nd **DEMEL**: melatonin 0.3 mg vs 3 mg vs placebo in ventilated\npatients: 0.3 mg had the best pharmacokinetics; **no**\n**difference in delirium**. PADIS 2025: **suggests melatonin** for\nsleep (conditional, low certainty).",
+   "why": "",
+   "watch": "The 2025 melatonin line is cut off in your notes' scan.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NEURO06B|PADIS-23",
+   "section": "Sweep",
+   "q": "**True or false?**\na Hyperactive is the commonest delirium\nsubtype.\nb CAM-ICU needs features 1 + 2 plus 3 or 4.\nc CAM-ICU can be done at RASS −4.\nd An ICDSC of 2 is subsyndromal delirium.\ne Haloperidol is recommended to prevent ICU\ndelirium.\nf Dexmedetomidine helps agitation that\nblocks extubation.\ng CPOT over 5 means pain.\nh Low-dose vasopressors rule out\nmobilisation.\ni Remifentanil does not accumulate in organ\nfailure.",
+   "a": "**T/F** | **REASON**\na | F | Hypoactive.\nb | T |\nc | F | −3 to +4.\nd | T |\ne | F | Not recommended.\nf | T |\ng | F | Over 2.\nh | F | Not contraindications.\ni | T |",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 1
+   }
+  }
+ ],
+ "real_neet": [
+  "2024: Best ICU sedation scale — RASS",
+  "2024: Drug causing anterograde amnesia — midazolam",
+  "2025: ICU sedation agent per PADIS (agitated, high PCO2) — dexmedetomidine",
+  "2025: Propofol infusion syndrome mechanism — impaired mitochondrial fatty-acid oxidation/ETC; >4 mg/kg/h >48 h; lactic acidosis, Brugada-like ECG, rhabdo, hypertriglyceridaemia",
+  "2025: Morphine vs tramadol in immunocompromised — tramadol (morphine suppresses NK/T cells)"
+ ]
+}

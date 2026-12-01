@@ -1,0 +1,223 @@
+{
+ "verdict": "Sound section; publish after fixes. Guideline thresholds, tier contents, trial results, doses, waveforms and monitor thresholds all verified correct. 3 factual errors (2 are one herniation point), 6 clarity fixes (one changes the exam answer taught for the NEET 2025 ICP-25 item), 14 style fixes.",
+ "fixes": [
+  {
+   "card": "TB-06",
+   "field": "a",
+   "find": " The commonest clinical syndrome.",
+   "replace": "",
+   "severity": "error",
+   "source": "Standard neuroradiology/neurosurgery texts; library card bank line \"subfalcine (commonest, = midline shift on CT)\"",
+   "reason": "Subfalcine is the commonest herniation. Calling uncal \"the commonest\" will lose a \"most common herniation\" MCQ and contradicts the library."
+  },
+  {
+   "card": "TB-06",
+   "field": "a",
+   "find": "the midline shift on CT.",
+   "replace": "the midline shift on CT, and the commonest herniation.",
+   "severity": "error",
+   "source": "Same as above",
+   "reason": "Puts \"commonest\" on the correct station."
+  },
+  {
+   "card": "TB-18",
+   "field": "a",
+   "find": "found only in the brain",
+   "replace": "almost only in the central nervous system",
+   "severity": "error",
+   "source": "GFAP biology (also in non-myelinating Schwann cells and enteric glia); FDA 2018 GFAP/UCH-L1 test documentation",
+   "reason": "\"Only in the brain\" is an overstatement; GFAP is CNS-predominant, which is why it is the most specific marker."
+  },
+  {
+   "card": "TB-09",
+   "field": "trap.text",
+   "find": "already sedated with head up.",
+   "replace": "\"despite adequate sedation\" and head elevation.",
+   "severity": "unclear",
+   "source": "N5-Q064 stem",
+   "reason": "The stem wording decides the answer, so the card must quote it."
+  },
+  {
+   "card": "TB-09",
+   "field": "trap.text",
+   "find": "Both come before paralysis and craniectomy. Choose sedation, osmotherapy or CSF drainage when offered; otherwise the mildest PaCO₂ step.",
+   "replace": "SIBICC puts deeper sedation and PaCO₂ 35–38 both in Tier 1, with no order inside a tier; paralysis is Tier 2 and craniectomy Tier 3. This stem says sedation is already adequate, so choose **mild hyperventilation**. If a stem does not say sedation is adequate, choose sedation. Osmotherapy or CSF drainage, when offered, beats both.",
+   "severity": "unclear",
+   "source": "SIBICC 2019 (Hawryluk, Intensive Care Med 2019) Tier 1/2 contents; ACS TQIP TBI tiers; real_neet note in cards.json (keyed mild hyperventilation, PaCO2 35–38)",
+   "reason": "The writer's rule picks \"increase sedation\" for a stem that states sedation is already adequate. Both options are Tier 1 and true, but the stem removes sedation, and the library's own real-NEET record keys mild hyperventilation. DocT's key stays named. Official key unknown; this is the stem-faithful choice."
+  },
+  {
+   "card": "TB-11",
+   "field": "trap.text",
+   "find": "Head-up is assumed for everyone, and guidelines rank the two agents equal.",
+   "replace": "DocT treats head-up as already done; guidelines rank the two agents equal. If a stem asks the very first step and the head is not yet up, choose head elevation.",
+   "severity": "unclear",
+   "source": "SIBICC 2019 Tier 0 (head of bed 30–45°); BTF 4th ed. (no preferred hyperosmolar agent); N5-Q043",
+   "reason": "The card rationalised a debatable bank key into a rule. Positioning precedes any drug in every guideline, so a real-exam stem offering head elevation as the initial step should not be answered with mannitol by reflex."
+  },
+  {
+   "card": "TB-15",
+   "field": "trap.text",
+   "find": "a faulty item.",
+   "replace": "a faulty item. If it reappears, mark that option.",
+   "severity": "unclear",
+   "source": "N5-Q068 (all four options true, key C) vs N5-Q092 (C = \"P2 is dicrotic\")",
+   "reason": "Writer's overrule is correct (P3 = dicrotic is true; Q068 is a typo of Q092). The card should still say what to mark if the faulty version is met."
+  },
+  {
+   "card": "TB-17",
+   "field": "a",
+   "find": "brain using less (sedation, dead tissue)",
+   "replace": "brain using less (sedation, dead tissue) or flow above need (hyperaemia)",
+   "severity": "unclear",
+   "source": "Standard SjvO2 interpretation (high SjvO2 = low extraction: hyperaemia, low metabolism, infarcted tissue); writer's own note 7",
+   "reason": "The writer's notes mention excess flow but the card omits it; hyperaemia is a standard option for SjvO2 over 75%."
+  },
+  {
+   "card": "TB-09",
+   "field": "a",
+   "find": "a MAP challenge to test autoregulation",
+   "replace": "a MAP challenge to test autoregulation: raise MAP by 10 mmHg for up to 20 minutes and watch ICP",
+   "severity": "unclear",
+   "source": "SIBICC 2019 MAP challenge definition",
+   "reason": "Term used without being built."
+  },
+  {
+   "card": "TB-09",
+   "field": "a",
+   "find": "**mannitol or hypertonic saline boluses**",
+   "replace": "**mannitol or hypertonic saline boluses** (osmotherapy)",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "\"Osmotherapy\" is used in the TB-09 trap and TB-10 before it is ever tied to these two drugs."
+  },
+  {
+   "card": "TB-09",
+   "field": "q",
+   "find": "(SIBICC 2019 consensus)",
+   "replace": "(Seattle consensus, SIBICC 2019)",
+   "severity": "style",
+   "source": "Seattle International Severe TBI Consensus Conference",
+   "reason": "Abbreviation never expanded."
+  },
+  {
+   "card": "TB-05",
+   "field": "a",
+   "find": "or GCS under 9 with unequal pupils",
+   "replace": "or Glasgow Coma Scale (GCS) under 9 with unequal pupils",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "GCS is first used here but only expanded in TB-08."
+  },
+  {
+   "card": "TB-05",
+   "field": "q",
+   "find": "acute subdural haematoma",
+   "replace": "subdural haematoma",
+   "severity": "style",
+   "source": "Brief: no answer beyond its stem",
+   "reason": "The SDH column gives subacute and chronic CT densities, so the stem should not say acute."
+  },
+  {
+   "card": "TB-14",
+   "field": "q",
+   "find": "ICP monitoring: who needs it, and which device?",
+   "replace": "ICP monitoring: who needs it, which device, and what to do when the site is infected?",
+   "severity": "style",
+   "source": "Brief: every part of the answer asked by the stem",
+   "reason": "The ventriculitis row was not asked for by the stem."
+  },
+  {
+   "card": "TB-17",
+   "field": "a",
+   "find": "**PbtO₂** (tissue probe)",
+   "replace": "**PbtO₂** (brain tissue oxygen tension; tissue probe)",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "Abbreviation not expanded."
+  },
+  {
+   "card": "TB-17",
+   "field": "a",
+   "find": "**SjvO₂** (jugular bulb catheter)",
+   "replace": "**SjvO₂** (jugular venous oxygen saturation; jugular bulb catheter)",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "Abbreviation not expanded."
+  },
+  {
+   "card": "TB-17",
+   "field": "a",
+   "find": "**NIRS** (forehead sensor)",
+   "replace": "**NIRS** (near-infrared spectroscopy; forehead sensor)",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "Abbreviation not expanded."
+  },
+  {
+   "card": "TB-18",
+   "field": "a",
+   "find": "**GFAP**",
+   "replace": "**GFAP** (glial fibrillary acidic protein)",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "Abbreviation not expanded although NSE and MBP are."
+  },
+  {
+   "card": "TB-18",
+   "field": "a",
+   "find": "**UCH-L1**",
+   "replace": "**UCH-L1** (ubiquitin C-terminal hydrolase L1)",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "Abbreviation not expanded."
+  },
+  {
+   "card": "TB-13",
+   "field": "trap.text",
+   "find": "The trauma manual cites",
+   "replace": "The ATLS manual (11th edition) cites",
+   "severity": "style",
+   "source": "N5-Q022 explanation (ATLS 11, p121)",
+   "reason": "Name the source so the claim is traceable."
+  },
+  {
+   "card": "TB-12",
+   "field": "a",
+   "find": "All are large randomised trials",
+   "replace": "All are randomised trials",
+   "severity": "style",
+   "source": "DECRA enrolled 155 patients (Cooper, NEJM 2011)",
+   "reason": "\"Large\" is not true of DECRA."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.why_here",
+   "find": "Head injury and ICP are",
+   "replace": "Head injury and intracranial pressure (ICP) are",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "Divider is read first; ICP not yet expanded."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.why_here",
+   "find": "EDH vs SDH vessels, CVP cannot",
+   "replace": "epidural vs subdural haematoma vessels, central venous pressure cannot",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "EDH, SDH and CVP are used on the divider before any card defines them."
+  }
+ ],
+ "ok_cards": [
+  "TB-01",
+  "TB-02",
+  "TB-03",
+  "TB-04",
+  "TB-07",
+  "TB-08",
+  "TB-10",
+  "TB-16"
+ ],
+ "notes": "FIELD CONVENTION: trap fixes use field 'trap.text' (plain string of trap['text']); 'a' finds are substrings of json.dumps(a, ensure_ascii=False); 'q' is the plain string. Every find verified to occur exactly once. VERIFIED CORRECT: BTF 4th ed. ICP >22, CPP 60–70 (no aggressive push above 70: respiratory failure), SBP ≥100 at 50–69 and ≥110 at 15–49 or >70; PaCO2 ≤25 prophylactic hyperventilation not recommended. SIBICC 2019 Tier 0/1/2/3 contents and the not-recommended list as carded (PaCO2 35–38 Tier 1, 32–35 + paralysis trial + MAP challenge Tier 2, barbiturates/secondary craniectomy/35–36 °C Tier 3; PaCO2 <30, cooling <35 °C, CPP >90, steroids, mannitol infusion never routine). 'Barbiturates as prophylaxis' is a BTF statement, not SIBICC; true, left as is. Trials: Eurotherm3235 (32–35 °C, ICP >20, stopped early, worse outcome), POLAR (33 °C prophylactic, no difference at 6 months), DECRA (ICP >20 for 15 min, worse GOS-E), RESCUEicp (ICP >25, deaths 26.9% vs 48.9%, more severe disability), CRASH (more deaths), CRASH-3 (benefit only GCS 9–15, within 3 h), SAFE-TBI (albumin more deaths). Doses: mannitol 0.25–1 g/kg, 3% 2.5–5 mL/kg, 23.4% 30 mL central; osm 320 / gap 20; Q038 osmolar gap computes to 0. P1/P2/P3 and Lundberg A/B/C correct. ONSD >5 mm at 3 mm, PI >1.2, PbtO2 20/15/5, SjvO2 55–75 and <50, NIRS, LPR 25 with pyruvate split, PRx >0.3 all correct. EDH/SDH vessels, surgical thresholds (30 mL; 10 mm/5 mm; observation criteria), herniation signs, Cushing reflex, GCS correct. WRITER'S OVERRULES JUDGED: Q044/Q045 (catheter monitoring in ischaemic stroke and post-craniotomy confusion): writer is right that routine ICP monitoring is not recommended there, and the card still teaches the scoring answer ('bare device names: choose the catheter') since no 'no monitor' option exists; accepted unchanged. Q068: writer is right, all four options are true and it is a typo of Q092; added what to mark if met. Q064: changed, see fix; the real key is unpublished, DocT keys sedation, the library's real-NEET record keys mild hyperventilation, and the stem says sedation is already adequate, so the stem-conditional rule is taught. Q043 (mannitol over head elevation): key named but the invented rule softened. TRAP 'from' CHECK: all 15 traps match their question's source and cohort % (cohort 0 correctly omitted); your_result tags (Q021 wrong, Q022/Q023 right) match. NOT FIXED, FOR AWARENESS: TB-14 rows 1–2 are the BTF 3rd-edition indications; the 4th edition no longer lists them as formal recommendations but exams still ask them. TB-08 (104 words) and TB-15 (99) slightly exceed the ~90-word qa limit. TB-03 why mentions PEEP, which is not in the table. No mnemonics found. facts_line counts (5 real NEET, 68 covered, 70 library cards, 18 cards) are correct."
+}

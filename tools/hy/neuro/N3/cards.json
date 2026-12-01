@@ -1,0 +1,40 @@
+{
+ "cards": [
+  {
+   "key": "TU-NEURO|SSC-15",
+   "section": "Venous & metabolic mimics",
+   "q": "**Cerebral venous (sinus) thrombosis:** recognise, image, treat.",
+   "a": "- 1. **Suspect**: thunderclap or progressive headache, seizures, papilloedema, focal deficit; young woman (OCP, pregnancy, puerperium), dehydration, thrombophilia, infection.\n- 2. **CT clues**: bilateral/parasagittal lobar bleeds (**superior sagittal sinus**); temporal haemorrhagic infarct (**transverse sinus/vein of Labbé**); dense cord sign; empty delta on contrast.\n- 3. **Cavernous sinus**: chemosis, proptosis, ptosis, **CN III/IV/V1/VI** palsy after face, sinus or ear infection → MRV + antibiotics.\n- 4. **Confirm**: **MRI + MR venography** (also for isolated cortical vein thrombosis); CT venography if no MRI. CSF, skull X-ray and D-dimer do not diagnose it.\n- 5. **Treat**: immediate **LMWH (or UFH) even with haemorrhagic infarct**; no antiplatelets or steroids; then warfarin or dabigatran for 3–12 months.\n- 6. **Raised ICP**: osmotherapy (stop mannitol at osm >320), treat seizures; worsening despite anticoagulation → **endovascular thrombectomy**; herniation → **decompressive craniectomy**.",
+   "why": "The bleed is venous congestion: blocked outflow raises venous and capillary pressure until infarcted tissue ruptures, so restoring outflow with anticoagulation treats the haemorrhage rather than worsening it.",
+   "watch": "Marrow QB43-Q03: heparin despite the haemorrhage ('avoid anticoagulation' tempts). Recall25 Q50: MR venography, not LP/CSF or skull X-ray. Marrow QB44-Q10: worsening on heparin → endovascular rescue, not stopping heparin.",
+   "src": "Marrow QB43-Q03, QB44-Q10, QB44-Q13, QB44-Q21; Recall25 Q50",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-16",
+   "section": "Venous & metabolic mimics",
+   "q": "**Seizures, headache, cortical visual loss, bilateral parieto-occipital FLAIR oedema.**\na Diagnosis and MRI hallmark\nb Two mechanisms\nc Transplant patient on tacrolimus\nd Treatment",
+   "a": "a **PRES**: symmetrical posterior subcortical **vasogenic** oedema, usually **without diffusion restriction** (restriction or bleed = worse prognosis).\nb **Capillary pressure beyond autoregulation** (hypertensive encephalopathy, eclampsia, post-carotid endarterectomy) vs **endothelial dysfunction** (calcineurin inhibitors, chemotherapy, HELLP, HUS/TTP, sepsis).\nc CYP3A4/P-gp inhibitors (**diltiazem**, azoles, macrolides, grapefruit) raise tacrolimus; low Mg adds risk → check trough, reduce dose or switch (mTOR inhibitor, belatacept).\nd Lower MAP by **≤25% in the first hours**, control seizures, correct Mg, remove the trigger; reverses over days to weeks.",
+   "why": "The vertebrobasilar bed has sparse sympathetic innervation, so it cannot constrict against pressure surges; plasma leaks into parieto-occipital white matter first.",
+   "watch": "DocT GT GT1o Q103: the culprit is tacrolimus (levels raised by diltiazem), not pantoprazole or valganciclovir. Marrow QB43-Q01: hypertensive encephalopathy is the pressure arm, not endothelial. GT2 Q30: rapid improvement with BP control = PRES, not posterior infarct (infarct restricts on DWI).",
+   "src": "DocT GT GT1o Q11, Q103; DocT GT GT2 Q30; Marrow QB43-Q01",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "TU-NEURO|SSC-17",
+   "section": "Venous & metabolic mimics",
+   "q": "**Teenager with recurrent stroke-like episodes not in an arterial territory, seizures, lactic acidosis, affected mother and sister.**\na Diagnosis\nb Confirmation\nc Acute treatment\nd Drugs to avoid in status",
+   "a": "a **MELAS**: mtDNA **m.3243A>G** (~80%), maternal inheritance; deafness, short stature, diabetes; parieto-occipital cortical/subcortical lesions.\nb **Muscle biopsy: ragged-red fibres** + genetic testing; raised blood/CSF lactate, MRS lactate peak.\nc **IV L-arginine** (NO donor → vasodilation) in the acute episode; **no tPA** (no arterial occlusion).\nd Stop **valproate** (inhibits fatty-acid oxidation, depletes carnitine, POLG liver failure); avoid prolonged **propofol**; use levetiracetam, benzodiazepines, lacosamide.",
+   "why": "Failed oxidative phosphorylation starves neurons and small-vessel endothelium, and NO deficiency adds microvascular failure, so lesions follow metabolic demand (cortex) rather than arterial supply.",
+   "watch": "DocT GT GT2o Q12: carotid stenosis (lesions would follow a territory), CSF pleocytosis and adrenal haemorrhage tempt; key = ragged-red fibres. GT1o Q132: next step = stop valproate, not tPA, Ringer's lactate bolus or antibiotics.",
+   "src": "DocT GT GT2o Q12; DocT GT GT1o Q132",
+   "bank_lines": [],
+   "bank_counts": {}
+  }
+ ],
+ "real_neet": [
+  "2025: Thiamine in alcoholics — thiamine aggressively (up to 500 mg TDS x3 d), before glucose (Wernicke)"
+ ]
+}

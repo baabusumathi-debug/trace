@@ -1,0 +1,575 @@
+{
+ "section": {
+  "code": "N4",
+  "title": "Seizures and status epilepticus",
+  "why_here": "Seizures were 8 of the 78 neuro questions in the four recent DocT papers, and Naven and HT each lost 2. Both missed the second-line drug for absence status; Naven missed levetiracetam in renal failure, which only 24% got right. The real NEET-SS 2025 asked mesial temporal sclerosis and why levetiracetam is preferred over phenytoin. The library held only 5 cards here, so this section builds the seizure once, then gives the ladder by time, the drug by patient, the EEG words and the special causes as rules.",
+  "inside": [
+   "Why seizures don't stop, and the ladder by time",
+   "Choosing the drug for the patient",
+   "Status without convulsions: reading the EEG",
+   "Special causes, complications and look-alikes"
+  ],
+  "facts_line": "8 of 78 DocT neuro questions · 2 real NEET-SS 2025 questions · 64 library questions covered"
+ },
+ "blocks": [
+  {
+   "title": "Why seizures don't stop, and the ladder by time",
+   "cards": [
+    {
+     "id": "SZ-01",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Why a long seizure will not stop",
+     "q": "Build the seizure.\na Which two forces decide whether neurons fire together?\nb What is status epilepticus?\nc What changes at the synapse while it continues?\nd What does that mean for treatment?",
+     "a": [
+      "a **Inhibition**: GABA opens the chloride channel of the **GABA-A receptor**. **Excitation**: glutamate acts on **NMDA** and AMPA receptors. A seizure is excitation winning.",
+      "b A seizure lasting **5 minutes or more**, or repeated seizures with no recovery of consciousness between them. After 30 minutes neurons begin to die.",
+      "c Within minutes the cell **pulls GABA-A receptors inside** (internalisation) and moves **NMDA receptors to the surface**.",
+      "d Benzodiazepines act on GABA-A, so they weaken with every minute. Later steps need **other targets**; ketamine blocks NMDA."
+     ],
+     "click": "Every minute of seizure removes GABA-A receptors and adds NMDA receptors, so treat early at full dose and change target at each step.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "SZ-02",
+     "type": "ladder",
+     "verb": "SEQUENCE",
+     "title": "The status ladder by time",
+     "q": "Convulsive status epilepticus: give the steps by time, with the drug and dose at each step.",
+     "a": {
+      "steps": [
+       "**0–5 min**: airway, oxygen, IV access, **glucose** check (thiamine with glucose if low).",
+       "**5 min, first line**: benzodiazepine at full dose. **Lorazepam 0.1 mg/kg IV** (max 4 mg per dose, repeat once), or **midazolam 10 mg IM** if no IV, or diazepam 0.15–0.2 mg/kg IV.",
+       "**20 min, second line** (seizure continues = established status): one of three equal drugs. **Levetiracetam 60 mg/kg** (max 4500 mg), **fosphenytoin 20 mg PE/kg**, or **valproate 40 mg/kg**.",
+       "**40–60 min, refractory** (a benzodiazepine and one second-line drug have failed): intubate, **anaesthetic infusion** (midazolam, propofol or pentobarbital), continuous EEG.",
+       "**Over 24 h, super-refractory** (continues on the anaesthetic or returns when it is weaned): add **ketamine**. Also **ketogenic diet** (high fat, minimal carbohydrate; ketosis within days) and **perampanel** (AMPA receptor blocker). Treat the cause."
+      ]
+     },
+     "why": "GABA-A receptors disappear with time, so one full benzodiazepine dose beats several small ones. The ESETT trial (2019) found the three second-line drugs equal: each stopped about 45% of cases.",
+     "trap": {
+      "text": "Lorazepam and a full phenytoin load have failed: levetiracetam 1 g tempts. DocT keys **midazolam infusion**, because two failed drugs mean refractory status. Mirror case: only 2 mg lorazepam was given, so **finish the lorazepam dose**, then give the second-line drug (48% right).",
+      "from": "DocT Group GT 4 · GT 7 · GT 9 · HT got it right; DocT Group GT 2 (Open for All) · 48% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SZ-03",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Anaesthetic infusions for refractory status",
+     "q": "Compare the four infusions used in refractory status epilepticus: dose, receptor and signature harm.",
+     "a": {
+      "cols": [
+       "",
+       "Load, then infusion",
+       "Acts on",
+       "Signature harm"
+      ],
+      "same": "All need intubation and **continuous EEG**. The dose is titrated until seizures stop or to **burst suppression** (bursts of activity between flat stretches), held 24–48 h, then weaned.",
+      "rows": [
+       [
+        "Midazolam",
+        "0.2 mg/kg, then 0.05–2 mg/kg/h",
+        "GABA-A",
+        "Effect fades within 1–2 days (tolerance); hypotension"
+       ],
+       [
+        "Propofol",
+        "**1–2 mg/kg, then 20–200 µg/kg/min**",
+        "GABA-A",
+        "**Propofol infusion syndrome** above 4 mg/kg/h for over 48 h: acidosis, high potassium, rhabdomyolysis, arrhythmia"
+       ],
+       [
+        "Pentobarbital (barbiturate coma)",
+        "5–15 mg/kg, then 0.5–5 mg/kg/h",
+        "GABA-A",
+        "Worst hypotension and cardiac depression; ileus. **Propylene glycol** solvent toxicity: hypotension, liver and kidney failure. Treat with **haemodialysis**"
+       ],
+       [
+        "Ketamine",
+        "1–2 mg/kg, then 1–5 mg/kg/h",
+        "**NMDA** (blocks it)",
+        "**Raises** blood pressure, so vasopressor need falls. Does not raise ICP in ventilated patients"
+       ]
+      ]
+     },
+     "why": "The first three all act on GABA-A, the receptor that is disappearing. Ketamine blocks NMDA, the receptor that is increasing, so it still works late.",
+     "trap": {
+      "text": "Asked the propofol dose, the distractors are other drugs' doses. **0.1 mg/kg, max 4 mg** is lorazepam. **5–15 mg/kg, then 0.5–5 mg/kg/h** is pentobarbital. **20 mg/kg once** is a fosphenytoin-style load.",
+      "from": "DocT All India Mock 1 (2025) · 80% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SZ-04",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "NORSE and FIRES",
+     "q": "New-onset refractory status epilepticus (NORSE).\na Definition\nb FIRES\nc Commonest cause found\nd Work-up\ne Treatment beyond the ladder",
+     "a": [
+      "a Refractory status in a person **without epilepsy**, with no clear structural, toxic or metabolic cause.",
+      "b Febrile infection-related epilepsy syndrome: NORSE that follows a **fever by 1 day to 2 weeks**. Usually a school-age child.",
+      "c Half stay unexplained. The commonest cause found is **autoimmune encephalitis** (for example anti-NMDA receptor antibody). **MRI and CSF can be normal.**",
+      "d Antibodies in serum and CSF, infection PCR, and a **tumour search**. Anti-NMDA receptor antibody in a young woman: **pelvic ultrasound for ovarian teratoma**.",
+      "e **Immunotherapy within 72 h**: methylprednisolone, IVIG or plasma exchange. **Ketogenic diet** in the first week. Anakinra or tocilizumab if still unexplained."
+     ],
+     "why": "Here the seizure is driven by an immune attack on synaptic receptors. Antiseizure drugs cannot remove an antibody, so the ladder alone fails.",
+     "trap": {
+      "text": "FIRES in a child, options acyclovir, IV steroids, ketogenic diet, carbamazepine: DocT keys **ketogenic diet**. Consensus guidance also gives early steroids or IVIG, so choose steroids only when the diet is not offered. In adults, **autoimmune encephalitis** beats the narrower paraneoplastic limbic encephalitis.",
+      "from": "DocT QBank: Seizure Disorders · 39% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Choosing the drug for the patient",
+   "cards": [
+    {
+     "id": "SZ-05",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Three second-line drugs: target and exit",
+     "q": "Levetiracetam, phenytoin and valproate.\na Where does each act?\nb How does each leave the body?\nc What does each do to liver enzymes?\nd How much of each is bound to albumin?",
+     "a": [
+      "a Levetiracetam binds **SV2A**, a protein on synaptic vesicles, and cuts transmitter release. Phenytoin blocks **sodium channels**. Valproate blocks sodium channels and raises GABA.",
+      "a Fosphenytoin is phenytoin in a water-soluble form. Its dose is written in phenytoin equivalents (PE).",
+      "b Levetiracetam: **kidney**, mostly unchanged. Phenytoin and valproate: **liver**.",
+      "c Levetiracetam: **none**. Phenytoin **induces** them, so other drugs' levels fall. Valproate **inhibits** them, so other drugs' levels rise.",
+      "d Levetiracetam: under 10%. Phenytoin and valproate: about **90%**; only the free part acts."
+     ],
+     "click": "Levetiracetam leaves by the kidney and touches neither enzymes nor albumin; phenytoin and valproate depend on the liver and on albumin.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "SZ-06",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Second-line drug by patient",
+     "q": "Which second-line antiseizure drug fits, or must be avoided, in each patient?",
+     "a": {
+      "rows": [
+       [
+        "Kidney failure or dialysis",
+        "**Levetiracetam is the only one cleared by the kidney**: full load, lower maintenance, extra dose after dialysis."
+       ],
+       [
+        "Liver failure",
+        "**Levetiracetam.** Avoid valproate (liver injury, high ammonia) and phenytoin."
+       ],
+       [
+        "**Absence status** or generalised epilepsy",
+        "**Valproate**; levetiracetam also works. **Phenytoin and fosphenytoin often fail.**"
+       ],
+       [
+        "Mitochondrial disease (MELAS: stroke-like episodes with high lactate)",
+        "**Never valproate**; stop it if started. It poisons mitochondria."
+       ],
+       [
+        "Bleeding, low platelets, subdural haematoma, surgery",
+        "Avoid **valproate**: it lowers platelets and clotting factors."
+       ],
+       [
+        "Pregnant, or may become pregnant",
+        "Avoid **valproate** (fetal malformations). Levetiracetam. In eclampsia the drug is magnesium."
+       ],
+       [
+        "Transplant, chemotherapy, warfarin, or on a carbapenem",
+        "**Levetiracetam**: no interactions. Phenytoin lowers other drugs' levels. A carbapenem drops the valproate level within a day."
+       ]
+      ]
+     },
+     "why": "The exit route and the enzyme effect decide. Levetiracetam needs only a kidney; phenytoin and valproate need a working liver and disturb other drugs.",
+     "trap": {
+      "text": "Absence status: fosphenytoin and lacosamide tempted. DocT keys **valproate**. Separate question: the feature unique to levetiracetam among the three is **renal clearance**, not hepatic clearance or sodium channel block (24% right).",
+      "from": "DocT Group GT 6 · GT 7 · Naven and HT both missed it; DocT Group GT 1 Dec · 24% right · Naven missed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "SZ-07",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Phenytoin, valproate, carbamazepine: the pitfalls",
+     "q": "Antiseizure drug pitfalls.\na Phenytoin level in low albumin or kidney failure\nb Phenytoin and tube feeds\nc Phenytoin with valproate\nd Phenytoin infusion\ne Valproate harms\nf Carbamazepine and sodium",
+     "a": [
+      "a The total level looks normal (10–20 mg/L) but the **free fraction is high**: toxicity. Measure **free phenytoin**.",
+      "b Enteral feed binds phenytoin and **cuts absorption**: the level falls and seizures return. Hold feeds around the dose, or give it IV.",
+      "c Valproate **raises** free phenytoin; phenytoin **lowers** valproate.",
+      "d **Hypotension and arrhythmia**: phenytoin no faster than 50 mg/min. Fosphenytoin can run three times faster.",
+      "e Liver injury, high ammonia, pancreatitis, **low platelets and bleeding**. It is an enzyme **inhibitor**. It does not injure the kidney.",
+      "f Carbamazepine and oxcarbazepine make the kidney retain water (SIADH): **low sodium**, mostly in the elderly."
+     ],
+     "why": "Phenytoin is 90% albumin-bound and its liver clearance saturates. A small change in binding or absorption swings the free level widely.",
+     "trap": {
+      "text": "On phenytoin, albumin 1.5, creatinine 2.3, feeds started, seizure on day 5: most blamed low albumin. Low albumin raises free drug (toxicity); **feeds lower it (seizure)**. Valproate in a subdural bleed: the concern is **coagulopathy**, not enzyme induction or kidney injury (10% right).",
+      "from": "DocT Group GT 1 (Open for All) · 20% right; DocT Group GT 2 (Open for All) · 10% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SZ-08",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Brain injury: prophylaxis or not",
+     "q": "After brain injury, is an antiseizure drug given, and for how long?",
+     "a": {
+      "rows": [
+       [
+        "Severe TBI, no seizure yet",
+        "**Yes, for 7 days only.** It lowers early seizures (first week). It does not prevent late epilepsy."
+       ],
+       [
+        "TBI or brain tumour: levetiracetam or phenytoin?",
+        "Equal seizure prevention. **Levetiracetam** is preferred: phenytoin **induces liver enzymes** (interactions), needs levels and causes hypotension."
+       ],
+       [
+        "Spontaneous ICH or ischaemic stroke, no seizure",
+        "**No prophylaxis.** Treat only if a seizure occurs. After ICH the risk rises with **cortical involvement**, not thalamic, putaminal or intraventricular blood."
+       ],
+       [
+        "Seizure within 7 days of a stroke",
+        "Treat the episode. **No long-term drug**: the irritation settles."
+       ],
+       [
+        "First seizure more than 7 days after a stroke",
+        "**Long-term drug**: a scar is firing, and about 70% recur."
+       ],
+       [
+        "Brain tumour, never had a seizure",
+        "**No prophylaxis.** Start levetiracetam after the first seizure."
+       ]
+      ]
+     },
+     "why": "Early seizures come from fresh irritation that settles; late seizures come from a scar. Drugs suppress seizures but do not stop a scar forming.",
+     "trap": {
+      "text": "NEET-SS 2025 asked why levetiracetam is preferred over phenytoin: **phenytoin is an enzyme inducer with interactions; levetiracetam is not**. It is not better at preventing seizures, and neither prevents late seizures. Lobar ICH with no seizure: phenytoin and levetiracetam prophylaxis are both wrong (44% right).",
+      "from": "NEET-SS 2025 recall · DocT Group GT 8 · 44% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Status without convulsions: reading the EEG",
+   "cards": [
+    {
+     "id": "SZ-09",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Non-convulsive status epilepticus",
+     "q": "Non-convulsive status epilepticus (NCSE).\na What is it?\nb When to suspect it\nc Commonest sign\nd Test and duration\ne How common",
+     "a": [
+      "a Continuous seizure activity on EEG with **altered consciousness and no convulsions**.",
+      "b Not waking after convulsive status is controlled. Unexplained coma after TBI, stroke, bleed, brain infection or sepsis. Sedated or paralysed patients, where movement is hidden.",
+      "c **Altered mental state or coma alone.** Face twitching, nystagmus or gaze deviation are seen only sometimes.",
+      "d **Continuous EEG for at least 24 h, 48 h if comatose.** A routine 30-minute EEG finds only about half.",
+      "e After convulsive status is controlled, about **48%** still have seizures on EEG and **14%** are in NCSE."
+     ],
+     "why": "Muscle activity burns out or is masked by drugs while the electrical seizure continues. Only the EEG shows it.",
+     "trap": {
+      "text": "Asked the commonest sign of NCSE: orofacial twitching and speech arrest tempt. The answer is **altered mental status**. Asked the next monitor in a comatose TBI patient: **continuous EEG**, not a 30-minute EEG, transcranial Doppler or NIRS.",
+      "from": "DocT GT 4 · 47% right; DocT Group GT 8 · 91% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SZ-10",
+     "type": "ifthen",
+     "verb": "READ",
+     "title": "Reading the ICU EEG report",
+     "q": "EEG in an unresponsive ICU patient: what does each pattern mean?",
+     "a": {
+      "rows": [
+       [
+        "Continuous **rhythmic sharp waves or spikes** that evolve",
+        "**NCSE.** Treat as status."
+       ],
+       [
+        "**Diffuse slowing**, with or without triphasic waves; no epileptiform discharges",
+        "**Metabolic or toxic encephalopathy** (liver, kidney, sepsis, drugs)."
+       ],
+       [
+        "**Periodic discharges over one hemisphere** (LPDs; old name PLEDs)",
+        "An acute focal lesion (stroke, herpes encephalitis, tumour) with high seizure risk. Continuous EEG. Treat as seizure if faster than 2.5 Hz, evolving or with twitching."
+       ],
+       [
+        "**Burst suppression**",
+        "Deep anaesthetic effect (the target in refractory status), or severe anoxic injury."
+       ],
+       [
+        "**Flat** (no activity)",
+        "Fits brain death only with absent brainstem reflexes and apnoea. Deep barbiturate does it too."
+       ],
+       [
+        "After cardiac arrest, epileptiform pattern persists on propofol and valproate",
+        "**Add a second antiseizure drug (levetiracetam).** Do not wait or stop sedation."
+       ]
+      ]
+     },
+     "why": "A seizure is rhythmic and evolves. A sick but non-seizing cortex is slow. A focal irritable lesion gives one-sided periodic discharges that can turn into seizures.",
+     "trap": {
+      "text": "PLEDs in a drowsy patient: DocT keys **NCSE** when the other options are brain death, metabolic and hepatic encephalopathy. Another DocT paper keys **supportive care** for the same discharges with no clinical seizure (25% right). Choose NCSE against non-epileptic options; otherwise continuous EEG, not anaesthetic coma.",
+      "from": "DocT QBank: Seizure Disorders · 66% right; DocT Group GT 2 (Open for All) · 25% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Special causes, complications and look-alikes",
+   "cards": [
+    {
+     "id": "SZ-11",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Seizures with a specific treatment",
+     "q": "Which specific treatment stops the seizure in each cause?",
+     "a": {
+      "rows": [
+       [
+        "**Isoniazid** overdose",
+        "**Pyridoxine IV, gram for gram** with the isoniazid taken; **5 g** if the amount is unknown. Give it fast (DocT keys 1 g/min), with a benzodiazepine."
+       ],
+       [
+        "**Eclampsia**",
+        "**Magnesium sulphate** 4–6 g IV, then 1–2 g/h. Not diazepam or phenytoin. In cardiac arrest: amiodarone for the rhythm, magnesium for the seizure."
+       ],
+       [
+        "Drowsy, **reflexes lost on magnesium** (kidney disease)",
+        "Magnesium toxicity: stop it, **calcium gluconate IV** first."
+       ],
+       [
+        "**Alcohol withdrawal** (6–48 h after the last drink)",
+        "**Benzodiazepine + thiamine.** Status is uncommon. Heavy drinking also raises epilepsy risk about 20-fold."
+       ],
+       [
+        "**Acute low sodium** (MDMA: ADH release plus water drinking)",
+        "**3% saline bolus** 100–150 mL, repeated until seizures stop."
+       ],
+       [
+        "Other **toxins**: tricyclic, lithium, local anaesthetic",
+        "**Benzodiazepine first**, then barbiturate. **Never phenytoin.** Antidote: bicarbonate for tricyclic, lipid emulsion for local anaesthetic."
+       ]
+      ]
+     },
+     "why": "Pyridoxine is the cofactor that turns glutamate into GABA. Isoniazid depletes it; a rare inborn defect does the same in infants, whose resistant seizures stop with IV pyridoxine.",
+     "trap": {
+      "text": "Isoniazid 6 g with status. **5 g over 30 min** is the dose for an unknown amount. **6 g over 60 min** is the right dose given too slowly. DocT keys **6 g over 6 min**.",
+      "from": "DocT Group GT 1 Dec · Group GT 8 · 57% right · Naven got it right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SZ-12",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Drugs that provoke seizures",
+     "q": "Compare the ICU drugs that provoke seizures: how each does it, and the rule for each.",
+     "a": {
+      "cols": [
+       "",
+       "How",
+       "Rule"
+      ],
+      "same": "Each tilts the balance toward excitation. Kidney failure raises the level of most. Others: fluoroquinolones, tramadol, bupropion, theophylline.",
+      "rows": [
+       [
+        "**Imipenem**",
+        "Blocks GABA-A",
+        "Highest risk among carbapenems, more with kidney failure or brain disease. Use meropenem."
+       ],
+       [
+        "**Cefepime**",
+        "Blocks GABA-A",
+        "Elderly with kidney failure: confusion, jerks, NCSE. In a seizure patient choose **ceftazidime**."
+       ],
+       [
+        "**Flumazenil**",
+        "Strips benzodiazepine effect from GABA-A",
+        "**Withhold** in mixed overdose with a tricyclic, in epilepsy and in long-term benzodiazepine users."
+       ],
+       [
+        "**Naloxone** in an opioid-dependent patient",
+        "Sudden withdrawal with a catecholamine surge",
+        "Give small titrated doses."
+       ],
+       [
+        "**Lamotrigine** overdose",
+        "Excess sodium channel block; QRS may widen",
+        "Benzodiazepine; bicarbonate for a wide QRS."
+       ]
+      ]
+     },
+     "why": "Most of these block the GABA-A receptor, the brake described in the foundation. Remove the brake and excitation wins.",
+     "trap": {
+      "text": "Meningitis after craniotomy, with status and kidney disease: cefepime + vancomycin tempts. DocT keys **ceftazidime + vancomycin**, because cefepime provokes seizures. Benzodiazepine + amitriptyline overdose in an epileptic: **withhold flumazenil**, even if the ECG is normal (54% right).",
+      "from": "DocT Group GT 2 (Open for All) · 21% right; DocT Group GT 8 · 54% right · HT guessed it in GT 9"
+     },
+     "plus": false
+    },
+    {
+     "id": "SZ-13",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "What convulsive status does to the body",
+     "q": "Generalised convulsive status: effects on the body.\na Early changes and their cause\nb Should the high blood pressure be treated?\nc Blood gas and potassium\nd Lung\ne Other harm\nf What it does not cause",
+     "a": [
+      "a A **catecholamine surge**: hypertension, tachycardia, fever, high glucose, high lactate.",
+      "b **No.** It settles when the seizure stops. The drugs (benzodiazepine, propofol, barbiturate, phenytoin) then cause hypotension.",
+      "c Respiratory plus lactic acidosis, pH down to 6.9; **high potassium**; hypoxaemia. Together they can cause cardiac arrest.",
+      "d **Neurogenic pulmonary oedema**: the surge forces blood into the lungs. Also **aspiration before intubation**: pneumonia within 48 h, high amylase in lavage fluid.",
+      "e Rhabdomyolysis, kidney injury, hyperthermia, arrhythmia.",
+      "f Osmotic demyelination, cerebral venous thrombosis and PRES. These cause seizures; seizures do not cause them."
+     ],
+     "why": "The convulsing brain drives the sympathetic system and the muscles at full power. Stop the seizure and most of this reverses.",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "SZ-14",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Drug-resistant epilepsy: mesial temporal sclerosis",
+     "q": "Drug-resistant epilepsy and mesial temporal sclerosis.\na When is epilepsy called drug-resistant?\nb Commonest cause in adults with focal seizures\nc MRI\nd Typical seizure\ne Treatment\nf Look-alikes on MRI",
+     "a": [
+      "a Seizures continue despite **two** correctly chosen, tolerated drugs.",
+      "b **Mesial temporal sclerosis**: neuron loss and scarring of the hippocampus, on the inner side of the temporal lobe. Often follows childhood febrile seizures.",
+      "c **Small hippocampus with high T2/FLAIR signal**, usually on one side.",
+      "d A rising feeling in the stomach, déjà vu or fear; then staring, lip-smacking and fumbling.",
+      "e **Surgery** (anterior temporal lobectomy): about two thirds become seizure-free.",
+      "f Cortical dysplasia: thick cortex, blurred grey-white border. Glioma: a mass. Rasmussen encephalitis: a child, one whole hemisphere shrinking. Herpes encephalitis: acute, swollen, with fever."
+     ],
+     "why": "The scarred hippocampus is a fixed circuit that fires on its own. Drugs damp it but cannot remove it; surgery can.",
+     "trap": {
+      "text": "NEET-SS 2025 asked the cause of treatment-refractory epilepsy: **mesial temporal sclerosis**. The DocT version gives hippocampal atrophy with high T2 signal; cortical dysplasia, temporal glioma and Rasmussen encephalitis are the distractors.",
+      "from": "NEET-SS 2025 recall · DocT QBank: Seizure Disorders · 75% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SZ-15",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Seizure look-alikes and after-effects",
+     "q": "Which feature points to which diagnosis: seizure, syncope, Todd's paralysis or strychnine?",
+     "a": {
+      "rows": [
+       [
+        "Collapse with **brief stiffening** or a few jerks, awake within a minute, no confusion",
+        "**Convulsive syncope**: the brain was briefly underperfused. Look for a cardiac cause (long QT on ECG)."
+       ],
+       [
+        "Sustained eye deviation, **confusion for minutes afterwards**, tongue bite, incontinence",
+        "**Seizure.**"
+       ],
+       [
+        "Hemiparesis after a seizure that clears within 24–48 h; CT change also clears",
+        "**Todd's paralysis** (post-ictal), not stroke."
+       ],
+       [
+        "Painful extensor spasms, locked jaw, set off by noise, **fully conscious**",
+        "**Strychnine**: it blocks glycine, the inhibitory transmitter of the spinal cord. Not a seizure."
+       ]
+      ]
+     },
+     "why": "A generalised seizure takes over the cortex of both hemispheres, so awareness is lost and returns slowly. Syncope and spinal spasms leave the cortex working.",
+     "trap": {
+      "text": "Asked which feature favours syncope over seizure: **brief stiffening**. Eye deviation, post-ictal confusion and incontinence all favour seizure.",
+      "from": "DocT QBank: Seizure Disorders · 51% right"
+     },
+     "plus": true
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "N4-Q001": "SZ-12",
+  "N4-Q003": "SZ-08",
+  "N4-Q004": "SZ-12",
+  "N4-Q005": "SZ-03",
+  "N4-Q006": "SZ-10",
+  "N4-Q007": "SZ-12",
+  "N4-Q008": "SZ-09",
+  "N4-Q009": "SZ-09",
+  "N4-Q012": "SZ-08",
+  "N4-Q013": "SZ-02",
+  "N4-Q015": "SZ-06",
+  "N4-Q016": "SZ-03",
+  "N4-Q018": "SZ-12",
+  "N4-Q019": "SZ-11",
+  "N4-Q020": "SZ-06",
+  "N4-Q021": "SZ-12",
+  "N4-Q022": "SZ-11",
+  "N4-Q023": "SZ-13",
+  "N4-Q024": "SZ-02",
+  "N4-Q028": "SZ-07",
+  "N4-Q031": "SZ-04",
+  "N4-Q032": "SZ-12",
+  "N4-Q033": "SZ-11",
+  "N4-Q043": "SZ-07",
+  "N4-Q045": "SZ-11",
+  "N4-Q046": "SZ-06",
+  "N4-Q047": "SZ-07",
+  "N4-Q048": "SZ-08",
+  "N4-Q049": "SZ-02",
+  "N4-Q055": "SZ-10",
+  "N4-Q057": "SZ-12",
+  "N4-Q058": "SZ-07",
+  "N4-Q059": "SZ-13",
+  "N4-Q060": "SZ-11",
+  "N4-Q062": "SZ-11",
+  "N4-Q064": "SZ-11",
+  "N4-Q066": "SZ-04",
+  "N4-Q067": "SZ-09",
+  "N4-Q068": "SZ-08",
+  "N4-Q069": "SZ-03",
+  "N4-Q070": "SZ-02",
+  "N4-Q071": "SZ-01",
+  "N4-Q072": "SZ-04",
+  "N4-Q073": "SZ-10",
+  "N4-Q074": "SZ-06",
+  "N4-Q075": "SZ-11",
+  "N4-Q076": "SZ-11",
+  "N4-Q077": "SZ-11",
+  "N4-Q078": "SZ-15",
+  "N4-Q079": "SZ-02",
+  "N4-Q080": "SZ-15",
+  "N4-Q081": "SZ-05",
+  "N4-Q082": "SZ-14",
+  "N4-Q085": "SZ-11",
+  "N4-Q086": "SZ-13",
+  "N4-Q087": "SZ-03",
+  "N4-Q088": "SZ-03",
+  "N4-Q089": "SZ-11",
+  "N4-Q091": "SZ-03",
+  "N4-Q094": "SZ-02",
+  "N4-Q095": "SZ-15",
+  "N4-Q096": "SZ-02",
+  "N4-Q097": "SZ-07",
+  "N4-Q098": "SZ-12"
+ },
+ "cut": [
+  "Phenobarbital 20 mg/kg and lacosamide as alternative second-line drugs: no library question keys them; only distractors.",
+  "Paediatric and rectal/buccal/intranasal benzodiazepine doses (midazolam 5 mg IM for 13–40 kg, rectal diazepam): no question asks them.",
+  "Maximum doses of fosphenytoin (1500 mg PE) and valproate (3000 mg), and valproate target level 80–100 µg/mL: only the levetiracetam maximum is asked.",
+  "Inhaled anaesthetics, hypothermia, electroconvulsive therapy and surgery for super-refractory status: never keyed; ketamine, ketogenic diet and perampanel are.",
+  "Thiopental as a separate row: same class and behaviour as pentobarbital; banks ask pentobarbital.",
+  "Perampanel dose (2–10 mg/day) and its liver-enzyme monitoring; brivaracetam and clobazam mechanisms: only the AMPA-blocker identity is asked.",
+  "NORSE second-line immunotherapy detail (rituximab, cyclophosphamide timing) and antibody list (LGI1, GAD65): one line kept, rest not asked.",
+  "Seizure prophylaxis after subarachnoid haemorrhage and after craniotomy: no library question; belongs with the SAH cards.",
+  "Salzburg EEG criteria for NCSE and the full ictal-interictal continuum vocabulary (GPDs, LRDA): beyond what any question needs.",
+  "Cortical spreading depolarisation and intracranial EEG (mentioned in one explanation): not asked.",
+  "Eclampsia detail (Pritchard IM regimen, magnesium serum levels by sign, PRES imaging): belongs to the obstetric deck and N3; only drug of choice and the calcium antidote are kept.",
+  "Stevens-Johnson syndrome from phenytoin, phenytoin and cortisol metabolism, purple-glove syndrome: asked in dermatology/endocrine questions, out of scope here.",
+  "Tricyclic overdose ECG criteria, lithium dialysis thresholds, local anaesthetic toxicity sequence: toxicology deck; one row keeps the seizure rule.",
+  "Psychogenic non-epileptic seizures: appears only as a distractor.",
+  "Ethosuximide, lamotrigine and other chronic-epilepsy drug choices; ILAE seizure classification: not ICU questions.",
+  "Temporal lobectomy trial numbers and other surgery types (laser ablation, VNS): one line on surgery is enough for the NEET fact."
+ ],
+ "notes": "CARD COUNT: 15 cards against a budget of about 10. Coverage won: 64 of the 98 pulled questions are in scope and they spread over 15 distinct chunks; the two most merged cards (SZ-02 ladder, SZ-11 causes) already carry 7 and 12 questions. Only SZ-15 is marked plus. FOUNDATIONS: SZ-01 (GABA-A lost, NMDA gained; excitation vs inhibition) serves blocks 1, 3 and 4; block 2 has its own (SZ-05). Blocks 3 and 4 therefore open without a foundation card, and their why lines tie back to SZ-01. REAL NEET: levetiracetam over phenytoin = SZ-08 row 2 and trap (mechanism built in SZ-05); mesial temporal sclerosis = SZ-14. TRAP 'from': the library has no question numbers, so source name + cohort % are used; cohort 0 = no data, so % omitted. Two traps cite questions that are not in questions.json but are cited in cards.json watch lines: SZ-09 (DocT GT 4 Q144, 47%, commonest NCSE sign) and SZ-10 (DocT Group GT 2 Open for All Q150, 25%, LPDs keyed supportive care). SZ-06 'both missed it' for absence status comes from the brief, not from your_result (blank). BANK KEYS OVERRULED: none. BANK KEYS KEPT BUT QUALIFIED: (1) N4-Q024 keys 'finish lorazepam to 0.1 mg/kg, then fosphenytoin 15 mg/kg'; the standard load is 20 mg PE/kg (ESETT, AES 2016). SZ-02 teaches 20 and uses the question only for 'finish the benzodiazepine dose first'. (2) N4-Q049's explanation gives levetiracetam 20–30 mg/kg; SZ-02 teaches 60 mg/kg, max 4500 mg (ESETT; matches N4-Q015 and N4-Q096). Key (midazolam infusion) unchanged. (3) N4-Q019 keys pyridoxine 6 g over 6 min (Irwin and Rippe: 1 g/min). Other texts give 0.5–1 g/min; SZ-11 says 'given fast' and names the keyed rate. (4) N4-Q072 keys ketogenic diet over IV steroids for FIRES. The 2022 international NORSE/FIRES consensus recommends first-line immunotherapy within 72 h and ketogenic diet within the first week; SZ-04 teaches both and gives the option rule. (5) N4-Q073 keys NCSE for PLEDs, while the GT2-open question cited on card SSC-19 keys supportive care for LPDs without clinical seizure. SZ-10 teaches LPDs as a focal-lesion pattern on the ictal-interictal continuum with the treat-as-seizure criteria, and gives the option rule. (6) N4-Q062 keys amiodarone + magnesium for arrest in eclampsia. Kept; note AHA maternal-arrest guidance says that if she arrests while already on a magnesium infusion, stop it and give calcium. The stem does not say she was on magnesium, so the card does not add this. (7) N4-Q003 cites AHA/ASA 2015; the 2022 AHA/ASA ICH guideline says the same (prophylactic antiseizure drugs give no benefit). (8) N4-Q075 calls pyridoxine-dependent epilepsy a 'B6-dependent GABA synthesis defect'; the gene defect is ALDH7A1 (antiquitin), which inactivates pyridoxal phosphate and so lowers GABA synthesis. The card's why line uses the simplified chain. (9) N4-Q032: IDSA 2017 lists cefepime, ceftazidime or meropenem; the key (ceftazidime) rests only on cefepime's seizure risk, which is what SZ-12 teaches; the regimen itself belongs to N2. FACTS ADDED BEYOND THE BANKS (current guidance): severe TBI prophylaxis for 7 days only (Brain Trauma Foundation 4th edition); no primary prophylaxis in brain tumour (AAN / SNO-EANO 2021); drug-resistant epilepsy = failure of two drugs (ILAE 2010); propofol infusion syndrome threshold 4 mg/kg/h for over 48 h; 3% saline bolus for hyponatraemic seizures; carbapenem-valproate interaction; ILAE 2015 time points (5 and 30 min). DENSITY: SZ-06 has 7 if-then rows (section 1 maximum was 6) with short cells; SZ-11 and SZ-03 are the densest by characters and stay under NM-23. OUT OF SCOPE (34): N4-Q002 radiation; Q010 tumour lysis; Q011 ifosfamide (N3); Q014, Q083 toxoplasmosis, Q017, Q037 HSV, Q038 malaria, Q039, Q061 cryptococcus, Q041, Q092 nocardia (all N2); Q025 critical illness myopathy (N1); Q026, Q040, Q042, Q052, Q065, Q084 PRES (N3); Q027 MELAS diagnosis (N3); Q029 herniation (N5); Q030 osmotic demyelination (N3); Q034 SIADH work-up; Q035 steroid insufficiency; Q036 childhood hypoglycaemia; Q044 SJS/TEN; Q050 methamphetamine hypertension; Q051 amniotic fluid embolism; Q053 hypocalcaemia in pancreatitis, Q054 dialysis disequilibrium (N3 metabolic); Q056, Q063 phaeochromocytoma; Q090 hyperosmolar state; Q093 lead encephalopathy. BORDERLINE KEPT IN SCOPE as toxin or drug-provoked seizures and answered by one row each: Q001, Q004, Q021 flumazenil; Q098 naloxone; Q018 lamotrigine; Q045 tricyclic (bicarbonate); Q064 lithium; Q089 local anaesthetic; Q095 strychnine; Q023 aspiration after seizure."
+}

@@ -1,0 +1,175 @@
+{
+ "verdict": "Sound draft with one provenance problem and one pharmacology error. 18 fixes: 5 error, 2 outdated, 11 unclear, 0 style. Errors: CVT MR venography presented as real NEET 2025 (divider facts_line and EN-14 trap; unconfirmed, reworded to the DocT 2025 Recall paper), nitroprusside 'cyanide' in kidney failure (it is thiocyanate), MELAS expansion. All recalled guideline figures checked and correct. Apply the fixes and the section is fit to ship.",
+ "fixes": [
+  {
+   "card": "SECTION",
+   "field": "section.facts_line",
+   "find": "Wernicke thiamine dose, and venous thrombosis imaging",
+   "replace": "Wernicke thiamine dose",
+   "severity": "error",
+   "source": "N3/cards.json real_neet (thiamine only); N*/questions.json source \"NEET-SS Critical Care Group 2025 Recall\" is a DocT paper",
+   "reason": "The MR venography item rests only on an old card's watch line ('Recall25 Q50'). It is not in the verified real-NEET list and no CVT question exists in any provided pull, so the divider must not count it as real NEET. why_here makes no CVT claim and needs no change."
+  },
+  {
+   "card": "EN-14",
+   "field": "trap",
+   "find": "NEET 2025 recall asked the test",
+   "replace": "DocT's 2025 Recall paper asked the test",
+   "severity": "error",
+   "source": "N3/cards.json real_neet; old card TU-NEURO|SSC-15 watch line",
+   "reason": "Unconfirmed as a real NEET item; attribute to the DocT recall paper."
+  },
+  {
+   "card": "EN-14",
+   "field": "trap",
+   "find": "NEET-SS 2025 recall Q50",
+   "replace": "DocT 2025 Recall paper Q50",
+   "severity": "error",
+   "source": "N3/cards.json real_neet; old card TU-NEURO|SSC-15 watch line",
+   "reason": "Same: 'Recall25' is DocT's reconstruction paper, not the verified real-NEET list."
+  },
+  {
+   "card": "EN-10",
+   "field": "a",
+   "find": "Nitroprusside's cyanide builds up in kidney failure",
+   "replace": "Nitroprusside's breakdown product thiocyanate builds up in kidney failure",
+   "severity": "error",
+   "source": "Goodman & Gilman 14e; Nitropress prescribing information; ACC/AHA 2017 hypertension guideline table of IV agents",
+   "reason": "Cyanide is converted to thiocyanate, which the kidney excretes: renal failure causes thiocyanate toxicity. Cyanide itself accumulates with high doses or liver impairment."
+  },
+  {
+   "card": "EN-15",
+   "field": "q",
+   "find": "mitochondrial encephalopathy, lactic acidosis",
+   "replace": "mitochondrial encephalomyopathy, lactic acidosis",
+   "severity": "error",
+   "source": "Harrison 21e; GeneReviews MELAS",
+   "reason": "The M in MELAS is encephalomyopathy (muscle is involved, hence ragged-red fibres in line d)."
+  },
+  {
+   "card": "EN-09",
+   "field": "a",
+   "find": "Dexamethasone 10 mg IV, then 4 mg every 6 hours.",
+   "replace": "Dexamethasone 10 mg IV, then 4 mg every 6 hours for severe symptoms; 4–8 mg a day is enough for milder ones.",
+   "severity": "outdated",
+   "source": "CNS guideline 2019 (Ryken) and ASCO-SNO-ASTRO 2021 brain metastases; EANO-ESMO 2021",
+   "reason": "16 mg/day is now reserved for severe symptoms or mass effect; 4–8 mg/day is recommended for mild to moderate symptoms. The card regimen is right for the trap stem (vomiting, hemiparesis) and matches DocT."
+  },
+  {
+   "card": "EN-12",
+   "field": "a",
+   "find": "Over 3 cm, or brainstem compression",
+   "replace": "Over 3 cm (about 15 mL), or brainstem compression",
+   "severity": "outdated",
+   "source": "AHA/ASA 2022 spontaneous ICH guideline",
+   "reason": "The 2022 guideline states the threshold as volume 15 mL or more; an option may use either figure."
+  },
+  {
+   "card": "EN-06",
+   "field": "a",
+   "find": "Disoriented, inappropriate behaviour",
+   "replace": "Disoriented **for time**, inappropriate behaviour",
+   "severity": "unclear",
+   "source": "AASLD/EASL 2014 (Vilstrup), Table 2 West Haven criteria",
+   "reason": "Grade 2 is disorientation for time; disorientation for place is grade 3. The step now agrees with the trap, which already explains the DocT mismatch."
+  },
+  {
+   "card": "EN-02",
+   "field": "trap",
+   "find": "Most chose \\\"rapid deterioration\\\" or \\\"non-focal examination\\\".",
+   "replace": "\\\"Rapid deterioration\\\" is the tempting wrong option; a non-focal examination belongs to the metabolic side.",
+   "severity": "unclear",
+   "source": "N3-Q037 (questions.json has cohort % right only, no option split)",
+   "reason": "The file does not record which wrong options people chose, so \"most chose\" is unsupported."
+  },
+  {
+   "card": "EN-03",
+   "field": "trap",
+   "find": "Oral or 100 mg doses are the wrong options.",
+   "replace": "Oral or 100 mg doses are too little.",
+   "severity": "unclear",
+   "source": "N3/cards.json real_neet; RCP 2001 / NICE CG100; EFNS 2010",
+   "reason": "The real-NEET item records only the answer, not its distractors. The dose itself (500 mg IV three times daily for 3 days, then 250 mg daily) is the Royal College of Physicians regimen and is correct."
+  },
+  {
+   "card": "EN-04",
+   "field": "a",
+   "find": "Sodium under 105–110",
+   "replace": "Sodium **105 or below**",
+   "severity": "unclear",
+   "source": "US expert panel 2013 (Verbalis, Am J Med); European guideline 2014 (Spasovski)",
+   "reason": "The panel defines high risk as sodium 105 mmol/L or below plus alcohol use, malnutrition, hypokalaemia or advanced liver disease; a range is not a threshold."
+  },
+  {
+   "card": "EN-14",
+   "field": "why",
+   "find": "Heparin reopens the outflow, so it treats the bleed.",
+   "replace": "Heparin stops the clot growing so the vein can reopen; that treats the cause of the bleed.",
+   "severity": "unclear",
+   "source": "ESO 2017 CVT guideline; AHA 2024 CVT scientific statement",
+   "reason": "Heparin does not dissolve clot; it prevents extension while the body recanalises the sinus."
+  },
+  {
+   "card": "EN-14",
+   "field": "a",
+   "find": "**empty delta sign** with contrast",
+   "replace": "**empty delta sign** with contrast (dark clot inside the bright triangular sinus wall)",
+   "severity": "unclear",
+   "source": "Osborn, Brain imaging",
+   "reason": "Term used without being built."
+  },
+  {
+   "card": "EN-05",
+   "field": "a",
+   "find": "placed (TIPS)",
+   "replace": "placed (TIPS, a stent joining the portal and hepatic veins)",
+   "severity": "unclear",
+   "source": "Brief rule: no term before it is built",
+   "reason": "TIPS is never expanded."
+  },
+  {
+   "card": "EN-08",
+   "field": "a",
+   "find": "usually OTC deficiency",
+   "replace": "usually ornithine transcarbamylase (OTC) deficiency",
+   "severity": "unclear",
+   "source": "Brief rule: no term before it is built",
+   "reason": "OTC is never expanded."
+  },
+  {
+   "card": "EN-13",
+   "field": "why",
+   "find": "it stops making ACTH",
+   "replace": "it stops making ACTH, the hormone that drives cortisol",
+   "severity": "unclear",
+   "source": "Brief rule: no term before it is built",
+   "reason": "Links the why line to answer d (sudden cortisol lack)."
+  },
+  {
+   "card": "EN-13",
+   "field": "a",
+   "find": "After postpartum haemorrhage it is called Sheehan syndrome.",
+   "replace": "After postpartum haemorrhage the pregnancy-enlarged gland infarcts: Sheehan syndrome.",
+   "severity": "unclear",
+   "source": "Williams Endocrinology 14e; Harrison 21e",
+   "reason": "Sheehan syndrome is infarction of the normal, pregnancy-enlarged pituitary, not bleeding into an adenoma; the old wording read as if it were."
+  },
+  {
+   "card": "EN-18",
+   "field": "a",
+   "find": "\"Physostigmine\"",
+   "replace": "\"Physostigmine (not if the QRS is wide, as with tricyclics)\"",
+   "severity": "unclear",
+   "source": "Goldfrank's Toxicologic Emergencies 11e",
+   "reason": "The Drug row lists tricyclics; physostigmine is avoided in tricyclic overdose with conduction delay."
+  }
+ ],
+ "ok_cards": [
+  "EN-01",
+  "EN-07",
+  "EN-11",
+  "EN-16",
+  "EN-17"
+ ],
+ "notes": "VERIFIED CORRECT AS WRITTEN. Hepatic encephalopathy precipitants: AASLD/EASL 2014 Table 3 lists, for episodic HE in decreasing frequency, infections, GI bleeding, diuretic overdose, electrolyte disorder, constipation (for recurrent HE electrolyte disorder comes first, GI bleeding last); the writer's overrule of DocT N3-Q019 and its naming of the DocT key are right. Lactulose 25 mL every 1-2 h then 2-3 soft stools, rifaximin 550 mg twice daily add-on, Bass NEJM 2010: correct. West Haven: grade 1 oriented, grade 2 lethargy/apathy, disoriented for time, asterixis, grade 3 somnolence to semi-stupor, responsive, disoriented for place, grade 4 coma; overt = 2-4: correct after the one-word fix. ODS: 8-10 mmol/L per 24 h with 8 in high risk and a 4-6 goal matches the US panel 2013 and European 2014 limits and the DocT key; re-lowering with desmopressin plus 5% dextrose correct. Thiamine 500 mg IV three times daily for 3 days then 250 mg daily (RCP), triad in under a fifth (Harper, 16%), thiamine with or before glucose without delaying glucose: correct. PRES: hypertension in about 70-80%, MAP reduction no more than 25% in the first hours, nicardipine or labetalol first-line, fenoldopam named as DocT key: correct. ASTCT 2019: CRS graded on fever, hypotension, hypoxia; ICANS on ICE score (4 orientation, 3 naming, 1 commands, 1 writing, 1 attention), consciousness, seizures (also motor findings and oedema, reasonably cut); tocilizumab for CRS, dexamethasone 10 mg every 6 h and anakinra for ICANS: correct. CVT: MRI with MR venography or CT venography, heparin despite haemorrhage with LMWH preferred (ESO 2017), then warfarin or dabigatran 3-12 months (RE-SPECT CVT; AHA 2024 accepts DOACs), craniectomy for herniation: correct. Endovascular rescue is kept as an option although TO-ACT found no routine benefit; the card does not overstate it. Pituitary apoplexy hydrocortisone 100 mg then 50 mg six-hourly (UK 2011 guidance), methylene blue 50 mg every 4 h, m.3243A>G 80%, CSF 20 mL/h and 150 mL, ETV site: correct. PROVENANCE. 'Recall25 Q50' could not be confirmed: N3/cards.json real_neet holds only the thiamine item, and no CVT or venography question exists in any N2-N8 questions.json. The source string 'NEET-SS Critical Care Group 2025 Recall' in the pulls is a DocT paper, so the claim is reworded to that. section.why_here contains no CVT claim and is unchanged. TRAP 'from' AUDIT. Every other trap matches its question's source and cohort: EN-02 Q037 41%; EN-03 Q009 93% Naven right; EN-04 Q018 51%; EN-06 Q062 54% and Q049 31%; EN-07 Q030 25% and Q019 80%; EN-09 Q012 (no cohort) and Q050 63%; EN-10 N4-Q052 (HT guessed wrong), Q056, N4-Q042 57%; EN-11 Q059; EN-12 Q061 48% and Q074 74%; EN-13 Q060 39% and N5-Q024 87% Naven guessed wrong; EN-15 Q025 22%; EN-16 Q010 57% and Q055; EN-17 Q008 60% both guessed; EN-18 Q076 51%. LEFT ALONE ON PURPOSE. EN-02 uraemia 'GABA transmission blocked' and 'hyponatraemia most common' are taught as DocT keys and are defensible. EN-16 carbon monoxide: delayed injury is mainly white matter, but the question keys bilateral globus pallidus and the card says only that. EN-08 nitrogen scavengers and arginine are urea-cycle treatments used empirically in non-cirrhotic hyperammonaemia; acceptable in an 'any cause, severe' row. No mnemonics found. No answer goes materially beyond its stem."
+}

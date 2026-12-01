@@ -1,0 +1,655 @@
+{
+ "section": {
+  "code": "N8",
+  "title": "Coma, brain death, cord and bedside signs",
+  "why_here": "The real NEET-SS asked this area five times in two years: GCS motor score 3, Brown-Séquard, Bell's palsy and Griesinger sign in 2024, Gerstmann syndrome in 2025. None of these appeared in the four recent DocT papers. Those papers asked coma, post-arrest prognosis and cord injury 6 times: Naven lost the SSEP question and the MAP goal in neurogenic shock, and HT lost both coma questions. The library had only five cards here, so this section builds consciousness and the cord from the start and turns each repeated question into a rule.",
+  "inside": [
+   "Consciousness and its scores",
+   "Brain death and post-arrest prognosis",
+   "The spinal cord",
+   "Bedside signs the real paper asks"
+  ],
+  "facts_line": "6 DocT paper questions · 5 real NEET-SS questions (4 in 2024, 1 in 2025) · 28 library questions covered · 17 cards"
+ },
+ "blocks": [
+  {
+   "title": "Consciousness and its scores",
+   "cards": [
+    {
+     "id": "CB-01",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Arousal and awareness",
+     "q": "Consciousness.\na Which two things make it up, and where does each live?\nb What must be damaged to cause coma?\nc How do structural and metabolic coma differ at the bedside?\nd What still works in brain death?",
+     "a": [
+      "a **Arousal** (being awake, eyes open): the reticular activating system, a net of cells in the upper pons and midbrain that wakes the cortex through the thalamus. **Awareness** (content): both cerebral hemispheres.",
+      "b The **upper brainstem**, or **both hemispheres** together. One hemisphere alone causes coma only when it swells and presses on the brainstem.",
+      "c A **structural** lesion hits one place: asymmetric signs, a fixed pupil. A **metabolic or toxic** cause bathes the whole brain: symmetric signs, reactive pupils, tremor and jerks.",
+      "d Nothing above the spinal cord. The **cord** itself still works, so its reflexes remain."
+     ],
+     "click": "Coma means the brainstem's wake-up system or both hemispheres have failed, so every coma examination asks first whether the brainstem still works.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "CB-02",
+     "type": "compare",
+     "verb": "RECALL",
+     "title": "Glasgow Coma Scale",
+     "q": "Glasgow Coma Scale (GCS): give the eye, verbal and motor response for each score.",
+     "a": {
+      "cols": [
+       "Score",
+       "Eye (4)",
+       "Verbal (5)",
+       "Motor (6)"
+      ],
+      "same": "Best response in each part, total **3–15**. **8 or less** = severe: protect the airway. Children use a modified scale: still 15 points, verbal still 5, with age-fitted words. In infants it is **not validated for prognosis**.",
+      "rows": [
+       [
+        "6",
+        "—",
+        "—",
+        "**Obeys** commands"
+       ],
+       [
+        "5",
+        "—",
+        "Oriented",
+        "**Localises**: hand reaches the painful spot"
+       ],
+       [
+        "4",
+        "Open on their own",
+        "Confused sentences",
+        "**Normal flexion**: pulls away quickly"
+       ],
+       [
+        "3",
+        "Open to voice",
+        "Words only",
+        "**Abnormal flexion (decorticate)**: arms bend slowly onto the chest, legs straighten"
+       ],
+       [
+        "2",
+        "Open to pain",
+        "Sounds only",
+        "**Extension (decerebrate)**: arms straighten and turn inward"
+       ],
+       [
+        "1",
+        "None",
+        "None",
+        "None"
+       ]
+      ]
+     },
+     "why": "Decorticate posture means damage above the midbrain. Decerebrate means the midbrain or upper pons is hit, so it is deeper and scores lower.",
+     "trap": {
+      "text": "The real paper asked M3 directly: **abnormal flexion (decorticate)**. Extension (decerebrate) is M2; localising is M5. In children the wrong statement was \"valid as a prognostic score\".",
+      "from": "NEET-SS 2024 recall · DocT Group GT (PYQ-based) · DocT QBank Pediatric Critical Care · 50% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "CB-03",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "FOUR score",
+     "q": "FOUR score (Full Outline of UnResponsiveness): four parts, each scored 4 to 0. Give the scores for\na Eye\nb Motor\nc Brainstem\nd Respiration",
+     "a": [
+      "a 4 tracks or blinks to command; 3 open, not tracking; 2 opens to **loud voice**; 1 opens to **pain**; 0 stays closed.",
+      "b 4 thumbs-up, fist or peace sign; 3 **localises**; 2 flexion; 1 extension; 0 none, or generalised myoclonic status.",
+      "c 4 pupil and corneal reflexes present; 3 one pupil wide and fixed; 2 pupil **or** corneal absent; 1 both absent; 0 pupil, corneal and cough absent.",
+      "d 4 not intubated, regular; 3 not intubated, Cheyne-Stokes; 2 not intubated, irregular; 1 **breathes above ventilator rate**; 0 at ventilator rate or apnoea."
+     ],
+     "why": "It drops the verbal part and adds brainstem reflexes and breathing. So it still works in an intubated patient, and it can show a failing brainstem.",
+     "trap": {
+      "text": "Opens eyes to pain, localises, pupils and corneals present, breathes above the ventilator: DocT keys **12**, scoring eye 2 and respiration 3. On the published scale it is 1 + 3 + 4 + 1 = **9**, which was not offered. Learn the real scale; if the same options return, mark 12.",
+      "from": "DocT Group GT 2"
+     },
+     "plus": true
+    },
+    {
+     "id": "CB-04",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Reading the comatose patient",
+     "q": "An unresponsive patient: what does each bedside finding tell you?",
+     "a": {
+      "rows": [
+       [
+        "Symmetric signs, **reactive pupils**, tremor, jerks, flapping hands (asterixis), level that waxes and wanes",
+        "**Metabolic or toxic** coma"
+       ],
+       [
+        "**Asymmetric** motor response, or **one pupil large and fixed**",
+        "**Structural** lesion: image now. The pupil means the third nerve is squeezed by a shifting hemisphere."
+       ],
+       [
+        "Head turned briskly (doll's eyes, oculocephalic reflex): eyes swing **opposite** to the turn",
+        "**Brainstem intact** (pons and midbrain)"
+       ],
+       [
+        "Same test: eyes stay **fixed** in the head",
+        "**Brainstem dysfunction**"
+       ],
+       [
+        "Cold water in one ear: both eyes drift slowly **toward that ear**, no nystagmus",
+        "True coma with a working brainstem. No movement at all: brainstem failed."
+       ],
+       [
+        "**Resists eyelid opening**; eyes turn to the ground on either side; cold water gives **nystagmus**",
+        "**Psychogenic unresponsiveness**: the fast beat of nystagmus needs an awake cortex"
+       ]
+      ]
+     },
+     "why": "These reflexes run through the pons and midbrain, beside the wake-up system. If they work, the coma comes from the hemispheres or from a diffuse cause.",
+     "trap": {
+      "text": "Unresponsive after stress, resists eyelid opening, caloric nystagmus: a third missed it; akinetic mutism and unresponsive wakefulness (both on the next card) were offered. Neither resists the examiner. In the metabolic-looking patient, the finding that points to a structural lesion is **asymmetric motor involvement**, not asterixis.",
+      "from": "DocT GT 4 · DocT GT 5 · 64% right · DocT Group GT 8"
+     },
+     "plus": false
+    },
+    {
+     "id": "CB-05",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "States that look like coma",
+     "q": "Compare coma with the states that follow or mimic it: is the patient awake, is the patient aware, and what marks each state?",
+     "a": {
+      "cols": [
+       "State",
+       "Awake (eyes open)",
+       "Aware",
+       "Marker"
+      ],
+      "same": "All are unresponsive at first glance. Ask two things: are the eyes open, and is there any sign of awareness?",
+      "rows": [
+       [
+        "Coma",
+        "No",
+        "No",
+        "Eyes closed, cannot be roused"
+       ],
+       [
+        "Vegetative state (unresponsive wakefulness)",
+        "**Yes**, with sleep–wake cycles",
+        "**No**",
+        "Reflex movements only; eyes do not track"
+       ],
+       [
+        "Minimally conscious state",
+        "Yes",
+        "**Partly**",
+        "**Inconsistent but repeatable**: tracks, smiles to voices, obeys now and then"
+       ],
+       [
+        "Locked-in syndrome",
+        "Yes",
+        "**Fully**",
+        "Front of pons destroyed (basilar clot): limbs and speech lost; **blink and vertical gaze** remain; EEG normal"
+       ],
+       [
+        "Akinetic mutism",
+        "Yes",
+        "Yes, but no drive",
+        "Both medial frontal lobes: eyes track; no speech or movement, yet not paralysed"
+       ],
+       [
+        "Brain death",
+        "No",
+        "No",
+        "No brainstem reflexes, no breathing"
+       ]
+      ]
+     },
+     "why": "Arousal lives in the brainstem and awareness in the hemispheres, so one can survive without the other. Locked-in keeps both and loses only the motor output.",
+     "trap": {
+      "text": "Quadriplegic and mute but blinking and looking up and down to command is **locked-in**, not brain death or akinetic mutism: the patient hears everything. Tracking with inconsistent commands is **minimally conscious**, not vegetative.",
+      "from": "DocT GT 4 Q47 · DocT Grand Test 1 Q87 · DocT QBank Brain Death Q5"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Brain death and post-arrest prognosis",
+   "cards": [
+    {
+     "id": "CB-06",
+     "type": "ladder",
+     "verb": "SEQUENCE",
+     "title": "Certifying brain death",
+     "q": "Brain death: give the steps from suspicion to certification, with the numbers and the Indian legal rule.",
+     "a": {
+      "steps": [
+       "**Cause** known and irreversible; imaging explains the coma.",
+       "**Clear the confounders**: core temperature **36 °C or more**; systolic pressure 100 mmHg or more; no sedatives or muscle relaxants left; sodium, glucose and acid–base corrected.",
+       "**Coma**: no eye opening and no limb response to pain, apart from spinal reflexes.",
+       "**All brainstem reflexes absent**: pupils, corneal, doll's eyes, cold-water test, gag, cough.",
+       "**Apnoea test (mandatory)**: pre-oxygenate, disconnect, give oxygen down the tube, watch 8–10 min. **Positive** = no breath with PaCO₂ **60 mmHg or more, or 20 above baseline** (the rule DocT keys). AAN 2023 asks for **both**, with pH under 7.30. Stop if pressure or saturation falls.",
+       "**Ancillary test** only when steps 3–5 cannot be completed: a blood-flow test. Four-vessel angiography is the reference; radionuclide scan and transcranial Doppler are alternatives. EEG is the older ancillary test and DocT still lists it; AAN 2023 no longer accepts it.",
+       "**India (Transplantation of Human Organs Act 1994)**: a board of **four doctors** certifies: hospital in-charge, an independent specialist, a neurologist or neurosurgeon, and the treating doctor. India certifies **brain-stem death**: the whole set, apnoea test included, is done **twice, at least 6 hours apart**, and recorded on **Form 10**."
+      ]
+     },
+     "why": "Brain death is a clinical diagnosis: coma, no brainstem reflexes, no breathing. Each step removes one thing that could imitate a dead brainstem.",
+     "trap": {
+      "text": "Reflexes absent, apnoea test positive at PaCO₂ 62, no confounders: what else is required? DocT keys **two clinical examinations by different physicians**. EEG and a repeat apnoea test after 24 hours were the other options; neither is required. India repeats the whole set at 6 hours, not 24. \"Apnoea test not mandatory\" is the false statement.",
+      "from": "DocT QBank Brain Death · DocT GT 6 · 57% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "CB-07",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Brain death stems",
+     "q": "A brain death question: what do you conclude or do in each situation?",
+     "a": {
+      "rows": [
+       [
+        "**Triple flexion** of the legs (hip, knee and ankle bend when the sole is hurt), tendon jerks, or **Lazarus sign** (arms flex and rise after disconnection)",
+        "**Compatible with brain death**: spinal reflexes. Do not add a test."
+       ],
+       [
+        "Decerebrate posturing, facial movement to limb pain, seizures on EEG, any pupil, corneal or cough reflex",
+        "**Not brain death**: each needs living brainstem or cortex"
+       ],
+       [
+        "Midazolam or fentanyl still running, or core temperature 30 °C",
+        "**Fix it first**: stop the drugs and wait, rewarm to **36 °C**. No apnoea test, no EEG, no declaration yet."
+       ],
+       [
+        "Apnoea test **cannot be done or finished** (unstable pressure, facial fractures)",
+        "**Ancillary flow test**. No flow plus a consistent examination = brain death."
+       ],
+       [
+        "Apnoea test finished: PaCO₂ 40 → 58, no breath",
+        "**Negative** (not diagnostic): under 60 and rise under 20. Reconnect; repeat later."
+       ],
+       [
+        "GCS 3 and a CT with lost grey–white contrast and effaced ventricles",
+        "The CT diagnosis is **global cerebral oedema**. Brain death is never read from a CT."
+       ]
+      ]
+     },
+     "why": "The cord survives when the brain dies, so cord reflexes prove nothing. Any response that must pass through the brainstem rules brain death out.",
+     "trap": {
+      "text": "All reflexes absent, PaCO₂ rose 20, only triple flexion in the legs: DocT keys **consistent with brain death**. The tempting options said the movement excludes it or that an ancillary test is needed. With an unfinished apnoea test and a scan showing no brain activity, the key is \"meets criteria, ancillary test supports\".",
+      "from": "DocT Group GT 1 (Open for All) · 59% right · DocT Group GT 2 (Open for All) · 56% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "CB-08",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Prognosis after cardiac arrest",
+     "q": "A patient is still comatose after cardiac arrest. Predicting a poor outcome:\na When is it judged?\nb What is the SSEP finding?\nc Which other findings count?\nd How many are needed?",
+     "a": [
+      "a At **72 hours or later**, sedation cleared and temperature normal, in a patient who still does not obey commands (motor score under 6 in the 2025 update; 3 or less in 2021).",
+      "b SSEP (somatosensory evoked potential): shock the median nerve at the wrist and record the **N20** wave over the sensory cortex. **N20 absent on both sides** predicts a poor outcome. Valid from 24 hours; sedation barely changes it.",
+      "c No pupil **and** no corneal reflex at 72 hours; **status myoclonus** (continuous generalised jerks) within 72 hours; a flat or burst-suppression EEG after 24 hours; high neuron-specific enolase (a blood marker of dead neurons); widespread injury on CT or MRI.",
+      "d **At least two**. No single test decides (ERC–ESICM 2021, same in 2025)."
+     ],
+     "why": "Lack of oxygen hits the cortex first. An absent N20 on both sides shows the signal no longer reaches the cortex at all.",
+     "trap": {
+      "text": "SSEP at 36 hours: only **bilateral absence** of N20 counts. One-sided loss may be a local lesion; a late or small N20 is still a response.",
+      "from": "DocT Group GT 1 Dec · 75% right · Naven guessed wrong"
+     },
+     "plus": false
+    },
+    {
+     "id": "CB-09",
+     "type": "ifthen",
+     "verb": "CLASSIFY",
+     "title": "Donation after circulatory death",
+     "q": "Organ donation after circulatory death: which donor type or Maastricht class fits each situation?",
+     "a": {
+      "rows": [
+       [
+        "Severe brain injury, **not brain dead**; family withdraws life support and offers organs",
+        "**Circulatory death donor** (DCD). Organs are taken only after the heart stops and death is confirmed."
+       ],
+       [
+        "Found dead, or dead on arrival",
+        "Maastricht **I** (uncontrolled)"
+       ],
+       [
+        "Resuscitation tried and failed",
+        "Maastricht **II** (uncontrolled)"
+       ],
+       [
+        "Planned withdrawal of life support, arrest awaited",
+        "Maastricht **III** (controlled): the usual ICU donor"
+       ],
+       [
+        "Cardiac arrest **in a brain-dead patient**",
+        "Maastricht **IV**"
+       ],
+       [
+        "Brain death certified, heart still beating",
+        "**Brain-dead donor**, not DCD"
+       ]
+      ]
+     },
+     "why": "Death is certified either by neurological criteria or by circulatory criteria. The donor is named after the criterion used.",
+     "trap": {
+      "text": "Positive apnoea test, then cardiac arrest: half picked another class. Arrest **after brain death** is class **IV**.",
+      "from": "DocT Group GT 7 · 50% right"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "The spinal cord",
+   "cards": [
+    {
+     "id": "CB-10",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Three tracts and two blood supplies",
+     "q": "The spinal cord in cross-section.\na Which tract carries movement, and where does it cross?\nb Which carries vibration and joint position?\nc Which carries pain and temperature?\nd Which arteries feed the cord?\ne How are arm and leg fibres arranged?",
+     "a": [
+      "a **Corticospinal tract**, at the side of the cord. It crossed in the medulla, so in the cord it serves the **same side**.",
+      "b **Dorsal columns**, at the back. They cross in the medulla: **same side** in the cord.",
+      "c **Spinothalamic tract**, at the front and side. Its fibres cross **inside the cord**, one or two segments above entry: **opposite side**.",
+      "d One **anterior spinal artery** feeds the front two-thirds: motor and spinothalamic. Two posterior arteries feed the dorsal columns.",
+      "e In the corticospinal and spinothalamic tracts, arm fibres lie nearest the centre; leg and sacral fibres lie outermost."
+     ],
+     "click": "Only pain and temperature have crossed inside the cord, so a lesion takes strength and position sense on its own side and pain on the other.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "CB-11",
+     "type": "map",
+     "verb": "LOCATE",
+     "title": "Cord syndromes",
+     "q": "For each incomplete cord syndrome, give the part damaged, the usual cause and the bedside picture.",
+     "a": {
+      "stations": [
+       {
+        "name": "Central cord",
+        "features": "**Hyperextension** in an older neck with spondylosis. **Arms weaker than legs**; sacral sensation spared. Commonest incomplete syndrome."
+       },
+       {
+        "name": "Anterior cord",
+        "features": "**Anterior spinal artery** infarct (aortic surgery, hypotension) or flexion injury. Paralysis and pain–temperature loss on both sides; **vibration and position kept**. Worst outlook."
+       },
+       {
+        "name": "Posterior cord",
+        "features": "Rare. **Vibration and position lost**; strength and pain kept. Vitamin B12 deficiency hits the same columns, and adds weakness."
+       },
+       {
+        "name": "Half cord (Brown-Séquard)",
+        "features": "Stab wound. **Same side**: weakness, vibration and position loss. **Opposite side**: pain and temperature loss. Best outlook."
+       },
+       {
+        "name": "Conus medullaris (tip of the cord, L1 vertebra)",
+        "features": "Sudden and **symmetric**. Saddle numbness, **early bladder and bowel failure**, mild leg weakness, little pain. Ankle jerks lost, knee jerks kept."
+       },
+       {
+        "name": "Cauda equina (nerve roots below the cord)",
+        "features": "Gradual and **asymmetric**. Severe root pain, floppy legs with **knee and ankle jerks lost**, saddle numbness, bladder fails late. Decompress urgently."
+       }
+      ]
+     },
+     "why": "Each syndrome is the foundation's map with one part removed. Central lesions reach arm fibres first; the outermost sacral fibres escape.",
+     "trap": {
+      "text": "The real paper asked Brown-Séquard: **same-side motor and proprioception, opposite-side pain and temperature**. In the library, a fall backwards in an elderly patient with arms weaker than legs and spared sacral sensation is **central cord**, not anterior cord.",
+      "from": "NEET-SS 2024 recall · DocT Group GT 9 · 83% right · HT guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "CB-12",
+     "type": "qa",
+     "verb": "DEFINE",
+     "title": "Cord injury words",
+     "q": "Spinal cord injury: what does each term mean?\na Neurogenic shock\nb Spinal shock\nc ASIA (American Spinal Injury Association) grades A to E\nd Priapism after trauma",
+     "a": [
+      "a A **circulatory** state: low blood pressure with a **slow heart** and warm skin. Injury at **T6 or above** cuts the sympathetic outflow (T1–L2); the vagus is unopposed.",
+      "b **Not** a circulatory state: all movement, sensation and **reflexes** below the injury are lost for days to weeks, then reflexes return.",
+      "c **A** complete: nothing in the lowest sacral segments (S4–5). **B** sensation only. **C** some movement, most key muscles under grade 3. **D** at least half are grade 3 or more. **E** normal.",
+      "d Unopposed parasympathetic flow: a sign of a severe, usually complete, high cord injury, even in an intubated patient."
+     ],
+     "why": "The sympathetic chain leaves the cord between T1 and L2. A lesion above T6 removes most of it, including the supply to the heart.",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "CB-13",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "MAP goal after cord injury",
+     "q": "Acute spinal cord injury: blood pressure.\na MAP goal and duration\nb Why is it set so high?\nc What if there is also a head injury?",
+     "a": [
+      "a **MAP 85–90 mmHg for 7 days** (ATLS; AANS/CNS 2013): the keyed answer. AO Spine 2024 widens it: at least 75–80, not above 90–95, for 3–7 days. No permissive hypotension.",
+      "b The injured cord has lost autoregulation, so its blood flow follows the pressure.",
+      "c Follow the **head injury** blood pressure targets."
+     ],
+     "why": "Low pressure adds ischaemia to the damaged tracts. Above 110 adds bleeding risk without benefit.",
+     "trap": {
+      "text": "Isolated T4 injury, bleeding excluded: DocT keys **85–90**; half missed it. 85–90 also lies inside the AO Spine 2024 range; 70–75 is below every floor.",
+      "from": "DocT Group GT 1 Dec · 49% right · Naven guessed wrong"
+     },
+     "plus": false
+    },
+    {
+     "id": "CB-14",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Acute cord injury care",
+     "q": "Acute spinal cord injury: what do you do or answer in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Low pressure with a slow heart after trauma",
+        "**Exclude bleeding first.** Fluids or blood, then noradrenaline; atropine for bradycardia."
+       ],
+       [
+        "Sensory level at mid-chest: which imaging?",
+        "**CT of the whole spine.** Head and neck alone miss the upper thoracic injuries that also cause neurogenic shock."
+       ],
+       [
+        "Timing of surgery",
+        "**Early decompression, within 24 hours**"
+       ],
+       [
+        "Methylprednisolone",
+        "**Not routine.** If high-dose steroids are given, bleeding from the gut rises: that patient most needs **stress ulcer prophylaxis**."
+       ],
+       [
+        "Tidal volume low although the phrenic nerve (C3–C5) is intact",
+        "**Parasternal intercostals** are paralysed: the chest wall is sucked in as the diaphragm descends. Abdominal muscles only serve cough."
+       ],
+       [
+        "Bladder, about day 4",
+        "Indwelling catheter first, then **intermittent catheterisation every 4–6 hours**, keeping volumes under 500 mL"
+       ]
+      ]
+     },
+     "why": "Below the injury the cord controls nothing: vessels, chest wall and bladder all go slack. Each row replaces one lost function.",
+     "trap": {
+      "text": "Neurogenic shock with a mid-chest level: the EXCEPT answer was **CT of head and neck**, because it is not enough. Most marked a correct step instead. For the bladder at day 4, only a third chose intermittent catheterisation; suprapubic catheter and waiting are wrong.",
+      "from": "DocT Group GT 1 (Open for All) · 28% right · DocT GT 2 · 36% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Bedside signs the real paper asks",
+   "cards": [
+    {
+     "id": "CB-15",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "The facial nerve path",
+     "q": "The facial nerve.\na What path do the motor fibres take?\nb Why does a stroke spare the forehead?\nc Which three branches leave inside the temporal bone?",
+     "a": [
+      "a Motor cortex → **facial nucleus in the pons**: the upper motor neuron (UMN). Nucleus → canal in the temporal bone → exit behind the ear → every face muscle on that side: the lower motor neuron (LMN).",
+      "b The part of the nucleus for the **forehead and eye closure** receives fibres from **both** hemispheres. The part for the lower face receives only the opposite one.",
+      "c A branch for **tears**; a branch to **stapedius**, the muscle that damps loud sound; and the **chorda tympani** for taste on the front two-thirds of the tongue."
+     ],
+     "click": "Above the nucleus the forehead is spared; a lesion of the nerve takes the whole half-face and, inside the bone, tears, sound damping and taste with it.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "CB-16",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Facial palsy: UMN vs Bell's",
+     "q": "Compare upper motor neuron facial weakness with lower motor neuron weakness (Bell's palsy).",
+     "a": {
+      "cols": [
+       "",
+       "UMN (stroke, tumour)",
+       "LMN (Bell's palsy)"
+      ],
+      "same": "Both: one corner of the mouth droops and the fold beside the nose flattens.",
+      "rows": [
+       [
+        "Forehead and eye",
+        "**Spared**: wrinkles, eye closes",
+        "**Lost**: no wrinkles, eye will not close"
+       ],
+       [
+        "Side of the lesion",
+        "Opposite hemisphere",
+        "Same-side nerve"
+       ],
+       [
+        "What comes with it",
+        "Arm weakness, speech trouble",
+        "**Loud sounds hurt (hyperacusis), taste loss**, dry eye, ache behind the ear"
+       ],
+       [
+        "Cause and onset",
+        "Vascular: seconds to minutes",
+        "Nerve swells in its bony canal (herpes simplex suspected): hours to 2 days"
+       ],
+       [
+        "Treatment",
+        "Stroke pathway",
+        "**Prednisolone within 72 hours**; antiviral may be added if severe, never alone; **eye drops and taping**"
+       ],
+       [
+        "Look-alikes",
+        "—",
+        "Ear vesicles: Ramsay Hunt (zoster). Both sides: Guillain-Barré, Lyme disease, sarcoid"
+       ]
+      ]
+     },
+     "why": "The forehead has a double supply above the nucleus, so only a nucleus or nerve lesion can weaken it.",
+     "trap": {
+      "text": "The real paper asked Bell's palsy: **whole half-face including the forehead**, with hyperacusis and taste loss. A spared forehead means a central lesion, not Bell's.",
+      "from": "NEET-SS 2024 recall"
+     },
+     "plus": false
+    },
+    {
+     "id": "CB-17",
+     "type": "ifthen",
+     "verb": "LOCATE",
+     "title": "Named signs and their lesions",
+     "q": "Where is the lesion for each bedside sign?",
+     "a": {
+      "rows": [
+       [
+        "Cannot write, cannot calculate, cannot name fingers, confuses left and right",
+        "**Gerstmann syndrome**: **dominant (usually left) parietal lobe, angular gyrus**"
+       ],
+       [
+        "Ignores the left half of space, cannot dress, denies the deficit",
+        "**Non-dominant (right) parietal lobe**"
+       ],
+       [
+        "Tender swelling over the mastoid, behind an **infected ear**",
+        "**Griesinger sign**: clot in the **sigmoid (lateral) venous sinus** has spread into the mastoid emissary vein"
+       ],
+       [
+        "Bruise over the mastoid a day or two after **head injury**",
+        "**Battle sign**: fracture of the skull base"
+       ],
+       [
+        "Slight lid droop, **small pupil**, dry face on one side",
+        "**Horner syndrome**: sympathetic path cut on that side: lateral medulla, cervical cord, lung apex, or carotid dissection (with neck pain)"
+       ],
+       [
+        "Full lid droop, **large pupil**, eye turned down and out",
+        "**Third nerve palsy**; in a comatose patient, a shifting hemisphere"
+       ]
+      ]
+     },
+     "why": "Each sign belongs to one structure. The setting, infection or trauma, separates the two mastoid signs.",
+     "trap": {
+      "text": "Two of these were real questions: **Gerstmann** (four deficits, dominant parietal) and **Griesinger** (mastoid oedema, lateral sinus thrombosis). The neighbours on this card are the options they hide among.",
+      "from": "NEET-SS 2025 recall · NEET-SS 2024 recall"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "N8-Q001": "CB-14",
+  "N8-Q004": "CB-03",
+  "N8-Q005": "CB-07",
+  "N8-Q006": "CB-13",
+  "N8-Q007": "CB-08",
+  "N8-Q009": "CB-07",
+  "N8-Q010": "CB-04",
+  "N8-Q011": "CB-07",
+  "N8-Q013": "CB-07",
+  "N8-Q016": "CB-07",
+  "N8-Q019": "CB-14",
+  "N8-Q021": "CB-04",
+  "N8-Q022": "CB-07",
+  "N8-Q024": "CB-06",
+  "N8-Q025": "CB-07",
+  "N8-Q026": "CB-07",
+  "N8-Q027": "CB-06",
+  "N8-Q028": "CB-07",
+  "N8-Q029": "CB-11",
+  "N8-Q030": "CB-14",
+  "N8-Q031": "CB-14",
+  "N8-Q032": "CB-07",
+  "N8-Q033": "CB-02",
+  "N8-Q034": "CB-09",
+  "N8-Q035": "CB-07",
+  "N8-Q036": "CB-04",
+  "N8-Q041": "CB-09",
+  "N8-Q042": "CB-02",
+  "NEET-2024 GCS M3": "CB-02",
+  "NEET-2024 Griesinger": "CB-17",
+  "NEET-2024 Brown-Séquard": "CB-11",
+  "NEET-2024 Bell's palsy": "CB-16",
+  "NEET-2025 Gerstmann": "CB-17"
+ },
+ "cut": [
+  "Delirium–lethargy–obtundation–stupor–coma ladder (existing card TU-NEURO SSC-22): its library questions (Grand Test 1 Q1, AIM1 Q147) are image-matching items at 89% and are not in this section's question file. First card to restore if the budget allows.",
+  "Psychogenic unresponsiveness as its own table (existing SSC-24: hand-drop test, EEG): folded into one row of CB-04, which answers the library question.",
+  "Pupil catalogue (pinpoint = pons or opioid, mid-position fixed = midbrain, bilateral fixed dilated = anoxia or anticholinergic): no in-scope question; only the one-sided fixed pupil and reactive metabolic pupils are kept.",
+  "Breathing patterns by level (Cheyne-Stokes, central hyperventilation, apneustic, ataxic) and herniation syndromes: no question here; herniation belongs to the ICP section.",
+  "Apnoea test procedure detail (baseline PaCO2 35–45, oxygen 6 L/min by catheter, abort thresholds, pH under 7.30) and drug-clearance rule (five half-lives): one line in CB-06 is enough for every question.",
+  "Ancillary test detail (EEG 30 minutes isoelectric, Doppler reverberating flow, hollow-skull sign) and conditions that mimic brain death (Guillain-Barré, high cord injury, baclofen): not asked.",
+  "Brain-dead donor care (hormone replacement, diabetes insipidus, targets) and Indian Form 10 details: not asked in these questions.",
+  "Post-arrest detail: temperature targets, NSE cut-off of 60 µg/L, EEG pattern names, Lance-Adams myoclonus, MRI diffusion thresholds: Q007 needs only bilateral N20 absence and the multimodal rule.",
+  "Maastricht class V and the no-touch interval before DCD retrieval: not asked; classes I–IV kept.",
+  "Acute cord injury extras from the existing HY4 NEU-12 card and bank lines: avoid hypotonic fluids, VTE prophylaxis within 72 hours, systemic hypothermia is experimental, autonomic dysreflexia: no in-scope question; CB-14 already has six rows.",
+  "Syringomyelia cape-like sensory loss, tabes dorsalis, subacute combined degeneration detail, and cord level versus vertebral level: not asked.",
+  "Bell's palsy grading (House-Brackmann), exact steroid dose, and nerve conduction prognosis: not asked.",
+  "Other lateral sinus thrombosis signs (Tobey-Ayer, Crowe-Beck), raccoon eyes, and the three-neuron Horner pathway with drug tests: not asked; the Horner row lists the four ICU causes.",
+  "Other parietal and frontal syndromes (Balint, Anton, alexia without agraphia): not asked.",
+  "Out-of-scope questions sharing a keyword (qSOFA, SOFA, WFNS, ICP monitor choice, ICH care, diabetes insipidus, toxidromes, lithium, tricyclics, serotonin syndrome, dialysis dementia, smoke inhalation, cEEG for non-convulsive status, abdominal trauma): left for their own sections."
+ ],
+ "notes": "CARD COUNT: 17 (15 core + 2 plus) against a budget of about 9. Coverage forced it: 28 in-scope library questions (14 on brain death alone) plus 5 real-NEET items across four unrelated areas. If the section must shrink, cut in this order: CB-03 FOUR (plus; 1 question), CB-09 DCD (plus; 2 questions), CB-05 states table (its questions are cited by the existing card, not in this file), CB-12 cord injury words (no question in this file; ASIA and neurogenic vs spinal shock come from HY4 NEU-12 and its DocT bank lines). That floor is 13. FOUNDATIONS: CB-01 serves blocks 1 and 2 (line d builds brain death), so block 2 opens on the ladder. OUT OF SCOPE (18): N8-Q002 (cEEG for non-convulsive status: seizures), Q003 (qSOFA), Q008 (WFNS grade: SAH), Q012 (ICH care), Q014, Q015 (ICP monitor choice), Q017 (diabetes insipidus), Q018 (abdominal trauma), Q020 (smoke inhalation), Q023 (dialysis dementia: metabolic encephalopathy), Q037–Q040 (toxidromes), Q043–Q045 (lithium, tricyclic, serotonin syndrome), Q046 (SOFA). BANK KEY OVERRULED: N8-Q004 (FOUR score, DocT Group GT 2) is keyed 12 by scoring eye-opening to pain as 2 and breathing above the ventilator as 3. On the published scale (Wijdicks 2005) those are E1 and R1, total 9, which is not among the options (10, 12, 14, 8). CB-03 teaches the real scale and names the key. BANK KEYS KEPT BUT QUALIFIED: (1) Apnoea test threshold: DocT and Irwin accept PaCO2 over 60 OR a rise over 20 (Q016, Q026, Q035); AAN 2023 and the 2020 World Brain Death Project require 60 or more AND a rise of 20 or more with pH under 7.30; the existing HY4 NEU-13 card uses 'and'. CB-06 and CB-07 teach the bank's either-rule because Q016 is keyed positive on a 20 rise alone; all three questions are answered correctly under it and Q035 is negative under both. (2) Q024 keys 'two clinical examinations by different physicians'. AAN 2023 needs only one examination in adults; the Indian Act requires a board of four and two sets of tests 6 hours apart, which CB-06 teaches, so the key stands for an Indian paper. Q016 says a single apnoea test is enough (US practice); CB-07 answers it on the finding, not on repetition. (3) Q006 keys MAP 85–90 for 7 days (ATLS 11th edition; AANS/CNS 2013). The existing HY4 NEU-12 card calls this superseded by a floor of 75–80 and ceiling of 90–95 for 3–7 days (AO Spine 2024). CB-13 teaches 85–90 for 7 days as the answer and names the update; 85–90 lies inside the newer range, so there is no conflict among the options. Naven lost this question; the old card's wording may be why. (4) Ancillary tests: DocT lists EEG, CT/MR angiography and evoked potentials (Q011, Q022); AAN 2023 accepts only four-vessel angiography, radionuclide perfusion and transcranial Doppler in adults. CB-06 names those three flow tests. Q011 uses PET showing no activity; taught as 'no flow plus a consistent examination'. (5) Q013 (image question) keys global cerebral oedema over brain death; taught as a rule row in CB-07. (6) Q022 is an image question; the image was not available, the answer follows from the stem. SOURCE NAMES in trap.from: 'Critical Care Group GT' with a 1 Dec result is written 'DocT Group GT 1 Dec'; '(Open for All)' kept; QBank chapters written 'DocT QBank <chapter>'; cohort 0 means no data, so the % is omitted. No question numbers were in the file. CB-05's trap cites the question numbers recorded on the existing card TU-NEURO SSC-23, since those questions are not in questions.json. CB-12 has no trap: its source questions (Neuro mini Oct Q1, Q7) are not in the file. DETAILS A CHECKER MAY WANT TO VERIFY: Indian board membership and the 6-hour interval (THOTA 1994, 2011 amendment allows a physician, surgeon, anaesthetist or intensivist when no neurologist is available: not put on the card); ERC–ESICM 2021 'at least two' rule; modified Maastricht classes I–IV; arm-central layout of the corticospinal tract is the traditional teaching used to explain central cord syndrome."
+}

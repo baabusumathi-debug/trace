@@ -1,0 +1,517 @@
+{
+ "section": {
+  "code": "N6",
+  "title": "Sedation, analgesia and delirium",
+  "why_here": "ICU sedation is the real NEET-SS's joint most-asked neuro topic: 5 questions across 2024 and 2025 (RASS as the best sedation scale, midazolam's anterograde amnesia, dexmedetomidine for an agitated patient with high PaCO₂, the mechanism of propofol infusion syndrome, tramadol over morphine when immunity matters). None of the four recent DocT papers asked it, so neither of you has been tested on it lately: untested, not safe. This section builds the pain-first rule and the four drug receptors once, then turns every repeated question into a rule.",
+  "inside": [
+   "Pain first, then light sedation",
+   "Sedation scales",
+   "The drugs side by side",
+   "Delirium"
+  ],
+  "facts_line": "5 real NEET-SS questions 2024–25 · 0 in the four recent DocT papers · 24 library cards hit 52 times · 34 library questions covered · 13 cards"
+ },
+ "blocks": [
+  {
+   "title": "Pain first, then light sedation",
+   "cards": [
+    {
+     "id": "SD-01",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Pain first, then as little sedative as possible",
+     "q": "Comfort in the ventilated patient (PADIS: the 2018 ICU guideline on Pain, Agitation, Delirium, Immobility and Sleep).\na Why do ICU patients become agitated?\nb What is analgosedation?\nc What is light sedation, and why is it the target?\nd How is over-sedation prevented each day?\ne What does this approach achieve?",
+     "a": [
+      "a **Pain** is the commonest cause. Others: delirium, low oxygen, a full bladder, the tube, drug or alcohol withdrawal.",
+      "b The **analgesic is given before the sedative, or instead of it**. A sedative is added only if the patient is still agitated.",
+      "c The patient is calm but **wakes to voice**. Deep sedation means longer ventilation, more delirium and weaker muscles.",
+      "d A **daily sedation stop** (spontaneous awakening trial, SAT) paired with a spontaneous breathing trial (SBT), or a nurse-run sedation target.",
+      "e **Less sedative, shorter ventilation and ICU stay**, with no rise in delirium. Some patients still need a sedative."
+     ],
+     "click": "Most agitation is untreated pain, so treat pain first and then add only as much sedative as keeps the patient calm and rousable.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "SD-02",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Pain scales for the patient who cannot speak",
+     "q": "Compare the two behavioural pain scales, BPS and CPOT: items, scoring and the cut-off for pain.",
+     "a": {
+      "cols": [
+       "",
+       "BPS (Behavioural Pain Scale)",
+       "CPOT (Critical-Care Pain Observation Tool)"
+      ],
+      "same": "For patients who **cannot report pain**. Both score behaviour only: **no vital signs**. If the patient can report, a 0–10 number rating is better.",
+      "rows": [
+       [
+        "Face",
+        "1 relaxed · 2 partly tightened · 3 fully tightened · **4 grimacing**",
+        "0 relaxed · 1 tense · 2 grimacing"
+       ],
+       [
+        "Limbs or body",
+        "Upper limbs: 1 still · 2 partly bent · **3 fully bent, fingers flexed** · 4 permanently retracted",
+        "Body movement: 0 none · 1 protective · 2 restless"
+       ],
+       [
+        "Ventilator",
+        "1 tolerates · **2 coughs but tolerates most of the time** · 3 fights · 4 cannot be ventilated",
+        "0 tolerates · 1 coughs · 2 fights. If extubated, voice is scored instead"
+       ],
+       [
+        "Fourth item",
+        "None",
+        "**Muscle tension**: 0 relaxed · 1 tense · 2 very tense"
+       ],
+       [
+        "Total",
+        "**3 to 12** (the lowest score is 3, not 0)",
+        "**0 to 8**"
+       ],
+       [
+        "Pain if",
+        "**Over 5**",
+        "**Over 2**"
+       ]
+      ]
+     },
+     "why": "Pain is the first thing to treat, so it must be measured even in a sedated patient. Pulse and BP change for many other reasons, so neither scale uses them.",
+     "trap": {
+      "text": "Asked what is **not** in CPOT, most missed **vital signs**. In the BPS sum, grimacing + fully bent limbs + coughing = 4 + 3 + 2 = **9**. DocT's text calls BPS over 6 unacceptable pain; the guideline cut-off is over 5.",
+      "from": "Neuro mini Oct Q3 · 20% right · DocT GT 2 (BPS sum) · 78% right"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Sedation scales",
+   "cards": [
+    {
+     "id": "SD-03",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "RASS, level by level",
+     "q": "Richmond Agitation-Sedation Scale (RASS).\na Range and zero point\nb The agitated side\nc Responses to voice\nd Responses to physical stimulus only\ne Target, and the type of data",
+     "a": [
+      "a **Ten levels, +4 to −5**. **0 = alert and calm**. One line grades both agitation and sedation.",
+      "b **+1 restless**, anxious, not aggressive · +2 agitated, fights the ventilator · +3 pulls at tubes · +4 combative, a danger to staff.",
+      "c −1 eye contact **over 10 s** · −2 eye contact **under 10 s** · −3 moves, **no eye contact**.",
+      "d −4 moves to touch · −5 no response.",
+      "e Target **−2 to +1** (light sedation). The numbers are ranks with unequal gaps: **ordinal** data."
+     ],
+     "why": "Light sedation means calm but rousable to voice. RASS −2 to +1 is that state written as a number.",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "SD-04",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Which tool for which job",
+     "q": "ICU bedside scales: which tool fits each job?",
+     "a": {
+      "rows": [
+       [
+        "Depth of sedation: the best and most validated scale",
+        "**RASS** (real NEET 2024). The Riker **SAS** (1 to 7, calm = 4, target 3–4) is the accepted second."
+       ],
+       [
+        "The options offer Ramsay, MAAS or MSAT",
+        "Older or less validated. **Ramsay** (1 to 6) grades sedation but gives agitation only one level."
+       ],
+       [
+        "Pain, patient can speak or point",
+        "**Self-report**: number rating 0–10."
+       ],
+       [
+        "Pain, patient cannot report",
+        "**BPS or CPOT.** Never vital signs alone."
+       ],
+       [
+        "Delirium (sudden, fluctuating confusion), even when intubated",
+        "**CAM-ICU or ICDSC.** GCS grades coma, not delirium. MMSE needs speech and writing."
+       ],
+       [
+        "Patient paralysed by a neuromuscular blocker",
+        "No behaviour is left to score: use **BIS** (processed EEG)."
+       ]
+      ]
+     },
+     "why": "Each target in the pain-first plan needs its own measure: pain, then sedation depth, then delirium. A scale built for one cannot stand in for another.",
+     "trap": {
+      "text": "NEET 2024 asked the best ICU sedation scale: **RASS**, with SAS, Ramsay and GCS as the other options. SAS is valid too, but RASS is the answer when both appear. ICDSC is a delirium checklist, not a sedation scale.",
+      "from": "NEET-SS 2024 recall · DocT Group GT (PYQ-based) · DocT GT 4 and GT 5 · 94% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "The drugs side by side",
+   "cards": [
+    {
+     "id": "SD-05",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Four receptors",
+     "q": "ICU sedatives and analgesics act at four receptors. For each, name the drugs and what they do.\na GABA-A\nb Alpha-2\nc NMDA\nd Mu opioid",
+     "a": [
+      "a **Propofol and benzodiazepines** (midazolam, lorazepam) strengthen GABA, the brain's main brake. Sedation, **amnesia**, seizure control; **no pain relief**; breathing and BP fall.",
+      "b **Dexmedetomidine** quiets the brainstem's wakefulness centre. Sleep-like sedation, **rousable**, **breathing kept**, mild pain relief; heart rate and BP fall.",
+      "c **Ketamine** blocks the NMDA receptor for glutamate, the main excitatory transmitter. Strong pain relief and a detached state; BP and breathing kept.",
+      "d **Opioids** (fentanyl, morphine). Strong pain relief; breathing falls; little amnesia."
+     ],
+     "click": "GABA drugs sedate by switching the cortex off, and breathing falls with it; dexmedetomidine sedates through the sleep pathway and leaves breathing alone.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "SD-06",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "The five sedatives",
+     "q": "Compare propofol, dexmedetomidine, midazolam, lorazepam and ketamine: how each is cleared, what it gives, and its main problems.",
+     "a": {
+      "cols": [
+       "",
+       "Receptor and clearance",
+       "Gives",
+       "Main problems"
+      ],
+      "same": "All are IV infusions for ventilated patients. **Only dexmedetomidine and ketamine relieve pain**; the GABA drugs do not.",
+      "rows": [
+       [
+        "Propofol",
+        "GABA-A. On and off in minutes. Fat emulsion: 1.1 kcal/mL",
+        "Deep sedation, seizure control, lower brain pressure",
+        "Low BP; high triglycerides; **propofol infusion syndrome**"
+       ],
+       [
+        "Dexmedetomidine",
+        "Alpha-2. Liver",
+        "**Rousable sedation, breathing kept**; less delirium; stops shivering during cooling",
+        "**Bradycardia, low BP**; cannot give deep sedation alone"
+       ],
+       [
+        "Midazolam",
+        "GABA-A. Liver CYP3A4; active metabolite leaves by kidney",
+        "Sedation, **anterograde amnesia**, seizure control",
+        "**Accumulates; delirium**"
+       ],
+       [
+        "Lorazepam",
+        "GABA-A. Glucuronidation; no active metabolite",
+        "As midazolam; usable in liver failure",
+        "Delirium; **propylene glycol**"
+       ],
+       [
+        "Ketamine",
+        "NMDA blocker",
+        "Pain relief; **BP supported, so vasopressor need falls**; stops seizures when GABA drugs fail",
+        "Hallucinations: avoid in delirium"
+       ]
+      ]
+     },
+     "why": "The receptor predicts the profile. GABA drugs depress breathing and BP and feed delirium. Alpha-2 and NMDA drugs spare breathing.",
+     "trap": {
+      "text": "Ketamine for status epilepticus that resists midazolam and propofol: its rationale is **NMDA block**, and it **lowers vasopressor need**. \"Always raises intracranial pressure\" is outdated: no consistent rise in ventilated patients with normal PaCO₂.",
+      "from": "DocT Group GT 8 · 68% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SD-07",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Propofol infusion syndrome",
+     "q": "Propofol infusion syndrome (PRIS).\na Mechanism\nb Dose and time\nc Clinical picture\nd What raises the risk\ne Treatment",
+     "a": [
+      "a Propofol blocks **fatty-acid oxidation in mitochondria** and the electron transport chain. Heart and skeletal muscle run out of energy.",
+      "b Over **4 mg/kg/h for over 48 h**; rarely at lower doses.",
+      "c **Lactic acidosis, rhabdomyolysis** (high CK, myoglobin in urine), high potassium, kidney injury, **high triglycerides**, Brugada-like ECG, **resistant bradycardia**, then asystole.",
+      "d Catecholamine infusions, steroids, sepsis, brain injury, young age, **low carbohydrate intake**.",
+      "e **Stop propofol** and change sedative. Dialysis, pacing or ECMO if needed. Adequate carbohydrate helps prevent it."
+     ],
+     "why": "A starved cell burns fat. With little carbohydrate coming in, propofol's block on fat burning leaves muscle with no fuel, so muscle breaks down and lactate rises.",
+     "trap": {
+      "text": "Asked which is **not** a trigger, the answer is **excess carbohydrate**: low intake is the risk. Steroids, adrenaline infusion and septic shock are all real triggers. NEET 2025 asked the mechanism itself.",
+      "from": "DocT Group GT 1 (Open for All) · 39% right · NEET-SS 2025 recall"
+     },
+     "plus": false
+    },
+    {
+     "id": "SD-08",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Benzodiazepines: the fine print",
+     "q": "Benzodiazepines.\na Type of amnesia\nb Why midazolam wears off slowly after a long infusion\nc Which are safe in liver failure\nd Danger of a long lorazepam infusion\ne Main sign of overdose",
+     "a": [
+      "a **Anterograde amnesia**: no new memories form after the dose; older memories stay. **Midazolam** is the classic drug (real NEET 2024).",
+      "b It is fat-soluble, with an **active metabolite** cleared by the kidney: both **accumulate** after 48 h. **Hypothermia** slows CYP3A4, its liver enzyme.",
+      "c **Oxazepam, lorazepam, temazepam**: cleared by glucuronidation, which cirrhosis spares. Diazepam and clonazepam are not.",
+      "d Its solvent **propylene glycol** becomes lactate: **metabolic acidosis with a raised osmolar gap**. IV diazepam, phenytoin and nitroglycerin carry it too.",
+      "e **Respiratory depression**, not dilated pupils, fever or seizures."
+     ],
+     "why": "All are GABA-A drugs, so they share amnesia and respiratory depression. They differ only in how the body clears them, and that decides which one accumulates.",
+     "trap": {
+      "text": "Long lorazepam infusion, titrated so the patient is not over-sedated: the expected disturbance is **metabolic acidosis** from propylene glycol, not respiratory acidosis. The same solvent explains lactic acidosis and delirium after 24 h of nitroglycerin; cyanide belongs to nitroprusside.",
+      "from": "DocT Group GT 1 (Open for All) · 36% right · DocT Group GT 1 (nitroglycerin)"
+     },
+     "plus": false
+    },
+    {
+     "id": "SD-09",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Which sedative when",
+     "q": "A ventilated or agitated ICU patient needs a sedative. Which drug in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Just intubated, choosing the sedative",
+        "**Propofol or dexmedetomidine.** **Midazolam is least preferred.** PADIS 2025 leans to dexmedetomidine when light sedation or less delirium matters most."
+       ],
+       [
+        "Agitated with high PaCO₂, or needs calming to accept NIV",
+        "**Dexmedetomidine**: calms without depressing breathing (real NEET 2025)."
+       ],
+       [
+        "Ventilated; agitation is the only thing blocking extubation",
+        "**Dexmedetomidine.**"
+       ],
+       [
+        "Deep sedation needed: raised brain pressure, status epilepticus",
+        "**Propofol** (or midazolam). Dexmedetomidine cannot go deep enough."
+       ],
+       [
+        "Still fighting the ventilator despite deep sedation, or severe ARDS (PaO₂/FiO₂ under 150)",
+        "Add a **neuromuscular blocker for 24–48 h only**. Longer courses cause ICU-acquired weakness."
+       ],
+       [
+        "Low BP, or status epilepticus resisting GABA drugs",
+        "**Ketamine** as an add-on."
+       ]
+      ]
+     },
+     "why": "Benzodiazepines lengthen ventilation and cause delirium. Dexmedetomidine works through the sleep pathway, so the patient stays rousable and keeps breathing.",
+     "trap": {
+      "text": "\"Least preferred for sedation\" among midazolam, propofol, fentanyl and dexmedetomidine: half missed **midazolam**. Fentanyl is the analgesic given first, so it is not the wrong choice. For a delirious patient on NIV, ketamine is wrong: it adds hallucinations.",
+      "from": "DocT Group GT 2 (Open for All) · 48% right · DocT GT 5 (NIV) · 95% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SD-10",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Which opioid when",
+     "q": "ICU analgesia: which opioid or adjunct in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Kidney failure",
+        "**Fentanyl** (alfentanil is similar): liver-cleared, inactive metabolite. **Remifentanil**: broken down by blood esterases, not by any organ."
+       ],
+       [
+        "Kidney failure, \"least suitable\"",
+        "**Morphine**: its active metabolite M6G accumulates and depresses breathing. Hydromorphone and tramadol also accumulate."
+       ],
+       [
+        "Immunity matters: immunocompromised, cancer, sepsis",
+        "**Tramadol over morphine.** Morphine suppresses natural killer cells and T cells; tramadol does not (real NEET 2025)."
+       ],
+       [
+        "Severe pain after major surgery",
+        "**Multimodal**: opioid + paracetamol + a regional block. Not high-dose morphine, not NSAIDs alone; ketamine is only an adjunct."
+       ],
+       [
+        "\"Which adjunct lowers opioid use?\"",
+        "Paracetamol, low-dose ketamine, dexmedetomidine; gabapentin for nerve pain. **Midazolam does not**: no pain relief."
+       ],
+       [
+        "Opioid withdrawal after long use",
+        "DocT keys **buprenorphine**, a partial mu agonist with a ceiling on respiratory depression. Naloxone would trigger withdrawal."
+       ]
+      ]
+     },
+     "why": "Opioids are the first drug in the pain-first plan, so the choice is about what accumulates. Adjuncts at other receptors cut the opioid dose.",
+     "trap": {
+      "text": "\"Least useful to reduce opioid use\" among dexmedetomidine, ketamine, acetaminophen and midazolam: **midazolam**, because benzodiazepines give no analgesia. NEET 2025 asked morphine against tramadol when immunity matters: **tramadol**.",
+      "from": "DocT Group GT 2 (Open for All) · 62% right · NEET-SS 2025 recall"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Delirium",
+   "cards": [
+    {
+     "id": "SD-11",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Delirium: attention fails",
+     "q": "Delirium in the ICU.\na What is it?\nb What causes it in the brain, and which drugs provoke it?\nc What are the three types?\nd Which risk factors can be changed?\ne Why does it matter?",
+     "a": [
+      "a A disturbance of **attention and awareness** that develops over hours to days and **fluctuates**.",
+      "b **Neuroinflammation**: cytokines (TNF-alpha, IL-1) injure brain vessels. Also **low acetylcholine, high dopamine**. So benzodiazepines, anticholinergics, antihistamines, pethidine (meperidine), steroids and metoclopramide provoke it.",
+      "c **Hypoactive**: quiet, withdrawn, easily missed, worst outcome. **Hyperactive**: agitated, pulls lines. **Mixed**: swings between the two.",
+      "d **Benzodiazepines and blood transfusion.** Fixed ones: age, dementia, coma before ICU, emergency surgery or trauma, sicker patient.",
+      "e Longer ventilation and stay, about twice the mortality, lasting cognitive loss."
+     ],
+     "click": "Delirium is the inflamed, drugged brain losing attention, and the quiet hypoactive patient is the one who gets missed, which is why every patient is screened.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "SD-12",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "CAM-ICU vs ICDSC",
+     "q": "Compare the two delirium screening tools, CAM-ICU and ICDSC: format, content, the positive result and what each needs.",
+     "a": {
+      "cols": [
+       "",
+       "CAM-ICU",
+       "ICDSC"
+      ],
+      "same": "Both are validated in ventilated patients who cannot speak. **Check arousal with RASS first**: at −4 or −5 the patient is in coma and cannot be tested.",
+      "rows": [
+       [
+        "Format",
+        "Bedside **test at one moment**; 1–2 minutes",
+        "**Checklist** filled from a whole shift's observation"
+       ],
+       [
+        "Content",
+        "1 acute change or fluctuation · 2 **inattention** · 3 altered consciousness (RASS not 0) · 4 disorganised thinking",
+        "8 items, 1 point each: inattention, disorientation, hallucinations, agitation or slowing, odd speech or mood, sleep disturbance, fluctuation, altered consciousness"
+       ],
+       [
+        "Positive",
+        "**1 + 2 + (3 or 4)**",
+        "**4 or more.** 1–3 = subsyndromal delirium"
+       ],
+       [
+        "Needs",
+        "**RASS −3 or above**, and a patient who can squeeze a hand on cue",
+        "Observation only"
+       ]
+      ]
+     },
+     "why": "Delirium is a failure of attention, so both tools test inattention. Attention cannot be tested in a patient who does not wake to voice.",
+     "trap": {
+      "text": "\"Most important to assess before using CAM-ICU\": **level of consciousness** (RASS), not heart rate, fluid status or psychiatric history. For an intubated patient the delirium tool is CAM-ICU, not Ramsay, GCS or MMSE.",
+      "from": "DocT Group GT 1 (Open for All) · 58% right · DocT GT 5 · 86% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SD-13",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Delirium: what works and what does not",
+     "q": "ICU delirium: what is the right answer in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Prevent it in every patient",
+        "**No drug.** The non-drug ABCDEF bundle: **A**ssess and treat pain · **B**oth awakening and breathing trials · **C**hoice of sedative · **D**elirium screening · **E**arly mobility · **F**amily. Avoid restraints."
+       ],
+       [
+        "Treat established delirium routinely",
+        "**Not haloperidol, an atypical antipsychotic or a statin.** MIND-USA: no better than placebo."
+       ],
+       [
+        "Ventilated; agitation blocks weaning or extubation",
+        "**Dexmedetomidine**: the only drug PADIS recommends."
+       ],
+       [
+        "Frightening hallucinations, or a danger to self or staff",
+        "Short course of haloperidol is allowed."
+       ],
+       [
+        "Alcohol or benzodiazepine withdrawal",
+        "**Benzodiazepines** first: the one exception. Resistant delirium tremens: add **phenobarbital**."
+       ],
+       [
+        "\"Which drug is linked to less delirium?\" beside a benzodiazepine, anticholinergic and antihistamine",
+        "DocT keys **statins** (observational data); the trial was negative, so PADIS does not use them. \"Not linked to delirium\" beside pethidine and diazepam: **propofol**."
+       ]
+      ]
+     },
+     "why": "No drug repairs the inflamed brain, so treatment means removing the causes. Dexmedetomidine helps because it replaces the GABA sedatives that feed delirium.",
+     "trap": {
+      "text": "Agitation blocking extubation: half chose haloperidol for treatment; the key is **dexmedetomidine for treatment**. For delirium tremens DocT keys **phenobarbital** \"per the MATCH trial\". That trial was about psychotherapy; the support is from other studies. Without phenobarbital in the options, choose benzodiazepines.",
+      "from": "DocT Group GT 2 (Open for All) · 49% right · DocT QBank Substance-Related Disorders · 16% right"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "N6-Q002": "SD-13",
+  "N6-Q003": "SD-06",
+  "N6-Q006": "SD-12 (also SD-04)",
+  "N6-Q007": "SD-10",
+  "N6-Q009": "SD-01",
+  "N6-Q010": "SD-01",
+  "N6-Q014": "SD-09",
+  "N6-Q015": "SD-10",
+  "N6-Q016": "SD-03",
+  "N6-Q017": "SD-11",
+  "N6-Q021": "SD-13 (also SD-09)",
+  "N6-Q022": "SD-09",
+  "N6-Q023": "SD-10",
+  "N6-Q025": "SD-06",
+  "N6-Q026": "SD-08",
+  "N6-Q028": "SD-08",
+  "N6-Q029": "SD-07",
+  "N6-Q030": "SD-08",
+  "N6-Q031": "SD-12",
+  "N6-Q032": "SD-03",
+  "N6-Q034": "SD-10",
+  "N6-Q035": "SD-09",
+  "N6-Q036": "SD-08",
+  "N6-Q043": "SD-11",
+  "N6-Q044": "SD-02",
+  "N6-Q045": "SD-13 (also SD-11)",
+  "N6-Q048": "SD-07",
+  "N6-Q050": "SD-06",
+  "N6-Q052": "SD-04",
+  "N6-Q053": "SD-08",
+  "N6-Q054": "SD-08",
+  "N6-Q055": "SD-10",
+  "N6-Q056": "SD-10",
+  "N6-Q057": "SD-13",
+  "real NEET 2024 RASS best scale": "SD-04",
+  "real NEET 2024 midazolam anterograde amnesia": "SD-08 (also SD-05, SD-06)",
+  "real NEET 2025 dexmedetomidine, agitated with high PaCO2": "SD-09",
+  "real NEET 2025 PRIS mechanism": "SD-07",
+  "real NEET 2025 tramadol vs morphine, immunity": "SD-10"
+ },
+ "cut": [
+  "Drug doses (dexmedetomidine 0.2–1.4 µg/kg/h, propofol rates): no question asks a dose except the PRIS threshold, which is kept.",
+  "PRE-DELIRIC model and its 10 variables: no question.",
+  "Delirium incidence figures (20–80%, 60–80% of ventilated): no question; only the outcome harms are kept.",
+  "ICDSC and CAM-ICU test wording (SAVEAHAART letters, the four yes/no questions): no question; the features and cut-offs are kept.",
+  "Riker SAS level-by-level descriptions and Ramsay level-by-level descriptions: no question; range, calm point and target kept in SD-04.",
+  "Sleep in the ICU (stage changes, DEMEL melatonin trial, PADIS 2025 melatonin) and early-mobilisation safety criteria: no question in this pull; sleep and mobility appear only as bundle items.",
+  "Painful procedures list (chest tube removal most painful), nefopam, IV lidocaine, non-drug pain measures: no question.",
+  "Morphine histamine release, fentanyl chest rigidity, remifentanil hyperalgesia, hydromorphone potency: explanation detail only, not the tested axis.",
+  "Delirium EEG (generalised slowing) and imaging: belongs with metabolic encephalopathy and non-convulsive status (N6-Q005, Q038 are out of scope here).",
+  "Other delirium drug trials (rivastigmine harm, melatonin, cholinesterase inhibitors, AID-ICU): no question; MIND-USA kept as the one named trial.",
+  "Neuromuscular blocker monitoring (train-of-four) and the ACURASYS and ROSE trial details: the question asks only use and duration, kept as one row in SD-09.",
+  "Flumazenil and naloxone dosing: toxicology, not asked here.",
+  "Baclofen and home-drug withdrawal mimicking delirium: single Marrow line, no question."
+ ],
+ "notes": "13 cards against a budget of about 10: coverage won. The pull holds 34 in-scope questions on five separate axes (pain scales, sedation scales, drug pharmacology, drug choice, delirium), and merging further would exceed section 1's densest card. SD-02 is marked plus. OUT OF SCOPE (24): N6-Q001 (PAV+ ventilation mode), Q004 (post-arrest EEG, antiseizure escalation), Q005 (non-convulsive status), Q008 (candidaemia), Q011 (adrenal crisis encephalopathy), Q012 (myxoedema coma), Q013 and Q020 (CIP and CIM: section N1), Q018, Q037, Q040, Q041 (brain death), Q019 (intracerebral haemorrhage), Q024 (stroke thrombectomy), Q027 (toxic alcohols), Q033 (ICP tiers in TBI; real NEET 2025 recall, belongs in the ICP section), Q038 (EEG in metabolic encephalopathy), Q039 (coma localisation), Q042 (thyroid storm), Q046 (paired t-test), Q047 (double effect, ethics), Q049 (super-refractory status definition), Q051 (cycling asynchrony), Q058 (APACHE II). Borderline questions kept in scope because one line answers them: Q003 and Q050 (ketamine in status), Q025 (dexmedetomidine for shivering), Q026 (hypothermia and midazolam), Q032 (RASS is ordinal), Q035 (neuromuscular blocker duration), Q036 (sedative overdose), Q053 (nitroglycerin and propylene glycol), Q055 to Q057 (withdrawal). BANK KEYS QUALIFIED, none reversed: (1) Q002 keys statins as the drug linked to less delirium; this rests on observational data, the MoDUS trial was negative and PADIS 2018 advises against statins. SD-13 teaches both. (2) Q057 keys phenobarbital 'per the MATCH trial'; Project MATCH was a psychotherapy trial, and benzodiazepines remain first line for alcohol withdrawal with phenobarbital as an adjunct or alternative. SD-13 names the key and the correction. (3) Q055 and Q056 key buprenorphine citing a 'START trial' in ICU opioid withdrawal; I could not match that name to a known ICU trial, so SD-10 teaches the key as DocT's key without naming the trial. (4) Q044's explanation calls BPS above 6 unacceptable pain; PADIS uses over 5. The key (score 9) is unaffected. (5) Q045 keys propofol as 'not associated with delirium'; accepted as the best of the four options, though propofol is a GABA drug and not delirium-protective. (6) Q053 keys propylene glycol toxicity from nitroglycerin; accepted (some IV nitroglycerin preparations carry it). Light sedation is given as RASS −2 to +1 (PADIS 2018); the older HY4 card says −2 to 0. Cohort figures of 0 in questions.json were read as no data and not quoted. No in-scope question has a your_result entry, so no trap carries a personal note. Trap sources carry no question numbers because questions.json has none."
+}

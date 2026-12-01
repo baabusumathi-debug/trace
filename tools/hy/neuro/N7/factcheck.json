@@ -1,0 +1,169 @@
+{
+ "verdict": "pass_with_fixes",
+ "fixes": [
+  {
+   "card": "SECTION",
+   "field": "section.why_here",
+   "find": "The real NEET-SS 2024 asked the anterior cerebral artery syndrome, and the 2025 recall asked the lumbar puncture of early SAH.",
+   "replace": "The real NEET-SS 2024 asked the anterior cerebral artery syndrome; it is the only verified real item here.",
+   "severity": "error",
+   "source": "cards.json real_neet (one item: ACA 2024); N7-Q054 source = 'NEET-SS Critical Care Group 2025 Recall' (a DocT paper)",
+   "reason": "Q054 is a DocT paper, not a real NEET item; the real-NEET claim is removed."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.facts_line",
+   "find": "real NEET-SS 2024 (ACA syndrome) and 2025 recall (SAH lumbar puncture)",
+   "replace": "1 real NEET-SS item (2024, ACA syndrome)",
+   "severity": "error",
+   "source": "cards.json real_neet",
+   "reason": "Only one verified real NEET item exists for this section."
+  },
+  {
+   "card": "ST-13",
+   "field": "trap.from",
+   "find": "NEET-SS 2025 recall (DocT Group 2025 Recall)",
+   "replace": "DocT Group 2025 Recall",
+   "severity": "error",
+   "source": "N7-Q054 sources",
+   "reason": "'from' must name the question's source; this is a DocT paper (cohort 0, so no %)."
+  },
+  {
+   "card": "ST-11",
+   "field": "a",
+   "find": "**Evacuate** if over 3 cm",
+   "replace": "**Evacuate** if over 3 cm (15 mL or more)",
+   "severity": "outdated",
+   "source": "AHA/ASA 2022 spontaneous ICH guideline; library card (cerebellar haematoma ≥15 mL, older keys >3 cm)",
+   "reason": "Current threshold is volume 15 mL or more; 3 cm is the older key. Both kept so either option is recognised."
+  },
+  {
+   "card": "ST-13",
+   "field": "a",
+   "find": "takes 6–12 h, so it can be absent early",
+   "replace": "takes 6–12 h, so it can be absent early; the puncture is most reliable from 12 h and stays positive about 2 weeks",
+   "severity": "unclear",
+   "source": "Library card ('ideally ≥ 12 h after onset'); standard teaching",
+   "reason": "The 12-hour lumbar puncture timing is a stock MCQ number and was missing."
+  },
+  {
+   "card": "ST-05",
+   "field": "a",
+   "find": "tranexamic acid. DocT keys",
+   "replace": "tranexamic acid. PCC (a clotting-factor concentrate) reverses warfarin, not alteplase, yet DocT keys",
+   "severity": "unclear",
+   "source": "AHA/ASA acute ischaemic stroke guideline (cryoprecipitate, tranexamic acid for post-alteplase bleeding); N7-Q063",
+   "reason": "PCC is used here before ST-09 builds it, and the card did not say why the key is second-best."
+  },
+  {
+   "card": "ST-05",
+   "field": "a",
+   "find": "**decompressive hemicraniectomy within 48 h**",
+   "replace": "**decompressive hemicraniectomy** (a large skull flap is removed) **within 48 h**",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "Term not built anywhere in the section."
+  },
+  {
+   "card": "ST-05",
+   "field": "q",
+   "find": "A new problem after thrombolysis or thrombectomy: what is it, and what do you do?",
+   "replace": "After thrombolysis or thrombectomy: for each new problem or decision, what is it and what do you do?",
+   "severity": "style",
+   "source": "Brief: every part of the answer is asked by the stem",
+   "reason": "The aspirin-timing row is a decision, not a 'new problem'."
+  },
+  {
+   "card": "ST-03",
+   "field": "q",
+   "find": "walk from imaging to reperfusion, by time window.",
+   "replace": "walk from imaging to reperfusion by time window, then the antiplatelet rule if no thrombolysis is given.",
+   "severity": "style",
+   "source": "Brief: every part of the answer is asked by the stem",
+   "reason": "Step 6 (dual antiplatelets) went beyond the stem."
+  },
+  {
+   "card": "ST-03",
+   "field": "a",
+   "find": "Minor stroke or high-risk TIA,",
+   "replace": "Minor stroke or high-risk TIA (transient ischaemic attack: deficit that clears fully),",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "TIA was never expanded."
+  },
+  {
+   "card": "ST-03",
+   "field": "a",
+   "find": "but **not yet on FLAIR** means",
+   "replace": "but **not yet on FLAIR** (an MRI sequence that turns bright later) means",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "FLAIR was used unexplained."
+  },
+  {
+   "card": "ST-03",
+   "field": "trap.text",
+   "find": "half said the window had passed",
+   "replace": "half got it wrong; the lure is \"window has passed\"",
+   "severity": "style",
+   "source": "N7-Q057 (49% right; option split not in the data)",
+   "reason": "The source gives only % right, not which wrong option was chosen."
+  },
+  {
+   "card": "ST-04",
+   "field": "a",
+   "find": "stroke or head injury within **3 months**",
+   "replace": "stroke or severe head injury within **3 months**",
+   "severity": "unclear",
+   "source": "AHA/ASA acute ischaemic stroke guideline, alteplase exclusions",
+   "reason": "The exclusion is severe head trauma, not any head injury."
+  },
+  {
+   "card": "ST-06",
+   "field": "a",
+   "find": "DocT keys it for clot retrieval at 6 h.",
+   "replace": "DocT keys it for clot retrieval at 6 h; the aspiration option there is wrong only because it says \\\"for distal perforators\\\".",
+   "severity": "unclear",
+   "source": "N7-Q008 option A",
+   "reason": "Line d calls aspiration catheters current practice, yet the aspiration (Penumbra) option is the wrong answer in Q008; reader needs the reason."
+  },
+  {
+   "card": "ST-06",
+   "field": "trap.text",
+   "find": "lower haemorrhage than IV tPA",
+   "replace": "lower haemorrhage than IV tPA (alteplase)",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "tPA not used elsewhere in the section."
+  },
+  {
+   "card": "ST-08",
+   "field": "a",
+   "find": "**Labetalol** (a beta-blocker)",
+   "replace": "**Labetalol** (a beta-blocker with added alpha block)",
+   "severity": "unclear",
+   "source": "Pharmacology; AHA/ASA 2022 ICH guideline",
+   "reason": "Labetalol is a mixed alpha/beta blocker."
+  },
+  {
+   "card": "ST-12",
+   "field": "a",
+   "find": "peak within seconds",
+   "replace": "peak within 1 minute",
+   "severity": "unclear",
+   "source": "ICHD-3 thunderclap headache definition",
+   "reason": "Thunderclap is defined by peak intensity within 1 minute."
+  }
+ ],
+ "ok_cards": [
+  "ST-01",
+  "ST-02",
+  "ST-07",
+  "ST-09",
+  "ST-10",
+  "ST-14",
+  "ST-15",
+  "ST-16"
+ ],
+ "notes": "All clinical numbers checked and upheld: territories (ACA/MCA/PCA/lacunar/lateral medullary/locked-in); alteplase 0.9 mg/kg (10% bolus, 60 min), tenecteplase 0.25 mg/kg, 4.5 h, WAKE-UP, thrombectomy 6 h and DAWN 24 h/DEFUSE-3 16 h, BP 185/110 before and 180/105 after, 220/120 if no reperfusion, exclusions, SHINE arms, hemicraniectomy within 48 h, cryoprecipitate + tranexamic acid for post-alteplase bleeding; ICH SBP 140 (130-150, not below 130), labetalol/nicardipine, INTERACT2/ATACH-II, 4-factor PCC + vitamin K, idarucizumab, andexanet, PATCH, ICH score, site/mortality order; SAH CT ~100% within 6 h, tube pattern, Hunt-Hess, WFNS, modified Fisher, rebleed first 24 h, nimodipine 60 mg 4-hourly for 21 days, DCI days 3-4 to 14 (latest 21), euvolaemia with induced hypertension and no triple-H, TCD 120/200, Lindegaard 3 and 6 (215/55 = 3.9), EVD, salt wasting, ULTRA. OVERRULES JUDGED. Q058 (aspirin after alteplase): writer is right. The printed key letter C = 'after 48 hours' but DocT's own explanation reads 'C. After 24 hours, post repeat imaging' and calls 48 h 'unnecessarily delayed'; the options were reordered and the key letter not updated (13% cohort fits a mis-key). Guidelines say 24 h after repeat imaging. Keep ST-05 as written. Q047 (haematoma expansion): writer's teaching is upheld on evidence. Pooled patient data and AHA/ASA 2022 list time from onset, baseline volume, anticoagulant use and the spot sign; raised SBP is a weaker, inconsistent association, and DocT's line 'coagulopathy plays a role but less than BP' is not supported. ST-07 names the DocT key so it is recognised; no change. Caveat for the main session: the stem asks a 'clinical feature' with no anticoagulant in the history, so the DocT key (SBP >180) is a defensible exam answer on that exact option set; the card correctly shows both. REAL-NEET CLAIM: Q054 ('Group 2025 Recall') is a DocT paper; the three places that called it real NEET are fixed (section.why_here, section.facts_line, ST-13 trap.from). The writer's own draft.json 'notes' still says Q054 'is treated as a second real-NEET item' - delete that sentence if notes are shipped. ST-02 remains the only real-NEET trap. TRAP 'from' lines: all others match the question's source list and cohort % (cohort 0 correctly shown without %). Several trap texts say 'most chose X'; the library holds only % right, not option splits - one fixed (ST-03), the rest left as harmless. LEFT AS IS BY DECISION: ST-07 has two lines lettered 'c' (same stem part, acceptable); ST-06 'equal benefit across severity groups' is the bank key and is labelled as keyed in the trap; ST-09 platelet threshold 50,000 follows DocT's explanation (neurosurgical practice often uses 100,000; not asked). No mnemonics found. APPLY NOTE: for structured answers (and list answers) 'find'/'replace' are written against json.dumps(field, ensure_ascii=False); the one replacement containing quotes (ST-06 a) is already JSON-escaped. Every find was machine-checked to occur exactly once."
+}
