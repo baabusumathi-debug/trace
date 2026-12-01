@@ -1,0 +1,1254 @@
+{
+ "section": {
+  "code": "N1",
+  "title": "Neuromuscular weakness",
+  "why_here": "Neuromuscular disease was 14 of the 78 neuro questions in the four recent DocT papers. Naven lost 4 of 12 and guessed 6 of the 8 he got right; HT got her 3 right, 2 by guessing. The real NEET-SS 2025 asked it twice: critical illness myopathy (sensation intact, motor weak) and decrement vs increment on repetitive nerve stimulation. This section builds the motor unit once, then turns every repeated question into a rule you can apply without guessing.",
+  "inside": [
+   "Where is the lesion?",
+   "Breathing: when the muscles fail",
+   "ICU-acquired weakness (CIP and CIM)",
+   "Myasthenia gravis and crisis",
+   "Guillain-Barré syndrome and its variants",
+   "Botulism and the descending-paralysis mimics",
+   "Other neuropathies the papers like"
+  ],
+  "facts_line": "14 of 78 DocT neuro questions · 2 real NEET-SS 2025 questions · 39 library questions covered"
+ },
+ "blocks": [
+  {
+   "title": "Where is the lesion?",
+   "cards": [
+    {
+     "id": "NM-01",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "The motor unit: four stations",
+     "q": "Build the motor unit.\na What are its four stations?\nb Why does damage at any station look alike?\nc Which two bedside signs tell the stations apart?",
+     "a": [
+      "a **Anterior horn cell** (motor neuron body in the cord) → its axon in the **peripheral nerve** → **neuromuscular junction** → **muscle fibre**.",
+      "b Each station is the last link to the muscle. Break any one and the muscle goes limp: **flaccid weakness**, low tone.",
+      "c **Sensation**: sensory fibres run only in the nerve, so sensory loss means the nerve station.",
+      "c **Reflexes**: lost early when the horn cell or nerve is hit; kept in junction and muscle disease until weakness is severe."
+     ],
+     "click": "All four stations give the same limp weakness; only the nerve carries sensory fibres, so sensation and reflexes tell you where you are.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "NM-02",
+     "type": "map",
+     "verb": "LOCATE",
+     "title": "Signature of each station",
+     "q": "For each of the four stations of the motor unit, give the bedside signature and the main acute diseases.",
+     "a": {
+      "stations": [
+       {
+        "name": "Anterior horn cell",
+        "features": "**Pure motor, often asymmetric**; reflexes lost; sensation normal; fasciculations. Polio, **West Nile virus**, motor neuron disease."
+       },
+       {
+        "name": "Peripheral nerve",
+        "features": "**Motor + sensory**; symmetric; reflexes lost early. **Guillain-Barré syndrome (GBS)**, critical illness polyneuropathy (CIP), porphyria, arsenic, diphtheria."
+       },
+       {
+        "name": "Neuromuscular junction",
+        "features": "**Eyes and throat first**; fatigable or descending; sensation normal. **Myasthenia gravis**, Lambert-Eaton syndrome, botulism, krait bite, organophosphate, high magnesium."
+       },
+       {
+        "name": "Muscle",
+        "features": "**Proximal**; sensation normal; reflexes kept until late; CK may rise. **Critical illness myopathy (CIM)**, low-potassium paralysis, myositis."
+       }
+      ]
+     },
+     "why": "Sensory fibres exist only at the nerve station. So weak with intact sensation means horn, junction or muscle. This is the 2025 NEET stem for critical illness myopathy.",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "NM-03",
+     "type": "qa",
+     "verb": "DEFINE",
+     "title": "Nerve test words",
+     "q": "Nerve conduction study: what does each term measure?\na CMAP\nb SNAP\nc Conduction velocity\nd Conduction block\ne F wave\nf Needle EMG",
+     "a": [
+      "a **Compound muscle action potential**: the muscle's response when its motor nerve is shocked. Size counts working motor axons and muscle fibres.",
+      "b **Sensory nerve action potential**: sensory fibres only. Low only in **nerve** disease.",
+      "c Speed along the nerve. It depends on **myelin**: slow means demyelination.",
+      "d The CMAP shrinks when the shock is given higher up: impulses stop at a **demyelinated** patch.",
+      "e A late response that runs up to the cord and back. It tests the **nerve roots**.",
+      "f Fibrillations at rest mean **denervation**. Small, short units mean **myopathy**."
+     ],
+     "why": "Amplitude counts fibres; velocity tests myelin. The CMAP passes through nerve, junction and muscle, so any of the three can lower it.",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "NM-04",
+     "type": "compare",
+     "verb": "READ",
+     "title": "Nerve test pattern by station",
+     "q": "Compare the nerve conduction pattern at each station: CMAP, SNAP and conduction velocity.",
+     "a": {
+      "cols": [
+       "",
+       "CMAP (motor)",
+       "SNAP (sensory)",
+       "Velocity"
+      ],
+      "same": "All present as flaccid weakness. Three stations share **low CMAP + normal SNAP + normal velocity**: the stem's setting then decides.",
+      "rows": [
+       [
+        "Anterior horn (West Nile, polio)",
+        "**Low**",
+        "Normal",
+        "Normal"
+       ],
+       [
+        "Nerve, myelin lost (classic GBS)",
+        "Normal or low, with **conduction block**",
+        "Abnormal",
+        "**Slow**"
+       ],
+       [
+        "Nerve, axon lost (CIP)",
+        "**Low**",
+        "**Low**",
+        "Normal"
+       ],
+       [
+        "Junction (myasthenia, botulism)",
+        "Normal in myasthenia; low in botulism. **Changes on repetitive stimulation**",
+        "Normal",
+        "Normal"
+       ],
+       [
+        "Muscle (CIM)",
+        "**Low and wide** (long duration)",
+        "Normal",
+        "Normal"
+       ]
+      ]
+     },
+     "why": "Only the nerve carries sensory fibres, so only nerve disease lowers the SNAP. Only myelin loss slows velocity.",
+     "trap": {
+      "text": "Low CMAP, normal SNAP, no slowing after a **febrile** illness: most chose GBS. DocT keys **West Nile myelitis** (anterior horn). When the options are GBS subtypes and the trigger is diarrhoea, the same numbers mean motor axonal GBS (AMAN).",
+      "from": "DocT GT 4 · 41% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-05",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "How the junction fails",
+     "q": "Neuromuscular junction.\na How does one nerve impulse make the muscle fire?\nb What is the safety margin?\nc What are the two ways the junction fails?",
+     "a": [
+      "a The impulse opens **calcium channels** in the nerve ending. Calcium makes vesicles release **acetylcholine (ACh)**, which binds **receptors** on the muscle.",
+      "b The nerve releases more ACh than the muscle needs. That spare amount is the **safety margin**.",
+      "c **Presynaptic**: too little ACh is released. Lambert-Eaton syndrome, botulism, krait venom, magnesium.",
+      "c **Postsynaptic**: too few working receptors. Myasthenia gravis, cobra venom, non-depolarising relaxants."
+     ],
+     "click": "Rapid firing loads the nerve ending with calcium, so presynaptic block improves with fast stimulation (increment) while postsynaptic block only fatigues (decrement).",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "NM-06",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Repetitive stimulation: decrement or increment",
+     "q": "Repetitive nerve stimulation (a train of shocks, comparing CMAP sizes): compare myasthenia gravis, Lambert-Eaton syndrome and botulism.",
+     "a": {
+      "cols": [
+       "",
+       "Myasthenia gravis",
+       "Lambert-Eaton",
+       "Botulism"
+      ],
+      "same": "All are junction diseases: sensation, SNAP and conduction velocity are normal.",
+      "rows": [
+       [
+        "Site",
+        "**Postsynaptic**: antibody to ACh receptor",
+        "**Presynaptic**: antibody to calcium channel; often lung cancer",
+        "**Presynaptic**: toxin stops ACh release"
+       ],
+       [
+        "Resting CMAP",
+        "Normal",
+        "**Low**",
+        "**Low**"
+       ],
+       [
+        "Slow train, 2–3 Hz",
+        "**Decrement over 10%**",
+        "Decrement",
+        "Decrement or no change"
+       ],
+       [
+        "Fast train, 20–50 Hz, or after 10 s effort",
+        "No increment",
+        "**Increment over 100%**",
+        "**Small increment** (30–100%)"
+       ],
+       [
+        "Reflexes",
+        "Normal",
+        "Low; return after effort",
+        "Normal, then lost"
+       ],
+       [
+        "Pupils, autonomic",
+        "Normal",
+        "Dry mouth",
+        "**Fixed dilated pupils**, dry mouth, ileus"
+       ]
+      ]
+     },
+     "why": "Rapid firing loads calcium in the nerve ending and pushes out more ACh. That helps only when release is the problem.",
+     "trap": {
+      "text": "NEET 2025 asked it directly: **decrement = postsynaptic = myasthenia; increment = Lambert-Eaton**. With food history, descending weakness and fixed pupils, an increment at 20 Hz means **botulism**, not Lambert-Eaton.",
+      "from": "NEET-SS 2025 recall M8-Q7 · DocT Group GT 7"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-07",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "West Nile paralysis vs GBS",
+     "q": "Compare West Nile virus paralysis (anterior horn) with Guillain-Barré syndrome.",
+     "a": {
+      "cols": [
+       "",
+       "West Nile myelitis",
+       "Guillain-Barré syndrome"
+      ],
+      "same": "Acute flaccid paralysis with lost reflexes, linked to an infection.",
+      "rows": [
+       [
+        "Timing",
+        "**During** the febrile illness",
+        "1–4 weeks **after** the infection"
+       ],
+       [
+        "Pattern",
+        "**Asymmetric**, pure motor",
+        "Symmetric, ascending, with tingling"
+       ],
+       [
+        "CSF",
+        "**Lymphocytic pleocytosis** (raised cells), protein mildly up",
+        "High protein, **cells under 5**"
+       ],
+       [
+        "Nerve tests",
+        "Low CMAP, normal SNAP, **no slowing or block**",
+        "Slow velocity, conduction block (classic form)"
+       ],
+       [
+        "Treatment",
+        "Supportive only",
+        "IVIG or plasma exchange"
+       ]
+      ]
+     },
+     "why": "The virus kills the anterior horn cell: a pure motor station inside the cord, so CSF shows inflammation and sensation is spared.",
+     "trap": {
+      "text": "Asked which CSF finding favours West Nile over GBS: the answer is **lymphocytic pleocytosis**. High protein without cells (albuminocytologic dissociation) is the GBS finding.",
+      "from": "DocT GT 4 · 56% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Breathing: when the muscles fail",
+   "cards": [
+    {
+     "id": "NM-08",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Why the blood gas lies",
+     "q": "Respiratory failure from weak muscles.\na Which three muscle groups fail, and what does each failure cause?\nb Why do PaCO₂ and SpO₂ stay normal until late?\nc What do you measure instead?",
+     "a": [
+      "a **Inspiratory** (diaphragm): small breaths, no sighs, atelectasis. **Expiratory**: no cough. **Bulbar** (throat): aspiration.",
+      "b The patient breathes **faster** to make up for small breaths. PaCO₂ stays normal or low until the muscles tire, then rises suddenly.",
+      "c **Vital capacity (VC)**: the biggest breath out after the biggest breath in. Normal is 60–70 mL/kg.",
+      "c **Maximal inspiratory pressure (MIP)**, also called negative inspiratory force. **Maximal expiratory pressure (MEP)** reflects cough."
+     ],
+     "click": "A normal blood gas in a weak patient shows only that compensation is still working; the falling vital capacity is the true warning.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "NM-09",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "The 20/30/40 rule",
+     "q": "Neuromuscular respiratory failure: when to intubate.\na The 20/30/40 rule\nb Other triggers\nc Bedside test without a spirometer",
+     "a": [
+      "a VC under **20 mL/kg**; MIP weaker than **−30 cmH₂O**; MEP under **40 cmH₂O**.",
+      "b VC **falling by over 30%**; bulbar weakness with pooled secretions; rising PaCO₂ (late). Act on the **downward trend**, not one value.",
+      "c **Count aloud in one breath**: reaching 20 means VC is roughly above 20 mL/kg."
+     ],
+     "why": "The numbers measure the pump directly. Gases change only after the pump has failed.",
+     "trap": {
+      "text": "GBS, VC 22 mL/kg, PaCO₂ 35: half chose BiPAP or observation. DocT keys **intubate** because VC is falling toward 20 with rising work of breathing. Normal PaCO₂ is falsely reassuring.",
+      "from": "DocT GT 4 · 50% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-10",
+     "type": "ladder",
+     "verb": "SEQUENCE",
+     "title": "What fails as vital capacity falls",
+     "q": "Vital capacity falls step by step in a weak patient. What is lost at each level (mL/kg)?",
+     "a": {
+      "steps": [
+       "**60–70**: normal.",
+       "**30**: cough weakens; secretions stay.",
+       "**25**: no sighs; **atelectasis** begins.",
+       "**20**: ventilation failing. Intubation threshold in **GBS**.",
+       "**15**: intubation threshold used for **myasthenic crisis**.",
+       "**10**: arrest is near. Hypercapnia appears about here."
+      ]
+     },
+     "why": "Each step removes one job of the pump: cough, then sigh, then breathing itself. Gases move only at the last step.",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "NM-11",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Intubate, BiPAP or wait",
+     "q": "A neuromuscular patient is short of breath. Which respiratory support in each situation?",
+     "a": {
+      "rows": [
+       [
+        "**GBS**, VC falling toward 20 mL/kg or bulbar weakness, PaCO₂ still normal",
+        "**Intubate electively.** DocT keyed this at 22 mL/kg."
+       ],
+       [
+        "**GBS**, option offers BiPAP",
+        "**No.** Weakness worsens for days and the throat is weak: aspiration."
+       ],
+       [
+        "**Myasthenic crisis**, PaCO₂ not raised, secretions handled, comfortable",
+        "**BiPAP** with close monitoring. It avoids intubation in about 60%."
+       ],
+       [
+        "**Myasthenic crisis**, PaCO₂ over 45, or cannot clear secretions",
+        "**Intubate.**"
+       ],
+       [
+        "**Myasthenia**, VC under 15 mL/kg and the options hold no BiPAP",
+        "**Intubate**; never observe, oxygen or bronchodilator."
+       ],
+       [
+        "Any weak patient, option says oxygen only or observe",
+        "**Wrong.** Oxygen hides hypoventilation."
+       ]
+      ]
+     },
+     "why": "Myasthenia fluctuates and reverses within days, so BiPAP can bridge it. GBS progresses for weeks, so BiPAP only delays a worse intubation.",
+     "trap": {
+      "text": "Myasthenia after levofloxacin, comfortable, MIP −40, PaCO₂ 32: DocT keys **BiPAP**, not intubation and not observation, although her VC was about 9 mL/kg. Without hypercapnia, BiPAP is tried first.",
+      "from": "DocT Group GT 2 (Open for All) · 46% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-12",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Relaxants in weak patients",
+     "q": "Compare the response to muscle relaxants in myasthenia gravis and in GBS (denervated muscle).",
+     "a": {
+      "cols": [
+       "",
+       "Myasthenia gravis",
+       "GBS and other denervation"
+      ],
+      "same": "Both may need rapid sequence intubation; in both, the usual relaxant dose is wrong.",
+      "rows": [
+       [
+        "Suxamethonium",
+        "**Resistant**: needs about twice the dose. Not dangerous.",
+        "**Contraindicated**: potassium surge, cardiac arrest"
+       ],
+       [
+        "Rocuronium, vecuronium",
+        "**Very sensitive**: half the dose or less",
+        "Usable; block may last longer"
+       ],
+       [
+        "Reason",
+        "Few working receptors",
+        "Extra receptors spread over the whole fibre"
+       ],
+       [
+        "Also",
+        "Pyridostigmine prolongs suxamethonium",
+        "Autonomic swings at laryngoscopy"
+       ]
+      ]
+     },
+     "why": "Suxamethonium acts through the ACh receptor. Myasthenia has too few receptors; denervated muscle has too many.",
+     "trap": {
+      "text": "Banks disagree on which relaxant to choose in myasthenia. One says avoid suxamethonium; one says it is typically used. Both agree on the **dose direction**: more suxamethonium, less non-depolariser.",
+      "from": "DocT Group GT 2 (Open for All) · 46% right"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "ICU-acquired weakness (CIP and CIM)",
+   "cards": [
+    {
+     "id": "NM-13",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Two lesions, one picture",
+     "q": "ICU-acquired weakness.\na What is it?\nb What is damaged in critical illness polyneuropathy (CIP)?\nc What is damaged in critical illness myopathy (CIM)?\nd What do both look like?",
+     "a": [
+      "a Weakness that starts **during** critical illness, with no other cause found.",
+      "b **Nerve axons**, motor and sensory. Sepsis damages the small vessels that feed them.",
+      "c **Muscle itself**: the thick **myosin** filaments are lost and the membrane stops firing.",
+      "d Limp, symmetric limb weakness and **failure to wean**. **Face and eye movements are spared.**"
+     ],
+     "click": "Both leave an awake patient limp and stuck on the ventilator; only the nerve form takes sensation and the SNAP with it.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "NM-14",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "CIP vs CIM",
+     "q": "Compare critical illness polyneuropathy (CIP) with critical illness myopathy (CIM).",
+     "a": {
+      "cols": [
+       "",
+       "CIP (nerve)",
+       "CIM (muscle)"
+      ],
+      "same": "After a week or more of critical illness: symmetric flaccid weakness, failure to wean, face spared, normal CSF, **normal velocity, low CMAP**.",
+      "rows": [
+       [
+        "Classic setting",
+        "**Sepsis**, multi-organ failure",
+        "**Steroids + neuromuscular blockers** (status asthmaticus, ARDS)"
+       ],
+       [
+        "Sensation, SNAP",
+        "Distal sensory loss; **SNAP low**",
+        "**Sensation intact; SNAP normal**"
+       ],
+       [
+        "Weakness, reflexes",
+        "Distal more; reflexes lost",
+        "Proximal more; reflexes reduced or kept"
+       ],
+       [
+        "CMAP shape, CK",
+        "Low, normal width; CK normal",
+        "Low and **wide**; CK normal or raised"
+       ],
+       [
+        "EMG, direct muscle shock",
+        "Denervation; muscle still fires",
+        "Small short units; muscle **does not fire**"
+       ],
+       [
+        "Biopsy, recovery",
+        "Axon loss; slow, often incomplete",
+        "**Myosin (thick filament) loss**; faster"
+       ]
+      ]
+     },
+     "why": "CIP is the nerve station, so sensory fibres are lost too. CIM is the muscle station, so sensation and SNAP survive.",
+     "trap": {
+      "text": "Steroids plus vecuronium, intact sensation, raised CK: the pathology is **myosin filament loss**. Most chose inflammatory demyelination (GBS) or calcium-channel antibodies (Lambert-Eaton).",
+      "from": "DocT GT 2 · 31% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-15",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Reading the weak-ICU stem",
+     "q": "A ventilated patient is weak and cannot wean. Which diagnosis does each stem clue point to?",
+     "a": {
+      "rows": [
+       [
+        "Prolonged paralysis, **sensation intact**, motor weakness",
+        "**CIM** (real NEET 2025)"
+       ],
+       [
+        "Steroids + neuromuscular blocker, CK raised",
+        "**CIM**; pathology is myosin loss"
+       ],
+       [
+        "\"Muscle action potentials reduced, nerve conduction normal\"",
+        "**CIM**"
+       ],
+       [
+        "Sepsis for weeks; stem gives only near-normal velocity and **normal CSF**; distal sensory loss",
+        "**CIP**"
+       ],
+       [
+        "**High CSF protein**, slow velocity, conduction block, **weak face**",
+        "**GBS**, not ICU-acquired"
+       ],
+       [
+        "Weakness began **before** ICU admission",
+        "GBS or myasthenia: look for it first"
+       ]
+      ]
+     },
+     "why": "Sensation and SNAP separate nerve from muscle. CSF protein and slowing separate GBS from both.",
+     "trap": {
+      "text": "Two near-identical stems have different keys. Septic shock with nerve velocities and normal CSF is keyed **CIP**. Post-sepsis with low muscle potentials and normal nerves is keyed **CIM**.",
+      "from": "DocT Group GT 6 (CIP) · DocT Group GT 9 (CIM) · 95% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-16",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "ICU-acquired weakness: risks and care",
+     "q": "ICU-acquired weakness.\na Bedside diagnosis\nb Risk factors, and the strongest pair for CIM\nc Specific treatment\nd Prevention\ne Mimic to correct first",
+     "a": [
+      "a **MRC sum score under 48 of 60** in an awake patient. Six movements each side, graded 0–5.",
+      "b Sepsis, multi-organ failure, hyperglycaemia, immobility. Strongest for CIM: **corticosteroids + neuromuscular blockers**.",
+      "c **None.** IVIG and plasma exchange do not help. Care is supportive.",
+      "d Less sedation, **early mobilisation**, short relaxant courses, glucose kept below 180 mg/dL.",
+      "e **Low phosphate** after refeeding weakens the diaphragm: replace it."
+     ],
+     "why": "The nerve and muscle are injured by the illness and its drugs, not by antibodies. So immune therapy has nothing to remove.",
+     "trap": {
+      "text": "Asked the strongest predisposing pair for CIM in status asthmaticus: **steroids with neuromuscular blockers**. Aminoglycosides, transplant and acidaemia are weaker risks.",
+      "from": "DocT Group GT 5"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Myasthenia gravis and crisis",
+   "cards": [
+    {
+     "id": "NM-17",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Myasthenia: the margin is gone",
+     "q": "Myasthenia gravis.\na What do the antibodies attack?\nb Why is the weakness fatigable?\nc What stays normal?\nd What is different about MuSK antibodies?\ne Which gland is involved?",
+     "a": [
+      "a **ACh receptors** on the muscle side (85%). The antibodies fix **complement**, which destroys the receptor membrane.",
+      "b ACh release dips slightly with repeated use. With few receptors left, that dip drops fibres out.",
+      "c **Sensation, reflexes and pupils.** Eyes go first: ptosis and double vision.",
+      "d MuSK is the protein that clusters receptors. Its antibodies do **not** use complement. Weakness is mainly **throat, face and breathing**.",
+      "e **Thymus**: hyperplasia in most, thymoma in 10–15%."
+     ],
+     "click": "Myasthenia has almost no safety margin, so anything that trims ACh release or blocks a few more receptors tips the patient into crisis.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "NM-18",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Confirming myasthenia",
+     "q": "Myasthenia gravis: diagnostic tests.\na Antibodies\nb Repetitive nerve stimulation\nc Most sensitive test\nd Bedside tests\ne Imaging\nf Priority in crisis",
+     "a": [
+      "a **Anti-AChR**: 85% of generalised, 50% of eye-only disease. **Anti-MuSK** in many of the rest.",
+      "b **Decrement over 10%** at 2–3 Hz.",
+      "c **Single-fibre EMG** (increased jitter).",
+      "d **Ice pack** on a drooping lid improves it. **Edrophonium** gave brief improvement; now abandoned.",
+      "e **CT chest** for thymoma.",
+      "f **Vital capacity** first; proving the diagnosis can wait."
+     ],
+     "why": "Each test shows the same thing: transmission fails when the thin safety margin is stressed.",
+     "trap": null,
+     "plus": true
+    },
+    {
+     "id": "NM-19",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Myasthenic crisis",
+     "q": "Myasthenic crisis.\na Definition\nb Commonest trigger\nc Other triggers\nd Pyridostigmine while ventilated\ne Starting steroids",
+     "a": [
+      "a Weakness severe enough to need **ventilation or airway protection**. Seen in 15–20% of patients.",
+      "b **Infection**, usually chest. No trigger is found in a third.",
+      "c **Drugs**, surgery, pregnancy, aspiration, stopping or tapering treatment.",
+      "d **Stop it**: it increases secretions. Restart before weaning.",
+      "e High-dose steroids can **worsen weakness in the first 1–2 weeks**. Start under IVIG, plasma exchange or ventilation."
+     ],
+     "why": "Infection and drugs trim an already thin safety margin. The respiratory and throat muscles then fail together.",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "NM-20",
+     "type": "compare",
+     "verb": "DECIDE",
+     "title": "Drugs that worsen myasthenia",
+     "q": "For each drug group, which drugs worsen myasthenia and which are usually safe?",
+     "a": {
+      "cols": [
+       "",
+       "Worsen myasthenia",
+       "Usually safe"
+      ],
+      "same": "Every culprit reduces ACh release or blocks receptors. Review the whole drug chart whenever a myasthenic worsens.",
+      "rows": [
+       [
+        "Antibiotics",
+        "**Fluoroquinolones, aminoglycosides, macrolides**, polymyxins",
+        "Penicillins, cephalosporins, carbapenems"
+       ],
+       [
+        "Heart",
+        "**Beta-blockers**, procainamide, quinidine",
+        "ACE inhibitors"
+       ],
+       [
+        "Psychiatry, neurology",
+        "**Lithium**, phenothiazines, phenytoin",
+        "—"
+       ],
+       [
+        "Rheumatology",
+        "**D-penicillamine** (can also cause myasthenia); chloroquine, hydroxychloroquine",
+        "Methotrexate"
+       ],
+       [
+        "ICU",
+        "**Magnesium**, muscle relaxants, steroids (early dip)",
+        "—"
+       ],
+       [
+        "Others",
+        "Checkpoint inhibitors, botulinum toxin; statins rarely",
+        "Proton-pump inhibitors"
+       ]
+      ]
+     },
+     "why": "With no safety margin, a small drug effect on the junction becomes visible weakness.",
+     "trap": {
+      "text": "Rheumatoid patient on methotrexate, hydroxychloroquine and D-penicillamine: hydroxychloroquine is listed too, but **D-penicillamine** is the best-recognised culprit. With lithium and a statin both offered, pick **lithium**.",
+      "from": "DocT Group GT 1 Dec · 32% right · Naven guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-21",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Myasthenic vs cholinergic crisis",
+     "q": "A treated myasthenic becomes weaker. Compare myasthenic crisis with cholinergic crisis.",
+     "a": {
+      "cols": [
+       "",
+       "Myasthenic crisis",
+       "Cholinergic crisis"
+      ],
+      "same": "Both give worsening weakness and respiratory failure. Either way: secure the airway and stop pyridostigmine.",
+      "rows": [
+       [
+        "Cause",
+        "Disease flare: too little ACh effect",
+        "**Too much pyridostigmine**: too much ACh"
+       ],
+       [
+        "Pupils",
+        "Normal",
+        "**Small (miosis)**"
+       ],
+       [
+        "Muscarinic signs",
+        "None",
+        "**Bradycardia**, secretions, sweating, diarrhoea"
+       ],
+       [
+        "Muscle",
+        "Fatigable weakness",
+        "**Fasciculations**"
+       ],
+       [
+        "Edrophonium",
+        "Brief improvement",
+        "Worsens"
+       ]
+      ]
+     },
+     "why": "Excess ACh keeps the receptor depolarised, so the muscle cannot fire again. It also floods the muscarinic receptors of gut, glands, heart and pupil.",
+     "trap": {
+      "text": "\"Improvement after edrophonium\" is the myasthenic crisis; \"facial weakness with diplopia\" is myasthenia itself. Cholinergic crisis is **miosis, fasciculations and bradycardia**.",
+      "from": "DocT GT 3 · 43% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-22",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Crisis: plasma exchange or IVIG",
+     "q": "Myasthenic crisis needs rapid immunotherapy. Which option in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Stable circulation, no sepsis, speed matters",
+        "**Plasma exchange**: 5 exchanges on alternate days. Slightly faster."
+       ],
+       [
+        "**Sepsis, hypotension or vasopressors**",
+        "**IVIG** 0.4 g/kg/day for 5 days"
+       ],
+       [
+        "Renal failure, clotting risk or IgA deficiency",
+        "**Plasma exchange**"
+       ],
+       [
+        "Option: start azathioprine or mycophenolate alone",
+        "**Wrong**: azathioprine takes 6–12 months"
+       ],
+       [
+        "Option: high-dose pyridostigmine",
+        "**Wrong**: symptom relief only, more secretions"
+       ],
+       [
+        "After either rescue",
+        "Effect lasts about 3 weeks: start steroids under its cover"
+       ]
+      ]
+     },
+     "why": "Both remove or neutralise the antibody quickly. They work equally well, so the patient's other problems choose between them.",
+     "trap": {
+      "text": "Intubated crisis with septic shock on noradrenaline: plasma exchange is the tempting \"faster\" answer. It needs a large line, shifts volume and removes immunoglobulin, so **IVIG** is keyed.",
+      "from": "DocT Group GT 1 Dec · 62% right · Naven guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-23",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Myasthenia biologics in one table",
+     "q": "Compare the newer drugs for generalised myasthenia: what each binds, what that does, and its one key fact.",
+     "a": {
+      "cols": [
+       "",
+       "Binds",
+       "What that does",
+       "Key fact"
+      ],
+      "same": "All are long-term add-ons when steroids fail. None replaces IVIG or plasma exchange in crisis.",
+      "rows": [
+       [
+        "**Eculizumab** (ravulizumab)",
+        "**Complement C5**",
+        "No membrane attack complex forms",
+        "AChR-positive only; works within 4 weeks; **meningococcal risk even after vaccine**"
+       ],
+       [
+        "**Efgartigimod**, **rozanolixizumab**",
+        "**FcRn**, the receptor that recycles IgG",
+        "IgG, including the antibody, is cleared faster",
+        "Rozanolixizumab also works in MuSK disease"
+       ],
+       [
+        "**Rituximab**",
+        "**CD20** on B cells",
+        "B cells depleted",
+        "**Early choice in MuSK-positive** disease failing first treatment"
+       ],
+       [
+        "Azathioprine",
+        "Purine synthesis",
+        "Fewer lymphocytes",
+        "Benefit after 6–12 months"
+       ],
+       [
+        "Mycophenolate",
+        "Purine synthesis",
+        "Fewer lymphocytes",
+        "Trials showed no benefit over placebo"
+       ]
+      ]
+     },
+     "why": "AChR antibodies damage through complement, so blocking C5 helps; MuSK antibodies do not use it. Killing meningococcus needs the same complement step, hence the infection risk.",
+     "trap": {
+      "text": "\"Monoclonal antibody for refractory AChR-positive disease, better within 4 weeks\": the target is **complement C5** (eculizumab). CD20 is rituximab; FcRn is efgartigimod.",
+      "from": "DocT Group GT 1 Dec · 31% right · Naven guessed wrong"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Guillain-Barré syndrome and its variants",
+   "cards": [
+    {
+     "id": "NM-24",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "GBS: one attack, different targets",
+     "q": "Guillain-Barré syndrome (GBS).\na What triggers it?\nb What is attacked?\nc What does the patient show?\nd How long does it progress?",
+     "a": [
+      "a An infection **1–4 weeks earlier**: Campylobacter diarrhoea, or a chest infection.",
+      "b Antibodies made against the germ also bind **gangliosides** (sugar-lipids on nerve). They damage **myelin** or the **axon**.",
+      "c **Symmetric ascending weakness, lost reflexes**, tingling, back pain. Often both sides of the face, the throat and the autonomic nerves.",
+      "d It worsens for up to **4 weeks**, usually reaching its worst within 2, then plateaus and recovers."
+     ],
+     "click": "GBS is one disease with several faces: the ganglioside the antibody binds decides whether myelin, motor axons or the eye-movement nerves are hit.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "NM-25",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "GBS variants",
+     "q": "Compare the GBS variants: what is hit, the antibody, and the nerve test finding.",
+     "a": {
+      "cols": [
+       "",
+       "What is hit",
+       "Antibody",
+       "Nerve tests"
+      ],
+      "same": "All follow an infection, lose reflexes and get the same treatment.",
+      "rows": [
+       [
+        "**AIDP** (classic, commonest)",
+        "Myelin, motor and sensory",
+        "None specific",
+        "**Slow velocity, conduction block**, absent F waves"
+       ],
+       [
+        "**AMAN** (acute motor axonal)",
+        "Motor axons only; after Campylobacter",
+        "**GM1**, GD1a",
+        "**Low CMAP**, normal velocity, **normal SNAP**"
+       ],
+       [
+        "**AMSAN**",
+        "Motor and sensory axons",
+        "GM1, GD1a",
+        "Low CMAP and low SNAP"
+       ],
+       [
+        "**Miller Fisher**",
+        "Eye paralysis, ataxia, lost reflexes",
+        "**GQ1b** (90%)",
+        "**SNAP absent**, motor normal"
+       ],
+       [
+        "Pharyngeal-cervical-brachial",
+        "Throat, neck, arms",
+        "GT1a",
+        "—"
+       ],
+       [
+        "Bickerstaff encephalitis",
+        "Miller Fisher + drowsiness",
+        "GQ1b",
+        "—"
+       ]
+      ]
+     },
+     "why": "Each ganglioside sits on a different part of the nerve. GQ1b is dense on the nerves that move the eyes.",
+     "trap": {
+      "text": "Eye paralysis, ataxia, lost reflexes with absent sensory responses: the antibody is **anti-GQ1b**. Anti-GM1, GD1a and GM1b belong to the axonal forms.",
+      "from": "DocT Group GT 1 Dec · 78% right · Naven left it blank"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-26",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "GBS: CSF and early nerve tests",
+     "q": "Investigations in GBS.\na Classic CSF finding and its name\nb When it appears\nc Cell count that points away from GBS\nd Earliest nerve test changes",
+     "a": [
+      "a **High protein with a normal cell count** (under 5/mm³): albuminocytologic dissociation.",
+      "b **After the first week.** CSF is normal in up to half of patients in week 1.",
+      "c **Over 50 cells/mm³**: think HIV, Lyme, polio or West Nile, lymphoma.",
+      "d **Absent or delayed F waves**. Also arm sensory responses abnormal while the sural (calf) response is normal."
+     ],
+     "why": "Inflamed nerve roots leak protein into CSF. The attack is on the nerve, not the meninges, so cells stay normal.",
+     "trap": {
+      "text": "Options differ only in timing and cells. Pick **high protein, normal cells, after 1 week**. A normal CSF in the first days does not exclude GBS.",
+      "from": "DocT Group GT 2"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-27",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "GBS treatment choices",
+     "q": "GBS immunotherapy: what do you choose in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Cannot walk unaided, within 2–4 weeks of onset",
+        "**IVIG** 0.4 g/kg/day × 5 **or plasma exchange** 4–5 sessions. Equal."
+       ],
+       [
+        "Clotting risk (thrombocytosis), single kidney or renal impairment, IgA deficiency",
+        "**Plasma exchange**"
+       ],
+       [
+        "Unstable circulation, sepsis, poor venous access",
+        "**IVIG**"
+       ],
+       [
+        "Option: steroids, oral or IV",
+        "**Never**: no benefit"
+       ],
+       [
+        "Option: plasma exchange followed by IVIG",
+        "**No**: adds nothing"
+       ],
+       [
+        "Option: second IVIG course for a poor responder",
+        "**No**: no benefit, more clots"
+       ]
+      ]
+     },
+     "why": "Both treatments remove or block the antibody while it is still attacking, so they work early and work equally.",
+     "trap": {
+      "text": "GBS with platelets 800,000 and one kidney: most chose IVIG. IVIG raises viscosity and can injure the kidney, so **plasma exchange** is keyed. He could still walk; DocT cites the AAN advice for exchange within 2 weeks.",
+      "from": "DocT Group GT 2 (Open for All) · 25% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-28",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "GBS: autonomic storm and sodium",
+     "q": "Complications of GBS.\na First clue to autonomic involvement\nb How it shows\nc How to treat blood pressure swings\nd Cause of low sodium\ne Main causes of death now",
+     "a": [
+      "a **Unexplained sinus tachycardia** with swinging blood pressure.",
+      "b Hypertension then hypotension; **bradycardia or asystole on suctioning**; ileus; urinary retention.",
+      "c **Short-acting drugs only**, in small doses. Long-acting beta-blockers can cause collapse.",
+      "d **SIADH**: water retention, not salt loss.",
+      "e **Autonomic failure and pulmonary embolism.** Give clot prophylaxis."
+     ],
+     "why": "Autonomic fibres are thin nerves in the same roots, so the same antibody attack reaches them.",
+     "trap": {
+      "text": "GBS with profound hyponatraemia and normal kidneys: many chose cerebral salt wasting. That needs a brain lesion and volume loss. GBS causes **inappropriate ADH secretion**.",
+      "from": "DocT Group GT 1 Dec · 47% right · Naven guessed wrong"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-29",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "GBS: who will need the ventilator",
+     "q": "GBS course.\na Proportion needing ventilation\nb Three predictors of ventilation in the first week (EGRIS score)\nc Mortality\nd Features of poor recovery",
+     "a": [
+      "a **20–30%**.",
+      "b **Fast onset** (admitted within 3 days of weakness), **facial or bulbar weakness**, **low MRC sum score**.",
+      "c **3–5%**.",
+      "d Older age, rapid progression, axonal form with very low CMAP, long ventilation."
+     ],
+     "why": "Fast spread and throat involvement show the attack has reached the short nerves to the diaphragm and bulbar muscles.",
+     "trap": null,
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Botulism and the descending-paralysis mimics",
+   "cards": [
+    {
+     "id": "NM-30",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Botulism: no ACh released",
+     "q": "Botulism.\na What does the toxin do?\nb Which nerve endings fail?\nc What does the patient show?\nd Why is recovery slow?",
+     "a": [
+      "a It enters the nerve ending and cuts the proteins that release **ACh**. Presynaptic block.",
+      "b The **junction** and the **parasympathetic** endings: both use ACh.",
+      "c Ptosis, double vision, slurred speech, poor swallow; then **symmetric descending** flaccid paralysis.",
+      "c **Fixed dilated pupils**, dry mouth, ileus. **Awake, no fever, sensation normal.**",
+      "d Toxin inside the nerve cannot be removed. The nerve must grow **new endings**: weeks to months."
+     ],
+     "click": "Botulism is the junction failing from the nerve side: it looks like myasthenia starting at the eyes, but the pupils and gut fail too.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "NM-31",
+     "type": "ladder",
+     "verb": "SEQUENCE",
+     "title": "Botulism: what to do, in order",
+     "q": "Suspected adult food-borne botulism: list the management steps in order.",
+     "a": {
+      "steps": [
+       "**Diagnose clinically**: descending paralysis, fixed pupils, home-canned food.",
+       "**Track vital capacity**; ventilate early.",
+       "**Collect serum, stool and food** for toxin testing.",
+       "**Give heptavalent equine antitoxin at once.** Do not wait for the mouse bioassay.",
+       "Expect it to **stop progression only**: it neutralises unbound, circulating toxin.",
+       "Notify public health. Infants get **human botulism immune globulin** instead."
+      ]
+     },
+     "why": "Toxin already inside the nerve ending is out of reach. Every hour of delay lets more toxin bind for good.",
+     "trap": {
+      "text": "Asked how the antitoxin works: **neutralises unbound toxin**. It does not reverse paralysis, regrow endplates or raise ACh release. Plasma exchange and ordinary IVIG have no role.",
+      "from": "DocT Group GT 6 · DocT Group GT 7"
+     },
+     "plus": false
+    },
+    {
+     "id": "NM-32",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Descending paralysis: botulism, krait, stroke",
+     "q": "Compare the three causes of acute bulbar weakness: botulism, krait bite and brainstem stroke.",
+     "a": {
+      "cols": [
+       "",
+       "Botulism",
+       "Krait bite",
+       "Brainstem stroke"
+      ],
+      "same": "All begin with ptosis, slurred speech and poor swallow, and can stop breathing.",
+      "rows": [
+       [
+        "Setting",
+        "Home-canned food, 12–36 h before; several people",
+        "**Slept on the floor or farm**; morning onset",
+        "Vascular risk; sudden"
+       ],
+       [
+        "Bite or local sign",
+        "—",
+        "**Painless, often no mark**; abdominal pain first",
+        "—"
+       ],
+       [
+        "Pattern",
+        "**Symmetric** descending",
+        "Symmetric descending, **hours after the bite**",
+        "**Asymmetric**, crossed signs"
+       ],
+       [
+        "Pupils",
+        "**Fixed, dilated**",
+        "May dilate late",
+        "Variable"
+       ],
+       [
+        "Mind, sensation",
+        "Awake; sensation normal",
+        "Awake; sensation normal",
+        "Often drowsy; sensory loss"
+       ],
+       [
+        "Treatment",
+        "Antitoxin",
+        "**Antivenom**, ventilation; neostigmine helps cobra more",
+        "Stroke care"
+       ]
+      ]
+     },
+     "why": "Botulinum toxin and krait venom both block ACh release at the nerve ending, so both mimic each other. Stroke is a focal lesion, so it is lopsided.",
+     "trap": {
+      "text": "Descending paralysis after a night at a farm, no bite mark: many chose botulism. In India the answer is **krait bite**. Symptoms 12 hours after a bite mean **slow absorption of venom**, not GBS.",
+      "from": "DocT QBank, Animal-related disorders · 73% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Other neuropathies the papers like",
+   "cards": [
+    {
+     "id": "NM-33",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "GBS look-alikes",
+     "q": "Acute flaccid neuropathy that is not GBS.\na Why do toxins and metabolic disease copy GBS?\nb Where is the clue found?\nc Why does it matter?",
+     "a": [
+      "a They also injure peripheral nerves quickly. The result is the same: ascending weakness with lost reflexes.",
+      "b **Outside the nerves**: gut, mind, skin, throat, or the exposure history.",
+      "c IVIG and plasma exchange do nothing. Each mimic has its **own treatment**."
+     ],
+     "click": "The nerves look the same in all of them; the organ outside the nervous system names the cause.",
+     "why": null,
+     "trap": null,
+     "plus": true
+    },
+    {
+     "id": "NM-34",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Porphyria, arsenic, diphtheria, tick",
+     "q": "Compare four GBS mimics: the clue outside the nerves, the weakness pattern, and the treatment.",
+     "a": {
+      "cols": [
+       "",
+       "Clue outside the nerves",
+       "Weakness",
+       "Treatment"
+      ],
+      "same": "All give acute flaccid weakness with lost reflexes and can need ventilation.",
+      "rows": [
+       [
+        "**Acute porphyria**",
+        "**Severe abdominal pain, confusion or psychosis**, dark urine, low sodium",
+        "Motor, arms and proximal first",
+        "IV haemin, glucose; stop the trigger drug"
+       ],
+       [
+        "**Arsenic**",
+        "Vomiting and diarrhoea 1–3 weeks before; exposure at work",
+        "**Ascending sensorimotor: most GBS-like**",
+        "Chelation"
+       ],
+       [
+        "**Diphtheria**",
+        "Sore throat weeks before",
+        "**Palate and focusing fail first**; slow course",
+        "Antitoxin"
+       ],
+       [
+        "**Tick paralysis**",
+        "Attached tick",
+        "Ascending over 1–2 days",
+        "Remove the tick"
+       ]
+      ]
+     },
+     "why": "The same nerve station is hit, so the nerves cannot tell these apart. The extra organ involved can.",
+     "trap": {
+      "text": "Flaccid quadriparesis with abdominal pain and behaviour change is **porphyric neuropathy**, not toxic neuropathy or polio. Asked what acute arsenic neuropathy is mistaken for: **GBS**.",
+      "from": "DocT Group GT 1 Dec · 65% right"
+     },
+     "plus": true
+    },
+    {
+     "id": "NM-35",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Multifocal motor neuropathy",
+     "q": "Multifocal motor neuropathy (MMN).\na What is it?\nb Nerve test and antibody\nc Preferred treatment\nd Treatments that fail\ne What the bank keyed",
+     "a": [
+      "a Slow, **asymmetric** weakness of the hands and forearms, **without sensory loss**. It mimics motor neuron disease.",
+      "b **Motor conduction block**; anti-GM1 IgM antibody.",
+      "c **IVIG**, repeated as maintenance.",
+      "d **Steroids and plasma exchange** do not work and can worsen it.",
+      "e DocT keyed \"all of the above\", but its own explanation says only IVIG works. Answer **IVIG**."
+     ],
+     "why": "An antibody blocks conduction in motor fibres only. IVIG neutralises it; sensory fibres are untouched.",
+     "trap": {
+      "text": "Options: steroids, plasma exchange, IVIG, all of the above. The printed key is \"all of the above\". The correct answer, from the same explanation, is **IVIG alone**.",
+      "from": "DocT Group GT 9 · HT guessed it"
+     },
+     "plus": true
+    },
+    {
+     "id": "NM-36",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Ventilated motor neuron disease with pneumonia",
+     "q": "A ventilated neuromuscular patient develops ventilator-associated pneumonia. Which antibiotic plan in each situation?",
+     "a": {
+      "rows": [
+       [
+        "No resistance risk factors",
+        "One antipseudomonal drug, **7 days**"
+       ],
+       [
+        "Prior IV antibiotics or earlier admissions (resistant Gram-negative risk)",
+        "**Two antipseudomonal drugs of different classes**, e.g. piperacillin-tazobactam + levofloxacin"
+       ],
+       [
+        "MRSA risk factor",
+        "Add **linezolid or vancomycin**"
+       ],
+       [
+        "Any regimen offered for 14 days",
+        "**Wrong**: 7 days is standard"
+       ],
+       [
+        "The patient has **myasthenia**",
+        "Avoid the fluoroquinolone and aminoglycoside as the second drug"
+       ]
+      ]
+     },
+     "why": "Motor neuron disease kills the anterior horn and its upper neuron. Junction transmission is normal, so fluoroquinolones are safe here, unlike in myasthenia.",
+     "trap": {
+      "text": "Most chose a 14-day pair. DocT keys **piperacillin-tazobactam + linezolid + levofloxacin for 7 days**: double Gram-negative cover, MRSA cover, short course.",
+      "from": "DocT GT 6 · 20% right"
+     },
+     "plus": true
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "L01": "NM-28",
+  "L02": "NM-07",
+  "L03": "NM-27",
+  "L04": "NM-26",
+  "L05": "NM-25",
+  "L06": "NM-25",
+  "L07": "NM-28",
+  "L08": "NM-25",
+  "L09": "NM-06",
+  "L10": "NM-34",
+  "L11": "NM-20",
+  "L12": "NM-20",
+  "L13": "NM-20",
+  "L14": "NM-22",
+  "L15": "NM-23",
+  "L16": "NM-23",
+  "L17": "NM-32",
+  "L18": "NM-11",
+  "L19": "NM-34",
+  "L20": "NM-23",
+  "L21": "NM-15",
+  "L22": "NM-31",
+  "L23": "NM-11",
+  "L24": "NM-27",
+  "L25": "NM-21",
+  "L26": "NM-23",
+  "L27": "NM-31",
+  "L28": "NM-06",
+  "L29": "NM-15",
+  "L30": "NM-14",
+  "L31": "NM-36",
+  "L32": "NM-35",
+  "L33": "NM-32",
+  "L34": "NM-32",
+  "L35": "NM-22",
+  "L36": "NM-16",
+  "L37": "NM-07",
+  "L38": "NM-11",
+  "L39": "NM-07"
+ },
+ "notes": "Block order: foundation and breathing first, then by yield with the real-NEET topic (CIP/CIM) ahead of the library-heavy topics (myasthenia 12 questions, GBS 9, botulism/descending 7); both NEET 2025 facts are also taught in block 1 (NM-02, NM-04, NM-06). trap is an object {text, from}; 'from' uses the question's source name and cohort % (no question numbers were in the library; cohort 0 = no data, so % omitted). Reader results are written with the name (Naven/HT) because two people read the deck. BANK KEY OVERRULED: L32 (DocT Group GT 9, multifocal motor neuropathy) is keyed D 'All the above'; DocT's own explanation and standard texts say only IVIG works and steroids/plasma exchange fail or worsen it, so NM-35 teaches IVIG and names the printed key. BANK KEYS KEPT BUT QUALIFIED (not overruled): (1) L23 keys BiPAP in myasthenic crisis although FVC 0.75 L / 79.6 kg is about 9 mL/kg, while L18 keys intubation at VC 12 mL/kg; NM-11 resolves this as a rule (no hypercapnia, secretions handled, BiPAP offered = BiPAP; no BiPAP option or PaCO2 >45 or secretions = intubate). L23's stem calls pH 7.32/PaCO2 32 'respiratory alkalosis', which is internally inconsistent; the card uses only the PaCO2. (2) L38 keys intubation in GBS at VC 22 mL/kg (explanation uses <25); the standard threshold is 20 (20/30/40 rule). NM-09/NM-11 teach 20 with trend and name the 22 key. (3) L24 keys plasma exchange in an ambulant GBS patient, citing AAN 2003 (exchange for ambulant patients within 2 weeks). EAN/PNS 2023 recommends treatment mainly for patients unable to walk unaided; the key still stands on IVIG's risks (thrombocytosis, single kidney), which is what NM-27 teaches. NM-27 also adds EAN/PNS 2023 points: no steroids, no exchange-then-IVIG, no second IVIG course. (4) L21 (keyed CIP) and L29 (keyed CIM) have near-identical stems; neither gives SNAPs. NM-15 teaches the cue words each bank stem uses and the real discriminator (sensation/SNAP). (5) L02/L37 (keyed West Nile) give numbers identical to AMAN (L06); NM-04 trap gives the rule to tell which key the stem wants (febrile illness with generic 'GBS' option = West Nile; diarrhoea with subtype options = AMAN). (6) Suxamethonium in myasthenia: the bank line on NMD-17 says avoid it, L23's explanation says depolarisers are typically used. NM-12 teaches the agreed fact (resistant to suxamethonium, sensitive to non-depolarisers) and that it is contraindicated in GBS/denervation. (7) L31 has no explanation; the key matches IDSA/ATS 2016 VAP guidance (two antipseudomonals of different classes plus MRSA cover when risk factors exist, 7 days), taught in NM-36. MARROW CARD POINTS UPDATED: tight glycaemic control (NMD-35) replaced by avoiding hyperglycaemia (<180 mg/dL); edrophonium described as abandoned; ampicillin (listed by Marrow as worsening myasthenia) not carried over because DocT and current lists treat penicillins as safe; CSF cell cut-off given as under 5 (bank says <10; >50 points away from GBS in both). L16's stem calls the drug class 'monoclonal antibody'; efgartigimod (FcRn) is an Fc fragment, not relevant to the answer. Dropped as neither asked nor needed: MGFA/Osserman classes, NINDS criteria table, MIP/MEP normal values, NAVA/weaning settings, periodic paralysis genetics, full EGRIS point table (three predictors kept in NM-29, plus)."
+}

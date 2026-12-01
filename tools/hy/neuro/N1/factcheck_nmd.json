@@ -1,0 +1,219 @@
+{
+ "verdict": "Sound draft: no wrong thresholds, doses or electrodiagnostic discriminators found; the one overruled bank key (L32, multifocal motor neuropathy = IVIG alone) is correct. 21 fixes: 1 factual error (motor neuron disease listed under 'acute, reflexes lost'), 1 outdated (C5 row omits zilucoplan), 14 unclear/over-absolute statements or unbuilt terms, 5 style. Apply the fixes and the section is fit to ship.",
+ "fixes": [
+  {
+   "card": "NM-02",
+   "field": "a",
+   "find": "Polio, **West Nile virus**, motor neuron disease.",
+   "replace": "Polio, **West Nile virus**. Chronic form: motor neuron disease (reflexes often brisk there, because the upper motor neuron is lost too).",
+   "severity": "error",
+   "source": "Harrison 21e, ALS chapter",
+   "reason": "Stem asks acute diseases and the row says 'reflexes lost'; motor neuron disease (ALS) is chronic and usually has brisk reflexes."
+  },
+  {
+   "card": "NM-01",
+   "field": "a",
+   "find": "kept in junction and muscle disease until weakness is severe",
+   "replace": "usually kept in junction and muscle disease until weakness is severe",
+   "severity": "unclear",
+   "source": "Harrison 21e; Irwin & Rippe 9e",
+   "reason": "Absolute wording contradicts NM-06, where Lambert-Eaton has low reflexes and botulism loses them."
+  },
+  {
+   "card": "NM-09",
+   "field": "a",
+   "find": "reaching 20 means VC is roughly above 20 mL/kg",
+   "replace": "each number is about 100 mL of vital capacity, so failing to reach 20 means VC is under about 2 L",
+   "severity": "unclear",
+   "source": "Single-breath count studies (Bartfield 1994; Elsheikh 2016); Rabinstein, neuromuscular respiratory failure reviews",
+   "reason": "The count maps to litres (about 100 mL per number), not to mL/kg; 20 counts is about 2 L, i.e. 25-30 mL/kg in an adult."
+  },
+  {
+   "card": "NM-09",
+   "field": "trap",
+   "find": "DocT keys **intubate** because VC is falling toward 20 with rising work of breathing.",
+   "replace": "DocT keys **intubate**, quoting VC under 25 mL/kg with rising work of breathing. The standard cut-off is 20; here the falling trend decides.",
+   "severity": "unclear",
+   "source": "nmd_questions L38 explanation; Lawn 2001 (20/30/40)",
+   "reason": "The bank's stated reason is VC <25 mL/kg, not 'toward 20'; reader should recognise the bank's number."
+  },
+  {
+   "card": "NM-13",
+   "field": "a",
+   "find": "**Face and eye movements are spared.**",
+   "replace": "**Eye movements are spared; the face usually is too.**",
+   "severity": "unclear",
+   "source": "Irwin & Rippe 9e ICU-acquired weakness; Latronico & Bolton, Lancet Neurol 2011",
+   "reason": "Facial weakness can occur, especially in CIM; only extraocular sparing is reliable."
+  },
+  {
+   "card": "NM-14",
+   "field": "a",
+   "find": "failure to wean, face spared, normal CSF",
+   "replace": "failure to wean, face usually spared, normal CSF",
+   "severity": "unclear",
+   "source": "Latronico & Bolton, Lancet Neurol 2011",
+   "reason": "Same point as NM-13: facial weakness is uncommon, not absent."
+  },
+  {
+   "card": "NM-19",
+   "field": "a",
+   "find": "d **Stop it**: it increases secretions.",
+   "replace": "d **Stop it**: this anticholinesterase raises ACh, so it increases airway secretions.",
+   "severity": "unclear",
+   "source": "International MG consensus guidance 2016/2020",
+   "reason": "Pyridostigmine is never defined in the section; the mechanism is needed for NM-21 (cholinergic crisis)."
+  },
+  {
+   "card": "NM-20",
+   "field": "trap",
+   "find": "DocT Group GT 1 Dec · 32% right · Naven guessed it",
+   "replace": "DocT Group GT 1 Dec · D-penicillamine question 32% right, Naven guessed it · lithium question 77% right, Naven guessed wrong",
+   "severity": "style",
+   "source": "nmd_questions L13, L11",
+   "reason": "Trap text covers two questions; 'from' gave only L13's figures (L11 is 77%, Naven wrong by guess)."
+  },
+  {
+   "card": "NM-23",
+   "field": "q",
+   "find": "Compare the newer drugs for generalised myasthenia",
+   "replace": "Compare the long-term immune drugs for generalised myasthenia, new and old",
+   "severity": "style",
+   "source": "BRIEF card rules",
+   "reason": "Stem asks for 'newer drugs' but the answer includes azathioprine and mycophenolate."
+  },
+  {
+   "card": "NM-23",
+   "field": "a",
+   "find": "All are long-term add-ons when steroids fail.",
+   "replace": "All are long-term drugs. Azathioprine is the usual first steroid-sparing drug; the biologics come when that is not enough.",
+   "severity": "unclear",
+   "source": "International MG consensus guidance 2016, 2020 update",
+   "reason": "Azathioprine is first-line steroid-sparing therapy, not a rescue after steroid failure."
+  },
+  {
+   "card": "NM-23",
+   "field": "a",
+   "find": "**Eculizumab** (ravulizumab)",
+   "replace": "**Eculizumab**, ravulizumab (antibodies); zilucoplan (injected peptide)",
+   "severity": "outdated",
+   "source": "FDA/EMA labels: ravulizumab 2022, zilucoplan 2023 (AChR-positive generalised MG)",
+   "reason": "Zilucoplan is an approved C5 inhibitor and is not a monoclonal antibody; omitted from the C5 row."
+  },
+  {
+   "card": "NM-23",
+   "field": "a",
+   "find": "Rozanolixizumab also works in MuSK disease",
+   "replace": "Efgartigimod (an antibody fragment): AChR-positive disease. Rozanolixizumab (an antibody): AChR- or MuSK-positive",
+   "severity": "unclear",
+   "source": "FDA labels: efgartigimod alfa 2021; rozanolixizumab 2023",
+   "reason": "States the licensed antibody groups for both, and that efgartigimod is an Fc fragment (relevant to 'monoclonal antibody' stems like L16)."
+  },
+  {
+   "card": "NM-25",
+   "field": "a",
+   "find": "**AIDP** (classic, commonest)",
+   "replace": "**AIDP** (acute inflammatory demyelinating polyneuropathy; classic, commonest)",
+   "severity": "unclear",
+   "source": "BRIEF: no term before it is built",
+   "reason": "AIDP is never expanded anywhere in the section."
+  },
+  {
+   "card": "NM-25",
+   "field": "a",
+   "find": "**AMSAN**",
+   "replace": "**AMSAN** (acute motor-sensory axonal)",
+   "severity": "unclear",
+   "source": "BRIEF: no term before it is built",
+   "reason": "AMSAN is never expanded."
+  },
+  {
+   "card": "NM-25",
+   "field": "a",
+   "find": "All follow an infection, lose reflexes and get the same treatment.",
+   "replace": "All follow an infection and lose reflexes. Weak patients get IVIG or plasma exchange; mild pure Miller Fisher is usually only observed.",
+   "severity": "unclear",
+   "source": "EAN/PNS GBS guideline 2023",
+   "reason": "Pure Miller Fisher syndrome generally recovers without immunotherapy; 'same treatment' overstates."
+  },
+  {
+   "card": "NM-26",
+   "field": "a",
+   "find": "(under 5/mm³)",
+   "replace": "(usually under 5/mm³; DocT accepts under 10)",
+   "severity": "unclear",
+   "source": "EAN/PNS GBS guideline 2023; nmd_questions L04 explanation",
+   "reason": "Bank states <10 cells; 5-50 cells does not exclude GBS, only >50 points away. Reader must recognise the bank number."
+  },
+  {
+   "card": "NM-27",
+   "field": "a",
+   "find": "within 2–4 weeks of onset",
+   "replace": "within 4 weeks of onset (IVIG best within 2)",
+   "severity": "unclear",
+   "source": "EAN/PNS GBS guideline 2023; AAN 2003",
+   "reason": "'Within 2-4 weeks' reads as a window starting at week 2; guidance is IVIG within 2 weeks (consider up to 4), exchange within 4 weeks."
+  },
+  {
+   "card": "NM-29",
+   "field": "q",
+   "find": "(EGRIS score)",
+   "replace": "(EGRIS: Erasmus GBS Respiratory Insufficiency Score)",
+   "severity": "style",
+   "source": "Walgaard 2010",
+   "reason": "Abbreviation not expanded."
+  },
+  {
+   "card": "NM-34",
+   "field": "trap",
+   "find": "DocT Group GT 1 Dec · 65% right",
+   "replace": "DocT Group GT 1 Dec · 65% right (porphyria) · DocT Group GT 6 (arsenic)",
+   "severity": "style",
+   "source": "nmd_questions L10, L19",
+   "reason": "Second sentence of the trap comes from L19 (Group GT 6), not cited."
+  },
+  {
+   "card": "NM-36",
+   "field": "a",
+   "find": "Avoid the fluoroquinolone and aminoglycoside as the second drug",
+   "replace": "Use one beta-lactam if it is enough. If a second drug is essential, every choice (fluoroquinolone, aminoglycoside, polymyxin) can weaken her: give it only with ventilatory monitoring",
+   "severity": "unclear",
+   "source": "IDSA/ATS HAP/VAP 2016; MG consensus guidance 2020 (drug cautions)",
+   "reason": "As written no second antipseudomonal class remains (polymyxins also worsen MG, per NM-20); the row gave advice that cannot be followed."
+  },
+  {
+   "card": "NM-36",
+   "field": "why",
+   "find": "kills the anterior horn and its upper neuron",
+   "replace": "kills the anterior horn cell and the upper motor neuron above it",
+   "severity": "style",
+   "source": "Harrison 21e",
+   "reason": "'Its upper neuron' is not a built term."
+  }
+ ],
+ "ok_cards": [
+  "NM-03",
+  "NM-04",
+  "NM-05",
+  "NM-06",
+  "NM-07",
+  "NM-08",
+  "NM-10",
+  "NM-11",
+  "NM-12",
+  "NM-15",
+  "NM-16",
+  "NM-17",
+  "NM-18",
+  "NM-21",
+  "NM-22",
+  "NM-24",
+  "NM-28",
+  "NM-30",
+  "NM-31",
+  "NM-32",
+  "NM-33",
+  "NM-35"
+ ],
+ "notes": "MATCHING: for string fields 'find' is a substring of the raw text; for structured answers it is a substring of json.dumps(field, ensure_ascii=False) (four finds contain non-ASCII characters: NM-20 trap, NM-26 a, NM-27 a, NM-34 trap). Each find occurs exactly once. VERIFIED AS CORRECT (independently): 20/30/40 rule and >30% fall; VC ladder 30/25/20/15/10; normal VC 60-70 mL/kg; BiPAP in myasthenic crisis avoiding intubation in about 60% and failing with PaCO2 >45 (Seneviratne 2008, Rabinstein 2002); suxamethonium resistance and non-depolariser sensitivity in MG, suxamethonium contraindicated in denervation; MRC sum <48/60; CIP vs CIM table (SNAP, CMAP duration, direct muscle stimulation, myosin loss); glucose <180 mg/dL; RNS values (MG decrement >10% at 2-3 Hz, LEMS increment >100%, botulism 30-100%); AChR 85%/50% ocular, thymoma 10-15%; crisis 15-20%; steroid dip; IVIG 0.4 g/kg x5, exchange x5 alternate days; eculizumab/C5, FcRn drugs, rituximab early in MuSK (2020 consensus), mycophenolate RCTs negative; GBS variants and antibodies (GM1/GD1a, GQ1b 90%, GT1a); CSF timing and >50 cells; EAN/PNS 2023 points (no steroids, no exchange-then-IVIG, no second IVIG course: SID-GBS showed no benefit and more thromboembolism); ventilation 20-30%, mortality 3-5%, EGRIS items; SIADH; botulism antitoxin facts and BabyBIG; krait vs botulism; porphyria/arsenic/diphtheria/tick rows; MMN (conduction block, anti-GM1 IgM, IVIG only); VAP 7 days with double antipseudomonal plus MRSA cover on risk factors (IDSA/ATS 2016). BANK KEYS: L32 overrule upheld (Bradley, quoted in DocT's own explanation: steroids and plasma exchange are not effective; key D is a miskey). The seven 'kept but qualified' keys are handled correctly; L24's AAN citation (exchange for ambulant patients within 2 weeks) is accurately reported. TRAP 'from' CHECK: every source name and cohort % matches nmd_questions.json (GT 4 41/50/56, Group GT 2 Open 46/25, GT 2 31, GT 3 43, GT 6 20, Group GT 1 Dec 32/62/31/78/47/65, QBank animal 73, Group GT 9 95). Two traps cite only one of the two questions they use (NM-20, NM-34): fixed. NM-32's second sentence comes from L33 (Animal-Related Disorders Part 1, 83% right), not cited: optional. Phrases such as 'most chose IVIG' / 'many chose botulism' (NM-04, NM-14, NM-27, NM-32) cannot be verified: the library holds only % right, not option distribution; they are plausible and left. NOT CHANGED, JUDGEMENT CALLS: NM-22 'effect lasts about 3 weeks' (texts say 3-6 weeks; Marrow says 3; left). NM-22 'work equally well' is the consensus wording; plasma exchange is preferred over IVIG in MuSK-positive disease (2016 consensus) and could be added if a row is free. Nipocalimab (FcRn, approved 2025 for AChR- and MuSK-positive disease) is not in any bank question and was not added. NM-07/NM-26: early West Nile CSF can be neutrophilic; not exam-relevant. RULES: no mnemonics or memory tricks found ('20/30/40 rule' is the standard clinical name). No answer part is unasked by its stem except NM-23 (fixed). Unbuilt terms fixed: AIDP, AMSAN, EGRIS, pyridostigmine, 'upper neuron'. BiPAP, IVIG, ARDS, MRSA, rapid sequence intubation are left unexpanded as everyday terms for anaesthesia residents."
+}

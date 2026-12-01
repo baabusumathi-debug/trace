@@ -1,0 +1,452 @@
+{
+ "nmd_cards": [
+  {
+   "key": "NMD01|NMD-01",
+   "section": "Localising Weakness",
+   "q": "**Rapidly progressive weakness by\nlevel of the motor unit:**",
+   "a": "**LEVEL** | **DISORDERS**\n**Motor neuron** | ALS, poliomyelitis, West Nile virus\n**Peripheral nerve** | **GBS**, critical illness polyneuropathy, porphyria, toxins,\nshellfish poisoning\n**Neuromuscular**\n**junction** | **Myasthenia gravis**, botulism, organophosphates,\n**hypermagnesaemia**\n**Muscle** | Hypokalaemic paralysis, toxic myopathy, **acute**\n**myopathy of intensive care**",
+   "why": "",
+   "watch": "GBS, myasthenia, botulism, OP poisoning and critical illness polyneuropathy\nare *(standard teaching, not in your notes)* additions to the rows your notes\nleave partly blank. Four questions for any weak patient: pattern and\nseverity, bulbar involvement, respiratory involvement, cause.",
+   "bank_lines": [
+    "DocT GT (×3): West Nile neuroinvasive disease = acute ASYMMETRIC flaccid paralysis from anterior-horn infection (polio-like): low CMAPs, normal sensory responses, no demyelination, CSF pleocytosis ± encephalitis. GBS is symmetric, demyelinating and sensory-involving. Treatment is supportive.",
+    "Marrow + DocT GT (×2): Botulism = afebrile, alert patient with bilateral cranial-nerve palsies (ptosis, diplopia, dysarthria, dysphagia, often fixed dilated pupils) then SYMMETRIC DESCENDING flaccid paralysis, no sensory loss (brainstem stroke is asymmetric with crossed signs; GBS ascends). Ventilate early (track VC) and give antitoxin on suspicion without waiting for the assay: it neutralises only unbound circulating toxin, so it halts progression but cannot reverse bound toxin (recovery needs nerve sprouting over weeks).",
+    "Marrow: Familial hypokalaemic periodic paralysis type 1 (commonest) = CACNA1S calcium-channel mutation; type 2 = SCN4A sodium-channel mutation."
+   ],
+   "bank_counts": {
+    "marrow": 2,
+    "gt": 4
+   }
+  },
+  {
+   "key": "NMD01|NMD-02",
+   "section": "Localising Weakness",
+   "q": "**Localising signs:**",
+   "a": " | **UMN** | **LMN** | **NMJ** | **MUSCLE**\n**Focal**\n**signs** | Present | Absent (usually) | Absent | Absent\n**Tone** | **Increased** | Decreased | Normal | Decreased\n**Reflexes** | **Brisk**, clonus | **Absent or**\n**reduced** | Normal | Normal or\nreduced\n**Sensation** | May be\naltered | May be altered | **Normal** | **Normal**\n**Wasting** | Late | **Early** | Late | Varied\n(proximal)\n**Clue** | Babinski,\nHoffmann | **Fasciculation** | **Fatigability** | Proximal\npattern",
+   "why": "",
+   "watch": "UMN weakness: arm extensors weaker than flexors, leg flexors weaker than\nextensors (pyramidal pattern).",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD01|NMD-03",
+   "section": "Localising Weakness",
+   "q": "**Bedside assessment of bulbar and\nrespiratory muscles:**\na Bulbar\nb Diaphragm supply\nc Diaphragm paralysis\nd Respiratory muscle fatigue\ne Ultrasound",
+   "a": "a Change in voice or articulation (recurrent laryngeal nerve);\n**cough strength**; coughing or nasal regurgitation on\nswallowing liquids; **tongue fasciculation** (motor neuron\ndisease).\nb **Phrenic (C3, 4, 5)**; main inspiratory muscle.\nc Unilateral: **sniff test** (paralysed side rises paradoxically).\nBilateral: **paradoxical (see-saw) abdominal movement**.\nd Rising respiratory rate, falling tidal volume (high RSBI =\nRR/TV); accessory muscle use (sternomastoid, latissimus\ndorsi).\ne Diaphragmatic excursion and **thickening fraction**.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [
+    "DocT GT: In cervical cord injury the diaphragm works (C3–5 intact) but tidal volume stays low because the intercostals (T1–T11) are paralysed: the rib cage is sucked IN on inspiration (paradoxical chest motion) and diaphragmatic effort is wasted."
+   ],
+   "bank_counts": {
+    "gt": 1
+   }
+  },
+  {
+   "key": "NMD01|NMD-04",
+   "section": "Respiratory Assessment",
+   "q": "**The 20/30/40 rule:**",
+   "a": "- **20**: vital capacity under **20 mL/kg**.\n- **30**: maximal inspiratory pressure weaker than **−30 cmH₂O**.\n- **40**: maximal expiratory pressure under **+40 cmH₂O**.\n- Also: a **fall in FVC over 30%**.\n- Bedside: **counting to 20 in one breath** means FVC over about\n20 mL/kg; failing means 18–20 or less.",
+   "why": "",
+   "watch": "Built for GBS, now used for other neuromuscular diseases. Ch.58's scan\nreads the FVC fall as 50%; Ch.59 gives 30%. SpO₂ and blood gases change\nLATE: normal gases do not mean safe.",
+   "bank_lines": [
+    "Marrow: Criteria for ICU/ventilation in neuromuscular weakness: majors = PaCO2 >48, PaO2 <56 on air, VC <15 mL/kg, NIF weaker than −30 cmH2O; intubate with 1 major or 2 minor criteria.",
+    "DocT: Vital capacity = TV + IRV + ERV (maximal exhalation after maximal inspiration, normal ~60–70 mL/kg), which is why <20 mL/kg signals failure. RV, FRC and TLC cannot be measured by spirometry (need helium dilution or plethysmography)."
+   ],
+   "bank_counts": {
+    "marrow": 1,
+    "doct": 1
+   }
+  },
+  {
+   "key": "NMD01|NMD-05",
+   "section": "Respiratory Assessment",
+   "q": "**Respiratory muscle tests: normal\nvalues and what each measures.**",
+   "a": "**TEST** | **NORMAL** | **MEASURES**\n**MIP** (at\nresidual\nvolume) | **70 cmH₂O women, 100**\n**men** | Inspiratory muscles (diaphragm)\n**MEP** (at TLC) | **100 cmH₂O women, 150**\n**men** | Expiratory muscles: cough\n**VC** | About 50–60 mL/kg | Inspiratory and expiratory\nmuscles together\n**FEV₁, PEFR** |  | Expiratory muscles, flow\nresistance",
+   "why": "",
+   "watch": "Below a VC of 30 mL/kg cough and secretion clearance fail; below 20\nventilation fails.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD01|NMD-06",
+   "section": "Respiratory Assessment",
+   "q": "**The MRC sum score:**\na Structure\nb Grades\nc Cut-off\nd Limitations",
+   "a": "a **Six movements each side** (shoulder flexion, elbow flexion,\nwrist extension, hip flexion, knee extension, ankle\ndorsiflexion), each **0–5**: total **0–60**.\nb 0 none, 1 flicker, 2 movement without gravity, **3 against**\n**gravity**, 4 against resistance, 5 normal.\nc **Under 48**: severe weakness (ICU-acquired weakness);\npredicts mechanical ventilation.\nd Needs an awake, cooperative patient; respiratory weakness\ncan exist at scores above 48.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD01|NMD-07",
+   "section": "Respiratory Assessment",
+   "q": "**Erasmus GBS Respiratory\nInsufficiency Score (EGRIS):**",
+   "a": "**MEASURE** | **CATEGORY** | **POINTS**\n**Days from weakness onset**\n**to admission** | Over 7 / 4–7 / 3 or less | 0 / 1 / 2\n**Facial or bulbar weakness** | Absent / present | 0 / 1\n**MRC sum score** | 60–51 / 50–41 / 40–31 /\n30–21 / 20 or less | 0 / 1 / 2 / 3 / 4\n- Total **0–7**. **5–7: high risk** of needing ventilation in the first\nweek; 3–4 intermediate, **24%** (your notes print 3–5); 0–2 low\n*(standard teaching, not in your notes).*",
+   "why": "",
+   "watch": "*High score ≈ 65% ventilated; low ≈ 4% (standard teaching, not in your*\n*notes). Fast onset, bulbar signs and a low MRC: the three predictors.*",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD01|NMD-08",
+   "section": "Work-up",
+   "q": "**Laboratory work-up of acute\nweakness:**",
+   "a": "**TEST** | **POINTS TO**\n**ESR, CRP** | Inflammation, sepsis; very high with weakness:\nmyositis\n**CK**, urine myoglobin | Rhabdomyolysis, myositis, myopathy\n**Anti-AChR, anti-MuSK** | Myasthenia gravis\n**Anti-GQ1b** | GBS (Miller Fisher)\n**ANA, dsDNA, Ro, La** | Autoimmune disease\n**CSF** | High protein, normal cells: **albuminocytological**\n**dissociation** (GBS; peaks in week 2). High cells:\ninfection\n**CT/MRI, angiography** | Cord compression, vascular cause",
+   "why": "",
+   "watch": "CSF protein in GBS is 0.5–2 g/L; your notes print g/dL.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD01|NMD-09",
+   "section": "Work-up",
+   "q": "**Nerve conduction and EMG:**\na Demyelination\nb Axonal loss\nc EMG at rest\nd EMG on contraction",
+   "a": "a **Demyelinating** neuropathy: **slowed conduction velocity**,\nprolonged latencies, conduction block.\nb **Axonal** neuropathy: **reduced amplitude**, velocity preserved.\nc **Fibrillation potentials at rest**: myopathy (also denervation).\nd Myopathy: **short, small, polyphasic units with early**\n**recruitment** (Ch.59, critical illness myopathy).",
+   "why": "",
+   "watch": "Velocity = myelin; amplitude = axons.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD01|NMD-10",
+   "section": "General Management",
+   "q": "**When to intubate a neuromuscular\npatient:**",
+   "a": "- **Rising PaCO₂**.\n- **Cannot handle secretions**; risk of aspiration (bulbar\nweakness).\n- **Worsening spirometry**: FVC under 20 mL/kg or falling fast;\nMIP weaker than −30.\n- **Clinical**: MRC under 48, cannot stand, cannot cough, **cannot**\n**lift arms above head**.",
+   "why": "",
+   "watch": "Intubate electively on the trend; waiting for hypercapnia means intubating a\ntired patient in crisis.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD01|NMD-11",
+   "section": "General Management",
+   "q": "**Ventilating and weaning\nneuromuscular patients:**\na Breathing pattern\nb Acute-phase settings\nc Synchrony mode\nd Weaning predictor\ne VAP prevention",
+   "a": "a Low tidal volume, high rate: a weak pump.\nb Higher pressure support, inspiratory flow and adequate\nPEEP; a more sensitive trigger (weak effort).\nc **NAVA**: an oesophageal electrode reads diaphragm activity to\nsynchronise breaths.\nd FVC around **20 mL/kg**, rising by **over 5 mL/kg**.\ne Subglottic suction, chest physiotherapy, head up over 30°,\noral care.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD01|NMD-12",
+   "section": "General Management",
+   "q": "**General ICU care in neuromuscular\nweakness:**\na Nutrition\nb DVT prophylaxis\nc Haemodynamics\nd Sedation and mobilisation",
+   "a": "a Adequate calories and protein; nasogastric or **jejunal** feeding\n(poor swallowing, GI dysmotility).\nb **Mandatory**; mechanical compression devices.\nc Watch for **autonomic dysfunction** (acute GBS).\nd Minimise sedation; posture changes, sitting out;\nphysiotherapy; **splints for foot drop**.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD02|NMD-13",
+   "section": "Disease",
+   "q": "**Myasthenia gravis:**\na Mechanism\nb Antibodies\nc Who\nd Thymus\ne Hallmark",
+   "a": "a Autoimmune: antibodies against the **postsynaptic\nacetylcholine receptor**.\nb **Anti-AChR 85%**; **anti-MuSK** in 40–50% of AChR-negative;\ncongenital forms do NOT cause crisis (respiratory muscles\nspared).\nc Women 2:1; bimodal: peaks at 40–50 and 60–70 years (the\nlater peak mostly men).\nd **Thymoma 10–15%**; **thymic lymphoid hyperplasia 50–70%**.\ne **Painless, fatigable** weakness that improves with rest.",
+   "why": "",
+   "watch": "Respiratory muscle weakness is the commonest reason any neuromuscular\npatient comes to ICU, and it is often silent until late.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD02|NMD-14",
+   "section": "Disease",
+   "q": "**Myasthenia: presentation.**\na Commonest\nb Others\nc Bulbar\nd Onset\ne MuSK variant",
+   "a": "a **Diplopia and ptosis** (50–64% each; asymmetric).\nb Generalised weakness 35%, leg weakness 10%, **respiratory\nfailure 1%**.\nc Dysphagia (oropharyngeal), weak cough and hoarseness\n(laryngeal).\nd Usually insidious; **1 in 5 present in crisis** after stress,\ninfection or surgery.\ne **MuSK**: younger women; **facial, bulbar, respiratory**\nweakness, mild limbs.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD02|NMD-15",
+   "section": "Disease",
+   "q": "**Severity classifications:**",
+   "a": "**MGFA CLASS** | **WEAKNESS** | **OSSERMAN**\n**I** | **Ocular only** (± eye closure) | 1: ocular\n**II** | Mild non-ocular | 2: gradual generalised\n**III** | Moderate non-ocular | 3: acute fulminant,\nbulbar\n**IV** | Severe non-ocular | 4: late severe (2+\nyears)\n**V** | **Intubated**, with or without\nventilation | 5: muscle atrophy",
+   "why": "",
+   "watch": "MGFA II–IV split into a (limb and trunk) and b (bulbar). Ocular weakness\ndoes not change the class.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD02|NMD-16",
+   "section": "Disease",
+   "q": "**Diagnostic tests in myasthenia:**\na Antibody\nb Edrophonium\nc Nerve stimulation\nd Most sensitive test\ne In ICU",
+   "a": "a **Anti-AChR**: positive in 80% of generalised, only **50% of\nocular** disease.\nb **Edrophonium**: subjective unless clear ptosis or eye\nmovement change; **contraindicated in asthma and cardiac\ndisease**; now **largely abandoned** (unavailable in the US since 2018).\nc **Repetitive stimulation**: **decrement over 10%** in CMAP.\nd **Single-fibre EMG**: most sensitive (jitter) *(standard teaching,\nnot in your notes)*.\ne In crisis, **FVC** matters more than confirming the diagnosis.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD02|NMD-17",
+   "section": "Crisis",
+   "q": "**Myasthenic crisis:**\na Definition\nb Frequency\nc Precipitants\nd Not a crisis",
+   "a": "a Weakness causing **respiratory failure needing ventilation** (or\nbulbar weakness needing airway protection).\nb **15–20%** of patients; may be sudden.\nc **Infection** (38%; bacterial pneumonia, URI), none found\n(30%), aspiration (10%), medications (about 8%: steroid start\nor withdrawal, pyridostigmine withdrawal, aminoglycosides),\npregnancy, surgery.\nd Pyridostigmine (an anticholinesterase) for mild\ndecompensation (ptosis, diplopia) as an outpatient.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [
+    "DocT GT: In myasthenic crisis WITHOUT hypercapnia, early BiPAP averts intubation in ~60–70%; PaCO2 >45–50 at the start predicts failure. If intubating, avoid succinylcholine (resistance then prolonged block) and use a reduced-dose non-depolariser."
+   ],
+   "bank_counts": {
+    "gt": 1
+   }
+  },
+  {
+   "key": "NMD02|NMD-18",
+   "section": "Crisis",
+   "q": "**Drugs that worsen myasthenia:**",
+   "a": "**GROUP** | **DRUGS**\n**Antibiotics** | **Aminoglycosides**, polymyxin B, **colistin**, tetracyclines,\nerythromycin, clindamycin, **ciprofloxacin**, ampicillin\n**Antiarrhythmics** | Quinidine, procainamide, lidocaine\n**Others** | Quinine, **steroids** (initial worsening), thyroxine,\n**β-blockers**, phenytoin, D-penicillamine, interferon-α",
+   "why": "",
+   "watch": "Magnesium and neuromuscular blockers also worsen it *(standard teaching,\nnot in your notes)*. Fluoroquinolones and macrolides are the ICU traps for\npneumonia in a myasthenic.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD02|NMD-19",
+   "section": "Crisis",
+   "q": "**Myasthenic vs cholinergic crisis:**",
+   "a": " | **MYASTHENIC** | **CHOLINERGIC**\n**Cause** | Disease flare | **Too much\nanticholinesterase**\n**Weakness** | Yes | Yes (depolarising block)\n**Pupils** | Normal | **Small, pinpoint**\n**Muscarinic signs** | Absent | **Secretions**, diarrhoea,\nsweating, **bradycardia**\n**Nicotinic** |  | **Fasciculations**\n**Response** |  | Improves when\nanticholinesterase stopped",
+   "why": "",
+   "watch": "Pupil size is the bedside discriminator. Either way: secure the airway, stop\npyridostigmine while ventilated.",
+   "bank_lines": [],
+   "bank_counts": {
+    "marrow": 1,
+    "gt": 1
+   }
+  },
+  {
+   "key": "NMD02|NMD-20",
+   "section": "ICU Management",
+   "q": "**Pulmonary function in myasthenic**\n**crisis:**",
+   "a": "**TEST** | **NORMAL** | **INTUBATE** | **WEAN** | **EXTUBATE**\n**VC** (mL/kg) | Over 60 | **Under 15** | Over 10 | About 25\n**NIF** (cmH₂O) | Over 70 | **Under 20** | 20 or more | About 40\n**PEmax** (cmH₂O) | Over 100 | **Under 40** | 40 or more | About 50",
+   "why": "",
+   "watch": "These myasthenic numbers (15/20/40) differ from the GBS 20/30/40 rule.\nWean when strength improves, NIF over 20 and VC over 10–15 mL/kg.",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 1
+   }
+  },
+  {
+   "key": "NMD02|NMD-21",
+   "section": "ICU Management",
+   "q": "**Airway and ventilation in myasthenic**\n**crisis:**\na NIV\nb Intubation\nc Relaxants\nd Pyridostigmine\ne Sedation and weaning\nf Course",
+   "a": "a Selected cases; avoided intubation in **14 of 24** (58%; Seneviratne 2008), fails if PaCO₂ >45; **not** with weak\ncough or poor secretion control.\nb **Rapid sequence intubation**.\nc **Suxamethonium**: **higher dose** needed (fewer receptors).\n**Non-depolarisers**: very sensitive, **low dose**.\nd **Stop anticholinesterases while ventilated** (secretions,\natelectasis); restart before weaning.\ne Short-acting sedation with daily interruption; PSV weaning.\nf **Extubation failure 40–45%**; median ventilation **2 weeks**;\ntracheostomy if prolonged.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD02|NMD-22",
+   "section": "ICU Management",
+   "q": "**Plasma exchange vs IVIG in**\n**myasthenic crisis:**",
+   "a": " | **PLASMA EXCHANGE** | **IVIG**\n**Role** | Preferred in crisis by consensus; start early | **Equal in trials**\n**Mechanism** | Removes AChR antibodies,\ncomplement, cytokines | Unknown\n**Regimen** | **5 exchanges of 2–3 L** every\n24–48 h | **0.4 g/kg/day for 5 days**\n**Onset** | **Slightly quicker** | Similar outcome\n**Duration** | About **3 weeks** | About 3 weeks",
+   "why": "",
+   "watch": "Both are bridges: start steroids (prednisolone 60–80 mg/day; notes scan\nreads 'l0 to 80') or azathioprine or mycophenolate alongside, because the\neffect wears off in 3 weeks.",
+   "bank_lines": [
+    "DocT GT: Choose IVIG over plasma exchange when the patient is haemodynamically unstable or septic: PLEX needs a large-bore line, shifts volume and removes albumin, clotting factors and immunoglobulin, so it can worsen hypotension and sepsis, while IVIG (0.4 g/kg/day × 5) is equally effective. PLEX is preferred when the patient is stable and speed matters."
+   ],
+   "bank_counts": {
+    "gt": 1
+   }
+  },
+  {
+   "key": "NMD02|NMD-23",
+   "section": "ICU Management",
+   "q": "**Myasthenia: the rest of ICU care.**\na Immunotherapy\nb After surgery\nc Early ventilated phase",
+   "a": "a Adjust the anticholinesterase; start or increase\n**corticosteroids**; azathioprine or mycophenolate if steroids\nare contraindicated.\nb Reintroduce drugs after **24 h** at lower doses (thymectomy or\nany other surgery).\nc Avoid all cholinergic drugs early (secretions).",
+   "why": "",
+   "watch": "Steroids can worsen weakness in the first 1–2 weeks: start them under\nventilatory cover or after exchange *(standard teaching, not in your notes)*.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD03|NMD-24",
+   "section": "GBS: Disease",
+   "q": "**Guillain-Barré syndrome:**\na What it is\nb Triggers\nc Mechanism\nd Clinical\ne Autonomic",
+   "a": "a Acute **inflammatory demyelinating** polyneuropathy:\n**ascending, areflexic** weakness.\nb Flu-like or diarrhoeal illness **1–3 weeks before** in two-thirds:\n**Campylobacter**, CMV; influenza vaccine (1–2 per million).\nc Antibodies to **gangliosides**; T cells, complement and\nmacrophages strip myelin at the nodes of Ranvier.\nd **Distal paraesthesia** first; weakness legs → arms →\nrespiratory → **facial**; symmetric, over days to 1–2 weeks;\nreflexes lost; **myalgia** (50%: hips, thighs, back).\ne Tachy- or bradycardia, labile BP, flushing, sweating changes,\nurinary retention.",
+   "why": "",
+   "watch": "Facial weakness separates GBS from ICU-acquired weakness, which\nspares the face.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD03|NMD-25",
+   "section": "GBS: Disease",
+   "q": "**GBS variants:**",
+   "a": "**VARIANT** | **FEATURES** | **CLUE**\n**AIDP** (classic) | Demyelinating; ascending\nweakness | Slowed conduction\n**Miller Fisher** | **Ophthalmoplegia, ataxia, areflexia**\n± bilateral facial palsy | **Anti-GQ1b**\n**AMAN** | Acute motor axonal: pure motor | Low amplitude\n**AMSAN** | Motor and sensory axonal | Low motor and\nsensory amplitude",
+   "why": "",
+   "watch": "*AMAN is the Campylobacter-linked form with anti-GM1 antibodies (standard*\n*teaching, not in your notes).*",
+   "bank_lines": [
+    "DocT GT: Early AIDP can look almost normal on distal conduction: the first signs are proximal (absent or prolonged F-waves = root involvement) and 'sural sparing' (abnormal median/ulnar sensory responses with a normal sural SNAP). That pattern is typical of acquired demyelination and the opposite of length-dependent axonal neuropathy such as CIP."
+   ],
+   "bank_counts": {
+    "gt": 2
+   }
+  },
+  {
+   "key": "NMD03|NMD-26",
+   "section": "GBS: Disease",
+   "q": "**Investigations in GBS:**\na CSF\nb Nerve conduction",
+   "a": "a **Albuminocytological dissociation**: protein raised, **cells**\n**under 10/mm³**; normal pressure; abnormal in **66%** in week 1\nand **82%** in week 2.\nb Abnormal **within the first week**: low motor amplitude, slowed\nvelocity, **conduction block**, prolonged distal latency,\n**prolonged or absent F waves** (proximal roots).",
+   "why": "",
+   "watch": "A normal early CSF does not exclude GBS. Absent F waves are often the\nearliest abnormality.",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 1
+   }
+  },
+  {
+   "key": "NMD03|NMD-27",
+   "section": "GBS: Disease",
+   "q": "**NINDS criteria for GBS:**",
+   "a": " | **REQUIRED** | **SUPPORTIVE** | **SUGGESTS ANOTHER**\n**DIAGNOSIS**\n**Progressive**\n**weakness** of more\nthan one limb | Progression over days to\n**4 weeks** | **Sensory level**, severe\nbladder or bowel\ndysfunction: **cord**\n**Areflexia** (distal\nareflexia with\nhyporeflexia\nsuffices) | Relative symmetry; mild\nsensory signs | **Marked asymmetry**:\nvasculitis, mononeuritis\n | Cranial nerves, esp.\n**bilateral facial** | **CSF pleocytosis**: HIV,\nLyme, polio\n | Recovery 2–4 weeks after\nplateau; autonomic\ndysfunction | Very slow conduction,\nrelapses: **CIDP**\n | High CSF protein, cells\nunder 10; typical NCS | Porphyria",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD03|NMD-28",
+   "section": "GBS: ICU Care",
+   "q": "**When to intubate in GBS:**",
+   "a": "Clinical fatigue or severe **oropharyngeal weakness**.\n**VC under 15–20 mL/kg** (or under 1 L), or a fall over 30%.\n**MIP weaker than −30 cmH₂O**; **MEP under 40**.\nPaO₂ under 70 mmHg on room air.\nBase the decision on the **downward trend**, not one value.",
+   "why": "",
+   "watch": "**Avoid suxamethonium**: denervated muscle releases potassium\n(hyperkalaemic arrest). Watch for bradycardia during suctioning.",
+   "bank_lines": [
+    "DocT GT: Intubate GBS on the TREND, before CO2 rises: VC falling toward 20 mL/kg (20/30/40 rule: VC <20 mL/kg, MIP weaker than −30, MEP <40 cmH2O; DocT keys 22 mL/kg with rising work of breathing) or bulbar weakness. A normal PaCO2 is falsely reassuring, and BiPAP is avoided (bulbar weakness, aspiration, relentless progression)."
+   ],
+   "bank_counts": {
+    "gt": 1
+   }
+  },
+  {
+   "key": "NMD03|NMD-29",
+   "section": "GBS: ICU Care",
+   "q": "**GBS: autonomic and other\ncomplications.**\na Risk factors for dysautonomia\nb BP management\nc Pain\nd Other complications",
+   "a": "a **Tetraplegia, respiratory failure, bulbar involvement**.\nb Hypotension (about 10%): fluids ± pressors. Hypertension:\nshort-acting IV labetalol, GTN, nicardipine, nitroprusside.\nc **Gabapentin**, opioids.\nd Adynamic ileus (neostigmine, watch for bradycardia), pulmonary\nembolism, aspiration.",
+   "why": "",
+   "watch": "Labile autonomic swings: use short-acting drugs only; long-acting agents\novershoot.",
+   "bank_lines": [],
+   "bank_counts": {
+    "gt": 1
+   }
+  },
+  {
+   "key": "NMD03|NMD-30",
+   "section": "GBS: ICU Care",
+   "q": "**Plasma exchange vs IVIG in GBS:**",
+   "a": " | **PLASMA EXCHANGE** | **IVIG**\n**Indications** | Respiratory failure, bulbar\ninvolvement, **cannot walk**\n**unaided** | Same\n**Timing** | Best **within 2 weeks**; up to\n4 weeks | **Within 2 weeks**; 2–4 weeks is\ngood practice only\n**Regimen** | **4–5 exchanges, 12–15 L** in\ntotal over 1–2 weeks | **0.4 g/kg/day for 5 days**\n**Effect** | Halves ventilation time,\nstay, time to walk | Equivalent; easier to give\n**Adverse** | Line problems,\nhaemodynamic swings | **Renal failure**, pulmonary\noedema, proteinuria,\n**anaphylaxis in IgA**\n**deficiency**",
+   "why": "",
+   "watch": "Steroids: no proven benefit in GBS. Do not combine exchange and IVIG\n*(standard teaching, not in your notes). Indications usually appear by days*\n5–10.",
+   "bank_lines": [
+    "DocT GT: Choose plasma exchange over IVIG when IVIG's risks apply: renal impairment or single kidney (osmotic nephrosis), hyperviscosity/thrombotic states (essential thrombocythaemia: stroke, MI, VTE) and IgA deficiency. Standard PLEX ≈ 250 mL/kg in 5 exchanges over 2 weeks; PLEX followed by IVIG adds nothing."
+   ],
+   "bank_counts": {
+    "gt": 2
+   }
+  },
+  {
+   "key": "NMD03|NMD-31",
+   "section": "GBS: ICU Care",
+   "q": "**GBS: course and prognosis.**\na Need ventilation\nb Mortality\nc Recovery\nd Poor prognostic signs",
+   "a": "a **20–30%**.\nb **3–5%**: arrest, ARDS, PE, pneumothorax, haemothorax.\nc **50%** recover completely within months; **80%** recover by 1\nyear, some with residual deficit; **10% severe disability**.\nd **Older age**, rapid evolution, early and prolonged ventilation,\n**no IVIG or exchange**, very low CMAP with widespread\ndenervation.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD03|NMD-32",
+   "section": "ICU-Acquired Weakness",
+   "q": "**ICU-acquired weakness:**\na Definition\nb Incidence\nc Risk factors\nd Presentation\ne Diagnosis",
+   "a": "a Weakness with **no plausible cause other than critical illness**.\nb **25%** of patients ventilated over 7 days.\nc **Sepsis/SIRS**, **steroids, neuromuscular blockers**,\nhyperglycaemia, hypokalaemia, hypomagnesaemia,\n**immobility**.\nd **Failure to wean**; symmetric limb weakness up to\nquadriplegia; **face spared**; awake patient.\ne **MRC under 48**.",
+   "why": "",
+   "watch": "Good glycaemic control cut critical illness polyneuropathy by about half in\nthe Leuven trial.",
+   "bank_lines": [
+    "DocT GT: CIP/CIM has no specific drug treatment (dantrolene, plasma exchange and IVIG do not help). Management is supportive: tracheostomy for prolonged weaning, early mobilisation, avoid steroids, NMBs and hyperglycaemia; recovery takes weeks–months (CIM faster than CIP)."
+   ],
+   "bank_counts": {
+    "gt": 1
+   }
+  },
+  {
+   "key": "NMD03|NMD-33",
+   "section": "ICU-Acquired Weakness",
+   "q": "**Critical illness polyneuropathy vs\nmyopathy:**",
+   "a": " | **POLYNEUROPATHY (CIP)** | **MYOPATHY (CIM)**\n**Lesion** | **Sensorimotor axonopathy** | Primary muscle\n**NCS** | **Low CMAP and SNAP**,\nnormal velocity | Low CMAP, **SNAP normal**\n**EMG** | Denervation | **Short, small, polyphasic**\nunits, early recruitment\n**Direct muscle**\n**stimulation** | **Muscle still excitable** | **Not excitable** (low CMAP\nboth ways)\n**Biopsy** |  | **Selective myosin loss**:\npathognomonic",
+   "why": "",
+   "watch": "They overlap so often that 'CIPNM' is used. Biopsy is not routine.",
+   "bank_lines": [
+    "DocT GT: A PROLONGED (wide) CMAP duration with normal sensory responses and myopathic EMG = critical illness MYOPATHY (inexcitable membrane slows conduction along each fibre); CIP gives low-amplitude, normal-duration CMAPs with low SNAPs.",
+    "Marrow: CIM is proximal > distal and includes the diaphragm, so test at least 3 limbs plus the diaphragm (phrenic NCS/EMG or ultrasound).",
+    "DocT GT: The strongest risk combination for critical illness myopathy is high-dose corticosteroids + non-depolarising neuromuscular blockers, classically in ventilated status asthmaticus (up to a third affected); sepsis, hyperglycaemia and immobility add to it. Keep NMB courses short in steroid-treated patients."
+   ],
+   "bank_counts": {
+    "marrow": 2,
+    "gt": 8
+   }
+  },
+  {
+   "key": "NMD03|NMD-34",
+   "section": "ICU-Acquired Weakness",
+   "q": "**Approach to a weak ICU patient:**",
+   "a": "**1.** Daily sedation interruption; does the patient wake for an\nMRC exam?\n**2. Persistent coma** despite sedation washout: CNS studies.\n**3. Focal deficit**: central imaging.\n**4. Symmetric weakness with facial sparing**: ICU-acquired\nweakness. Serial exams; electrophysiology (± biopsy) if not\nimproving.\n**5.** First exclude a neuromuscular disease that began **before**\nICU (GBS, myasthenia).",
+   "why": "",
+   "watch": "Examination is confounded by sedation, delirium and encephalopathy.",
+   "bank_lines": [],
+   "bank_counts": {}
+  },
+  {
+   "key": "NMD03|NMD-35",
+   "section": "ICU-Acquired Weakness",
+   "q": "**ICU-acquired weakness: outcomes\nand prevention.**",
+   "a": "**EVIDENCE** | **MEASURE**\n**Direct benefit** | **Tight glycaemic control**\n**Harm**: limit use | **Corticosteroids, neuromuscular blockers**\n**Indirect benefit** | **Sedation-sparing protocol**, **early limb mobilisation**\n**Theoretical** | Electrolytes (phosphate, magnesium), nutrition,\nweaning protocol\nOutcomes: longer ventilation, higher mortality. CIP: full\nrecovery in **68%**; severe disability in **28%**; residual\nglove-and-stocking loss, wasting, foot drop.",
+   "why": "",
+   "watch": "*Tight control is no longer advised (hypoglycaemia; NICE-SUGAR) (standard*\n*teaching, not in your notes): avoid hyperglycaemia instead.*",
+   "bank_lines": [
+    "Marrow: Refeeding hypophosphataemia weakens the diaphragm and causes failure to wean; check and replace phosphate before blaming ICU-acquired weakness."
+   ],
+   "bank_counts": {
+    "marrow": 2,
+    "doct": 1
+   }
+  },
+  {
+   "key": "NMD03|NMD-36",
+   "section": "Sweep",
+   "q": "**True or false?**\na The face is weak in ICU-acquired\nweakness.\nb Miller Fisher syndrome is linked to\nanti-GQ1b.\nc Myasthenics need low-dose\nsuxamethonium.\nd Pupils are dilated in cholinergic crisis.\ne Steroids hasten recovery in GBS.\nf A VC under 20 mL/kg is a GBS intubation\ntrigger.\ng CIP shows markedly slowed conduction\nvelocity.\nh Selective myosin loss on biopsy means\ncritical illness myopathy.\ni Suxamethonium is safe for intubation in\nGBS.",
+   "a": "**T/F** | **REASON**\n**a** | F | Spared in ICU-AW.\n**b** | T\n**c** | F | Large doses needed.\n**d** | F | Small in cholinergic crisis.\n**e** | F | No proven benefit.\n**f** | T\n**g** | F | Normal velocity, low amplitude.\n**h** | T\n**i** | F | Avoid: hyperkalaemia.",
+   "why": "",
+   "watch": "",
+   "bank_lines": [],
+   "bank_counts": {}
+  }
+ ],
+ "hy4": [
+  {
+   "c": "NEU-03",
+   "s": "ICP & traumatic brain injury",
+   "q": "Raised ICP in severe TBI — the tiered escalation (SIBICC). What is in each tier?",
+   "a": "**Tier 0 basics → Tier 1 osmotherapy/CSF → Tier 2 → Tier 3 rescue**\nTIER | INTERVENTIONS\n**0** | Head up 30°, analgesia + sedation, no fever, normal PaCO2 (no SIBICC number until Tier 1), SpO2 ≥ 94%, avoid low sodium, Hb above 7, seizure prophylaxis 7 days (glucose control is general care)\n**1** | CPP 60–70; deeper sedation; **mannitol or hypertonic saline boluses**; **CSF drainage (EVD)**; PaCO2 low-normal (**35–38**); EEG\n**2** | Mild hypocapnia 32–35; neuromuscular blockade; MAP challenge to test autoregulation\n**3** | **Barbiturate coma**, **decompressive craniectomy**, mild hypothermia 35–36 °C\n**NOT recommended**: steroids (CRASH — ↑ mortality), prophylactic PaCO2 below 30, CPP above 90, prophylactic hypothermia, high-dose propofol.",
+   "why": "",
+   "watch": "Escalation ladder lost (72% cohort). Hypothermia 32–34 °C → ↑ pneumonia; salvage only (24%).\n*GT2 Q43 — lost · Neuro mini Mar Q8 · Oct Q10*"
+  },
+  {
+   "c": "NEU-11",
+   "s": "Seizures & neuromuscular",
+   "q": "Neuromuscular weakness in the ICU:\na GBS — how to monitor breathing, and when to intubate\nb GBS treatment\nc Miller-Fisher syndrome — features and treatment\nd Myasthenia — bedside diagnostic drug test",
+   "a": "**GBS: serial FVC — '20–30–40' rule**\na **Serial FVC by spirometry** (SpO2 and gases fall late). Intubate if FVC below **20 mL/kg**, MIP weaker than **−30**, MEP below **40** cmH2O.\nb **IVIG 0.4 g/kg/day × 5** or **plasma exchange** (equal). Steroids don't work.\nc Ophthalmoplegia, ataxia, areflexia; anti-GQ1b → **plasmapheresis/IVIG**.\nd **Edrophonium** (short-acting anticholinesterase) — transient improvement. Now **largely abandoned** (false positives, cholinergic risk; unavailable in the US since 2018): diagnose with antibodies and repetitive stimulation. Now **largely abandoned** (false positives, cholinergic risk; unavailable in the US since 2018): diagnose with antibodies and repetitive stimulation.",
+   "why": "",
+   "watch": "Serial FVC (only 38% of the cohort — you got it). Miller-Fisher and edrophonium correct too.\n*INI-SS Q1, Q52, Q63*"
+  },
+  {
+   "c": "NEU-15",
+   "s": "Sweep",
+   "q": "True or false?\na Steroids are recommended in severe TBI.\nb P2 higher than P1 means poor compliance.\nc Escalate to continuous 3% after ≥ 3 boluses in 6 h.\nd Thunderclap headache, CT at 10 h normal → LP.\ne Nimodipine is given for 14 days.\nf After two lorazepam doses → propofol infusion.\ng GBS: monitor with SpO2 and ABG.\nh Platelets 128,000 = absolute contraindication to alteplase.\ni CPOT includes heart rate and BP.",
+   "a": "**Sweep — the nine statements**\nT/F | WHY\n**a** | F | CRASH: ↑ mortality.\n**b** | T | Exhausted compliance.\n**c** | T | Na target 145–155.\n**d** | T | CT sensitivity falls after 6 h.\n**e** | F | 21 days.\n**f** | F | Second-line ASM first (levetiracetam).\n**g** | F | Serial FVC by spirometry.\n**h** | F | Cut-off is below 100,000.\n**i** | F | No vital signs.",
+   "why": "",
+   "watch": "Mark each statement T/F on its own before reading the options."
+  }
+ ]
+}
