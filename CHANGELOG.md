@@ -2,7 +2,7 @@
 
 Changelog format: 2 (stable entry IDs `T-NNN`, newest first). The rules for reading and writing this file are in `AGENTS.md` §11–§12.
 
-In progress: Claude — study timer page (`test/timer/` only) — claimed 2026-12-02 11:15 IST
+In progress: none
 
 ## State (as of entry T-205)
 
@@ -18,9 +18,19 @@ This summary helps you orient. It **does not prove** that content is unchanged; 
 | Meditation | Test build only. Sample scripts are read by the device voice, and **one Journal pilot recording** (`Trace › meditation › …_trace_pilot….mp3`) is loaded through the existing bridge. Real file verified in Naven's Chrome on 31 Oct: found, downloaded (6,381,340 bytes), decoded (531.72 s), and actually played to 0:12. Pause held and resume advanced. Not yet checked: offline playback, and whether the sound was actually heard. Nothing is automated or scheduled, and the producer's capabilities are unverified. |
 | Flow message pilot | Test build only. The route `#/pilot` sends **one** request, `req-<id>.json`, to `Trace › flowmsg` on the first Next after Reveal, and shows **one** plain-text reply from Journal, `res-<id>.json`, within 5 minutes. **One real round trip passed on 31 Oct (T-015)**, as an active-session pilot. Journal's watch was started by hand in chat, so that was **not** unattended automation. Since T-016, the test build also asks bridge v4 to wake Journal's webhook routine. **Two automatic wakes passed on 1 Nov with no chat watch** (request/reply pairs `fm-20261101-160706-k5qi7c` and `fm-20261101-161241-a2n8vw` are in Drive). Each took about 37–61 s from request to reply, nearly all of it on Journal's side. Naven then paused Journal work. **The current `JOURNAL_ENABLED` value is unconfirmed.** |
 | QBank/GT layer | Test 1.3.8 only. `test/data/qbank.json` (version in the file) holds, per card: bank chips (NEET 25 recall · Marrow · DocT · DocT GT), Top-up lines, Crossfire lines and checked corrections; plus 242 Top-up cards in 94 decks and 5 Top-up decks (80 cards: TU-NEURO 24, TU-IE 15, TU-TX 15, TU-AIR 13, TU-SAFE 13). Built by Claude from the DocT QBank, 20 DocT GTs and the Marrow map; every item was approved by Naven on 2 Nov. Source of truth for its content: the CCM project files `claude/QMap_FINAL_*.csv`. |
+| Study timer | **Test only** · `test/timer/` (T-209): shared-laptop wall clock + per-card timer for the HY Neuro deck. Standalone page; not part of the app shell or its versions. Not in root until promoted. |
 | Waiting on Naven | Device check of live 1.4.0 · meditation producer, times and input source · sign-off after the visual pilot |
 
 ---
+
+## T-209 — 2026-12-02 — Claude — test — timer (standalone, no app version)
+- **New page: study timer** (`test/timer/index.html`, one self-contained file, no libraries, no network calls) for Naven and HT studying the HY Neuro deck together on one laptop. Giant HH:MM clock and date; the current card ID (N1-01…) and its MM:SS timer; side strip with cards done / section total, session average, median of the last 5, projected section finish, cards reached by a planned stop time, and ▲ ahead / ▼ behind a target pace (default 7.5 min/card).
+- Controls (big buttons + keys): Done (Space), Skip ↷ (S, listed for later, tap to jump back), Pause ⏸ (P, banner, paused time never counts), Undo (Backspace, restores the card and its timer), Back/Next (←/→), Fullscreen (F), Log (L), Settings (G). Screen Wake Lock keeps the screen on.
+- Pace = median of the last 5 done cards (target until 3 are done); skipped cards and paused time are excluded. Section finish = now + this card's remaining estimate + remaining cards × pace.
+- Every event is saved to localStorage at once (card, section, start, end, seconds active, paused seconds, status, session date); the key includes the page path, so test and live keep separate sessions. Log table with the 3 slowest cards ⚑; CSV and JSON export (`hy_timer_<date>.csv/.json`); Reset session asks first. No colour alone and no red/green: blue ▲, amber ▼, grey ⏸, with words and symbols.
+- Deck (8 sections, 149 cards) and start section/card are editable in Settings.
+- Offline: `test/timer/sw.js`, a network-first worker scoped to `timer/` only (fresh when online, cached copy offline). The app's own workers and caches are untouched.
+- Checked: keyboard flow (done ×6, skip, pause/resume, undo, back/next), stats by hand (avg 7.0, median 8.0, ▲ 3 min), refresh mid-card keeps the card and timer, CSV opens as plain columns; headless Chrome loaded it, the server was stopped, and a reload still opened it with the state intact. Layout at 1440×900. Not touched: `pages/`, `js/ink.js`, the app.
 
 ## T-208 — 2026-11-28 — Claude — live — pages (sw pages-v12)
 - **New page: ECG II** (`pages/ecg2.html`, EC2 = P12-1201…1207): 43 cards in 7 sections (blocks; bundles and pacing; short circuits; antiarrhythmics; K⁺, Ca²⁺, Mg²⁺; the QT; poisons), six closing traps from the packet's closing lesson, 33 closing questions. Same build as ECG I (packet pictures inlined, ✦ Hook boxes, the draft's traps on their own cards, trees and verdict tables). Two new computed drawings from one beat model: the five AV blocks on one time scale (first degree, Wenckebach, Mobitz II, 2:1, complete block as two clocks), and eight single beats side by side over a dashed normal (high K⁺ ×3 to sine wave, low K⁺ ×2, low and high Ca²⁺). Icons `icons/ecg2-*.png`, `ecg2.webmanifest`, index card, offline cache entries.
