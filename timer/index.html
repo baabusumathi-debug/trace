@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e1116">
+<title>HY Timer</title>
+<link rel="icon" href="data:,">
+<style>
+:root{
+  --bg:#0e1116; --panel:#171b22; --line:#2a313c; --text:#eef0f3; --dim:#9aa3ae;
+  --blue:#5fb0ff; --amber:#ffb347; --grey:#c9ced6;
+  font-family: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);overflow:hidden}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+#app{height:100vh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:1.2vh;padding:1.6vh 2vw}
+
+/* top: clock */
+header{display:flex;align-items:flex-end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:.8vh}
+#clock{font-size:min(17vh,12vw);font-weight:700;line-height:.95;letter-spacing:-.02em}
+.hright{text-align:right;color:var(--dim);font-size:min(2.6vh,1.8vw);line-height:1.5}
+#date{font-size:min(3.2vh,2.2vw);color:var(--text)}
+
+/* centre */
+main{display:grid;grid-template-columns:1fr clamp(300px,30vw,480px);gap:2vw;min-height:0}
+#centre{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:0}
+#secLabel{font-size:min(3.6vh,2.4vw);color:var(--dim)}
+#cardId{font-size:min(25vh,15vw);font-weight:800;line-height:1;letter-spacing:-.02em;margin:.5vh 0}
+#timer{font-size:min(16vh,10vw);font-weight:600;line-height:1}
+#timerNote{font-size:min(2.8vh,1.9vw);color:var(--dim);margin-top:.8vh;min-height:1.4em}
+#paused{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;
+  background:rgba(14,17,22,.82);border:4px dashed var(--grey);border-radius:18px}
+#paused b{font-size:min(14vh,9vw);letter-spacing:.04em}
+#paused span{font-size:min(3vh,2vw);color:var(--dim)}
+body.is-paused #paused{display:flex}
+
+/* side strip */
+aside{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.2vh 1.1vw;overflow:auto;display:flex;flex-direction:column;gap:.7vh;font-size:min(2.05vh,1.35vw)}
+.stat{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.2em .8em;border-bottom:1px solid var(--line);padding-bottom:.6vh}
+.stat:last-child{border-bottom:0}
+.stat .k{color:var(--dim)}
+.stat .v{font-size:1.45em;font-weight:700;text-align:right}
+.stat .v small{display:block;font-size:.55em;font-weight:400;color:var(--dim)}
+#vsTarget{font-size:1.6em;white-space:nowrap;margin-left:auto}
+.ahead{color:var(--blue)} .behind{color:var(--amber)} .even{color:var(--grey)}
+aside input{background:#0e1116;color:var(--text);border:1px solid var(--line);border-radius:8px;font:inherit;font-size:1.05em;padding:.15em .35em;width:6.2em}
+#skipped{display:flex;flex-wrap:wrap;gap:.4em}
+#skipped button{font-size:.95em;padding:.2em .55em}
+
+/* controls */
+footer{display:flex;gap:.8vw;flex-wrap:wrap;align-items:stretch}
+button{background:#232a35;color:var(--text);border:2px solid #3a4352;border-radius:12px;font:inherit;cursor:pointer;padding:.5em .9em}
+button:hover{border-color:var(--grey)}
+button:disabled{opacity:.35;cursor:default}
+footer button{font-size:min(3.4vh,2.1vw);font-weight:600;padding:1.4vh 1.2vw;white-space:nowrap}
+footer button kbd{font:inherit;font-size:.62em;color:var(--dim);margin-left:.4em;border:1px solid #4a5465;border-radius:5px;padding:0 .35em}
+#bDone{flex:2.2;background:#1d3a5c;border-color:var(--blue)}
+#bSkip,#bPause,#bUndo{flex:1}
+#bBack,#bNext{flex:.8}
+.small{display:flex;gap:.6vw}
+.small button{font-size:min(2.4vh,1.6vw);font-weight:500}
+body.is-paused #bPause{background:#4a3a1c;border-color:var(--amber)}
+
+/* overlays */
+.overlay{position:fixed;inset:0;background:rgba(5,7,10,.88);display:none;align-items:center;justify-content:center;z-index:10}
+.overlay.open{display:flex}
+.sheet{background:var(--panel);border:1px solid var(--line);border-radius:16px;width:min(1100px,94vw);max-height:90vh;overflow:auto;padding:2vh 2vw;font-size:16px}
+.sheet h2{margin:.2em 0 .6em;display:flex;justify-content:space-between;align-items:center}
+.row{display:flex;gap:.6em;flex-wrap:wrap;align-items:center;margin:.6em 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:.35em .5em;text-align:left}
+th{color:var(--dim);font-weight:500;position:sticky;top:0;background:var(--panel)}
+td.r,th.r{text-align:right}
+.sheet label{color:var(--dim)}
+.sheet textarea,.sheet input,.sheet select{background:#0e1116;color:var(--text);border:1px solid var(--line);border-radius:8px;font:inherit;padding:.3em .5em}
+.sheet textarea{width:100%;height:14em;font-family:ui-monospace,Menlo,monospace}
+.hint{color:var(--dim);font-size:14px}
+.danger{border-color:var(--amber)}
+#toast{position:fixed;left:50%;bottom:3vh;transform:translateX(-50%);background:#232a35;border:1px solid var(--grey);border-radius:10px;padding:.5em 1em;font-size:18px;display:none;z-index:20}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div id="clock" class="num">--:--</div>
+    <div class="hright">
+      <div id="date">—</div>
+      <div id="sessLine" class="num">—</div>
+      <div id="wake">screen may sleep</div>
+    </div>
+  </header>
+
+  <main>
+    <section id="centre">
+      <div id="secLabel">—</div>
+      <div id="cardId" class="num">—</div>
+      <div id="timer" class="num">00:00</div>
+      <div id="timerNote"></div>
+      <div id="paused"><b>⏸ PAUSED</b><span>card timer frozen · break time doesn't count · press P to resume</span></div>
+    </section>
+
+    <aside>
+      <div class="stat"><span class="k">Cards done · section</span><span class="v num" id="sDone">—</span></div>
+      <div class="stat"><span class="k">Average / card (session)</span><span class="v num" id="sAvg">—</span></div>
+      <div class="stat"><span class="k">Median · last 5</span><span class="v num" id="sMed">—</span></div>
+      <div class="stat"><span class="k">Section finish</span><span class="v num" id="sFinish">—</span></div>
+      <div class="stat"><span class="k">Stop at <input id="stopIn" type="time" step="60" style="width:7.8em"></span><span class="v num" id="sStop">—</span></div>
+      <div class="stat"><span class="k">vs target <input id="targetIn" type="number" min="1" max="60" step="0.5" style="width:4.2em"> min</span><span class="v num" id="vsTarget">—</span></div>
+      <div class="stat" style="flex-direction:column;align-items:stretch"><span class="k">↷ Skipped · for later</span><div id="skipped"><span class="k">none</span></div></div>
+    </aside>
+  </main>
+
+  <footer>
+    <button id="bDone">✓ Done<kbd>Space</kbd></button>
+    <button id="bSkip">↷ Skip<kbd>S</kbd></button>
+    <button id="bPause">⏸ Pause<kbd>P</kbd></button>
+    <button id="bUndo">↶ Undo<kbd>⌫</kbd></button>
+    <button id="bBack">◀ Back<kbd>←</kbd></button>
+    <button id="bNext">Next ▶<kbd>→</kbd></button>
+    <div class="small">
+      <button id="bFull">⛶ Fullscreen<kbd>F</kbd></button>
+      <button id="bLog">☰ Log<kbd>L</kbd></button>
+      <button id="bSet">⚙ Settings<kbd>G</kbd></button>
+    </div>
+  </footer>
+</div>
+
+<div class="overlay" id="logOv"><div class="sheet">
+  <h2><span>☰ Session log</span><button data-close>✕ Close <kbd>Esc</kbd></button></h2>
+  <div class="row">
+    <button id="bCsv">⤓ Export CSV</button>
+    <button id="bJson">⤓ Export JSON</button>
+    <span class="hint">⚑ = one of the 3 slowest cards (shown once 5 are done). Times exclude pauses.</span>
+    <span style="flex:1"></span>
+    <button id="bReset" class="danger">⟲ Reset session…</button>
+  </div>
+  <table><thead><tr><th>#</th><th>Card</th><th>Status</th><th>Start</th><th>End</th><th class="r">Active</th><th class="r">Paused</th><th></th></tr></thead><tbody id="logBody"></tbody></table>
+</div></div>
+
+<div class="overlay" id="setOv"><div class="sheet">
+  <h2><span>⚙ Settings</span><button data-close>✕ Close <kbd>Esc</kbd></button></h2>
+  <label for="deckIn">Deck sections — one per line: <code>CODE  Name  cards</code></label>
+  <textarea id="deckIn" spellcheck="false"></textarea>
+  <div class="row">
+    <button id="bDeckSave">Save sections</button>
+    <button id="bDeckDefault">Restore HY Neuro default</button>
+    <span class="hint" id="deckMsg"></span>
+  </div>
+  <hr style="border-color:var(--line)">
+  <div class="row">
+    <label>Start at section <select id="goSec"></select></label>
+    <label>card <input id="goCard" type="number" min="1" style="width:5em"></label>
+    <button id="bGo">Go to card</button>
+    <span class="hint">Jumping restarts the card timer; nothing is logged.</span>
+  </div>
+  <p class="hint">Keys: Space done · S skip · P pause · Backspace undo · ← → back/next · F fullscreen · L log · G settings · Esc close.<br>
+  Pace = median of the last 5 done cards (target pace until 3 are done). Paused time and skipped cards never count toward pace.<br>
+  Everything is saved in this browser as you go. Export CSV/JSON to keep a copy.</p>
+</div></div>
+
+<div id="toast"></div>
+
+<script>
+'use strict';
+// ---------- storage (key is per page path so test and live never share a session) ----------
+const KEY = 'hy_timer_v1:' + location.pathname.replace(/index\.html$/, '');
+const DEFAULT_DECK = [
+  ['N1','Neuromuscular',28],['N2','CNS infection',24],['N3','Encephalopathies',18],['N4','Seizures',15],
+  ['N5','TBI/ICP',18],['N6','Sedation',13],['N7','Stroke/ICH/SAH',16],['N8','Coma/cord/signs',17]
+].map(([code,name,count]) => ({code,name,count}));
+
+const pad = n => String(n).padStart(2,'0');
+const ymd = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const hm = t => { const d = new Date(t); return `${pad(d.getHours())}:${pad(d.getMinutes())}`; };
+const stamp = t => { const d = new Date(t); return `${ymd(d)} ${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`; };
+const mmss = sec => { sec = Math.max(0, Math.floor(sec)); const h = Math.floor(sec/3600), m = Math.floor(sec%3600/60), s = sec%60; return h ? `${h}:${pad(m)}:${pad(s)}` : `${pad(m)}:${pad(s)}`; };
+const mins = sec => (sec/60).toFixed(1) + ' min';
+const dur = sec => { const m = Math.round(sec/60); return m >= 60 ? `${Math.floor(m/60)} h ${pad(m%60)} m` : `${m} min`; };
+const median = a => { if (!a.length) return NaN; const s = [...a].sort((x,y)=>x-y), i = s.length>>1; return s.length%2 ? s[i] : (s[i-1]+s[i])/2; };
+const $ = id => document.getElementById(id);
+
+function fresh(){
+  const now = Date.now();
+  return { v:1, deck: DEFAULT_DECK.map(x=>({...x})), target:7.5, stop:'14:00',
+           date: ymd(new Date()), pos:{s:0,c:1}, card:{start:now, pausedMs:0}, pausedAt:null, events:[] };
+}
+function load(){
+  try { const x = JSON.parse(localStorage.getItem(KEY)); if (x && x.v === 1 && Array.isArray(x.events)) return x; } catch(e){}
+  return fresh();
+}
+let S = load();
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){ toast('⚠ Could not save — storage full or blocked'); } }
+
+// ---------- deck positions ----------
+const atEnd = (p = S.pos) => p.s >= S.deck.length;
+const cardId = p => atEnd(p) ? '✓ END' : `${S.deck[p.s].code}-${pad(p.c)}`;
+function nextPos(p){ if (atEnd(p)) return p; return p.c < S.deck[p.s].count ? {s:p.s, c:p.c+1} : {s:p.s+1, c:1}; }
+function prevPos(p){
+  if (atEnd(p)) return {s:S.deck.length-1, c:S.deck[S.deck.length-1].count};
+  if (p.c > 1) return {s:p.s, c:p.c-1};
+  if (p.s > 0) return {s:p.s-1, c:S.deck[p.s-1].count};
+  return p;
+}
+function clampPos(p){
+  if (!S.deck.length) return {s:0,c:1};
+  if (p.s >= S.deck.length) return {s:S.deck.length, c:1};
+  return {s:p.s, c:Math.min(Math.max(1,p.c), S.deck[p.s].count)};
+}
+
+// ---------- timing ----------
+const nowMs = () => Date.now();
+const elapsedSec = () => Math.max(0, ((S.pausedAt ?? nowMs()) - S.card.start - S.card.pausedMs) / 1000);
+const pausedSec  = () => (S.card.pausedMs + (S.pausedAt ? nowMs() - S.pausedAt : 0)) / 1000;
+const doneEvents = () => S.events.filter(e => e.status === 'done');
+function paceSec(){
+  const d = doneEvents();
+  return d.length >= 3 ? median(d.slice(-5).map(e => e.active)) : S.target * 60;
+}
+
+// ---------- actions ----------
+function log(status){
+  if (atEnd()) return;
+  const t = nowMs(), sec = S.deck[S.pos.s];
+  S.events.push({
+    card: cardId(S.pos), section: sec.code, start: S.card.start, end: t,
+    active: Math.round(elapsedSec()), paused: Math.round(pausedSec()), status, date: S.date,
+    prev: { pos:{...S.pos}, card:{...S.card}, pausedAt:S.pausedAt }
+  });
+  S.pos = nextPos(S.pos);
+  S.card = {start:t, pausedMs:0}; S.pausedAt = null;
+  save(); renderAll();
+  toast(status === 'done' ? `✓ ${S.events.at(-1).card} · ${mmss(S.events.at(-1).active)}` : `↷ ${S.events.at(-1).card} skipped`);
+}
+function undo(){
+  const ev = S.events.pop(); if (!ev) return;
+  S.pos = ev.prev.pos; S.card = ev.prev.card; S.pausedAt = ev.prev.pausedAt;
+  save(); renderAll(); toast(`↶ Undid ${ev.status === 'done' ? '✓' : '↷'} ${ev.card} — its timer continues`);
+}
+function jump(p){
+  const t = nowMs();
+  S.pos = clampPos(p); S.card = {start:t, pausedMs:0};
+  if (S.pausedAt) S.pausedAt = t;          // stay paused, fresh card
+  save(); renderAll();
+}
+function togglePause(){
+  const t = nowMs();
+  if (S.pausedAt){ S.card.pausedMs += t - S.pausedAt; S.pausedAt = null; }
+  else S.pausedAt = t;
+  save(); renderAll();
+}
+
+// ---------- rendering ----------
+function renderAll(){ renderStatic(); renderLog(); tick(); }
+
+function renderStatic(){
+  document.body.classList.toggle('is-paused', !!S.pausedAt);
+  $('bPause').innerHTML = S.pausedAt ? '▶ Resume<kbd>P</kbd>' : '⏸ Pause<kbd>P</kbd>';
+  $('cardId').textContent = cardId(S.pos);
+  $('secLabel').textContent = atEnd() ? 'Deck complete' :
+    `${S.deck[S.pos.s].code} · ${S.deck[S.pos.s].name} · card ${S.pos.c} of ${S.deck[S.pos.s].count}`;
+  $('bDone').disabled = $('bSkip').disabled = atEnd();
+  $('bUndo').disabled = !S.events.length;
+  $('bBack').disabled = !atEnd() && S.pos.s === 0 && S.pos.c === 1;
+  $('bNext').disabled = atEnd();
+  if (document.activeElement !== $('stopIn')) $('stopIn').value = S.stop;
+  if (document.activeElement !== $('targetIn')) $('targetIn').value = S.target;
+
+  // skipped and not done since
+  const doneAfter = new Map(); S.events.forEach((e,i) => { if (e.status === 'done') doneAfter.set(e.card, i); });
+  const seen = new Set(), sk = [];
+  S.events.forEach((e,i) => { if (e.status === 'skipped' && !(doneAfter.get(e.card) > i) && !seen.has(e.card)) { seen.add(e.card); sk.push(e); } });
+  const box = $('skipped'); box.innerHTML = '';
+  if (!sk.length) box.innerHTML = '<span class="k">none</span>';
+  sk.forEach(e => {
+    const b = document.createElement('button'); b.textContent = '↷ ' + e.card; b.title = 'Jump to ' + e.card;
+    b.onmousedown = ev => ev.preventDefault();
+    b.onclick = () => { const s = S.deck.findIndex(d => d.code === e.section); if (s >= 0) jump({s, c:+e.card.split('-').pop()}); };
+    box.appendChild(b);
+  });
+}
+
+function tick(){
+  const t = new Date(), now = t.getTime();
+  $('clock').textContent = `${pad(t.getHours())}:${pad(t.getMinutes())}`;
+  $('date').textContent = t.toLocaleDateString(undefined, {weekday:'short', day:'numeric', month:'short', year:'numeric'});
+
+  const el = elapsedSec(), pace = paceSec(), done = doneEvents();
+  $('timer').textContent = (S.pausedAt ? '⏸ ' : '') + mmss(el);
+  $('timerNote').textContent = atEnd() ? '' :
+    (el > pace ? `over pace by ${mmss(el - pace)}` : `pace ${mmss(pace)} · ${mmss(pace - el)} left`) + (pausedSec() >= 1 ? ` · paused ${mmss(pausedSec())}` : '');
+  $('sessLine').textContent = `session ${S.date} · ✓ ${done.length} done · ↷ ${S.events.length - done.length} skipped`;
+
+  // section done / total
+  if (atEnd()){ $('sDone').textContent = '✓ all'; }
+  else {
+    const sec = S.deck[S.pos.s];
+    const n = new Set(done.filter(e => e.section === sec.code).map(e => e.card)).size;
+    $('sDone').innerHTML = `${n} / ${sec.count}<small>${sec.code} ✓ this session</small>`;
+  }
+  $('sAvg').textContent = done.length ? mins(done.reduce((a,e)=>a+e.active,0) / done.length) : '—';
+  $('sMed').innerHTML = done.length ? `${mins(median(done.slice(-5).map(e=>e.active)))}<small>${done.length < 3 ? `pace uses target until 3 done` : 'pace used for projections'}</small>` : '—';
+
+  const curLeft = Math.max(0, pace - el);
+  // section finish
+  if (atEnd()) $('sFinish').textContent = '—';
+  else {
+    const after = S.deck[S.pos.s].count - S.pos.c;
+    const secs = curLeft + after * pace;
+    $('sFinish').innerHTML = `${hm(now + secs*1000)}<small>in ${dur(secs)} · ${after + 1} cards left incl. this</small>`;
+  }
+  // stop time
+  const m = /^(\d{1,2}):(\d{2})$/.exec(S.stop || '');
+  if (!m || atEnd()) $('sStop').textContent = '—';
+  else {
+    const stop = new Date(t); stop.setHours(+m[1], +m[2], 0, 0);
+    const avail = (stop - now) / 1000;
+    if (avail <= 0) $('sStop').innerHTML = `passed<small>set a later stop time</small>`;
+    else if (avail < curLeft) $('sStop').innerHTML = `${cardId(S.pos)}<small>still on this card at ${S.stop}</small>`;
+    else {
+      const k = 1 + Math.floor((avail - curLeft) / pace);   // cards finished by stop
+      let p = S.pos; for (let i = 0; i < k && !atEnd(p); i++) p = nextPos(p);
+      const last = prevPos(p);
+      $('sStop').innerHTML = `≈ ${k} more<small>${atEnd(p) ? 'deck finished' : `through ${cardId(last)} · on ${cardId(p)}`} by ${S.stop}</small>`;
+    }
+  }
+  // ahead / behind target
+  const target = S.target * 60;
+  const diff = done.length * target - done.reduce((a,e)=>a+e.active,0) - Math.max(0, el - target);
+  const dm = Math.round(Math.abs(diff) / 60), vs = $('vsTarget');
+  if (!done.length && el <= target){ vs.textContent = '● on pace'; vs.className = 'v num even'; }
+  else if (dm === 0){ vs.textContent = '● on pace'; vs.className = 'v num even'; }
+  else if (diff > 0){ vs.textContent = `▲ ${dm} min ahead`; vs.className = 'v num ahead'; }
+  else { vs.textContent = `▼ ${dm} min behind`; vs.className = 'v num behind'; }
+}
+
+function renderLog(){
+  const done = doneEvents();
+  const slow = new Set(done.length >= 5 ? [...done].sort((a,b)=>b.active-a.active).slice(0,3) : []);
+  const body = $('logBody'); body.innerHTML = '';
+  if (!S.events.length){ body.innerHTML = '<tr><td colspan="8" class="hint">No cards logged yet.</td></tr>'; return; }
+  [...S.events].reverse().forEach((e, j) => {
+    const tr = document.createElement('tr');
+    const cells = [S.events.length - j, e.card, e.status === 'done' ? '✓ done' : '↷ skipped', hm(e.start), hm(e.end), mmss(e.active), mmss(e.paused), slow.has(e) ? '⚑ slow' : ''];
+    cells.forEach((c,i) => { const td = document.createElement('td'); td.textContent = c; if (i===5||i===6) td.className='r num'; tr.appendChild(td); });
+    body.appendChild(tr);
+  });
+}
+
+// ---------- export ----------
+function download(name, text, type){
+  const url = URL.createObjectURL(new Blob([text], {type}));
+  const a = document.createElement('a'); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+const csvCell = v => { v = String(v ?? ''); return /[",\n]/.test(v) ? `"${v.replace(/"/g,'""')}"` : v; };
+const cleanEvents = () => S.events.map(({prev, ...e}) => e);
+function exportCsv(){
+  const head = ['session_date','card_id','section','status','start_time','end_time','seconds_active','paused_seconds','minutes_active'];
+  const rows = S.events.map(e => [e.date, e.card, e.section, e.status, stamp(e.start), stamp(e.end), e.active, e.paused, (e.active/60).toFixed(2)]);
+  download(`hy_timer_${S.date}.csv`, [head, ...rows].map(r => r.map(csvCell).join(',')).join('\r\n') + '\r\n', 'text/csv');
+}
+function exportJson(){
+  const out = { exported: stamp(Date.now()), session_date: S.date, target_min_per_card: S.target, deck: S.deck,
+    events: cleanEvents().map(e => ({...e, start_time: stamp(e.start), end_time: stamp(e.end)})) };
+  download(`hy_timer_${S.date}.json`, JSON.stringify(out, null, 2), 'application/json');
+}
+function resetSession(){
+  if (!confirm(`Reset the session?\n\nThis clears all ${S.events.length} logged cards from this browser (export first if you want them). Deck, current card and settings are kept.`)) return;
+  const t = nowMs();
+  S.events = []; S.date = ymd(new Date()); S.card = {start:t, pausedMs:0}; S.pausedAt = null;
+  save(); renderAll(); toast('⟲ Session reset');
+}
+
+// ---------- settings ----------
+const deckText = d => d.map(x => `${x.code}  ${x.name}  ${x.count}`).join('\n');
+function openSettings(){
+  $('deckIn').value = deckText(S.deck); $('deckMsg').textContent = '';
+  fillGoSec(); openOv('setOv');
+}
+function fillGoSec(){
+  const sel = $('goSec'); sel.innerHTML = '';
+  S.deck.forEach((d,i) => { const o = document.createElement('option'); o.value = i; o.textContent = `${d.code} · ${d.name} (${d.count})`; sel.appendChild(o); });
+  sel.value = Math.min(S.pos.s, S.deck.length-1); $('goCard').value = atEnd() ? 1 : S.pos.c;
+}
+function saveDeck(lines){
+  const deck = [];
+  for (const raw of lines.split('\n')){
+    const l = raw.trim(); if (!l) continue;
+    const m = /^(\S+)\s+(.*?)\s+(\d+)$/.exec(l);
+    if (!m || +m[3] < 1){ $('deckMsg').textContent = `⚠ Can't read: "${l}"`; return; }
+    deck.push({code:m[1], name:m[2], count:+m[3]});
+  }
+  if (!deck.length){ $('deckMsg').textContent = '⚠ Need at least one section'; return; }
+  const curCode = atEnd() ? null : S.deck[S.pos.s].code, curC = S.pos.c;
+  S.deck = deck;
+  const s = curCode ? deck.findIndex(d => d.code === curCode) : -1;
+  S.pos = clampPos(s >= 0 ? {s, c:curC} : {s:0, c:1});
+  save(); renderAll(); fillGoSec(); $('deckMsg').textContent = `✓ Saved ${deck.length} sections, ${deck.reduce((a,d)=>a+d.count,0)} cards`;
+}
+
+// ---------- overlays, toast ----------
+function openOv(id){ document.querySelectorAll('.overlay').forEach(o => o.classList.remove('open')); $(id).classList.add('open'); }
+function closeOv(){ document.querySelectorAll('.overlay').forEach(o => o.classList.remove('open')); if (document.activeElement) document.activeElement.blur(); }
+const anyOpen = () => !!document.querySelector('.overlay.open');
+let toastT;
+function toast(msg){ const t = $('toast'); t.textContent = msg; t.style.display = 'block'; clearTimeout(toastT); toastT = setTimeout(() => t.style.display = 'none', 2200); }
+
+// ---------- fullscreen + wake lock ----------
+let wake = null;
+async function keepAwake(){
+  if (!('wakeLock' in navigator)) { $('wake').textContent = 'screen may sleep (no wake lock here)'; return; }
+  if (wake || document.visibilityState !== 'visible') return;
+  try {
+    wake = await navigator.wakeLock.request('screen');
+    $('wake').textContent = '☼ screen stays on';
+    wake.addEventListener('release', () => { wake = null; $('wake').textContent = 'screen may sleep'; });
+  } catch(e){ $('wake').textContent = 'screen may sleep — click once to keep it on'; }
+}
+function fullscreen(){
+  if (document.fullscreenElement) document.exitFullscreen();
+  else document.documentElement.requestFullscreen?.().catch(()=>{});
+  keepAwake();
+}
+document.addEventListener('visibilitychange', keepAwake);
+document.addEventListener('pointerdown', keepAwake);
+
+// ---------- wiring ----------
+const act = {
+  done: () => log('done'), skip: () => log('skipped'), pause: togglePause, undo,
+  back: () => jump(prevPos(S.pos)), next: () => { if (!atEnd()) jump(nextPos(S.pos)); },
+  full: fullscreen, log: () => $('logOv').classList.contains('open') ? closeOv() : openOv('logOv'),
+  set: () => $('setOv').classList.contains('open') ? closeOv() : openSettings()
+};
+[['bDone','done'],['bSkip','skip'],['bPause','pause'],['bUndo','undo'],['bBack','back'],['bNext','next'],['bFull','full'],['bLog','log'],['bSet','set']]
+  .forEach(([id,a]) => { const b = $(id); b.addEventListener('mousedown', e => e.preventDefault()); b.addEventListener('click', act[a]); });
+document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', closeOv));
+document.querySelectorAll('.overlay').forEach(o => o.addEventListener('click', e => { if (e.target === o) closeOv(); }));
+$('bCsv').onclick = exportCsv; $('bJson').onclick = exportJson; $('bReset').onclick = resetSession;
+$('bDeckSave').onclick = () => saveDeck($('deckIn').value);
+$('bDeckDefault').onclick = () => { $('deckIn').value = deckText(DEFAULT_DECK); saveDeck($('deckIn').value); };
+$('bGo').onclick = () => { jump({s:+$('goSec').value, c:+$('goCard').value || 1}); closeOv(); toast('→ ' + cardId(S.pos)); };
+$('stopIn').addEventListener('change', e => { S.stop = e.target.value; save(); tick(); });
+$('targetIn').addEventListener('change', e => { const v = parseFloat(e.target.value); if (v > 0) { S.target = v; save(); tick(); } else e.target.value = S.target; });
+
+document.addEventListener('keydown', e => {
+  const tag = (e.target.tagName || '').toLowerCase();
+  const typing = tag === 'input' || tag === 'textarea' || tag === 'select';
+  if (e.key === 'Escape'){ if (anyOpen()) { e.preventDefault(); closeOv(); } else if (typing) e.target.blur(); return; }
+  if (typing){ if (e.key === 'Enter' && tag === 'input' && !anyOpen()) e.target.blur(); return; }
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+  if (anyOpen()){
+    if (k === 'l' && $('logOv').classList.contains('open')) { e.preventDefault(); closeOv(); }
+    else if (k === 'g' && $('setOv').classList.contains('open')) { e.preventDefault(); closeOv(); }
+    return;
+  }
+  const map = {' ':'done', s:'skip', p:'pause', Backspace:'undo', ArrowLeft:'back', ArrowRight:'next', f:'full', l:'log', g:'set'};
+  if (map[k] && !e.repeat){ e.preventDefault(); act[map[k]](); }
+  else if (map[k]) e.preventDefault();
+});
+window.addEventListener('storage', e => { if (e.key === KEY) { S = load(); renderAll(); } });
+
+save();               // first open: store the card's start time so a refresh keeps it
+renderAll();
+setInterval(tick, 250);
+keepAwake();
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+  navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
