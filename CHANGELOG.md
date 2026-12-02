@@ -2,7 +2,7 @@
 
 Changelog format: 2 (stable entry IDs `T-NNN`, newest first). The rules for reading and writing this file are in `AGENTS.md` §11–§12.
 
-In progress: none
+In progress: Claude — study timer page (`test/timer/` only) — claimed 2026-12-02 11:15 IST
 
 ## State (as of entry T-205)
 
