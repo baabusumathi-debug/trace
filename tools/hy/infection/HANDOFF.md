@@ -91,6 +91,12 @@ Pairs from §3 go at the **end** of their section (a `compare` or `ifthen` card 
 
 If he doesn't answer and says "proceed", take the proposals.
 
+**Decided 4 Dec (02:00–02:20), supersedes the proposals above:**
+1. Colour: **deep green and teal**, alternating by section (palette in `tools/hy/infection/render.py`; I0 cover deep green-teal, I1 green, I2 teal, I3 emerald, I4 petrol teal, I5 forest, I6 dark teal, I7 pine). Section number and name always printed.
+2. I7 is **neither short nor extended**: about 24–28 cards. For each site/tropical topic ask "if NEET asked this, what would the ICU-side question be?" and cover that, plus every GT question Naven/HT lost or guessed, plus repeated concepts. Single-ask facts that would never become an ICU one-liner go to the cut list.
+3. Write order = **topic order I1 → I7** (Naven: "go in order of the topics itself, not weightage"). It also keeps the staircase honest: I3 uses I2's terms.
+4. No TU-IE deck exists on Drive; I7 endocarditis cards must be written from the questions and current guidance (AHA 2015, ESC 2023).
+
 ## 7. Pipeline per section (exactly what built neuro)
 
 Working dir suggestion: `/home/claude/hyinf/` (copy `render.py`, `apply_fixes.py` there from `tools/hy/neuro/`).

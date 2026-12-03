@@ -1,0 +1,312 @@
+#!/usr/bin/env python3
+"""HY Neuro deck renderer (HY4 look, neuro in shades of yellow).
+Usage: python3 render.py deck.json out.pdf
+deck.json = {"deck": {...cover...}, "sections": [ <section json as written by the writer> ]}
+"""
+import json, re, sys, html
+from reportlab.pdfgen import canvas
+from reportlab.lib.colors import HexColor, white
+from reportlab.platypus import Paragraph, Table, TableStyle, KeepInFrame, Spacer, Flowable
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.lib.enums import TA_LEFT, TA_CENTER
+
+G = '/usr/share/fonts/truetype/google-fonts/'
+D = '/usr/share/fonts/truetype/dejavu/'
+for n, f in [('Pop', G + 'Poppins-Regular.ttf'), ('PopM', G + 'Poppins-Medium.ttf'), ('PopB', G + 'Poppins-Bold.ttf'),
+             ('PopL', G + 'Poppins-Light.ttf'), ('PopI', G + 'Poppins-Italic.ttf'),
+             ('DV', D + 'DejaVuSans.ttf'), ('DVB', D + 'DejaVuSans-Bold.ttf'), ('DVI', D + 'DejaVuSans-Oblique.ttf')]:
+    pdfmetrics.registerFont(TTFont(n, f))
+from reportlab.pdfbase.pdfmetrics import registerFontFamily
+registerFontFamily('DV', normal='DV', bold='DVB', italic='DVI', boldItalic='DVB')
+registerFontFamily('Pop', normal='Pop', bold='PopB', italic='PopI', boldItalic='PopB')
+
+W, H = 405, 720
+M = 30  # margin
+INK = HexColor('#2B2A26'); SUB = HexColor('#6E6A60'); PAPER = HexColor('#FBFAF6'); RULE = HexColor('#E6E1D6')
+WHY_BG = HexColor('#EEF1F4'); WHY_INK = HexColor('#3E4A57')
+TRAP_BG = HexColor('#FBE9E4'); TRAP_BAR = HexColor('#B4532A'); TRAP_INK = HexColor('#7A3418')
+HOOK = HexColor('#8A8478')
+
+# neuro = shades of yellow; one per section (code -> (strong, mid, tint))
+SHADES = {
+    'N0': ('#B8860B', '#E0B33A', '#FBF3DA'),   # deck cover: dark goldenrod
+    'N1': ('#C99A06', '#F0C53D', '#FCF4D6'),   # neuromuscular: mustard
+    'N2': ('#D4A017', '#F5D25E', '#FDF6DE'),
+    'N3': ('#B7950B', '#E8CC4A', '#FBF6DC'),
+    'N4': ('#CC8A00', '#F2B84B', '#FDF0D8'),
+    'N5': ('#A68A00', '#DCC24A', '#FAF5D6'),   # TBI/ICP: olive gold
+    'N6': ('#D9A400', '#FFD54F', '#FFF8DC'),   # sedation: bright yellow
+    'N7': ('#B07A00', '#E3A832', '#FBEFD6'),   # stroke: amber
+    'N8': ('#9C7C00', '#CFB53B', '#F8F2D4'),   # coma/cord: brass
+    # infection = deep green and teal, alternating; section number and name are always printed (agreed 4 Dec).
+    'I0': ('#0F4D3A', '#3E8F72', '#E1EFEA'),   # deck cover: deep green-teal
+    'I1': ('#14613F', '#46A274', '#E3F2EA'),   # bugs & drugs: deep green
+    'I2': ('#0E5E5C', '#3FA19C', '#E0F1F0'),   # resistance: deep teal
+    'I3': ('#1B6B4A', '#52AC84', '#E4F2EB'),   # ICU-acquired: emerald
+    'I4': ('#11616E', '#3F9EAD', '#E0EFF2'),   # pneumonia: petrol teal
+    'I5': ('#2A6B3C', '#5FA872', '#E6F1E8'),   # fungi: forest
+    'I6': ('#0B5563', '#3A93A3', '#DFEDF0'),   # immunocompromised: dark teal
+    'I7': ('#1F5F50', '#4E9C88', '#E2EFEB'),   # site & tropical: pine
+}
+def shade(code): return [HexColor(x) for x in SHADES.get(code, SHADES['I1'] if str(code).startswith('I') else SHADES['N1'])]
+
+def md(s):
+    s = html.escape(str(s), quote=False)
+    s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
+    s = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<i>\1</i>', s)
+    return s
+
+def P(text, size=11, font='DV', color=INK, lead=1.38, align=TA_LEFT, space=0, raw=False):
+    st = ParagraphStyle('p', fontName=font, fontSize=size, leading=size * lead, textColor=color,
+                        alignment=align, spaceAfter=space)
+    return Paragraph(str(text) if raw else md(text), st)
+def R(text, *a, **k):
+    k['raw'] = True; return P(text, *a, **k)
+
+def label(c, x, y, txt, fill, ink, size=6.6, pad=6, h=14, radius=7):
+    c.setFont('PopM', size)
+    w = c.stringWidth(txt, 'PopM', size) + 2 * pad + len(txt) * 0.9
+    c.setFillColor(fill); c.roundRect(x, y, w, h, radius, fill=1, stroke=0)
+    c.setFillColor(ink); c.drawString(x + pad, y + (h - size) / 2 + 1.2, '  '.join([]) or spaced(txt))
+    return w
+
+def spaced(t):  # letter-spaced caps like the old decks
+    return ''.join(ch + ' ' for ch in t.upper()).rstrip(' ')
+
+class Box(Flowable):
+    """rounded tinted box with a small caps label, holding flowables"""
+    def __init__(self, title, flows, bg, ink, bar=None, w=W - 2 * M, pad=11, foot=None):
+        super().__init__(); self.title, self.flows, self.bg, self.ink, self.bar, self.bw, self.pad, self.foot = title, flows, bg, ink, bar, w, pad, foot
+    def wrap(self, aw, ah):
+        iw = self.bw - 2 * self.pad - (4 if self.bar else 0)
+        self.hs = [f.wrap(iw, 10000)[1] for f in self.flows]
+        th = 14 if self.title else 0
+        fh = 0
+        if self.foot: self.fp = P(self.foot, 7.6, 'DVI', self.ink); fh = self.fp.wrap(iw, 1000)[1] + 4
+        self.h = self.pad * 2 + th + sum(self.hs) + 3 * max(0, len(self.flows) - 1) + fh
+        return self.bw, self.h
+    def draw(self):
+        c = self.canv
+        c.setFillColor(self.bg); c.roundRect(0, 0, self.bw, self.h, 9, fill=1, stroke=0)
+        x0 = self.pad
+        if self.bar:
+            c.setFillColor(self.bar); c.rect(0, 0, 3.5, self.h, fill=1, stroke=0); x0 += 4
+        y = self.h - self.pad
+        if self.title:
+            t = self.title; c.setFillColor(self.ink)
+            if t.startswith('\u26a0'):
+                c.setFont('DVB', 8); c.drawString(x0, y - 7.5, '\u26a0'); c.setFont('PopM', 6.6); c.drawString(x0 + 11, y - 7, spaced(t[1:].strip()))
+            else:
+                c.setFont('PopM', 6.6); c.drawString(x0, y - 7, spaced(t))
+            y -= 14
+        iw = self.bw - 2 * self.pad - (4 if self.bar else 0)
+        for f, h in zip(self.flows, self.hs):
+            y -= h; f.drawOn(c, x0, y); y -= 3
+        if self.foot:
+            fh = self.fp.wrap(iw, 1000)[1]; self.fp.drawOn(c, x0, self.pad - 1)
+
+def lettered(lines, size, ink=INK):
+    out = []
+    for ln in lines:
+        m = re.match(r'^\s*([a-h])[\.\)]?\s+(.*)$', ln)
+        if m:
+            out.append(R(f'<font name="PopB" color="#1F1E1B">{m.group(1)}</font>&nbsp;&nbsp;' + md(m.group(2)), size, color=ink, space=1))
+        elif ln.strip().startswith(('- ', '• ')):
+            out.append(R('•&nbsp;&nbsp;' + md(ln.strip()[2:]), size, color=ink, space=1))
+        else:
+            out.append(R(md(ln), size, color=ink, space=1))
+    return out
+
+def answer_flows(card, sec, size):
+    S, Mid, T = shade(sec['code'])
+    t, a = card['type'], card['a']
+    fl = []
+    if t in ('qa', 'foundation'):
+        fl.append(Box('the answer' if t == 'qa' else 'the foundation', lettered(a, size), T, INK))
+        if t == 'foundation' and card.get('click'):
+            fl.append(Spacer(1, 7))
+            fl.append(Box('the click', [P(card['click'], size + 0.6, 'PopM', INK, 1.4)], Mid, INK))
+    elif t == 'compare':
+        cols, rows = a['cols'], a['rows']
+        cw = W - 2 * M - 22
+        sz0 = size - 1.6
+        longest = max([pdfmetrics.stringWidth(w_, 'DVB', sz0) for r in [cols] + rows for w_ in re.sub(r'[*()]', '', str(r[0])).split()] or [0])
+        first = max(cw * (0.26 if len(cols) > 2 else 0.4), min(longest + 10, cw * 0.4))
+        rest = (cw - first) / max(1, len(cols) - 1)
+        sz = size - 1.6
+        data = [[R(f'<b>{md(h)}</b>', sz, 'DV', INK) for h in cols]]
+        for r in rows:
+            data.append([R(f'<b>{md(r[0])}</b>', sz, 'DV', INK)] + [R(md(x), sz, 'DV', INK) for x in r[1:]])
+        tb = Table(data, colWidths=[first] + [rest] * (len(cols) - 1))
+        tb.setStyle(TableStyle([('VALIGN', (0, 0), (-1, -1), 'TOP'), ('LINEBELOW', (0, 0), (-1, 0), 0.8, S),
+                                ('LINEBELOW', (0, 1), (-1, -2), 0.4, RULE), ('LEFTPADDING', (0, 0), (-1, -1), 3),
+                                ('RIGHTPADDING', (0, 0), (-1, -1), 3), ('TOPPADDING', (0, 0), (-1, -1), 3.5),
+                                ('BOTTOMPADDING', (0, 0), (-1, -1), 3.5)]))
+        inner = []
+        if a.get('same'):
+            inner.append(R('<font name="PopM" size="7" color="#6E6A60">SHARED&nbsp;&nbsp;</font>' + md(a['same']), sz, color=INK, space=4))
+        inner.append(tb)
+        fl.append(Box('side by side', inner, T, INK, pad=9))
+    elif t == 'ladder':
+        steps = a['steps']; inner = []
+        for i, s_ in enumerate(steps, 1):
+            inner.append(R(f'<font name="PopB" color="#{S.hexval()[2:]}">{i}</font>&nbsp;&nbsp;&nbsp;' + md(s_), size, color=INK, space=2))
+        fl.append(Box('step by step', inner, T, INK))
+    elif t == 'ifthen':
+        sz = size - 0.8
+        data = [[R(md(r[0]), sz), R('<font name="DVB">→</font>', sz, align=TA_CENTER), R(md(r[1]), sz)] for r in a['rows']]
+        cw = W - 2 * M - 22
+        tb = Table(data, colWidths=[cw * 0.45, 14, cw * 0.55 - 14])
+        tb.setStyle(TableStyle([('VALIGN', (0, 0), (-1, -1), 'TOP'), ('LINEBELOW', (0, 0), (-1, -2), 0.4, RULE),
+                                ('LEFTPADDING', (0, 0), (-1, -1), 2), ('RIGHTPADDING', (0, 0), (-1, -1), 2),
+                                ('TOPPADDING', (0, 0), (-1, -1), 4), ('BOTTOMPADDING', (0, 0), (-1, -1), 4)]))
+        fl.append(Box('if → then', [R('<font name="PopM" size="7" color="#6E6A60">IF&nbsp;&nbsp;…&nbsp;&nbsp;THEN</font>', 7), tb], T, INK, pad=9))
+    elif t == 'map':
+        fl.append(Box('where on the path', [Chain(a['stations'], S, T, size - 0.8)], T, INK, pad=9))
+    return fl
+
+class Chain(Flowable):
+    """stations drawn top to bottom, joined by arrows"""
+    def __init__(self, stations, strong, tint, size):
+        super().__init__(); self.st, self.S, self.T, self.size = stations, strong, tint, size
+    def wrap(self, aw, ah):
+        self.w = aw; self.items = []
+        for s in self.st:
+            nm = R(f'<b>{md(s["name"])}</b>', self.size, 'DV', INK)
+            ft = R(md(s.get('features', '')), self.size - 0.8, 'DV', INK)
+            nw = aw * 0.32
+            hn = nm.wrap(nw - 10, 1000)[1]; hf = ft.wrap(aw - nw - 8, 1000)[1]
+            self.items.append((nm, ft, max(hn, hf) + 10, nw))
+        self.h = sum(i[2] for i in self.items) + 10 * (len(self.items) - 1)
+        return aw, self.h
+    def draw(self):
+        c = self.canv; y = self.h
+        for k, (nm, ft, h, nw) in enumerate(self.items):
+            y -= h
+            c.setFillColor(white); c.setStrokeColor(self.S); c.setLineWidth(1)
+            c.roundRect(0, y, nw, h, 6, fill=1, stroke=1)
+            nm.drawOn(c, 5, y + h - 5 - nm.wrap(nw - 10, 1000)[1])
+            ft.drawOn(c, nw + 8, y + h - 5 - ft.wrap(self.w - nw - 8, 1000)[1])
+            if k < len(self.items) - 1:
+                c.setStrokeColor(self.S); c.setLineWidth(1.2)
+                c.line(nw / 2, y, nw / 2, y - 10)
+                c.setFillColor(self.S); p = c.beginPath(); p.moveTo(nw / 2 - 3, y - 6); p.lineTo(nw / 2 + 3, y - 6); p.lineTo(nw / 2, y - 10); p.close(); c.drawPath(p, fill=1, stroke=0)
+                y -= 10
+
+def frame(c, sec, code, right):
+    S, Mid, T = shade(sec['code'])
+    c.setFillColor(PAPER); c.rect(0, 0, W, H, fill=1, stroke=0)
+    c.setFillColor(S); c.rect(0, 0, 6, H, fill=1, stroke=0)
+    c.setFillColor(INK); c.setFont('PopB', 8); c.drawString(M, H - 38, spaced(code))
+    c.setFillColor(SUB); c.setFont('Pop', 7.4); c.drawRightString(W - M, H - 38, right)
+    c.setStrokeColor(RULE); c.setLineWidth(0.6); c.line(M, H - 47, W - M, H - 47)
+
+def footer(c, deckname, idx, tot, note):
+    c.setFillColor(SUB); c.setFont('Pop', 6.8)
+    c.drawString(M, 22, deckname); c.drawRightString(W - M, 22, f'{idx:02d} / {tot}   ·   {note}' if note else f'{idx:02d} / {tot}')
+
+def chips(c, y, items):
+    x = M
+    for txt, fill, ink in items:
+        x += label(c, x, y, txt, fill, ink) + 5
+
+def q_page(c, card, sec, i, tot, deckname):
+    S, Mid, T = shade(sec['code'])
+    frame(c, sec, card['id'], sec['title'])
+    ch = [(card.get('verb', ''), T, INK)]
+    if card.get('plus'): ch.append(('+ plus · skip if behind', HexColor('#EFEAE0'), SUB))
+    if card['type'] == 'foundation': ch = [('foundation · read first', Mid, INK)]
+    chips(c, H - 74, ch)
+    c.setFillColor(T); c.setFont('PopB', 92); c.drawString(M - 4, H - 190, 'Q')
+    flows = [P(card['title'], 17, 'Pop', INK, 1.3, space=10)]
+    qlines = [l for l in str(card.get('q') or '').split('\n') if l.strip()]
+    for ln in qlines:
+        m = re.match(r'^\s*([a-h])[\.\)]?\s+(.*)$', ln)
+        if m:
+            flows.append(R(f'<font name="PopB" color="#{S.hexval()[2:]}">{m.group(1)}</font>&nbsp;&nbsp;&nbsp;' + md(m.group(2)), 12, 'Pop', INK, 1.35, space=6))
+        else:
+            flows.append(P(ln, 12.5, 'Pop', INK, 1.35, space=6))
+    kif = KeepInFrame(W - 2 * M, H - 230 - 60, flows, mode='shrink')
+    w, h = kif.wrapOn(c, W - 2 * M, H - 290)
+    kif.drawOn(c, M, H - 215 - h)
+    footer(c, deckname, i, tot, 'swipe for answer')
+    c.showPage()
+
+def a_page(c, card, sec, i, tot, deckname):
+    S, Mid, T = shade(sec['code'])
+    frame(c, sec, card['id'], sec['title'])
+    chips(c, H - 74, [('answer', S, white)] + ([(card.get('verb', ''), T, INK)] if card.get('verb') else []))
+    hook_h = 62
+    top = H - 84; bottom = 34 + hook_h + 10
+    best = None
+    for size in [11.2, 10.6, 10, 9.4, 8.8, 8.2, 7.6]:
+        flows = [P(card['title'], 13.5, 'PopB', INK, 1.25, space=8)] + answer_flows(card, sec, size)
+        if card.get('why'):
+            flows += [Spacer(1, 8), Box('why it works', [P(card['why'], size - 0.4, 'DV', WHY_INK)], WHY_BG, WHY_INK)]
+        tr = card.get('trap')
+        if tr and tr.get('text'):
+            flows += [Spacer(1, 8), Box('⚠ exam trap', [P(tr['text'], size - 0.4, 'DV', TRAP_INK)], TRAP_BG, TRAP_INK, bar=TRAP_BAR, foot=tr.get('from'))]
+        tot_h = sum(f.wrap(W - 2 * M, 10000)[1] for f in flows)
+        best = flows
+        if tot_h <= top - bottom: break
+    kif = KeepInFrame(W - 2 * M, top - bottom, best, mode='shrink')
+    w, h = kif.wrapOn(c, W - 2 * M, top - bottom)
+    kif.drawOn(c, M, top - h)
+    # OT hook
+    c.setStrokeColor(HOOK); c.setDash(3, 2); c.setLineWidth(0.8)
+    c.roundRect(M, 34, W - 2 * M, hook_h, 8, fill=0, stroke=1); c.setDash()
+    c.setFillColor(HOOK); c.setFont('PopM', 6.4); c.drawString(M + 10, 34 + hook_h - 14, spaced('ot hook') + '   ·   write your own')
+    footer(c, deckname, i, tot, '')
+    c.showPage()
+
+def divider(c, sec):
+    S, Mid, T = shade(sec['code'])
+    c.setFillColor(Mid); c.rect(0, 0, W, H, fill=1, stroke=0)
+    c.setFillColor(S); c.circle(W + 20, H - 40, 150, fill=1, stroke=0)
+    c.setFillColor(T); c.circle(-30, 60, 120, fill=1, stroke=0)
+    c.setFillColor(INK); c.setFont('PopB', 8.5); c.drawString(M, H - 110, spaced('section ' + sec['code'][1:]) + '   ·   ' + spaced('neuro high yield'))
+    flows = [P(sec['title'], 28, 'PopB', INK, 1.12, space=12), P(sec.get('facts_line', ''), 9.2, 'PopM', INK, 1.35, space=12),
+             P(sec.get('why_here', ''), 10.6, 'Pop', INK, 1.45, space=16)]
+    for k, b in enumerate(sec.get('inside', []), 1):
+        flows.append(R(f'<font name="PopB">{k}</font>&nbsp;&nbsp;&nbsp;{md(b)}', 10.4, 'Pop', INK, 1.35, space=5))
+    kif = KeepInFrame(W - 2 * M, H - 170, flows, mode='shrink'); w, h = kif.wrapOn(c, W - 2 * M, H - 230)
+    kif.drawOn(c, M, H - 130 - h)
+    c.setFont('Pop', 7); c.drawString(M, 26, 'Cards marked "+ plus" can be skipped when running behind.  The dashed box on each answer is yours.')
+    c.showPage()
+
+def cover(c, deck):
+    S, Mid, T = shade(deck.get('cover_code', 'N0'))
+    c.setFillColor(S); c.rect(0, 0, W, H, fill=1, stroke=0)
+    c.setFillColor(Mid); c.circle(W - 10, H - 160, 120, fill=1, stroke=0)
+    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced('hy rapid-fire  ·  neuro'))
+    flows = [P(deck['title'], 26, 'PopB', white, 1.15, space=10), P(deck.get('lead', ''), 10.2, 'Pop', white, 1.45, space=16)]
+    for k, s in enumerate(deck.get('sections', []), 1):
+        flows.append(R(f'<font name="PopB">{k}</font>&nbsp;&nbsp;&nbsp;<b>{md(s[0])}</b><br/><font size="8">{md(s[1])}</font>', 10.6, 'Pop', white, 1.3, space=8))
+    kif = KeepInFrame(W - 2 * M, H - 260, flows, mode='shrink'); w, h = kif.wrapOn(c, W - 2 * M, H - 260)
+    kif.drawOn(c, M, H - 95 - h)
+    how = deck.get('how', [])
+    if how:
+        bx = [R('<font name="PopM" size="7">' + 'HOW TO USE THIS DECK' + '</font>', 7, color=white, space=4)] + [P(x, 8.4, 'DV', white, 1.35, space=2) for x in how]
+        k2 = KeepInFrame(W - 2 * M - 24, 120, bx, mode='shrink'); w2, h2 = k2.wrapOn(c, W - 2 * M - 24, 120)
+        c.setStrokeColor(white); c.setLineWidth(0.7); c.roundRect(M, 40, W - 2 * M, h2 + 22, 10, fill=0, stroke=1)
+        k2.drawOn(c, M + 12, 40 + 11)
+    c.showPage()
+
+def main(src, out):
+    d = json.load(open(src))
+    c = canvas.Canvas(out, pagesize=(W, H)); c.setTitle(d['deck']['title'])
+    cover(c, d['deck'])
+    for sec in d['sections']:
+        divider(c, sec['section'])
+        cards = [cd for b in sec['blocks'] for cd in b['cards']]
+        n = len(cards)
+        S = sec['section']; short = f"{d['deck'].get('short', 'HY Neuro')} · Section {S['code'][1:]} · {S.get('short', S['title'])}"
+        for i, cd in enumerate(cards, 1):
+            q_page(c, cd, S, i, n, short)
+            a_page(c, cd, S, i, n, short)
+    c.save()
+
+if __name__ == '__main__':
+    main(sys.argv[1], sys.argv[2])
