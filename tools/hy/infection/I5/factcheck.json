@@ -1,0 +1,199 @@
+{
+ "verdict": "Pass with fixes. 20 fixes: 2 error, 0 outdated, 10 unclear, 8 style. The overruled key (I5-L005) and the four qualified keys stand; one of them (I5-L020, FG-07 oesophageal row) had the IDSA order reversed on the card and is corrected. No false 'real NEET' claim; every cohort-0/null source reads 'cohort % not available'; no mnemonics. FG-02 trimmed from 1,072 to 1,043 characters.",
+ "fixes": [
+  {
+   "card": "FG-02",
+   "field": "a",
+   "find": "All are opportunists: each needs one failed defence.",
+   "replace": "Each needs one failed defence.",
+   "severity": "style",
+   "source": "BRIEF density cap (≤1,050 characters of answer JSON)",
+   "reason": "FG-02 answer JSON was 1,072 characters; trimmed below 1,050 with no tested fact removed."
+  },
+  {
+   "card": "FG-02",
+   "field": "a",
+   "find": "The patient's own **gut and skin**",
+   "replace": "Own **gut and skin**",
+   "severity": "style",
+   "source": "BRIEF density cap (≤1,050 characters of answer JSON)",
+   "reason": "FG-02 answer JSON was 1,072 characters; trimmed below 1,050 with no tested fact removed."
+  },
+  {
+   "card": "FG-02",
+   "field": "a",
+   "find": "Pneumocystis cannot be cultured at all",
+   "replace": "Pneumocystis cannot be cultured",
+   "severity": "style",
+   "source": "BRIEF density cap (≤1,050 characters of answer JSON)",
+   "reason": "FG-02 answer JSON was 1,072 characters; trimmed below 1,050 with no tested fact removed."
+  },
+  {
+   "card": "FG-02",
+   "field": "a",
+   "find": "long broad antibiotics, mucositis",
+   "replace": "long broad antibiotics, chemotherapy gut damage",
+   "severity": "unclear",
+   "source": "BRIEF: no term used before it is built",
+   "reason": "'Mucositis' is not built in I1–I3 or earlier in I5; replaced by plain words. The trap on this card (neutropenic enterocolitis) depends on it."
+  },
+  {
+   "card": "FG-01",
+   "field": "a",
+   "find": "Antibiotics hit neither, so no antibiotic works.",
+   "replace": "Antibiotics hit neither, so they do nothing (one exception: Pneumocystis, FG-14).",
+   "severity": "unclear",
+   "source": "Internal consistency with FG-14/FG-15 (TMP-SMX for Pneumocystis)",
+   "reason": "'No antibiotic works' is contradicted later in the same section, where a fungus is treated with TMP-SMX. Flag the exception where the rule is first stated."
+  },
+  {
+   "card": "FG-03",
+   "field": "a",
+   "find": "They lengthen QT (I1 BD-17).",
+   "replace": "Most lengthen QT (I1 BD-17); isavuconazole shortens it.",
+   "severity": "unclear",
+   "source": "Isavuconazole prescribing information; SECURE trial (Maertens, Lancet 2016)",
+   "reason": "Isavuconazole is listed in this line's class and is the one azole that shortens QT; 'they lengthen QT' is false for it and it is a classic single-best-answer discriminator."
+  },
+  {
+   "card": "FG-05",
+   "field": "a",
+   "find": "Candida in sputum is never pneumonia.",
+   "replace": "Candida in sputum is almost never pneumonia.",
+   "severity": "unclear",
+   "source": "IDSA 2016 candidiasis guideline (respiratory tract isolates)",
+   "reason": "IDSA says growth from respiratory secretions usually indicates colonisation and rarely needs treatment; true Candida pneumonia exists but is very rare. 'Never' overstates."
+  },
+  {
+   "card": "FG-07",
+   "field": "q",
+   "find": "Candida outside the blood: what is done at each site?",
+   "replace": "Candida outside the blood: what is done at each site, and how does hepatosplenic disease show?",
+   "severity": "style",
+   "source": "BRIEF: every part of the answer must be asked for by the stem",
+   "reason": "The hepatosplenic row gives the presentation (neutrophil recovery, alkaline phosphatase, target lesions), which the stem did not ask for."
+  },
+  {
+   "card": "FG-07",
+   "field": "a",
+   "find": "DocT keys an **echinocandin**. IDSA 2016 also accepts voriconazole.",
+   "replace": "IDSA 2016: voriconazole or itraconazole solution; the alternative is an **echinocandin**, which DocT keys.",
+   "severity": "error",
+   "source": "IDSA 2016 candidiasis guideline, oesophageal candidiasis, fluconazole-refractory disease",
+   "reason": "The card had the order reversed. IDSA 2016 recommends itraconazole solution or voriconazole for fluconazole-refractory oesophageal disease and lists an echinocandin (or amphotericin deoxycholate) as the alternative. The DocT key (I5-L020, echinocandin over voriconazole) is kept and named: defensible in a neutropenic patient who cannot swallow and may carry an azole-cross-resistant species."
+  },
+  {
+   "card": "FG-07",
+   "field": "a",
+   "find": "Amphotericin B deoxycholate (the older, non-liposomal form) or flucytosine: both reach urine.",
+   "replace": "Amphotericin B deoxycholate (non-liposomal) or flucytosine, an oral antifungal: both reach urine.",
+   "severity": "unclear",
+   "source": "BRIEF: no term used before it is built",
+   "reason": "Flucytosine is first used here and is not one of the three classes built in FG-03; a three-word gloss added. Trimmed elsewhere in the row to hold the density cap."
+  },
+  {
+   "card": "FG-07",
+   "field": "a",
+   "find": "plus removal of the ball and relief of obstruction.",
+   "replace": "plus surgical removal of the ball.",
+   "severity": "style",
+   "source": "BRIEF density cap (≤1,050 characters of answer JSON)",
+   "reason": "Keeps FG-07 under 1,050 characters after the two additions above. IDSA 2016: surgical intervention is strongly recommended for fungus balls in adults; relief of obstruction is part of it."
+  },
+  {
+   "card": "FG-07",
+   "field": "a",
+   "find": "Leukaemia patient: fever",
+   "replace": "Leukaemia: fever",
+   "severity": "style",
+   "source": "BRIEF density cap (≤1,050 characters of answer JSON)",
+   "reason": "Keeps FG-07 under 1,050 characters."
+  },
+  {
+   "card": "FG-11",
+   "field": "a",
+   "find": "COVID-19 given steroids or tocilizumab",
+   "replace": "COVID-19 given steroids or tocilizumab (an IL-6 blocker)",
+   "severity": "unclear",
+   "source": "BRIEF: no term used before it is built",
+   "reason": "Tocilizumab is not built in I1–I3 or earlier in I5."
+  },
+  {
+   "card": "FG-12",
+   "field": "q",
+   "find": "a Microscopy\n",
+   "replace": "a Microscopy and culture\n",
+   "severity": "style",
+   "source": "BRIEF: every part of the answer must be asked for by the stem",
+   "reason": "Line a also gives the culture yield."
+  },
+  {
+   "card": "FG-14",
+   "field": "q",
+   "find": "d What does the patient look like?",
+   "replace": "d What do the patient, the LDH and the imaging show?",
+   "severity": "style",
+   "source": "BRIEF: every part of the answer must be asked for by the stem",
+   "reason": "Line d gives LDH, chest X-ray and CT, which 'what does the patient look like' does not ask for."
+  },
+  {
+   "card": "FG-14",
+   "field": "a",
+   "find": "It is killed through its **folate pathway**.",
+   "replace": "Echinocandins hit only its cyst form and fail alone. It is killed through its **folate pathway**.",
+   "severity": "unclear",
+   "source": "NIH/CDC/IDSA adult OI guidelines (PJP); Pneumocystis biology: β-glucan in cysts, not trophic forms",
+   "reason": "The section teaches that β-D-glucan is raised in PJP (so it has wall glucan) and that echinocandins hit wall glucan (FG-03), yet says caspofungin is never the answer (FG-15, FG-21). Without this line a fresh reader cannot reconcile the three; I5-G004 offers caspofungin as an option."
+  },
+  {
+   "card": "FG-14",
+   "field": "a",
+   "find": "Chest X-ray normal in a third.",
+   "replace": "Chest X-ray can be normal early.",
+   "severity": "unclear",
+   "source": "Standard texts give up to about a quarter (range 10–39%)",
+   "reason": "'A third' is at the top of the published range and is not what most texts quote; no question tests the figure, so the number is removed rather than risk a wrong one."
+  },
+  {
+   "card": "FG-17",
+   "field": "a",
+   "find": "on TNF blockers",
+   "replace": "on TNF blockers (infliximab)",
+   "severity": "unclear",
+   "source": "BRIEF: no term used before it is built",
+   "reason": "TNF blockers are not built in I1–I3 or earlier in I5; one example drug anchors the term."
+  },
+  {
+   "card": "FG-18",
+   "field": "a",
+   "find": "Both are better at **ruling out** than ruling in.",
+   "replace": "BDG is best at **ruling out**. Serum GM is specific, but a negative does not exclude aspergillosis outside neutropenia.",
+   "severity": "error",
+   "source": "IDSA 2016 aspergillosis guideline; EORTC/MSGERC 2020; Cochrane review of serum galactomannan (Leeflang 2015)",
+   "reason": "Wrong for galactomannan. Serum GM is more specific (about 90%) than sensitive (about 70% in neutropenia, far lower in non-neutropenic ICU patients and on mould-active prophylaxis), so it rules in better than it rules out. The card's own 'Sample' and 'False negative' rows already imply this. BDG keeps its tested role (negative BDG = withhold antifungals, I5-L035)."
+  },
+  {
+   "card": "FG-20",
+   "field": "trap.text",
+   "find": "Symptomatic Candida urinary infection without a fungus ball:",
+   "replace": "Renal fungus ball: **fluconazole**, not caspofungin. Symptomatic Candida urinary infection without a fungus ball:",
+   "severity": "unclear",
+   "source": "questions.json I5-G007 (DocT GT7 Q18)",
+   "reason": "The trap's 'from' cites GT7 Q18 (Naven picked caspofungin) but the text had no line for that question. Added so text and citation match, in citation order."
+  }
+ ],
+ "ok_cards": [
+  "FG-04",
+  "FG-06",
+  "FG-08",
+  "FG-09",
+  "FG-10",
+  "FG-13",
+  "FG-15",
+  "FG-16",
+  "FG-19",
+  "FG-21",
+  "FG-22"
+ ],
+ "notes": "METHOD: WebSearch returned link lists without usable snippets, and WebFetch was not relied on; guideline facts were checked from knowledge of IDSA 2016 candidiasis and aspergillosis, ECMM/ESCMID 2019 mucormycosis, NIH/CDC/IDSA adult OI (PJP, Cryptococcus), IDSA 2007/2008 endemic mycoses, IDSA 2010 cryptococcosis, CDC C. auris pages, Herbrecht NEJM 2002 and SECURE Lancet 2016. VERIFIED AS WRITTEN: candidaemia ladder (echinocandin first, caspofungin 70 then 50 mg, line out, daily or alternate-day cultures, dilated eye exam in the first week, step-down at 5–7 days, 14 days from first negative culture); candiduria rules, fungus ball and fluconazole-resistant urine options; hepatosplenic candidiasis; Candida score 3 or more (León cut-off above 2.5) and colonisation index 0.5; empirical stop at 4–5 days; C. auris figures (about 90% / 30% / under 5%), MALDI-TOF, chlorine; voriconazole first line, isavuconazole alternative, Herbrecht 12-week survival 70.8% vs 57.9% (card: 71% vs 58%), salvage steps, 6–12 weeks; halo early, air crescent late with neutrophil recovery or aspergilloma, reverse halo for Mucor; mucormycosis hosts incl. deferoxamine and voriconazole exposure, liposomal amphotericin 5–10 mg/kg/day, isavuconazole or posaconazole step-down; PJP TMP-SMX 15–20 mg/kg/day trimethoprim for 21 days, steroids at PaO2 under 70 or A–a 35 or more within 72 hours, 40 bd x5 / 40 od x5 / 20 od x11, alternatives and G6PD; pulmonary cryptococcosis fluconazole 400 mg for 6–12 months vs CNS-type induction; endemic mycoses liposomal amphotericin 1–2 weeks then itraconazole 12 months; β-D-glucan misses and false positives; galactomannan false positives; all drug-spectrum rows in FG-04. KEYS: I5-L005 overrule is correct (oral voriconazole in renal dysfunction is a true statement; the item has three false options). I5-L033, L028, L004 qualifications are accurate. I5-L020: the notes state IDSA correctly but the FG-07 row said 'IDSA also accepts voriconazole'; fixed to give IDSA's order with the DocT key named. CONSISTENCY WITH I1–I3: no contradiction. FG-07/FG-20 match I3 IU-18 (asymptomatic candiduria: catheter out or changed, no drug; treat in neutropenia, very low birth weight, urological procedure; cystitis fluconazole 14 days; echinocandins poor in urine) and IU-09/IU-10 (always remove the line, echinocandin, 14 days after first negative culture, eye exam). Cross-references I1 BD-03, I1 BD-17, I3 IU-09, IU-11, IU-18 all exist and say what is claimed. TRAP SOURCES: every 'from' was matched to questions.json source, cohort % and your_result; all correct. Only gap was FG-20, which cited GT7 Q18 without a matching line of text (fixed). LEFT AS IS, DELIBERATELY: (1) 'SOFA' appears in the FG-05 and FG-06 traps and is not built in I1–I3; it only echoes the stems and is basic vocabulary for these readers. (2) FG-08 'echinocandin first, at any site' for C. auris is firmer than the evidence for urine and CNS, but it is the CDC first-line position and the DocT key, and the trap explains the tension. (3) FG-12 calls isavuconazole an 'equal alternative': IDSA 2016 lists it as an alternative, later guidance as co-first-line; fine. (4) FG-16 why ('little β-1,3-glucan') and FG-04 why (Mucor's enzyme does not bind voriconazole) are simplified but serviceable mechanisms. (5) FG-15 trap opens with the real NEET CT finding although the card is about treatment; harmless. HOUSEKEEPING: draft notes say I4/final.json does not exist; it now does, and nothing in I5 depends on it. Card count 22 matches facts_line. After fixes every answer is at or under 1,050 characters (largest: FG-07 1,047, FG-02 1,043)."
+}

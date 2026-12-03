@@ -1,0 +1,889 @@
+{
+ "section": {
+  "code": "I5",
+  "title": "Fungi",
+  "why_here": "The real NEET-SS asked fungi five times in two years. 2024: black nasal septum → mucormycosis; air-crescent sign → aspergilloma. 2025: PJP on CT → bilateral ground-glass; the drug for each fungal pneumonia (voriconazole, liposomal amphotericin, TMP-SMX); pulmonary cryptococcosis. DocT repeats four points: invasive aspergillosis → voriconazole (6 times), mucor → debridement + liposomal amphotericin (4), PJP → TMP-SMX (3; 41% right on 1 Dec) and candiduria → change the catheter first (3; 49% right). Naven picked clindamycin-primaquine for PJP, caspofungin for a renal fungus ball and the Candida sequence for disseminated endemic mycosis, and missed albumin as a β-D-glucan false positive. HT missed voriconazole in transplant aspergillosis and left the β-D-glucan question blank. Most of the rest was guessed. The section builds yeast versus mould and the three drug classes once, then gives each fungus its rules, and ends with the four pairs that cost marks.",
+  "inside": [
+   "Yeast vs mould, and the three drug classes",
+   "Candida",
+   "Aspergillus and Mucor",
+   "PJP and Cryptococcus",
+   "Endemic mycoses and fungal markers",
+   "Look-alikes"
+  ],
+  "facts_line": "47 DocT questions (36 library, 11 GT) · 5 real NEET-SS items (2024–25) · 22 cards"
+ },
+ "blocks": [
+  {
+   "title": "Yeast vs mould, and the three drug classes",
+   "cards": [
+    {
+     "id": "FG-01",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Yeast or mould",
+     "q": "Fungi in the ICU.\na How does a fungal cell differ from ours?\nb What is a yeast, and where does it come from?\nc What is a mould, and where does it come from?\nd Which defence holds each back?",
+     "a": [
+      "a Its membrane sterol is **ergosterol** (ours is cholesterol), and it has a **wall of glucan and chitin** (we have none). Antibiotics hit neither, so they do nothing (one exception: Pneumocystis, FG-14).",
+      "b A **yeast** is a single round cell that divides by budding: **Candida, Cryptococcus**. Candida already lives in the patient's **gut and on the skin**.",
+      "c A **mould** grows as branching threads called **hyphae**: **Aspergillus, Mucor**. Its spores float in air and are **inhaled** every day.",
+      "d Candida is held back by **intact skin, intact gut lining and normal gut bacteria**. Inhaled spores are killed by **neutrophils** and lung macrophages."
+     ],
+     "click": "Candida invades when a barrier breaks; a mould invades when neutrophils are missing or switched off by steroids.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "FG-02",
+     "type": "compare",
+     "verb": "MAP",
+     "title": "Three hosts, three groups of fungi",
+     "q": "Compare the three groups of ICU fungi: source, the defence that failed, the typical host, the disease and blood cultures.",
+     "a": {
+      "cols": [
+       "",
+       "Candida (yeast)",
+       "Moulds: Aspergillus, Mucor",
+       "Pneumocystis, Cryptococcus, Histoplasma"
+      ],
+      "same": "Each needs one failed defence. Name the failed defence and you have named the fungus.",
+      "rows": [
+       [
+        "Source",
+        "Own **gut and skin**",
+        "**Inhaled** spores: air, dust, building work",
+        "**Inhaled**; held silent until immunity falls"
+       ],
+       [
+        "Failed defence",
+        "**Barriers**: skin, gut lining, normal flora",
+        "**Neutrophils**: too few, or switched off",
+        "**T cells** (CD4 helper cells)"
+       ],
+       [
+        "Typical host",
+        "Central line, parenteral nutrition, abdominal surgery, long broad antibiotics, chemotherapy gut damage",
+        "**Neutropenia** (under 500/µL) beyond 10 days, stem cell transplant, high-dose steroids",
+        "HIV with CD4 under 200, transplant, long steroid courses"
+       ],
+       [
+        "Disease",
+        "Blood (**candidaemia**), abdomen, urine, eye",
+        "**Lung and sinuses**; invades blood vessels",
+        "Diffuse lung disease, meningitis, spread through the body"
+       ],
+       [
+        "Blood cultures",
+        "Positive in about half",
+        "Almost never positive",
+        "Pneumocystis cannot be cultured"
+       ]
+      ]
+     },
+     "why": "Candida is already inside, so it needs only a broken barrier (FG-01). Spores reach every lung daily, so they need absent neutrophils.",
+     "trap": {
+      "text": "Leukaemia chemotherapy, right-sided abdominal pain, thickened caecum with gas in its wall (neutropenic enterocolitis), septic shock: the fungus to cover is **Candida albicans**. The gut wall has broken, so the gut yeast crosses it. Aspergillus enters by the airway; Pneumocystis and Cryptococcus need a T-cell defect.",
+      "from": "DocT Infections (Part 1) · 44% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "FG-03",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Three drug classes, two targets",
+     "q": "Antifungal drugs: what does each class hit, and what follows from it?\na Azoles\nb Amphotericin B (a polyene)\nc Echinocandins\nd Why do azoles interact with so many drugs?",
+     "a": [
+      "a **Azoles** (fluconazole, voriconazole, posaconazole, isavuconazole, itraconazole) block the fungal enzyme that **makes ergosterol**. Oral and IV.",
+      "b **Amphotericin B binds ergosterol** already in the membrane and punches pores. Broadest, fastest kill. It also hits our kidney: **raised creatinine, low potassium and magnesium**; infusion fever. The **liposomal** form (L-AmB) is far less nephrotoxic.",
+      "c **Echinocandins** (caspofungin, micafungin, anidulafungin) block the enzyme that builds **β-1,3-glucan in the wall**. We have no wall, so they are the safest. IV only. Large molecules: **poor levels in urine, eye and brain**.",
+      "d Their target is a fungal cytochrome P450 enzyme. They block ours too: **tacrolimus, warfarin and midazolam levels rise**. Most lengthen QT (I1 BD-17); isavuconazole shortens it."
+     ],
+     "click": "Two classes attack ergosterol and one attacks the wall, so a fungus that lacks the part ignores the class.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "FG-04",
+     "type": "compare",
+     "verb": "MAP",
+     "title": "What each antifungal covers and misses",
+     "q": "For each antifungal, give what it covers, what it misses and the one fact to know.",
+     "a": {
+      "cols": [
+       "",
+       "Covers",
+       "Misses",
+       "Know also"
+      ],
+      "same": "Spectrum widens from fluconazole (yeasts only) to amphotericin (nearly everything). **None of them treats Pneumocystis** (FG-14).",
+      "rows": [
+       [
+        "Fluconazole",
+        "Candida albicans, Cryptococcus",
+        "**All moulds**; C. krusei always, C. glabrata often",
+        "**Excreted active in urine**; reaches eye and CSF"
+       ],
+       [
+        "Voriconazole",
+        "Adds **Aspergillus**",
+        "**Mucor**",
+        "Visual flashes, hallucinations, liver injury"
+       ],
+       [
+        "Posaconazole, isavuconazole",
+        "Aspergillus **and Mucor**",
+        "—",
+        "Step-down for Mucor"
+       ],
+       [
+        "Itraconazole",
+        "Histoplasma, Blastomyces",
+        "Mucor",
+        "Step-down for endemic mycoses"
+       ],
+       [
+        "Echinocandins",
+        "**Candida**, azole-resistant species included",
+        "**Cryptococcus, Mucor**, endemic fungi",
+        "Kill Candida; only slow Aspergillus. No renal dose change"
+       ],
+       [
+        "Liposomal amphotericin",
+        "Nearly all, **Mucor included**",
+        "Very little",
+        "Opens treatment of the sickest"
+       ]
+      ]
+     },
+     "why": "Mucor's ergosterol enzyme does not bind voriconazole, and its wall has little β-1,3-glucan. So it ignores both voriconazole and echinocandins (FG-03).",
+     "trap": {
+      "text": "IV voriconazole is dissolved in a carrier (a cyclodextrin) that builds up when creatinine clearance is under 50: **give it orally in renal failure**. DocT keys \"oral is preferred in renal dysfunction\" as the incorrect statement, against its own explanation. That statement is true. The false ones are \"IV preferred in renal dysfunction\", \"first line for Mucor\" and \"fungicidal against Candida\" (it only slows Candida).",
+      "from": "DocT Group Grand Test 2 · cohort % not available"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Candida",
+   "cards": [
+    {
+     "id": "FG-05",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Candida: colonised or invading?",
+     "q": "Suspected invasive candidiasis.\na Colonisation versus invasion\nb Why not wait for blood cultures?\nc Two bedside scores\nd Four words for starting an antifungal\ne Which drug, and when to stop",
+     "a": [
+      "a **Colonisation**: Candida grown from sputum, urine, skin or drains, with no tissue damage. **Invasion**: Candida in blood or a sterile site. Candida in sputum is almost never pneumonia.",
+      "b Blood cultures find only **about half** of invasive candidiasis and take days. **A molecular test (PCR) run with the cultures** finds it sooner. So does β-D-glucan, a fungal wall sugar in blood (FG-18).",
+      "c **Colonisation index**: sites growing Candida ÷ sites tested; **0.5 or more** is high. **Candida score**: parenteral nutrition 1, surgery 1, several colonised sites 1, severe sepsis 2; **3 or more** is high.",
+      "d **Prophylactic**: risk only. **Pre-emptive**: risk plus heavy colonisation or a positive marker. **Empirical**: unexplained fever in a high-risk patient. **Targeted**: culture-proven.",
+      "e An **echinocandin**. Stop after 4–5 days if cultures and **β-D-glucan are negative** and there was no response."
+     ],
+     "why": "Candida reaches blood from a colonised gut or line (FG-01). Heavy colonisation in a worsening patient makes invasion likely before a culture shows it.",
+     "trap": {
+      "text": "Fever, colonisation at non-sterile sites, risk factors, cultures negative: **presumptive invasive candidiasis is possible**; it is neither excluded nor proven. Colonisation index 0.6 with rising SOFA in pancreatitis: **pre-emptive echinocandin**, not fluconazole, nystatin or no treatment. Best early detection: **molecular testing with blood cultures**.",
+      "from": "DocT GT8 Q138 · cohort % not available · Naven right, HT guessed it · DocT Infections (Part 3) · 70% right · DocT GT 3 · 53% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "FG-06",
+     "type": "ladder",
+     "verb": "TRACE",
+     "title": "Candida in the blood",
+     "q": "Candida grows in a blood culture: list the steps in order.",
+     "a": {
+      "steps": [
+       "**Never a contaminant.** One positive bottle is treated.",
+       "Start an **echinocandin** (caspofungin 70 mg, then 50 mg daily). Fluconazole first only if the patient is stable and has had no azole.",
+       "**Remove the central line** (I3 IU-09). Drain any collection.",
+       "**Blood cultures every day or two until negative.** That day starts the count.",
+       "**Dilated eye examination** in the first week; echo if cultures stay positive. Eye or brain disease needs an azole or liposomal amphotericin: echinocandins do not reach them.",
+       "**Step down to fluconazole** after 5–7 days if stable, cultures clear and the species is susceptible.",
+       "Stop **14 days after the first negative culture** if there is no deep focus."
+      ]
+     },
+     "why": "Candida seeds eye, valves and liver silently, as Staph. aureus does (I3 IU-11). The echinocandin covers azole-resistant species while the species is unknown.",
+     "trap": {
+      "text": "Candida albicans in blood after bowel surgery, SOFA 7: **caspofungin**. Fluconazole is the step-down, not the start, in a sick patient. Liver abscesses with yeast, then candidaemia: DocT keys **stop the antibacterials and start liposomal amphotericin**, over caspofungin with drainage. IDSA 2016 puts the echinocandin first and amphotericin as its alternative; the key rewards stopping the unneeded antibiotics.",
+      "from": "DocT Infections (Part 2) · 60% right · DocT Antimicrobials · 24% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "FG-07",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "Candida by site",
+     "q": "Candida outside the blood: what is done at each site, and how does hepatosplenic disease show?",
+     "a": {
+      "rows": [
+       [
+        "Urine, **no symptoms**",
+        "Colonisation: **remove or change the catheter, no antifungal** (I3 IU-18). Treat only in neutropenia, very low birth weight, or before a urological procedure."
+       ],
+       [
+        "Urine, **symptomatic** cystitis or pyelonephritis",
+        "**Fluconazole** for 14 days. Echinocandins, voriconazole and posaconazole do not reach urine."
+       ],
+       [
+        "**Fungus ball** in the renal pelvis or bladder",
+        "**Fluconazole**, whatever the colony count, plus surgical removal of the ball."
+       ],
+       [
+        "Fluconazole-resistant species in urine",
+        "Amphotericin B deoxycholate (non-liposomal) or flucytosine, an oral antifungal: both reach urine."
+       ],
+       [
+        "Oesophagus, worse on fluconazole",
+        "IDSA 2016: voriconazole or itraconazole solution; the alternative is an **echinocandin**, which DocT keys."
+       ],
+       [
+        "**Liver and spleen** (hepatosplenic candidiasis)",
+        "Leukaemia: fever and raised alkaline phosphatase **as neutrophils recover**; many small target lesions; blood cultures negative. Liposomal amphotericin or an echinocandin for weeks, then fluconazole for months."
+       ]
+      ]
+     },
+     "why": "Fluconazole is excreted active in urine; echinocandins are large and stay out of it (FG-03). The drug must reach the site.",
+     "trap": {
+      "text": "Fungus ball in the collecting system, 10⁴ CFU/mL: **fluconazole**, not caspofungin, catheter removal alone or observation. Asymptomatic C. glabrata over 10⁵, susceptible to every drug: **replace the catheter**, give nothing. Fever and cloudy urine in a stable ventilated patient: DocT still keys **remove or replace the catheter, no antifungal unless systemic infection**.",
+      "from": "DocT GT7 Q18 · cohort % not available · Naven picked caspofungin, HT guessed it · DocT Group GT 2 (Open for All) · 49% right · DocT 2025 Recall paper · cohort % not available"
+     },
+     "plus": false
+    },
+    {
+     "id": "FG-08",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Candida species and C. auris",
+     "q": "Candida species: what does each name change?",
+     "a": {
+      "rows": [
+       [
+        "**C. albicans**",
+        "Commonest. Fluconazole-susceptible: the usual step-down."
+       ],
+       [
+        "**C. glabrata**",
+        "Often fluconazole-resistant. Stay on the echinocandin unless tested susceptible."
+       ],
+       [
+        "**C. krusei**",
+        "**Always fluconazole-resistant.** Echinocandin."
+       ],
+       [
+        "**C. parapsilosis**",
+        "Lines and parenteral nutrition; carried on hands. Fluconazole works well."
+       ],
+       [
+        "**C. auris**: resistance",
+        "Fluconazole about 90% resistant, amphotericin about 30%, echinocandins under 5%. **Echinocandin first, at any site.**"
+       ],
+       [
+        "**C. auris**: spread and naming",
+        "Lives on **skin** (axilla, groin) and on surfaces for weeks: ward outbreaks. Biochemical kits misname it; **MALDI-TOF** (mass spectrometry) or sequencing names it. Single room, contact precautions, screen contacts, **chlorine cleaning**."
+       ]
+      ]
+     },
+     "why": "Azole resistance is species-linked: each species has its own ergosterol enzyme and pumps. The wall target is shared, so echinocandins cover nearly all (FG-03).",
+     "trap": {
+      "text": "Drug of choice for C. auris lower urinary infection: **anidulafungin**. Fluconazole is the usual urine drug (FG-07), but C. auris resists it, so here resistance outranks the urine rule. Amphotericin deoxycholate reaches urine, but about a third of isolates resist it. Posaconazole is wrong.",
+      "from": "DocT Group GT 7 · 82% right"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Aspergillus and Mucor",
+   "cards": [
+    {
+     "id": "FG-09",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Moulds invade vessels",
+     "q": "Invasive mould infection.\na What do hyphae do once spores germinate?\nb What does that do to tissue?\nc How does it show in lung, sinuses and brain?\nd What follows for treatment?",
+     "a": [
+      "a With no working neutrophils to stop them, hyphae grow through the airway wall and **into blood vessels**: **angioinvasion**.",
+      "b The vessel clots. Tissue beyond it dies (**infarction**) and bleeds at its edge. Fragments travel in blood to brain and skin.",
+      "c **Lung**: a nodule of dead lung with a rim of blood; pleuritic pain, haemoptysis. **Sinuses, palate**: dead tissue turns **black** (an eschar). **Brain**: infarcts, abscesses.",
+      "d Fever continues despite antibiotics. Drugs travel in blood, and dead tissue has no blood supply. Aspergillus usually yields to drug alone; **Mucor needs the dead tissue cut out**."
+     ],
+     "click": "A mould blocks the vessel it invades, so every sign is an infarct: the halo in the lung, the black eschar in the nose.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "FG-10",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "Halo, air crescent, reverse halo",
+     "q": "Compare the three CT signs of mould infection in the lung: appearance, what it is, timing, what it points to and the action.",
+     "a": {
+      "cols": [
+       "",
+       "Halo sign",
+       "Air-crescent sign",
+       "Reverse halo sign"
+      ],
+      "same": "All are pictures of a mould infarct in the lung (FG-09). Host and timing tell them apart.",
+      "rows": [
+       [
+        "Looks like",
+        "Solid nodule with a **ground-glass rim**",
+        "A **crescent of air** around a ball inside a cavity",
+        "**Ground-glass centre** with a solid rim"
+       ],
+       [
+        "It is",
+        "Bleeding around an infarct",
+        "Dead core shrinking away from living lung",
+        "Infarct with a denser edge"
+       ],
+       [
+        "When",
+        "**Early**: first week, still neutropenic",
+        "**Late**: 2–3 weeks, as neutrophils return",
+        "Early"
+       ],
+       [
+        "Points to",
+        "**Invasive aspergillosis**",
+        "Recovering invasive aspergillosis, **or an aspergilloma** (fungus ball in an old cavity)",
+        "**Mucormycosis** in a neutropenic patient"
+       ],
+       [
+        "Act",
+        "**Voriconazole now**; do not wait for biopsy",
+        "Invasive: continue voriconazole. Aspergilloma: FG-11",
+        "Biopsy; liposomal amphotericin"
+       ]
+      ]
+     },
+     "why": "Neutrophils digest the dead core, so the air crescent appears with recovery. Nodules can enlarge in the first week of correct treatment.",
+     "trap": {
+      "text": "Real NEET 2024: air-crescent sign → **aspergilloma**. DocT puts the same sign in a febrile neutropenic leukaemia patient: there it is **invasive aspergillosis → voriconazole**, not anidulafungin or amphotericin deoxycholate. Halo sign: **invasive aspergillosis**, not tuberculosis; the pathogen in prolonged neutropenia is Aspergillus fumigatus.",
+      "from": "NEET-SS 2024 · DocT Infections (Part 1) · 63% right · DocT 2025 Recall paper · cohort % not available · DocT Critical Care Group GT · 81% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "FG-11",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "Aspergillus: the host decides",
+     "q": "Inhaled Aspergillus spores: which disease in each host, and what is done?",
+     "a": {
+      "rows": [
+       [
+        "Normal lung, normal immunity",
+        "Nothing. Aspergillus in sputum is colonisation."
+       ],
+       [
+        "**Old cavity** (healed tuberculosis)",
+        "**Aspergilloma**: a fungus ball that moves with posture, an air crescent above it. No invasion. Observe; for massive haemoptysis, bronchial artery embolisation or surgery."
+       ],
+       [
+        "**Asthma or cystic fibrosis**",
+        "**ABPA** (allergic bronchopulmonary aspergillosis): an allergy, not an infection. High IgE. Steroids, with itraconazole."
+       ],
+       [
+        "**Neutropenia, stem cell transplant, high-dose steroids**",
+        "**Invasive pulmonary aspergillosis** (FG-12)."
+       ],
+       [
+        "**ICU hosts without neutropenia**: COPD on steroids, cirrhosis, severe influenza, COVID-19 given steroids or tocilizumab (an IL-6 blocker)",
+        "Invasive disease with fewer classic signs; the halo is often absent. Diagnosis rests on lavage fluid."
+       ]
+      ]
+     },
+     "why": "The spore is the same; the host decides. Invasion needs neutrophils that are absent or switched off by steroids (FG-01).",
+     "trap": {
+      "text": "Alcoholic cirrhosis, acute respiratory failure, CT with halo and air-crescent signs: **invasive pulmonary aspergillosis → voriconazole**. Cirrhosis counts as immunosuppression. Cryptococcus, Histoplasma and Coccidioides do not give these signs.",
+      "from": "DocT Infections (Part 3) · 86% right"
+     },
+     "plus": true
+    },
+    {
+     "id": "FG-12",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Invasive aspergillosis: proof and drug",
+     "q": "Invasive aspergillosis.\na Microscopy and culture\nb Galactomannan\nc First-line drug and its trial\nd Equal alternative\ne Other options\nf Worsening on voriconazole\ng Duration",
+     "a": [
+      "a **Thin, septate hyphae branching at acute angles.** Culture grows in under a third.",
+      "b A wall sugar shed by growing Aspergillus. Serum works in neutropenia; **lavage fluid (BAL) is better**, above all without neutropenia (FG-18).",
+      "c **Voriconazole**, started on suspicion. Herbrecht 2002: better response and survival (71% vs 58%) than amphotericin B deoxycholate.",
+      "d **Isavuconazole**: non-inferior to voriconazole, fewer side effects (SECURE 2016).",
+      "e **Liposomal amphotericin** when azoles cannot be used. Echinocandins are salvage, never first line. Fluconazole has no activity.",
+      "f Check the **voriconazole level**; then **add an echinocandin** or change to liposomal amphotericin.",
+      "g At least **6–12 weeks**."
+     ],
+     "why": "Voriconazole kills Aspergillus; an echinocandin only slows it (FG-04). Amphotericin deoxycholate works but injures the kidney.",
+     "trap": {
+      "text": "Stem cell transplant with a halo sign: **voriconazole**; not caspofungin, not high-dose amphotericin deoxycholate. Trial pairing: **voriconazole–Herbrecht**; SECURE belongs to isavuconazole. Offered both voriconazole and liposomal amphotericin: voriconazole. Worsening on voriconazole: DocT keys **add an echinocandin**, not a switch to isavuconazole.",
+      "from": "DocT GT9 Q18 · cohort % not available · HT got it wrong · DocT Infections (Part 2) · 64% right · DocT Antimicrobials · 72% right · DocT Infections (Part 2) · 67% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "FG-13",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Mucormycosis",
+     "q": "Mucormycosis.\na Hosts\nb Why diabetic ketoacidosis?\nc Clinical forms\nd Proof\ne Treatment\nf Step-down\ng What never works",
+     "a": [
+      "a **Diabetic ketoacidosis (DKA)**, poorly controlled diabetes, steroids, neutropenia, transplant, **iron overload, deferoxamine**, burns. It also breaks through **voriconazole prophylaxis**.",
+      "b Acid frees iron from its carrier protein, and Mucor feeds on **iron**. Acid and high glucose disable neutrophils. Deferoxamine hands its iron to the fungus.",
+      "c **Rhino-orbito-cerebral**: facial pain, **black eschar on septum or palate**, proptosis. Lung (reverse halo). Skin: a dark, fast-growing nodule.",
+      "d **Biopsy: broad, ribbon-like hyphae with few septa, branching at right angles.** Galactomannan and β-D-glucan are **negative**.",
+      "e **Urgent, repeated surgical debridement + liposomal amphotericin 5–10 mg/kg/day.** Reverse the cause: treat DKA, cut steroids, stop deferoxamine.",
+      "f **Isavuconazole or posaconazole** once stable.",
+      "g **Voriconazole, fluconazole, echinocandins.**"
+     ],
+     "why": "Mucor clots vessels faster than any other mould (FG-09). Drug cannot reach dead tissue: surgery removes it and amphotericin treats the living edge.",
+     "trap": {
+      "text": "Real NEET 2024: black nasal septum → **mucormycosis**. DKA with nasal eschar: **debridement + liposomal amphotericin**; \"debridement + voriconazole\" and \"insulin + amphotericin + voriconazole\" are the lures. Transplant skin nodule with broad aseptate hyphae: same answer. Neutropenia, non-enhancing brain lesions, **galactomannan negative**: DocT keys **mucormycosis**, clue angioinvasion and necrosis.",
+      "from": "NEET-SS 2024 · DocT Group GT 2 (Open for All) · 64% right · DocT Infections (Part 1) · 56% right · DocT Infections (Part 1) · 29% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "PJP and Cryptococcus",
+   "cards": [
+    {
+     "id": "FG-14",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "PJP: the fungus antifungals miss",
+     "q": "Pneumocystis jirovecii pneumonia (PJP; older name PCP).\na What is odd about this fungus?\nb Who gets it?\nc What does it do to the lung?\nd What do the patient, the LDH and the imaging show?\ne How is it proven?",
+     "a": [
+      "a It has **no ergosterol**: azoles and amphotericin do nothing. It **cannot be cultured**. Echinocandins hit only its cyst form and fail alone. It is killed through its **folate pathway**.",
+      "b **T-cell failure**: HIV with **CD4 under 200**, prednisolone 20 mg or more daily for a month, transplant, leukaemia treatment.",
+      "c It coats the alveoli and a protein-rich foam fills them. Oxygen cannot cross: a wide **alveolar–arterial (A–a) oxygen gradient**.",
+      "d **Dry cough and breathlessness on exertion** for weeks (days without HIV); oxygen falls on walking; few chest signs. **LDH raised.** Chest X-ray can be normal early. CT: **bilateral ground-glass**, mostly around the hila; thin-walled cysts that can cause **pneumothorax**; **no effusion**.",
+      "e **Immunofluorescence stain or PCR on lavage fluid or induced sputum.** Serum **β-D-glucan** (FG-18) is nearly always raised."
+     ],
+     "click": "PJP is a fungus treated with an antibiotic, because it lacks the ergosterol that antifungals need.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "FG-15",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "PJP treatment",
+     "q": "PJP treatment.\na First-line drug, dose and duration\nb Its main harms\nc When are steroids added?\nd Steroid regimen\ne Previous mild sulfonamide rash\nf Worse in the first days",
+     "a": [
+      "a **TMP-SMX**, 15–20 mg/kg/day of trimethoprim in 3–4 doses, IV if severe, for **21 days**.",
+      "b **High potassium**, rash, marrow suppression, raised creatinine.",
+      "c **PaO₂ under 70 mmHg on room air, or A–a gradient 35 mmHg or more.** Start with the first dose, at the latest within 72 hours. Proven in HIV; weaker evidence without HIV.",
+      "d **Prednisolone 40 mg twice daily for 5 days, 40 mg daily for 5, then 20 mg daily for 11.**",
+      "e **Still TMP-SMX**, by rechallenge or desensitisation. Only a life-threatening reaction (skin blistering) rules it out.",
+      "f Expected: dying organisms inflame the lung. Judge failure only after 4–8 days, then change to an alternative (FG-19)."
+     ],
+     "why": "TMP-SMX blocks two steps of folate synthesis (I1 BD-03). Killing the organism inflames the alveoli further, so steroids protect oxygenation (FG-14).",
+     "trap": {
+      "text": "Real NEET 2025 asked the CT: **bilateral ground-glass**. Severe PJP with a previous mild sulfonamide rash: **TMP-SMX remains preferred**. Clindamycin-primaquine and IV pentamidine are for true intolerance or failure; atovaquone is for mild disease. Fluconazole and caspofungin are never the answer. Steroids alone are never treatment: **IV co-trimoxazole for 21 days**.",
+      "from": "NEET-SS 2025 · DocT Group GT 1 Dec Q22 · 41% right · Naven picked clindamycin-primaquine · DocT Group GT 1 Dec Q88 · 88% right · Naven guessed it · DocT GT8 Q59 · cohort % not available · both right"
+     },
+     "plus": false
+    },
+    {
+     "id": "FG-16",
+     "type": "qa",
+     "verb": "MAP",
+     "title": "Pulmonary cryptococcosis",
+     "q": "Pulmonary cryptococcosis.\na Organism and source\nb Host\nc Imaging\nd Tests\ne The step never to skip\nf Treatment: mild to moderate, lung only\ng Treatment: severe, spread or brain disease",
+     "a": [
+      "a An **encapsulated yeast** inhaled from soil and **pigeon droppings**. C. neoformans; C. gattii also infects normal hosts.",
+      "b Mostly T-cell failure: **HIV with CD4 under 100**, transplant, steroids. Often silent in a normal host.",
+      "c Normal host: **one or a few nodules or a mass, often beside the pleura**; it mimics cancer. Immunosuppressed: diffuse infiltrates, nodes, effusion.",
+      "d **Cryptococcal antigen** in serum. Biopsy or lavage: budding yeast with a thick capsule. **β-D-glucan is usually negative.**",
+      "e **Lumbar puncture** in every immunosuppressed patient, and whenever serum antigen is positive.",
+      "f **Fluconazole 400 mg daily for 6–12 months.**",
+      "g **Liposomal amphotericin + flucytosine**, then fluconazole: the meningitis regimen (neuro deck). **Echinocandins have no activity.**"
+     ],
+     "why": "Cryptococcus enters by the lung but prefers the brain, so the lung finding triggers a search for meningitis. Its wall has little β-1,3-glucan (FG-03).",
+     "trap": {
+      "text": "Real NEET 2025 asked pulmonary cryptococcosis; the recall holds no stem. The testable axes are these: nodules in an immunosuppressed or pigeon-exposed host, serum antigen, lumbar puncture, and fluconazole for lung-only disease.",
+      "from": "NEET-SS 2025"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Endemic mycoses and fungal markers",
+   "cards": [
+    {
+     "id": "FG-17",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Endemic mycoses",
+     "q": "Endemic mycoses (histoplasmosis, blastomycosis).\na What kind of fungus?\nb Histoplasmosis\nc Blastomycosis\nd Diagnosis\ne Treatment: severe or disseminated\nf Treatment: mild to moderate\ng What does not work",
+     "a": [
+      "a **Dimorphic**: a mould in soil, a yeast at body temperature. Inhaled in certain regions; held by **T cells and macrophages**.",
+      "b Soil with **bat or bird droppings**. Disseminated form in HIV or on TNF blockers (infliximab): fever, **large liver and spleen, pancytopenia**, mouth ulcers, adrenal failure. It fills the **reticuloendothelial system** (macrophages of liver, spleen and marrow).",
+      "c Lung, **skin and bone**. Broad-based budding yeast.",
+      "d **Antigen in urine or serum**; small yeasts inside macrophages on marrow or biopsy.",
+      "e **Liposomal amphotericin for 1–2 weeks, then itraconazole for at least 12 months.**",
+      "f **Itraconazole alone.**",
+      "g **Echinocandins** (inactive) and **fluconazole** (weak)."
+     ],
+     "why": "Amphotericin kills fastest, so it opens when the patient is critical. Itraconazole is the azole that covers these fungi (FG-04), so it finishes the course.",
+     "trap": {
+      "text": "Severe disseminated fungal disease of lungs and reticuloendothelial system: **amphotericin B, then an azole**. \"Echinocandin followed by fluconazole\" is the **candidaemia** sequence (FG-06) and fails here. \"Itraconazole alone\" suits moderate disease only.",
+      "from": "DocT GT8 Q144 · cohort % not available · Naven picked the Candida sequence, HT guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "FG-18",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "β-D-glucan vs galactomannan",
+     "q": "Compare the two fungal blood markers: what each detects and misses, sample, best use, false positives and false negatives.",
+     "a": {
+      "cols": [
+       "",
+       "β-D-glucan (BDG)",
+       "Galactomannan (GM)"
+      ],
+      "same": "Both are fungal wall sugars, measured without waiting for culture. BDG is best at **ruling out**. Serum GM is specific, but a negative does not exclude aspergillosis outside neutropenia.",
+      "rows": [
+       [
+        "Detects",
+        "**Most fungi**: Candida, Aspergillus, **Pneumocystis**",
+        "**Aspergillus**; cross-reacts with Histoplasma, Penicillium"
+       ],
+       [
+        "Misses",
+        "**Cryptococcus, Mucor**",
+        "Candida, Mucor, Pneumocystis"
+       ],
+       [
+        "Sample",
+        "Serum",
+        "Serum in neutropenia; **lavage fluid better**, above all without neutropenia"
+       ],
+       [
+        "Best use",
+        "**Negative: withhold or stop antifungals** for suspected candidiasis; PJP unlikely",
+        "Early invasive aspergillosis; serial values follow response"
+       ],
+       [
+        "False positive",
+        "**Albumin, immunoglobulin, cellulose dialysis membranes**, surgical gauze, bacteraemia",
+        "Older piperacillin-tazobactam batches, Plasma-Lyte, **cereal foods** crossing a damaged gut"
+       ],
+       [
+        "False negative",
+        "—",
+        "**Mould-active prophylaxis**"
+       ]
+      ]
+     },
+     "why": "BDG sits in the wall of most fungi, so it is sensitive but names no species. Blood products and cellulose carry glucan from their manufacture.",
+     "trap": {
+      "text": "On renal replacement, BDG positive, cultures negative: the exposure that confuses it is **albumin**. Aspergillus prophylaxis, cereal ingestion and Penicillium all belong to galactomannan. For invasive candidiasis the non-culture test is **BDG**, not galactomannan. A **negative BDG** best supports withholding antifungals.",
+      "from": "DocT GT8 Q145 · cohort % not available · Naven got it wrong, HT left it blank · DocT Infections (Part 3) · 75% right · DocT Group Grand Test 1 · cohort % not available"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Look-alikes",
+   "cards": [
+    {
+     "id": "FG-19",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "PJP: first line vs the alternatives",
+     "q": "Compare TMP-SMX, clindamycin + primaquine and IV pentamidine for PJP: place, route, when used and main harm.",
+     "a": {
+      "cols": [
+       "",
+       "TMP-SMX",
+       "Clindamycin + primaquine",
+       "IV pentamidine"
+      ],
+      "same": "All run for 21 days, with the same steroid rule (FG-15). **Atovaquone** is oral and for mild disease only.",
+      "rows": [
+       [
+        "Place",
+        "**First line at every severity**",
+        "**Alternative** in moderate to severe disease",
+        "Alternative; the most toxic"
+       ],
+       [
+        "Route",
+        "IV or oral",
+        "Clindamycin IV or oral; **primaquine oral only**",
+        "IV"
+       ],
+       [
+        "Used when",
+        "Always, even after a mild sulfonamide rash",
+        "True intolerance of TMP-SMX, or failure after 4–8 days",
+        "The same"
+       ],
+       [
+        "Main harm",
+        "High potassium, rash, marrow",
+        "**Haemolysis in G6PD deficiency**: test first",
+        "**Hypotension, low then high glucose, pancreatitis**, kidney injury"
+       ]
+      ]
+     },
+     "why": "TMP-SMX has the best survival data, so a mild rash does not displace it. The alternatives are for patients who truly cannot take it.",
+     "trap": {
+      "text": "Severe PJP, mild sulfonamide rash in the past: **TMP-SMX**. Clindamycin-primaquine is the named alternative, which makes it the tempting wrong answer.",
+      "from": "DocT Group GT 1 Dec Q22 · 41% right · Naven picked clindamycin-primaquine"
+     },
+     "plus": false
+    },
+    {
+     "id": "FG-20",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "Candida in urine vs Candida in blood",
+     "q": "Compare Candida in urine with Candida in blood: meaning, first act, need for a drug, the drug, why that drug, and duration.",
+     "a": {
+      "cols": [
+       "",
+       "Candida in urine",
+       "Candida in blood"
+      ],
+      "same": "The same yeast in the same host, and both start with the device (I3).",
+      "rows": [
+       [
+        "Usually means",
+        "**Colonisation** of the catheter",
+        "**Always infection**"
+       ],
+       [
+        "First act",
+        "Remove or change the urinary catheter",
+        "Remove the central line and start the drug"
+       ],
+       [
+        "Drug needed?",
+        "Only with symptoms, a fungus ball, neutropenia or a urological procedure",
+        "**Always**"
+       ],
+       [
+        "Drug",
+        "**Fluconazole**",
+        "**Echinocandin**, then fluconazole step-down"
+       ],
+       [
+        "Why that drug",
+        "Excreted active in urine; echinocandins are not",
+        "Kills Candida fast and covers azole-resistant species"
+       ],
+       [
+        "Duration",
+        "14 days",
+        "14 days after the first negative culture"
+       ]
+      ]
+     },
+     "why": "The echinocandin is the stronger drug, but it cannot reach urine. Site beats potency (FG-03).",
+     "trap": {
+      "text": "Stable patient with candiduria, treatment becomes necessary: **fluconazole**; caspofungin, micafungin and posaconazole all fail in urine. Renal fungus ball: **fluconazole**, not caspofungin. Symptomatic Candida urinary infection without a fungus ball: **fluconazole**, not voriconazole. Asymptomatic candiduria: change the catheter and repeat the culture; no fluconazole, no amphotericin bladder washes.",
+      "from": "DocT Group GT 1 Dec Q85 · 72% right · Naven right · DocT GT7 Q18 · cohort % not available · Naven picked caspofungin · DocT Group Grand Test 5 · cohort % not available · DocT GT9 Q118 · cohort % not available · HT guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "FG-21",
+     "type": "compare",
+     "verb": "ROUTE",
+     "title": "Each fungus: opening drug, then the finish",
+     "q": "For each severe fungal infection, give the opening treatment, the step-down and the drug that never works.",
+     "a": {
+      "cols": [
+       "",
+       "Opens with",
+       "Then",
+       "Never"
+      ],
+      "same": "Every severe fungal infection has an opening drug and a long finish.",
+      "rows": [
+       [
+        "Candidaemia",
+        "**Echinocandin**",
+        "Fluconazole; 14 days after clearance",
+        "—"
+       ],
+       [
+        "Invasive aspergillosis",
+        "**Voriconazole** (or isavuconazole)",
+        "The same drug by mouth, 6–12 weeks",
+        "Fluconazole"
+       ],
+       [
+        "Mucormycosis",
+        "**Surgery + liposomal amphotericin**",
+        "Isavuconazole or posaconazole",
+        "Voriconazole, echinocandin"
+       ],
+       [
+        "PJP",
+        "**TMP-SMX**, with steroids if hypoxic",
+        "The same, 21 days",
+        "Any antifungal"
+       ],
+       [
+        "Severe cryptococcosis",
+        "**Liposomal amphotericin + flucytosine**",
+        "Fluconazole",
+        "Echinocandin"
+       ],
+       [
+        "Severe histoplasmosis or blastomycosis",
+        "**Liposomal amphotericin**",
+        "**Itraconazole**, 12 months",
+        "Echinocandin, fluconazole"
+       ]
+      ]
+     },
+     "why": "Amphotericin opens wherever echinocandins have no activity: Mucor, Cryptococcus, endemic fungi. Candida is the one fungus the echinocandin opens for.",
+     "trap": {
+      "text": "Real NEET 2025 asked fungal pneumonia treatment with **voriconazole, liposomal amphotericin and TMP-SMX** as the answers in play: Aspergillus, Mucor and Pneumocystis in that order. DocT's disseminated endemic stem: amphotericin then an azole, not echinocandin then fluconazole.",
+      "from": "NEET-SS 2025 · DocT GT8 Q144 · cohort % not available · Naven picked the Candida sequence"
+     },
+     "plus": false
+    },
+    {
+     "id": "FG-22",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "Aspergillus vs Mucor",
+     "q": "Compare Aspergillus with Mucor: extra hosts, site, hyphae, lung CT, blood markers and treatment.",
+     "a": {
+      "cols": [
+       "",
+       "Aspergillus",
+       "Mucor"
+      ],
+      "same": "Both are inhaled moulds that invade vessels and infarct tissue (FG-09). Both hit neutropenic and steroid-treated patients.",
+      "rows": [
+       [
+        "Extra hosts",
+        "COPD on steroids, cirrhosis, severe influenza",
+        "**DKA, iron overload, deferoxamine**; a patient already **on voriconazole**"
+       ],
+       [
+        "Site",
+        "Lung first",
+        "**Sinus, orbit, brain**; lung; skin"
+       ],
+       [
+        "Hyphae",
+        "Thin, **septate, acute-angle** branching",
+        "Broad, ribbon-like, **few septa, right-angle** branching"
+       ],
+       [
+        "Lung CT",
+        "**Halo**, later air crescent",
+        "**Reverse halo**; many nodules, effusion"
+       ],
+       [
+        "Galactomannan, β-D-glucan",
+        "Positive",
+        "**Both negative**"
+       ],
+       [
+        "Treatment",
+        "**Voriconazole**; surgery rarely",
+        "**Debridement + liposomal amphotericin**; voriconazole is useless"
+       ]
+      ]
+     },
+     "why": "Voriconazole does not bind Mucor's ergosterol enzyme (FG-04). Giving it for the wrong mould costs the days in which Mucor can still be cut out.",
+     "trap": {
+      "text": "Leukaemia with black necrotic palate and destructive sinusitis: **debridement + liposomal amphotericin**; \"debridement + voriconazole\" is the lure. Voriconazole is right only when the stem gives a halo sign, septate hyphae or a positive galactomannan.",
+      "from": "DocT Infections (Part 1) · 82% right · DocT Group GT 2 (Open for All) · 64% right"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "I5-L001": "FG-12",
+  "I5-L002": "FG-06",
+  "I5-L003": "FG-13",
+  "I5-L004": "FG-12",
+  "I5-L005": "FG-04",
+  "I5-L006": "FG-10",
+  "I5-L007": "FG-20 (also FG-07)",
+  "I5-L008": "FG-07",
+  "I5-L009": "FG-05",
+  "I5-L010": "FG-13 (also FG-22)",
+  "I5-L011": "FG-07 (also I3 IU-18)",
+  "I5-L012": "FG-12",
+  "I5-L013": "FG-05",
+  "I5-L014": "FG-18",
+  "I5-L015": "FG-13",
+  "I5-L016": "FG-11 (also FG-10, FG-12)",
+  "I5-L017": "FG-02",
+  "I5-L018": "FG-13",
+  "I5-L019": "FG-10 (also FG-12)",
+  "I5-L020": "FG-07",
+  "I5-L021": "FG-22 (also FG-13)",
+  "I5-L022": "FG-13",
+  "I5-L023": "FG-10",
+  "I5-L024": "FG-12",
+  "I5-L025": "FG-07 (also I3 IU-18)",
+  "I5-L026": "FG-20 (also FG-07, I3 IU-18)",
+  "I5-L027": "FG-12 (also FG-10)",
+  "I5-L028": "FG-08",
+  "I5-L029": "FG-05",
+  "I5-L030": "FG-17 (also FG-21)",
+  "I5-L031": "FG-18",
+  "I5-L032": "FG-12",
+  "I5-L033": "FG-06 (also FG-07)",
+  "I5-L034": "FG-13",
+  "I5-L035": "FG-18 (also FG-05)",
+  "I5-L036": "FG-20 (also FG-07)",
+  "I5-G001": "FG-15 (also FG-19)",
+  "I5-G002": "out of scope (I6: cerebral toxoplasmosis treatment in advanced HIV; the concept label 'Neutropenia with halo sign: Aspergillus' is wrong)",
+  "I5-G003": "FG-20 (also FG-07)",
+  "I5-G004": "FG-15 (also FG-14)",
+  "I5-G005": "FG-12",
+  "I5-G006": "FG-20 (also FG-07, I3 IU-18)",
+  "I5-G007": "FG-07 (also FG-20)",
+  "I5-G008": "FG-15",
+  "I5-G009": "FG-05",
+  "I5-G010": "FG-17 (also FG-21)",
+  "I5-G011": "FG-18"
+ },
+ "cut": [
+  "PJP prophylaxis (who, which drug, when to stop): belongs to I6 per the brief; not taught here.",
+  "CNS cryptococcosis (induction doses, opening pressure, timing of antiretrovirals): neuro deck; FG-16 only points to it.",
+  "Toxoplasmosis (I5-G002): I6.",
+  "ABPA diagnostic criteria and chronic necrotising aspergillosis: not asked; ABPA kept to one row of FG-11 (plus card).",
+  "EORTC/MSGERC proven / probable / possible definitions and galactomannan index cut-offs (0.5 / 1.0): no question tests them.",
+  "PJP severity grading table (mild / moderate / severe by A–a gradient) and LDH sensitivity/specificity figures from D05B IC-22/23: only the steroid threshold is tested, kept in FG-15.",
+  "Symptom frequencies of PJP and the disseminated-aspergillosis organ list (D05B IC-20, IC-35): low yield.",
+  "Tiered ICU risk-factor table for aspergillosis (D05B IC-33) and COVID-associated aspergillosis incidence figures (IC-34): folded into one row of FG-11.",
+  "Empirical antifungal timing in febrile neutropenia (day 4–7 rule, D05C IC-58): febrile neutropenia is I6.",
+  "Coccidioidomycosis, Talaromyces, sporotrichosis, Fusarium, Scedosporium: appear only as distractors.",
+  "Flucytosine pharmacology, amphotericin premedication and salt loading, echinocandin doses other than caspofungin, voriconazole loading dose and target level.",
+  "Candida endocarditis, endophthalmitis regimens and antifungal prophylaxis in surgical ICU: not asked.",
+  "Fungal peritonitis and SDD antifungal component: SDD is I3 IU-17."
+ ],
+ "notes": "FINISHED SECTIONS READ: N1 final_nmd_trim.json, I1/final.json, I2/final.json, I3/final.json (present, no waiting needed). I4/final.json does not exist yet (only I4/draft.json); nothing here depends on I4.\n\nCONSISTENCY WITH I3: FG-06/07/20 keep I3 IU-09/IU-10/IU-18 as written (always remove the line for Candida; echinocandin; 14 days from first negative culture; eye exam; asymptomatic candiduria = catheter change, no drug; symptomatic cystitis = fluconazole 14 days). DocT's explanations for I5-L008/L036 say 5–7 days for uncomplicated Candida UTI (Irwin & Rippe); the deck keeps the IDSA 2016 figure of 14 days already taught in I3. No question tests the duration.\n\nOUT OF SCOPE (1): I5-G002. Labelled 'Neutropenia with halo sign: Aspergillus' but the stem is cerebral toxoplasmosis in a severely immunocompromised patient, key pyrimethamine-sulfadiazine-leucovorin. It is an immunocompromised-host question (I6).\n\nIN-SCOPE QUESTIONS NOT COVERED: none.\n\nBANK KEY OVERRULED (1):\n1. I5-L005 ('incorrect about voriconazole', key A 'oral voriconazole is preferred in renal dysfunction'). DocT's own explanation says IV voriconazole should be avoided when clearance is under 50 because the SBECD carrier accumulates, so statement A is TRUE and the key is wrong. Options B (IV preferred), C (first line for Mucor) and D (fungicidal against Candida) are all false; the item has no single correct answer. FG-04 teaches the facts and names the bank key.\n\nBANK KEYS KEPT BUT QUALIFIED (4):\n2. I5-L033 (liver abscesses with yeast, then candidaemia; key 'discontinue bacterial antibiotics and initiate liposomal amphotericin', 24% right, over 'switch to caspofungin and continue drainage'). IDSA 2016: echinocandin is first line for candidaemia; lipid amphotericin is the alternative; for chronic disseminated (hepatosplenic) candidiasis either is accepted. The 'SCARF trial' named in the stem could not be matched to a real trial. FG-06 teaches echinocandin first and says the key rewards stopping the unneeded antibacterials.\n3. I5-L028 (C. auris lower UTI → anidulafungin, 82%). Echinocandins reach urine poorly, which conflicts with the urine rule in FG-07/FG-20. Kept: C. auris is about 90% fluconazole-resistant and about 30% amphotericin-resistant, and CDC/ESCMID-ECMM put an echinocandin first for C. auris infection. FG-08 states that resistance outranks the urine rule here.\n4. I5-L020 (fluconazole-refractory oesophageal candidiasis → echinocandin, 78%). IDSA 2016 lists itraconazole solution or voriconazole first and an echinocandin as an alternative. Kept, with the IDSA option named in FG-07; in a neutropenic patient with possible azole cross-resistance the echinocandin is defensible.\n5. I5-L004 (aspergillosis worsening on voriconazole → add an echinocandin, 67%). IDSA 2016 salvage: check the voriconazole level, change class (liposomal amphotericin) or add an echinocandin. The key is the best of the options given; FG-12 lists all three steps.\n\nOTHER POINTS FOR THE CHECKER:\n- I5-L018 (neutropenia, non-enhancing white-matter lesions, galactomannan negative → mucormycosis, 29%) is a soft key (PML is a fair differential), but the teachable rule is sound: mould picture with negative galactomannan and β-D-glucan points to Mucor. Taught as 'DocT keys'.\n- I5-L025: the patient has fever, leucocytosis and cloudy urine yet DocT keys catheter removal with no antifungal 'unless systemic infection'. Taught in the FG-07 trap as DocT's key; it agrees with I3 IU-18 that only urinary symptoms or a systemic focus mark infection.\n- I5-L013 uses 'pre-emptive' for treatment triggered by a colonisation index; FG-05d defines the four words to match. Candida score cut-off is given as 3 or more (León: above 2.5).\n- Real NEET 2025 'pulmonary cryptococcosis' and 'fungal pneumonia treatment' have no recalled stems; FG-16 and FG-21 say so and do not invent one.\n- Trial figures used: Herbrecht 2002 survival 71% vs 58% at 12 weeks; SECURE 2016 isavuconazole non-inferior to voriconazole. Mucor dose 5–10 mg/kg/day is ECMM/ESCMID 2019. PJP steroid thresholds and regimen are NIH/CDC/IDSA adult OI guidelines. C. auris resistance figures are CDC's approximate US figures (fluconazole ~90%, amphotericin ~30%, echinocandin <5%).\n- Plus cards (2): FG-08 (Candida species and C. auris), FG-11 (Aspergillus by host). 22 cards against a budget of 14–16: every look-alike pair asked for has its own card and each of the five real NEET items has a home; cutting further would leave in-scope questions unanswerable or merge tables past the density cap.\n- 'Cohort % not available' is written wherever cohort_pct was 0 or null."
+}
