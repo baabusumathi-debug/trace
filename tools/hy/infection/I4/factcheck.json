@@ -1,0 +1,203 @@
+{
+ "verdict": "Pass with fixes. 21 fixes: 1 error, 9 unclear, 11 style; 0 outdated. No bank key needs overruling; no false 'real NEET' claim; all cohort-0/null sources read 'cohort % not available'.",
+ "fixes": [
+  {
+   "card": "PN-14",
+   "field": "a",
+   "find": "Both follow aspiration in a patient with poor airway protection.",
+   "replace": "Both follow aspiration with poor airway protection.",
+   "severity": "style",
+   "source": "BRIEF density cap",
+   "reason": "Density cap: PN-14 answer JSON was 1,093 characters; trimmed to under 1,050 with no tested fact removed."
+  },
+  {
+   "card": "PN-14",
+   "field": "a",
+   "find": "Younger; sudden loss of consciousness: anaesthesia",
+   "replace": "Younger; sudden unconsciousness: anaesthesia",
+   "severity": "style",
+   "source": "BRIEF density cap",
+   "reason": "Density cap: PN-14 answer JSON was 1,093 characters; trimmed to under 1,050 with no tested fact removed."
+  },
+  {
+   "card": "PN-14",
+   "field": "a",
+   "find": "breathlessness, wheeze, hypoxia",
+   "replace": "breathlessness, wheeze",
+   "severity": "style",
+   "source": "BRIEF density cap",
+   "reason": "Density cap: PN-14 answer JSON was 1,093 characters; trimmed to under 1,050 with no tested fact removed. Hypoxia is already in the 'same' line."
+  },
+  {
+   "card": "PN-14",
+   "field": "a",
+   "find": "Clears in **24–48 hours** in most; a few progress to ARDS",
+   "replace": "Most clear in **24–48 hours**; a few progress to ARDS",
+   "severity": "style",
+   "source": "BRIEF density cap",
+   "reason": "Density cap: PN-14 answer JSON was 1,093 characters; trimmed to under 1,050 with no tested fact removed."
+  },
+  {
+   "card": "PN-14",
+   "field": "a",
+   "find": "Suction, oxygen, ventilation if needed.",
+   "replace": "Suction, oxygen, ventilation.",
+   "severity": "style",
+   "source": "BRIEF density cap",
+   "reason": "Density cap: PN-14 answer JSON was 1,093 characters; trimmed to under 1,050 with no tested fact removed."
+  },
+  {
+   "card": "PN-14",
+   "field": "a",
+   "find": "Review at 48 hours; treat only if not clearing",
+   "replace": "Antibiotics only if not clear at 48 hours",
+   "severity": "style",
+   "source": "BRIEF density cap; Marik NEJM 2001",
+   "reason": "Density cap: PN-14 answer JSON was 1,093 characters; trimmed to under 1,050 with no tested fact removed."
+  },
+  {
+   "card": "PN-08",
+   "field": "a",
+   "find": "**Septic shock, influenza, aspiration**, immunosuppression.",
+   "replace": "**Septic shock on vasopressors, influenza, aspiration.**",
+   "severity": "error",
+   "source": "Dequin et al., CAPE COD, NEJM 2023;388:1931 (exclusion list; about 6% of enrolled patients were immunosuppressed)",
+   "reason": "Immunosuppression was not an exclusion criterion in CAPE COD (only myelosuppression and long-term steroid use were); immunosuppressed patients were enrolled. Septic shock on vasopressors, positive influenza PCR and aspiration were excluded."
+  },
+  {
+   "card": "PN-08",
+   "field": "a",
+   "find": "**SCCM 2024: recommends** steroids",
+   "replace": "**SCCM** (Society of Critical Care Medicine) **2024: recommends** steroids",
+   "severity": "unclear",
+   "source": "SCCM 2024 focused update (Chaudhuri et al., Crit Care Med 2024): strong recommendation, moderate certainty, severe bacterial CAP",
+   "reason": "SCCM is not expanded anywhere in I1–I4; the recommendation itself is verified."
+  },
+  {
+   "card": "PN-15",
+   "field": "a",
+   "find": "Risk comes from the patient's history, not from how sick the patient is.",
+   "replace": "Risk comes from the history, not the severity.",
+   "severity": "style",
+   "source": "BRIEF density cap",
+   "reason": "Makes room for the 'locally validated' qualifier without passing the card's present length."
+  },
+  {
+   "card": "PN-15",
+   "field": "a",
+   "find": "\"None of these\"",
+   "replace": "\"None\"",
+   "severity": "style",
+   "source": "BRIEF density cap",
+   "reason": "Same: room for the qualifier."
+  },
+  {
+   "card": "PN-15",
+   "field": "a",
+   "find": "**with IV antibiotics in the last 90 days**\"",
+   "replace": "**with IV antibiotics in the last 90 days**, if local data confirm the risk\"",
+   "severity": "unclear",
+   "source": "ATS/IDSA 2019 CAP guideline (Metlay et al., AJRCCM 2019;200:e45), recommendation 11",
+   "reason": "The 2019 rule is recent hospitalisation + parenteral antibiotics in 90 days AND locally validated risk factors; only prior respiratory isolation stands alone. The Pseudomonas cell ('the same 90-day rule') inherits the qualifier."
+  },
+  {
+   "card": "PN-02",
+   "field": "trap.text",
+   "find": "Pulse belongs to the PSI (PN-13).",
+   "replace": "Pulse belongs to another score, the Pneumonia Severity Index (PSI; PN-13).",
+   "severity": "unclear",
+   "source": "BRIEF: no term before it is built",
+   "reason": "PSI is first expanded in PN-13; PN-02 used the bare abbreviation."
+  },
+  {
+   "card": "PN-02",
+   "field": "a",
+   "find": "(BUN over 19 mg/dL;",
+   "replace": "(BUN, blood urea nitrogen, over 19 mg/dL;",
+   "severity": "unclear",
+   "source": "BRIEF: no term before it is built; Lim et al., Thorax 2003",
+   "reason": "BUN is not expanded in I1–I3. Cut-offs themselves verified: urea >7 mmol/L = BUN >19 mg/dL = blood urea about 42 mg/dL."
+  },
+  {
+   "card": "PN-13",
+   "field": "trap.text",
+   "find": "the BTS calls 3–5 severe",
+   "replace": "the British Thoracic Society (BTS) calls 3–5 severe",
+   "severity": "unclear",
+   "source": "BRIEF: no term before it is built; BTS CAP guideline 2009",
+   "reason": "BTS is never expanded in I1–I4."
+  },
+  {
+   "card": "PN-06",
+   "field": "a",
+   "find": "it shows empyema, abscess",
+   "replace": "it shows empyema (pus in the pleural space), abscess",
+   "severity": "unclear",
+   "source": "BRIEF: no term before it is built",
+   "reason": "Empyema is first used here and is not built in I1–I3."
+  },
+  {
+   "card": "PN-09",
+   "field": "q",
+   "find": "b What does oseltamivir block?",
+   "replace": "b What does oseltamivir block, and how is each drug of its class given?",
+   "severity": "style",
+   "source": "BRIEF: every part of the answer must be asked by the stem",
+   "reason": "Line b also gives the routes of oseltamivir, zanamivir and peramivir."
+  },
+  {
+   "card": "PN-09",
+   "field": "q",
+   "find": "d What does SARS-CoV-2 bind?",
+   "replace": "d What does SARS-CoV-2 bind, and what do the look-alike viruses bind?",
+   "severity": "style",
+   "source": "BRIEF: every part of the answer must be asked by the stem",
+   "reason": "Line d also gives the MERS, HIV and rhinovirus receptors (the lures of I4-G002)."
+  },
+  {
+   "card": "PN-09",
+   "field": "q",
+   "find": "e Which antivirals do nothing for influenza?",
+   "replace": "e Which antivirals in the options are not influenza drugs?",
+   "severity": "unclear",
+   "source": "I4-L001 explanation; standard pharmacology",
+   "reason": "'Do nothing' overstates: ribavirin has in-vitro activity against influenza but is not a treatment. The tested point is that none of the three is an influenza drug."
+  },
+  {
+   "card": "PN-04",
+   "field": "q",
+   "find": "point to?",
+   "replace": "point to, and what else is asked about that bug?",
+   "severity": "style",
+   "source": "BRIEF: every part of the answer must be asked by the stem",
+   "reason": "Rows add Legionella clues, the urinary-antigen limit and the melioidosis drug, which the stem did not ask for."
+  },
+  {
+   "card": "PN-07",
+   "field": "trap.text",
+   "find": "never under 5, then tailored to the response",
+   "replace": "at least 5 for ICU-level CAP, then tailored to the response",
+   "severity": "unclear",
+   "source": "ATS 2025 CAP guideline (Jones et al., AJRCCM 2025): non-severe 3–5 days conditional; severe 5 or more, strong",
+   "reason": "'Never under 5' contradicted line a of the same card, which allows 3–5 days in stable non-severe CAP."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.why_here",
+   "find": "The cohort lost marks on four of them:",
+   "replace": "The cohort lost marks here:",
+   "severity": "unclear",
+   "source": "questions.json concept_count",
+   "reason": "'Four of them' pointed back to the repeated concepts, but supine segments (I4-L020) and chest CT (I4-L013) are single-count concepts, not repeats."
+  }
+ ],
+ "ok_cards": [
+  "PN-01",
+  "PN-03",
+  "PN-05",
+  "PN-10",
+  "PN-11",
+  "PN-12"
+ ],
+ "notes": "VERIFIED (web, 4 Dec 2026): ATS 2025 CAP guideline: non-severe stable CAP 3–5 days (conditional), severe 5 or more (strong); steroids suggested in severe CAP (conditional), recommended against in non-severe (strong); not advised in influenza. SCCM 2024: 'recommend' steroids in severe bacterial CAP (strong, moderate certainty); no recommendation for less severe. CAPE COD: 200 mg/day, started within 24 h, 28-day deaths 6.2% vs 11.9%, intubation 18.0% vs 29.5%, new vasopressors 15.3% vs 25.0%, more insulin, no excess infection or GI bleeding; excluded septic shock on vasopressors, influenza, aspiration. Immunosuppression was NOT excluded (the one error, PN-08). VERIFIED (standard sources, not re-fetched): CURB-65 parts, cut-offs and unit conversions; mortality bands 1.5% / 9% / 22% (Lim 2003); ATS/IDSA 2 major + 9 minor criteria and the 1-major-or-3-minor rule; PSI 20 items, 30-day mortality, classes and ATS/IDSA 2019 preference for PSI; ward and ICU regimens, aztreonam + quinolone for anaphylaxis; MRSA/Pseudomonas triggers and 7-day duration; clinical-stability values; oseltamivir rules and high-risk list (2 weeks postpartum); receptor pairs; aspiration segments, Marik's pneumonitis vs pneumonia, no routine anaerobic cover; ACE inhibitor and substance P; exposure pairs. BANK KEYS: all eight qualified keys in the writer's notes checked against the stems and options; each key stands and each qualification is fair. PN-05 trap (clusters, I4-L016) and PN-15 trap (nursing home, I4-L006) state DocT's key first, then current guidance; left as written. TRAPS: every 'from' matches its question's source and cohort %; 'Naven guessed it' matches I4-G001. Real NEET is cited only for the three real_neet.json items (why_here, PN-02, PN-05, PN-07); '2025 Recall' is labelled a DocT paper. No option split is claimed. No mnemonics found. CONSISTENCY with I1–I3: no contradiction (BD-05, BD-22, BD-24, RS-05, IU-11, IU-12, IU-15 all match their citations). LEFT ALONE, for the editor to know: (a) PN-08 a 'full dose for 4 or 8 days' follows the NEJM abstract; the protocol gave 200 mg for 4 or 7 days, 8 or 14 days in all. (b) PN-02 gives grouped death rates only; DocT's note quotes over 25–40% for scores 4–5 (per-score figures are about 41% at 4 and 57% at 5). (c) PN-11 names 'rotten teeth' as a setting where anaerobes matter; the 2019 guideline's exception for anaerobic cover is only abscess or empyema, as PN-14 says. (d) Aztreonam (PN-05) is built in I2, so its use is fine. (e) cut list: SMART-COP 'severe at 5 or more' is loose (3 or more already predicts need for support); the cut list is not rendered. (f) PN-15 answer JSON is 1,048 characters after fixes, PN-14 is 1,046. NOT FETCHED: emresident.org CAPE COD summary (permission not answered) and PubMed abstracts (blocked by a browser check); CAPE COD details were confirmed from another summary of the paper."
+}

@@ -1,0 +1,590 @@
+{
+ "section": {
+  "code": "I4",
+  "title": "Pneumonia from outside",
+  "why_here": "The real NEET-SS 2025 asked CAP three times: improved with negative cultures → stop at 5 days; severe CAP → β-lactam + macrolide; and the CURB-65 parts, where heart rate is not one. DocT repeats the severe-CAP regimen three times, and aspiration pneumonia vs pneumonitis, the Pseudomonas-risk regimen, early oseltamivir and influenza myocarditis twice each. The cohort lost marks here: supine aspiration segments (21% right), the Pseudomonas-risk regimen (32–44%), the severe-CAP regimen (33%) and chest CT for non-resolving CAP (38%). Naven got influenza myocarditis right on 1 Dec only by guessing. This section shows how severity picks the bed and the regimen, then gives the rules for influenza and aspiration, and ends with the three sets that get mixed up.",
+  "inside": [
+   "Severity decides everything",
+   "The regimen: start, rethink, stop",
+   "Influenza and viral pneumonia",
+   "Aspiration",
+   "Look-alikes"
+  ],
+  "facts_line": "22 DocT questions (20 library, 2 GT) · 3 real NEET-SS items (2025) · 15 cards"
+ },
+ "blocks": [
+  {
+   "title": "Severity decides everything",
+   "cards": [
+    {
+     "id": "PN-01",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "CAP: the bugs and the two decisions",
+     "q": "Community-acquired pneumonia (CAP).\na What is it?\nb Which bugs cause it?\nc What changes in the ICU patient?\nd Which two decisions does severity make?",
+     "a": [
+      "a Lung infection that starts **outside hospital**, or within 48 hours of admission. Diagnosis: chest symptoms plus a **new infiltrate** on imaging.",
+      "b **Pneumococcus** (Strep. pneumoniae, Gram-positive diplococci) leads everywhere. Then Haemophilus, the **atypicals** (Mycoplasma, Chlamydia, Legionella) and viruses.",
+      "c Mycoplasma fades. **Legionella, Staph. aureus and Gram-negative rods** rise. Pneumococcus still leads.",
+      "d The **place**: home, ward or ICU. The **regimen**: one drug or two. The severity scores serve the first; the bug list serves the second."
+     ],
+     "click": "Severity chooses the bed and the number of drugs; only the patient's own exposure history adds MRSA or Pseudomonas cover.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "PN-02",
+     "type": "qa",
+     "verb": "MAP",
+     "title": "CURB-65",
+     "q": "CURB-65.\na The five parts and their cut-offs\nb What is not in it\nc Score → place of care\nd 30-day deaths by score\ne Its weakness",
+     "a": [
+      "a **Confusion**, new. **Urea** over 7 mmol/L (BUN, blood urea nitrogen, over 19 mg/dL; blood urea over about 42 mg/dL). **Respiratory rate** 30 or more. **Blood pressure**: systolic under 90 or diastolic 60 or less. Age **65** or more. One point each.",
+      "b **Heart rate**, temperature, oxygen saturation, white count, X-ray, comorbidities.",
+      "c **0–1**: home. **2**: admit. **3–5**: severe; assess for ICU, above all at 4–5.",
+      "d About 1.5% at 0–1, 9% at 2, 22% at 3–5.",
+      "e It ignores oxygenation and comorbidity: a hypoxic young patient can score 0."
+     ],
+     "why": "Each part is an organ failing under the infection: brain, kidney, lung, circulation. Age stands for lost reserve.",
+     "trap": {
+      "text": "Real NEET 2025 asked which is not a component: **heart rate**. Pulse belongs to another score, the Pneumonia Severity Index (PSI; PN-13). DocT's sum: confused, rate 32, BP 88/56, urea 52 mg/dL, age 68 = **5**. A low systolic and a low diastolic together still score one point.",
+      "from": "NEET-SS 2025 · DocT Group Grand Test 2 · cohort % not available"
+     },
+     "plus": false
+    },
+    {
+     "id": "PN-03",
+     "type": "qa",
+     "verb": "MAP",
+     "title": "Severe CAP: 2 major, 9 minor",
+     "q": "ATS/IDSA criteria for severe CAP (2007, kept in 2019).\na The rule\nb The two major criteria\nc The nine minor criteria\nd What the criteria decide",
+     "a": [
+      "a **1 major, or 3 or more minor.**",
+      "b **Septic shock needing vasopressors. Respiratory failure needing mechanical ventilation.**",
+      "c Lung: **respiratory rate 30 or more; PaO₂/FiO₂ 250 or less** (arterial oxygen ÷ inspired fraction); **multilobar infiltrates**.",
+      "c Brain and kidney: **confusion; BUN 20 mg/dL or more**.",
+      "c Blood: **white count under 4,000; platelets under 100,000**.",
+      "c Circulation and heat: **hypotension needing aggressive fluids; temperature under 36°C**.",
+      "d **ICU or not.** A major criterion means ICU. Three minor criteria mean ICU or close monitoring: these patients look stable at first and worsen on the ward."
+     ],
+     "why": "Major criteria are organ support already running. Minor criteria are the same organs failing before support has started.",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "PN-04",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "Exposure → pathogen",
+     "q": "CAP: which pathogen does each exposure or host clue point to, and what else is asked about that bug?",
+     "a": {
+      "rows": [
+       [
+        "**Cruise ship, hotel, spa, air-conditioning** water",
+        "**Legionella.** Clues: diarrhoea, confusion, low sodium. Urinary antigen detects serogroup 1 only."
+       ],
+       [
+        "**COPD, smoker**",
+        "**Haemophilus influenzae**, Moraxella, pneumococcus. Pseudomonas only in severe COPD with repeated courses (I2 RS-05)."
+       ],
+       [
+        "**Alcoholism**",
+        "Pneumococcus, **Klebsiella**, mouth anaerobes."
+       ],
+       [
+        "**Goats, sheep, cattle**; a cat giving birth",
+        "**Coxiella burnetii** (Q fever)."
+       ],
+       [
+        "**Birds**. **Bats, caves, Ohio or Mississippi valley**",
+        "Birds: Chlamydia psittaci. Bat or bird droppings and those valleys: **Histoplasma**, a fungus."
+       ],
+       [
+        "**South-East Asia or coastal India**, wet soil, monsoon, diabetes",
+        "**Burkholderia pseudomallei** (melioidosis). Drug: ceftazidime or meropenem."
+       ]
+      ]
+     },
+     "why": "Each bug has a home: Legionella in warm water systems, Coxiella in the birth fluids of livestock, Histoplasma in droppings, B. pseudomallei in wet soil.",
+     "trap": {
+      "text": "Wrongly matched pair: **stay on a cruise – Burkholderia pseudomallei**. A cruise means Legionella. Ohio–Histoplasma, COPD–H. influenzae and goats–Coxiella are all correct pairs.",
+      "from": "DocT GT 6 · 58% right"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "The regimen: start, rethink, stop",
+   "cards": [
+    {
+     "id": "PN-05",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "Empirical regimen: no resistance risk",
+     "q": "CAP in hospital with no MRSA or Pseudomonas risk: which empirical regimen in each situation? (Respiratory quinolone = levofloxacin or moxifloxacin, the two that cover pneumococcus; I1 BD-24.)",
+     "a": {
+      "rows": [
+       [
+        "Ward, **non-severe**",
+        "β-lactam + macrolide, **or** a respiratory quinolone alone."
+       ],
+       [
+        "**Severe** (ICU)",
+        "**β-lactam + macrolide**: ceftriaxone + azithromycin. Second choice: β-lactam + respiratory quinolone. **Never one drug.**"
+       ],
+       [
+        "Severe, and the Gram stain shows **Gram-positive diplococci**",
+        "The same pair. Seeing pneumococcus does not exclude Legionella beside it."
+       ],
+       [
+        "Options pair piperacillin-tazobactam or meropenem with vancomycin or linezolid",
+        "**Too broad** without a risk factor (PN-15). With no macrolide or quinolone they also miss the atypicals."
+       ],
+       [
+        "Penicillin allergy, **mild** (rash)",
+        "**Ceftriaxone + macrolide.** Co-amoxiclav is a penicillin."
+       ],
+       [
+        "Penicillin **anaphylaxis**",
+        "Respiratory quinolone + aztreonam."
+       ]
+      ]
+     },
+     "why": "No β-lactam reaches the atypicals (I1 BD-05), and Legionella rises in the ICU (PN-01). The macrolide covers them; the pair is linked to fewer deaths than a β-lactam alone.",
+     "trap": {
+      "text": "Severe CAP with shock, sputum showing Gram-positive cocci **in clusters**: DocT keys **ceftriaxone + azithromycin**. The lures are cefepime + vancomycin and piperacillin-tazobactam + levofloxacin. The key keeps the backbone; at the bedside clusters would add an MRSA drug to it, never replace it. Real NEET 2025: severe CAP → **β-lactam + macrolide**.",
+      "from": "DocT GT 6 · 33% right · NEET-SS 2025 · DocT 2025 Recall paper · cohort % not available"
+     },
+     "plus": false
+    },
+    {
+     "id": "PN-06",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "First dose, then the non-responder",
+     "q": "CAP work-up: what is the next step in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Fever, pleuritic pain, raised white count, new basal shadow; **D-dimer normal**",
+        "**Start IV antibiotics.** This is pneumonia. A normal D-dimer makes pulmonary embolism unlikely, so no CT angiogram."
+       ],
+       [
+        "Blood cultures or blood gas not yet taken",
+        "Take them, but they **never delay the first dose**."
+       ],
+       [
+        "Severe CAP: tests to send",
+        "Blood and sputum cultures; **urinary antigen** for Legionella and pneumococcus; influenza PCR in season."
+       ],
+       [
+        "Days 1–3: fever continues, patient no worse",
+        "**Wait.** Up to 72 hours without improvement is a normal response."
+       ],
+       [
+        "**No improvement after 72 hours**, or worsening",
+        "**Chest CT**: it shows empyema (pus in the pleural space), abscess, cavitation, a blocked bronchus or a mimic that the X-ray hides."
+       ],
+       [
+        "After the CT",
+        "Drain pleural fluid; bronchoscopy for unusual or resistant bugs; in India send sputum for **tuberculosis**."
+       ]
+      ]
+     },
+     "why": "Treatment fails for three reasons: a bug the drugs miss, a walled-off collection the drugs cannot enter, or a disease that is not pneumonia. CT finds the last two.",
+     "trap": {
+      "text": "Severe CAP not improving on broad antibiotics, patchy X-ray: keyed **chest CT**. Blood cultures, sputum Gram stain and Legionella antigen are the lures; they are day-1 tests and show no complication. In the D-dimer stem the lure is spiral CT; the key is **start IV antibiotics**.",
+      "from": "DocT GT 2 · DocT GT 4 · 38% right · DocT Specific Pulmonary Disorders · 31% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "PN-07",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "How long, and when to stop",
+     "q": "CAP: duration of antibiotics.\na Minimum course\nb Clinical stability\nc Improved by day 5, cultures negative\nd Longer courses\ne Procalcitonin\nf Follow-up X-ray",
+     "a": [
+      "a **5 days**, and the patient must be clinically stable. ATS 2025: stable non-severe CAP may stop at 3–5 days; **severe CAP stays at 5 or more**.",
+      "b Temperature 37.8°C or less, heart rate 100 or less, respiratory rate 24 or less, systolic 90 or more, saturation 90% or more on air, eating, clear-headed.",
+      "c **Stop at 5 days.** Not 7, 10 or 14.",
+      "d **7 days** for MRSA or Pseudomonas. Longer for empyema, abscess, meningitis, endocarditis, Staph. aureus in the blood (I3), or a first regimen that missed the bug.",
+      "e Used **to stop early, never to decide on starting** (I1 BD-22).",
+      "f Not needed in a patient who is improving. The film clears weeks after the patient."
+     ],
+     "why": "The antibiotic's work ends when the bugs are dead; the inflammation then settles alone. Extra days only select resistance (I1 BD-19).",
+     "trap": {
+      "text": "Real NEET 2025: CAP improved, cultures negative → **stop at 5 days**. DocT's nursing-home stem keys a range, **5 to 10 days**: at least 5 for ICU-level CAP, then tailored to the response.",
+      "from": "NEET-SS 2025 · DocT Group GT 2 (Open for All) · 44% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "PN-08",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Steroids in severe CAP",
+     "q": "Corticosteroids in severe CAP.\na CAPE COD (2023): what was given?\nb The result\nc Who was excluded?\nd Current guidelines\ne Where steroids are not given",
+     "a": [
+      "a **Hydrocortisone 200 mg/day** by infusion, started **within 24 hours** of severe CAP in the ICU. Full dose for 4 or 7 days, then a taper (8 or 14 days in all).",
+      "b Deaths at 28 days **6.2% vs 11.9%**. Fewer intubations, fewer new vasopressors. More insulin; no excess infection or bleeding.",
+      "c **Septic shock on vasopressors, influenza, aspiration.**",
+      "d **SCCM** (Society of Critical Care Medicine) **2024: recommends** steroids in severe bacterial CAP (strong). **ATS 2025: suggests** them in severe CAP (conditional). ATS/IDSA 2019 said 'not routinely'; for severe CAP that is now replaced.",
+      "e **Non-severe CAP**: ATS 2025 recommends against. **Influenza pneumonia**: more deaths and more superinfection in observational studies."
+     ],
+     "why": "Severe CAP kills partly through the host's own lung inflammation. An early steroid damps it while the antibiotic kills the bug. In influenza it slows viral clearance instead.",
+     "trap": {
+      "text": "Suspected avian influenza with ARDS: 'corticosteroids routinely, to reduce the inflammatory response' is a wrong option. The key is prompt oseltamivir (PN-10).",
+      "from": "DocT Infections (Part 2) · 77% right"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Influenza and viral pneumonia",
+   "cards": [
+    {
+     "id": "PN-09",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Respiratory viruses: the way in, the way out",
+     "q": "Influenza and SARS-CoV-2.\na How does influenza enter and leave a cell?\nb What does oseltamivir block, and how is each drug of its class given?\nc Why does timing matter?\nd What does SARS-CoV-2 bind, and what do the look-alike viruses bind?\ne Which antivirals in the options are not influenza drugs?",
+     "a": [
+      "a **Haemagglutinin** binds sialic acid on airway cells: entry. **Neuraminidase** cuts the sialic acid that tethers new virus to the cell: release.",
+      "b **Neuraminidase.** New virus stays stuck to the cell and cannot spread. Oseltamivir is oral, zanamivir inhaled, peramivir IV.",
+      "c Replication peaks in the first 2–3 days, so early treatment helps most. In severe disease the virus keeps replicating in the lung for days, so late treatment still helps.",
+      "d Its **spike protein binds ACE2** (angiotensin-converting enzyme 2) on airway cells. MERS coronavirus uses DPP-4, HIV uses CD4, rhinovirus uses ICAM-1.",
+      "e **Ribavirin** (RSV), **aciclovir** (herpes simplex, varicella), **ganciclovir** (CMV)."
+     ],
+     "click": "Oseltamivir does not kill influenza; it traps new virus on the cell, so it helps for as long as the virus is still replicating.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "PN-10",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Influenza: whom to treat, what the stem hides",
+     "q": "Influenza in the ICU: what is the rule in each situation?",
+     "a": {
+      "rows": [
+       [
+        "**Hospitalised, severe or worsening**",
+        "**Oseltamivir 75 mg twice daily at once, whatever the symptom duration.** The 48-hour limit applies only to well outpatients."
+       ],
+       [
+        "**High-risk** patient, even if mild",
+        "Treat. Age 65 or over; pregnancy and **up to 2 weeks after delivery**; immunosuppression (TNF blockers, HIV); chronic lung, heart, kidney or **liver** disease; diabetes; nursing-home resident."
+       ],
+       [
+        "Rapid antigen test negative, or **avian influenza** (H5N1) suspected",
+        "**Start anyway.** Rapid tests miss up to half. PCR confirms."
+       ],
+       [
+        "Flu, then **hypotension, raised troponin, low ejection fraction, clear lungs**",
+        "**Influenza myocarditis**: cardiogenic shock. Not acute coronary syndrome."
+       ],
+       [
+        "Flu improving, then fever again with a **new or cavitating infiltrate**",
+        "**Bacterial superinfection**: Staph. aureus (MRSA included) or pneumococcus. Add MRSA cover."
+       ],
+       [
+        "Steroids; double-dose oseltamivir",
+        "**No steroids** (PN-08). A double dose adds nothing; the critically ill get a longer course."
+       ]
+      ]
+     },
+     "why": "The drug works while the virus replicates (PN-09). The very sick and the immunosuppressed replicate for longer, so they gain even when treatment starts late.",
+     "trap": {
+      "text": "Confirmed influenza, hypotension, troponin rise, low ejection fraction, **no infiltrates**: **influenza myocarditis**; acute coronary syndrome is the lure. 'Who should receive antivirals': the TNF-blocker patient and the cirrhotic, **not the woman 6 weeks postpartum**.",
+      "from": "DocT Group GT 1 Dec Q92 · 93% right · Naven guessed it · DocT Group GT 2 (Open for All) · 69% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Aspiration",
+   "cards": [
+    {
+     "id": "PN-11",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Aspiration: what went down?",
+     "q": "Aspiration.\na Who aspirates?\nb Which two things can go down?\nc What does each do to the lung?\nd Which bugs cause aspiration pneumonia?\ne Where does the aspirate land?",
+     "a": [
+      "a Anyone with a weak swallow or cough: **stroke, dementia**, coma, seizure, anaesthesia, overdose, tube feeding.",
+      "b **Stomach contents**: acid, usually sterile, a large volume at once. **Mouth and throat secretions**: full of bacteria, small amounts, repeated and unnoticed.",
+      "c Acid **burns** the airway within minutes: aspiration **pneumonitis**, a chemical injury. Secretions carry bugs that multiply over days: aspiration **pneumonia**, an infection.",
+      "d The usual pneumonia bugs of the setting: pneumococcus, Haemophilus, Staph. aureus, Gram-negative rods. **Add anaerobic cover only for lung abscess or empyema** (ATS/IDSA 2019).",
+      "e Where gravity takes it: the **dependent** segments. The right lung more, because the right main bronchus is wider and straighter."
+     ],
+     "click": "Ask what went down: sterile acid burns at once and needs no antibiotic; colonised secretions infect over days and do.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "PN-12",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Reading the aspiration stem",
+     "q": "Aspiration: what does each stem clue point to?",
+     "a": {
+      "rows": [
+       [
+        "Aspirated **lying flat** (supine)",
+        "**Apical (superior) segments of the lower lobes** and **posterior segments of the upper lobes**: the lowest points when supine."
+       ],
+       [
+        "Aspirated **upright or semi-recumbent**",
+        "**Basal segments of the lower lobes.**"
+       ],
+       [
+        "Either position",
+        "Right more than left. The lingula and anterior segments are rarely hit."
+       ],
+       [
+        "**Stroke, days 2–7**: new respiratory distress or fever",
+        "**Aspiration pneumonia.** About half of stroke patients have dysphagia; screen the swallow before any oral intake. Neurogenic pulmonary oedema comes within hours."
+       ],
+       [
+        "Elderly nursing-home or dementia patient with lower-lobe pneumonia: 'underlying factor?'",
+        "**Impaired swallowing.** Not COPD, heart failure or immunosuppression."
+       ],
+       [
+        "**ACE inhibitor** on the drug chart",
+        "**Lower** risk of aspiration pneumonia: it raises substance P, which sharpens the cough and swallow reflexes."
+       ]
+      ]
+     },
+     "why": "The bronchus to the apical segment of each lower lobe points straight backwards. It is the first opening a supine aspirate meets (PN-11).",
+     "trap": {
+      "text": "Aspirated supine: keyed **apical segments of the lower lobes**. 'Basilar segments' is the upright answer and the lure. Stroke day 4 with respiratory distress: **aspiration pneumonia**, not neurogenic oedema or embolism. The false statement: 'ACE inhibitors **increase** the risk of aspiration pneumonia'.",
+      "from": "DocT GT 4 · 21% right · DocT Stroke (Part 1) · 41% right · DocT Group GT 7 · 54% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Look-alikes",
+   "cards": [
+    {
+     "id": "PN-13",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "CURB-65 vs PSI vs severe-CAP criteria",
+     "q": "Compare the three CAP severity tools: what each is built from, what it predicts, what it decides, and its weakness.",
+     "a": {
+      "cols": [
+       "",
+       "CURB-65",
+       "PSI (Pneumonia Severity Index)",
+       "ATS/IDSA severe criteria"
+      ],
+      "same": "All grade CAP at presentation; a higher result means a sicker patient. None chooses the antibiotic.",
+      "rows": [
+       [
+        "Built from",
+        "5 bedside items (PN-02)",
+        "**20 items**: age, sex, nursing home, 5 comorbidities, 5 examination findings, 7 laboratory and X-ray findings",
+        "2 major + 9 minor (PN-03)"
+       ],
+       [
+        "Predicts",
+        "30-day mortality",
+        "**30-day mortality**, in classes I–V",
+        "Need for intensive care"
+       ],
+       [
+        "Decides",
+        "Home, ward or ICU review",
+        "**Home or hospital**: classes I–II home, IV–V admit",
+        "**ICU or not**"
+       ],
+       [
+        "Pulse, temperature",
+        "**Neither**",
+        "Both: pulse 125 or more; under 35°C or 40°C and over",
+        "Only temperature under 36°C"
+       ],
+       [
+        "Comorbidities",
+        "None",
+        "**Yes**: cancer, liver, heart, kidney, stroke",
+        "None"
+       ],
+       [
+        "Weakness",
+        "Misses hypoxia and comorbidity",
+        "Complex; weighted by age, so it **under-calls the sick young**",
+        "Not for the home-or-ward decision"
+       ]
+      ]
+     },
+     "why": "PSI was built to find patients safe to send home; the severe criteria to find those who need the ICU. CURB-65 is the bedside shortcut. ATS/IDSA 2019 prefers PSI for the admission decision.",
+     "trap": {
+      "text": "True statement about PSI: **it predicts 30-day mortality**. False: 'simpler than CURB-65', 'used only in ICU patients', 'excludes comorbidities'. DocT's CURB-65 note sends scores 4–5 to ICU; the British Thoracic Society (BTS) calls 3–5 severe.",
+      "from": "DocT Group Grand Test 2 · cohort % not available"
+     },
+     "plus": false
+    },
+    {
+     "id": "PN-14",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Aspiration pneumonitis vs aspiration pneumonia",
+     "q": "Compare aspiration pneumonitis with aspiration pneumonia: what went down, the patient, onset, fever and sputum, course and treatment.",
+     "a": {
+      "cols": [
+       "",
+       "Aspiration pneumonitis",
+       "Aspiration pneumonia"
+      ],
+      "same": "Both follow aspiration with poor airway protection. Both give hypoxia and an infiltrate in dependent segments.",
+      "rows": [
+       [
+        "What went down",
+        "**Sterile acid** stomach contents, a large volume",
+        "**Colonised mouth secretions**, small and repeated"
+       ],
+       [
+        "Typical patient",
+        "Younger; sudden unconsciousness: anaesthesia, overdose, seizure. Often **witnessed**",
+        "**Elderly with dysphagia**: stroke, dementia, nursing home. Unwitnessed"
+       ],
+       [
+        "Onset",
+        "**Minutes to 2 hours**: breathlessness, wheeze",
+        "**Days**"
+       ],
+       [
+        "Fever, sputum",
+        "None or low-grade; no pus",
+        "**Fever, purulent sputum**"
+       ],
+       [
+        "Course",
+        "Most clear in **24–48 hours**; a few progress to ARDS",
+        "Like any CAP. Untreated: **cavitation, lung abscess**, empyema"
+       ],
+       [
+        "Treatment",
+        "Suction, oxygen, ventilation. **No antibiotics, no steroids.** Antibiotics only if not clear at 48 hours",
+        "**Antibiotics as for CAP** (hospital bugs if acquired there), 5–7 days. **No added anaerobic cover** unless abscess or empyema"
+       ]
+      ]
+     },
+     "why": "Acid injures at once and is sterile, so an antibiotic has no target. Bugs need days to multiply, so infection shows late and needs the drug (PN-11).",
+     "trap": {
+      "text": "Nursing-home resident with an old stroke and dysphagia, **fever, productive cough**, right lower lobe infiltrate: **aspiration pneumonia**. 'Aspiration pneumonitis' and 'chemical pneumonitis' are the same sterile injury, without fever or pus. Plain 'CAP' ignores the dysphagia.",
+      "from": "DocT GT 3 · 87% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "PN-15",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "Severe CAP: no risk vs MRSA risk vs Pseudomonas risk",
+     "q": "Severe CAP: compare the patient with no resistance risk, with MRSA risk and with Pseudomonas risk. Give the trigger, regimen, the 48-hour review, duration and what does not count.",
+     "a": {
+      "cols": [
+       "",
+       "No risk factor",
+       "MRSA risk",
+       "Pseudomonas risk"
+      ],
+      "same": "All are severe CAP; all get **two drugs including atypical cover**. Risk comes from the history, not the severity.",
+      "rows": [
+       [
+        "Trigger",
+        "None",
+        "**MRSA grown from the airway before**; or a hospital stay **with IV antibiotics in the last 90 days**, if local data confirm the risk",
+        "**Pseudomonas grown before**; the same 90-day rule; bronchiectasis (I2 RS-05)"
+       ],
+       [
+        "Regimen",
+        "Ceftriaxone + azithromycin",
+        "The same **+ vancomycin or linezolid**",
+        "Change the β-lactam: **piperacillin-tazobactam, cefepime or meropenem**, + levofloxacin"
+       ],
+       [
+        "At 48 hours",
+        "Narrow to the bug grown",
+        "Nasal screen and cultures negative: **stop the MRSA drug** (I1 BD-22)",
+        "Not grown: back to the standard pair. Grown and susceptible: one β-lactam once shock has resolved (I3)"
+       ],
+       [
+        "Duration",
+        "5 days",
+        "**7 days**",
+        "**7 days**"
+       ],
+       [
+        "Does not count alone",
+        "—",
+        "Septic shock; ICU admission",
+        "**Nursing-home residence**: the 'healthcare-associated pneumonia' label was dropped in 2019"
+       ]
+      ]
+     },
+     "why": "Earlier antibiotics select resistant flora (I2 RS-05). A patient never exposed has nothing selected, however sick. Cover follows exposure, not severity.",
+     "trap": {
+      "text": "Nursing-home COPD patient in ICU, last admitted with antibiotics 4 months ago: keyed **cefepime + levofloxacin**. All three single-drug options fail severe CAP whatever the risk. DocT counts the nursing home as Pseudomonas risk; ATS/IDSA 2019 does not. Pseudomonas pneumonia in septic shock: **cefepime + amikacin**, not one drug.",
+      "from": "DocT Group GT 2 (Open for All) · 44% right · DocT Antimicrobials · 32% right"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "I4-L001": "PN-09",
+  "I4-L002": "PN-10",
+  "I4-L003": "PN-02",
+  "I4-L004": "PN-13",
+  "I4-L005": "PN-10",
+  "I4-L006": "PN-15",
+  "I4-L007": "PN-10",
+  "I4-L008": "PN-14",
+  "I4-L009": "PN-06",
+  "I4-L010": "PN-05",
+  "I4-L011": "PN-05",
+  "I4-L012": "PN-12",
+  "I4-L013": "PN-06",
+  "I4-L014": "PN-12",
+  "I4-L015": "PN-04",
+  "I4-L016": "PN-05",
+  "I4-L017": "PN-15",
+  "I4-L018": "PN-12",
+  "I4-L019": "PN-05",
+  "I4-L020": "PN-12",
+  "I4-G001": "PN-10",
+  "I4-G002": "PN-09"
+ },
+ "cut": [
+  "Outpatient CAP regimens (amoxicillin, doxycycline, macrolide; comorbidity regimens): not ICU, no question.",
+  "PSI point values per item and the class I–V mortality table (0.1% to about 27%): no question needs the numbers; PN-13 keeps what it is built from and what it decides.",
+  "SMART-COP score (predicts need for respiratory or vasopressor support; severe at 5 or more): never asked in this library; a fourth score would blur the three-way pair.",
+  "CRB-65, the Abbreviated Mental Test cut-off (8 or less) and the Indian guideline wording for admission (CURB-65 over 1).",
+  "Procalcitonin admission thresholds (0.1 / 0.25 / 0.5 µg/L) and the CRP cut-off of 40 mg/L: procalcitonin's role is already in I1 BD-22.",
+  "Lung ultrasound vs chest X-ray accuracy (0.95 vs 0.77 sensitivity) and the ATS 2025 acceptance of ultrasound: no question here.",
+  "Urinary antigen pros and cons; PCR for Mycoplasma and Chlamydia; extrapulmonary signs of atypicals (bullous myringitis, haemolysis).",
+  "Indian (ICS/NCCP) advice against empirical fluoroquinolones because they mask tuberculosis: only the 'send sputum for tuberculosis' line is kept in PN-06.",
+  "The older Pseudomonas triple option (β-lactam + aminoglycoside + azithromycin) and levofloxacin 750 mg dosing: one regimen per cell kept in PN-15.",
+  "ESICM/ERS 2023 steroid wording (methylprednisolone 0.5 mg/kg 12-hourly for 5 days if shock) and the CAPE COD secondary numbers (intubation 18% vs 29.5%).",
+  "Empyema and lung abscess management (pleural pH under 7.2, drainage, fibrinolytics): the brief says only if asked; no question asks.",
+  "Oseltamivir prophylaxis dosing, zanamivir doses, baloxavir, amantadine resistance, peramivir use when the gut fails.",
+  "COVID-19 antivirals and vaccines, pneumococcal and influenza vaccines, G-CSF: no question in this file; only ACE2 entry was asked (PN-09).",
+  "Mendelson thresholds for pneumonitis (pH under 2.5, volume over 0.3 mL/kg) and the exception of treating at once when gastric contents are colonised (bowel obstruction, acid suppression).",
+  "CAP epidemiology (incidence, Shimla pathogen series, European ICU percentages), HCAP's three-part definition, BTS definition of CAP, predisposing factors list.",
+  "Other exposure pairs (rabbit–tularaemia, south-west USA–Coccidioides, rodents–hantavirus, bioterror agents): PN-04 holds the six most likely."
+ ],
+ "notes": "I3/final.json was not present when writing began (I3/draft.json was read first); it appeared about 12 minutes later and was diffed against the draft: no change touches anything this section relies on, and the cards cited (IU-11, IU-12, IU-15) are unchanged. OUT OF SCOPE: none; all 22 questions are in scope and mapped. NO BANK KEY OVERRULED. KEYS QUALIFIED: (1) I4-L016 (PN-05 trap): key C ceftriaxone + azithromycin stands. DocT's stem shows Gram-positive cocci in clusters (staphylococci; I3 IU-11) with shock, yet no option adds an MRSA drug to the standard pair. The card teaches the key as 'keep the backbone' and says that at the bedside clusters would add vancomycin or linezolid, not replace the pair. The PROWESS mention in the stem is irrelevant and ignored. (2) I4-L006 (PN-15 trap): key D cefepime + levofloxacin stands, but DocT's reason (nursing-home residence = Pseudomonas risk, two antipseudomonal drugs) is the 2007/HCAP logic. ATS/IDSA 2019 triggers are prior respiratory isolation or hospitalisation with parenteral antibiotics in the last 90 days; this patient's admission was 4 months ago. D is still the only option that gives severe CAP two drugs (β-lactam + respiratory quinolone), so the card teaches the key and names both readings. Duration 5–10 days is in PN-07. (3) I4-L017 (PN-15 trap): key B cefepime + amikacin stands and agrees with I3 IU-15 (two active drugs while in septic shock) and I1 BD-22 (single β-lactam once susceptible and stable). Stem is truncated in the file; DocT's explanation cites an 'AVERT trial' that does not bear on the answer; not repeated. (4) I4-L003 (PN-02): key 5 stands. DocT converts 'urea 52 mg/dL' with the BUN factor (18.5 mmol/L); as blood urea it is 8.7 mmol/L. Either way it is over 7. The card gives all three units. DocT's note sends 4–5 to ICU; BTS calls 3–5 severe; both are in PN-02/PN-13. (5) I4-L002 (PN-10): key C stands. Its wording 'standard or higher doses' is accepted; CDC/IDSA find no benefit from double dose, stated in PN-10. (6) I4-L018 (PN-12): key B stands. The stem says 'pneumonitis' but all four statements are about aspiration pneumonia; DocT gives no reasoning beyond the ACE-inhibitor fact. Statements C and D are taught as true in PN-14 (Course row). (7) I4-L012 (PN-12): key A stands; DocT's explanation mentions bilateral infiltrates that the stem does not give. (8) I4-L009 (PN-06): key D stands; the stem's point is that a normal D-dimer argues against embolism, so treat the pneumonia. CURRENT-GUIDANCE POINTS a checker should confirm: ATS 2025 CAP update (3–5 days allowed for stable non-severe CAP, 5 or more for severe; steroids suggested in severe, recommended against in non-severe, not in influenza); SCCM 2024 strong recommendation for steroids in severe bacterial CAP; CAPE COD 6.2% vs 11.9%; CURB-65 mortality bands (1.5% / 9% / 22%) are from the BTS derivation study and differ from the Marrow card CAP-31 (1.2%, 5.3%, 12.2%, up to 33%), which lists per-score figures from another table. PLUS CARDS: PN-04 (exposure pairs, one question) and PN-08 (steroids, no question; only a wrong option in I4-L002). 13 core cards, 2 plus; over the 8–10 budget because all 22 questions are in scope and the brief asks for three look-alike tables. TRAPS: 'from' uses the source name and cohort %; cohort 0 or null is written 'cohort % not available'. No option splits are stated; lures are named only as the wrong options in the stem. PN-03 has no trap because no question tests the criteria directly. TERMS RELIED ON FROM EARLIER SECTIONS: atypicals and born-resistant gaps (I1 BD-02, BD-05), fluoroquinolone table (BD-24), day-3 review, MRSA nasal screen and procalcitonin (BD-22), daptomycin and surfactant (BD-14, not restated), MDR risk factors (I2 RS-05), two active drugs in shock (I3 IU-15), staphylococci in clusters (I3 IU-11), 48-hour definitions (I3 IU-12)."
+}
