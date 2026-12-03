@@ -1,0 +1,359 @@
+{
+ "cards": {
+  "CCM06": [
+   {
+    "c": "MDR-01",
+    "s": "Epidemiology",
+    "q": "**Give the carbapenem**\n**resistance rates for:**\na E. coli\nb Klebsiella\nc Gram-negative organisms in India\noverall",
+    "a": "- **E. coli: 20%**\n- **Klebsiella: 50%**\n- **Gram-negative organisms in India: >50%**"
+   },
+   {
+    "c": "MDR-02",
+    "s": "Epidemiology",
+    "q": "**Which two MDR organisms**\n**independently carry a**\n**higher risk of death?**",
+    "a": "- **MDR Klebsiella**\n- **MDR Acinetobacter**\n- Both independently associated with higher risk of\ndeath compared with other organisms"
+   },
+   {
+    "c": "MDR-03",
+    "s": "Taxonomy",
+    "q": "**Sort the Enterobacterales**\n**order into its three groups,**\n**naming the members of**\n**each.**",
+    "a": "**Group** | **Members**\nEnterobacteriaceae family | Escherichia (E. coli), Klebsiella,\nEnterobacter, Citrobacter, Salmonella, Shigella\nMorganellaceae family | Proteus, Morganella, Providencia\nMiscellaneous | Serratia, Erwinia, Hafnia,\nPeptobacterium, Yersinia"
+   },
+   {
+    "c": "MDR-04",
+    "s": "ESBL",
+    "q": "**For ESBLs:**\na Which antibiotics do they defeat?\nb Which organisms carry them?",
+    "a": "- Confer resistance to beta-lactams: **penicillins,\ncephalosporins, and the monobactam\naztreonam**\n- Found **exclusively in Gram-negative** organisms:\nE. coli, Klebsiella, Enterobacter, Shigella,\nCitrobacter",
+    "watch": "ESBLs defeat aztreonam - which matters later, because\naztreonam is the MBL workaround (MDR-14) and is itself hydrolysed\nby ESBLs.",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "MDR-05",
+    "s": "Ambler overview",
+    "q": "**Map the four Ambler**\n**classes to their enzymes.**",
+    "a": "**Class** | **Enzymes**\n**A** | Penicillinases, TEM, SHV, CTX-M,\n**KPC**, GES, IMI, NMC-A\n**B** | **VIM, IMP, NDM, GIM** (all metallo-β-lactamases)\n**C** | **AmpC**\n**D** | **OXA**, OXA-48, OXA-23",
+    "watch": "Classes A, C and D are SERINE-dependent; only Class B is\nZINC-dependent. That single split explains why EDTA inhibits Class\nB and avibactam does not.",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "c": "MDR-06",
+    "s": "Class A",
+    "q": "**For Ambler Class A, give:**\na Mechanism\nb Active site\nc The main enzyme\nd Where it is commonest\ne How it spreads\nf What it resists",
+    "a": "- Mechanism: **hydrolytic** inactivation of beta-lactams\n- Active site: **serine** residue\n- Main enzyme: **Klebsiella pneumoniae\ncarbapenemase (KPC)**\n- Commonest in the **USA**\n- Spread: **transmissible by plasmids** to other\ngenera\n- **Carbapenem resistant**"
+   },
+   {
+    "c": "MDR-07",
+    "s": "Class B / NDM",
+    "q": "**For Ambler Class B, give:**\na What they depend on\nb The main Indian variant, with year\nand origin\nc What inhibits them\nd What they are resistant to",
+    "a": "- Metallo-β-lactamases (MBLs): depend on **zinc** for\nactivity\n- **NDM-1** is predominant in India (most common\nvariant)\n- First isolated **2009**, in a **Swedish patient who had\nvisited India**\n- Carried on a **mobile genetic element**; can cause\nrapid spread and outbreaks\n- **Resistant to novel BL inhibitors**\n(ceftazidime/avibactam)\n- MBLs **can be inhibited by EDTA** (an ion chelator)"
+   },
+   {
+    "c": "MDR-08",
+    "s": "Class C & D",
+    "q": "**For Ambler Classes C and D,**\n**give:**\na What both depend on\nb Class C: its enzyme, and its\ncarbapenemase activity\nc Class D: its substrate\nd Class D: the two named subtypes",
+    "a": "- Both are **serine dependent**\n- **Class C:** AmpC beta-lactamases (ESBL). **No\nintrinsic carbapenemase activity**\n- **Class D:** OXA subtypes - able to hydrolyse\n**oxacillin**\n- → **OXA-48**: Klebsiella\n- → **OXA-51**: Acinetobacter",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "MDR-09",
+    "s": "CRE definition",
+    "q": "**For CRE, give:**\na The definition\nb The two resistance mechanisms,\nand how each works",
+    "a": "- Bacteria resistant to **at least one carbapenem**, or\nthat produce a **carbapenemase enzyme**. They\nhydrolyse carbapenem\n**Mechanism** | **How**\n**Non-carbapenemase**\nproducing CRE | Chromosomal mutation in a\n**porin gene** - carbapenem\ncannot enter the organism\n**Carbapenemase**\nproducing CRE | Enzymatic hydrolysis",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "MDR-10",
+    "s": "Diagnosis",
+    "q": "**Comparing phenotypic and**\n**genotypic carbapenemase**\n**detection, give:**\na Which is the gold standard\nb What each one detects\nc What the phenotypic method\nmisses\nd Genotypic turnaround time and\nsensitivity",
+    "a": "**Method** | **Details**\n**Phenotypic**\n(GOLD\nSTANDARD) | Hydrolysis of the substrate **imipenem or\nmeropenem**.\n**FAILS to detect porin loss and efflux pump**.\nBiochemical assays: Carba NP, Blue Carba,\nCarba tests\n**Genotypic** | Detection of carbapenemase genes by\n**real-time qualitative PCR**.\nFive carbapenemases: **KPC, IMP, VIM, NDM,\nOXA-48-like**.\n**Short turnaround time**; sensitivity **80-100%**",
+    "watch": "Phenotypic is gold standard yet misses the\nnon-carbapenemase mechanism (porin loss) from MDR-09 - the two\ncards explain each other."
+   },
+   {
+    "c": "MDR-11",
+    "s": "ESBL & AmpC",
+    "q": "**For ESBL and AmpC, give:**\na The pathogens\nb What each resists\nc The treatment options",
+    "a": "**Enzyme** | **Pathogens** | **Resists** | **Treatment**\n**ESBL** | Enterobacterales, P. aeruginosa, A. baumannii,\nS. maltophilia | Penicillins, cephalo-\nsporins, aztreonam, pip-tazo | **Carbapenems**\nNon-BL (fluoro-\nquinolones)\n**AmpC** | E. coli, A. baumannii, Klebsiella | Cephalo-\nsporins, pip-tazo, aztreonam | Cefepime\nCarbapenem\nNon-BL",
+    "chips": [
+     {
+      "k": "doct",
+      "t": "DocT",
+      "n": 1
+     },
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "MDR-12",
+    "s": "Carbapenemases",
+    "q": "**For KPC, MBL and OXA-48,**\n**give:**\na The pathogens\nb What each resists\nc The treatment options",
+    "a": "**Enzyme** | **Pathogens** | **Resists** | **Treatment**\n**KPC** | Entero-\nbacterales | Penicillins, cephalo-\nsporins, carbapenems | Newer BL-BLI:\n**ceftazidime/**\n**avibactam**,\n**cefiderocol**\n**MBL**\n(NDM,\nVIM, IMP) | P. aeruginosa, S. maltophilia, Entero-\nbacterales | Penicillins, cephalo-\nsporins, carbapenems | **Ceftazidime/**\n**avibactam +**\n**AZTREONAM**\nor cefiderocol\n**OXA-48** | Acinetobacter, Entero-\nbacterales | Penicillins, cephalo-\nsporins, carbapenems | Ceftazidime/\navibactam\nCefiderocol",
+    "watch": "All three resist the same three drug classes - the treatments\nare what differ. MBL is the only one needing ADDED aztreonam.",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "MDR-13",
+    "s": "Aztreonam-avibactam",
+    "q": "**For aztreonam with**\n**avibactam, give:**\na Which enzymes it is stable\nagainst\nb Which enzymes hydrolyse it\nc Which classes avibactam\nneutralises\nd How it must be given",
+    "a": "- **Stable against metallo-beta-lactamases**,\nincluding **NDM, IMP and VIM**\n- **Hydrolysed by ESBLs or Ambler Class C**\nlactamases\n- Avibactam, a novel BLI, neutralises **Ambler Class\nA and C, and certain Class D** enzymes\n- Must be given **simultaneously and as an infusion**",
+    "watch": "The logic of the combination: aztreonam survives the MBL,\navibactam protects aztreonam from the ESBL/AmpC that would\notherwise destroy it. Neither works alone."
+   },
+   {
+    "c": "MDR-14",
+    "s": "Aztreonam breakpoints",
+    "q": "**For aztreonam breakpoints in**\n**Enterobacterales, give:**\na Disc diffusion values (mm)\nb MIC breakpoints (mg/L)\nc The dosage regimen they\nassume",
+    "a": "**Method** | **S** | **I** | **R**\nDisc diffusion (mm) | ≥21 | 18-20 | ≤17\nMIC (mg/L) | ≤4 | 8 | ≥16\n- Breakpoints assume a dosage regimen of **1 g q8h**",
+    "watch": "Disc diffusion runs the OPPOSITE way to MIC - a LARGER\nzone means sensitive, a LARGER MIC means resistant."
+   },
+   {
+    "c": "MDR-15",
+    "s": "CRE algorithm",
+    "q": "**Per IDSA 2022 for CRE, give**\n**the agents for:**\na KPC producers\nb NDM / MBL\nc OXA-48-like producers\nd The fallback common to all three\nbranches",
+    "a": "**Branch** | **Agents**\n**KPC**\nproducers | Newer BLI: **ceftazidime/avibactam**;\ntigecycline/eravacycline; aminoglycosides\n**NDM,**\n**MBL** | **Ceftazidime/avibactam PLUS aztreonam**;\nor **cefiderocol**\n**OXA-48**\nlike | Ceftazidime-avibactam;\ntigecycline/eravacycline; aminoglycosides\n- Fallback for all three branches: **polymyxins +\nanother agent**",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "MDR-16",
+    "s": "CRE principles",
+    "q": "**Give the three CRE agent**\n**rules:**\na Novel BLI versus\npolymyxin-based therapy\nb Where colistin is preferred\nc Where tigecycline is not effective",
+    "a": "- **Novel BLI preferred over polymyxin-based\ntherapy**\n- **Colistin: preferred in UTI**\n- **Tigecycline: NOT effective in bloodstream\ninfection**",
+    "watch": "Both agent rules are SITE-specific, not organism-specific -\nthe same drug is right or wrong depending on where the infection is."
+   },
+   {
+    "c": "MDR-17",
+    "s": "DTR-PsA",
+    "q": "**Define DTR P. aeruginosa**\n**by listing the five drug**\n**groups it is resistant to.**",
+    "a": "- **Ceftazidime**\n- **Cefepime**\n- **Fluoroquinolones**\n- **Piperacillin-tazobactam**\n- **Carbapenems (penems)**",
+    "chips": [
+     {
+      "k": "marrow",
+      "t": "Marrow",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "MDR-18",
+    "s": "DTR-PsA treatment",
+    "q": "**Give the DTR-PsA antibiotic**\n**choices for:**\na Uncomplicated cystitis\nb Complicated cystitis and\npyelonephritis\nc Infections outside the urinary tract",
+    "a": "**Site** | **Choice of antibiotic**\nUncomplicated\ncystitis | Ceftolozane-tazobactam; ceftazidime-\navibactam; imipenem-cilastatin-\nrelebactam; cefiderocol;\n**single dose of an aminoglycoside**\nComplicated\ncystitis &\npyelonephritis | Ceftolozane-tazobactam; ceftazidime-\navibactam; imipenem-cilastatin-\nrelebactam; cefiderocol\nOutside the\nurinary tract | Ceftolozane-tazobactam; ceftazidime-\navibactam; imipenem-cilastatin-\n**relebactam — as monotherapy**",
+    "watch": "Single-dose aminoglycoside is an option ONLY in\nuncomplicated cystitis. Cefiderocol drops out once the infection is\noutside the urinary tract.",
+    "chips": [
+     {
+      "k": "doct",
+      "t": "DocT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "MDR-19",
+    "s": "CRAB mechanisms",
+    "q": "**Give the three resistance**\n**mechanisms of**\n**carbapenem-resistant**\n**Acinetobacter.**",
+    "a": "- **Horizontal acquisition of OXA-type**\ncarbapenemase genes\n- **Class B carbapenemases** (VIM-, IMP-, and\nNDM-type)\n- **Loss of outer membrane protein (OMP)** /\ncarbapenem-associated outer membrane protein\n**CarO**"
+   },
+   {
+    "c": "MDR-20",
+    "s": "CRAB susceptibility",
+    "q": "**Give the resistant MIC**\n**breakpoints for A.**\n**baumannii complex across**\n**the nine standard agents.**",
+    "a": "**Antibiotic** | **MIC**\nPiperacillin/tazobactam | ≥12 / 8\nCeftriaxone | ≥64\nCefoperazone/sulbactam | ≥64\nCefepime | ≥32\nImipenem | ≥16\nMeropenem | ≥16\nAmikacin | ≥64\nGentamicin | ≥16\nCiprofloxacin | ≥4\n- All nine are reported **R** (resistant)"
+   },
+   {
+    "c": "MDR-21",
+    "s": "CRAB algorithm",
+    "q": "**On a positive CRAB culture,**\n**give the action for:**\na Non-sterile site, with signs of\ninfection\nb Non-sterile site, no active\ninfection\nc Sterile site, no indwelling device\nd Sterile site with device, signs of\ninfection\ne Sterile site with device, no active\ninfection",
+    "a": "**Branch** | **Action**\n**Non-sterile site**\n(airway, lungs, skin)\n— signs of infection | **Treat**\n(fever, ↑WBC, ↑inflammatory\nmarkers, abnormal imaging)\nNon-sterile site\n— no active infection | **Observe**\n**Sterile site**\n(blood, CSF, pleura,\nurine)\n— no indwelling device | **Treat**\nSterile site + device\n(CVC, EVD, chest\ntube)\n— signs of infection | **Replace/remove device**\n**& treat**\nSterile site + device\n— no active infection | **Observe, replace device**\n**if possible**",
+    "watch": "A positive culture from a non-sterile site WITHOUT signs of\ninfection is colonisation - observe, do not treat."
+   },
+   {
+    "c": "MDR-22",
+    "s": "CRAB drugs",
+    "q": "**For CRAB treatment, give:**\na The sulbactam mechanism, and\nthe high dose\nb The minocycline dose\nc When polymyxin B is used alone\nversus combined\nd Where cefiderocol fits",
+    "a": "- **Ampicillin-sulbactam (2:1)**: high-dose sulbactam\n**saturates penicillin binding proteins (PBP) 1\nand 3**\n- High dose = **27 g/day** (9 g of sulbactam), **infused\nover 4 hours**\n- Use combination therapy with **at least two agents**\n- **Minocycline: 200 mg twice daily**, IV or oral\n- **Polymyxin B**: monotherapy for **mild** CRAB;\ncombination therapy for **severe** CRAB\n- **Cefiderocol**: for CRAB infections **refractory** to\nother antibiotics"
+   },
+   {
+    "c": "MDR-23",
+    "s": "CRAB algorithm",
+    "q": "**Give the CRAB treatment**\n**algorithm in four steps:**\na The combination that is NOT\nrecommended\nb The preferred agent, and its dose\nc The additional agents for\ncombination therapy\nd The final step",
+    "a": "- 1. **Meropenem-colistin combination is NOT\nrecommended**\n- 2. **Ampicillin-sulbactam** as the preferred agent -\nhigh dose sulbactam **6-9 g**, extended or continuous\ninfusion\n- 3. Add an **additional agent** as combination\ntherapy: **minocycline, tigecycline, or polymyxin\nB**\n- 4. **Step down to oral therapy**",
+    "watch": "Sulbactam appears with three different dose expressions\nacross this chapter: 6-9 g here, 9 g q8h over 4 h, and 27 g/day\ncontinuous. Same drug, three framings.",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "MDR-24",
+    "s": "Dosing",
+    "q": "**Give the adult dose and major**\n**toxicity for:**\na Ampicillin-sulbactam — both\nregimens\nb Cefiderocol\nc Colistin\nd Eravacycline",
+    "a": "**Agent** | **Dose** | **Toxicity**\nAmpicillin-\nsulbactam | 3 g q4h if toxicity precludes\nhigher doses, or mild\ninfection | Hepatotoxicity\n(1%)\nAmpicillin-\nsulbactam\n(high dose) | **9 g q8h**, each dose over 4 h;\nor **27 g continuous** over 24\nh | Suitable for\namp-sulbactam-\nresistant CRAB\nCefiderocol | **2 g q8h** infused over 3 h | ↑Liver tests\n(2-16%);\nhypokalaemia\n(11%)\nColistin | Per international consensus\nguidelines | Nephrotoxicity\n(1-18%);\nneurotoxicity\n(1-7%)\nEravacycline | **1 mg/kg/dose q12h** | GI (2-7%)"
+   },
+   {
+    "c": "MDR-25",
+    "s": "Dosing",
+    "q": "**Give the adult dose and major**\n**toxicity for:**\na Imipenem-cilastatin\nb Meropenem\nc Minocycline\nd Tigecycline",
+    "a": "**Agent** | **Dose** | **Toxicity**\nImipenem-\ncilastatin | **500 mg q6h** infused over 3 h | Seizures (1%)\nMeropenem | **2 g q8h** infused over 3 h | Seizures (<1%)\nMinocycline | **200 mg q12h** | CNS (1-3%)\nTigecycline | **200 mg once, then 100 mg\nq12h**\n(high dose) | Hepatotoxicity\n(2-5%);\npancreatitis\n(<1%)",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "c": "MDR-26",
+    "s": "Dosing",
+    "q": "**Give the adult doses for:**\na Ceftazidime-avibactam plus\naztreonam\nb Colistin\nc Polymyxin B\nd High-dose meropenem\ne High-dose imipenem",
+    "a": "**Antibiotic** | **Dosage in adults**\nCeftazidime-avibactam\n+ aztreonam | Ceftazidime-avibactam **2.5 g IV q8h**\nover 3 h **PLUS** aztreonam **2 g IV\nq8h** over 3 h\nColistin | **9 million units** loading, then\n**4.5 million units q12h**\nPolymyxin B | **15 lakh IU** loading, then\n**7.5 lakh IU q12h**\nHigh-dose\nmeropenem | **2 g IV q8h**, infused over 3 h\nHigh-dose imipenem | **1 g IV q8h**, infused over 2 h",
+    "watch": "Colistin and polymyxin B are dosed in DIFFERENT UNITS -\nmillion units versus lakh IU. Both follow a\nloading-then-halved-maintenance pattern."
+   },
+   {
+    "c": "MDR-27",
+    "s": "Duration",
+    "q": "**Give the duration of therapy**\n**for:**\na VAP or hospital-acquired\npneumonia\nb Complicated UTI\nc Catheter-associated UTI\nd Intra-abdominal infections\ne Central line-associated BSI\nf Plus: the rule about catheters and\ncentral lines",
+    "a": "**Clinical syndrome** | **Duration**\nVAP or hospital-acquired pneumonia | **7-10 days**\nComplicated urinary tract infection | **10 days**\nCatheter-associated UTI | **5-7 days**\nIntra-abdominal infections | **4-7 days**\nCentral line-associated BSI | **10 days**\n- **Removal of catheter or central line is strongly\nrecommended** if infection with an MDR organism is\nconfirmed",
+    "watch": "cUTI (10 days) is LONGER than catheter-associated UTI\n(5-7 days) - the more instrumented infection gets the shorter course,\nbecause the device comes out.",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "MDR-28",
+    "s": "Ceftazidime-avibactam",
+    "q": "**For ceftazidime-avibactam,**\n**give:**\na The drug class\nb What avibactam confers activity\nagainst\nc Approved indications\nd The trial, and its result\ne The dose",
+    "a": "- **3rd generation cephalosporin** + a novel\nβ-lactamase inhibitor (BLI)\n- Avibactam confers activity against **AmpC, ESBLs,\nKPC, OXA β-lactamases, and MDR P.\naeruginosa**\n- Approved for **cUTI, cIAI, HAP, VAP**\n- **REPROVE trial: non-inferior to meropenem** for\nVAP\n- Dose: **2.5 g IV q8h** (2 h infusion)",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "MDR-29",
+    "s": "Ceftolozane-tazobactam",
+    "q": "**For ceftolozane-tazobactam,**\n**give:**\na What it is effective against\nb What it is NOT reliable against\nc Its notable organism gap\nd The dose\ne Approved indications\nf Side effects",
+    "a": "- Effective against **difficult-to-treat P. aeruginosa**\nand many ESBL producers\n- **NOT reliable against CRE, MBL, or OXA**\n- **No A. baumannii activity** (anaerobes)\n- Dose: **1.5 to 3 g q8h** (1 or 3 h infusion)\n- Approved for **cUTI / pyelonephritis, cIAI,\nHABP/VABP**\n- S/E: nausea, diarrhoea, headache, increased LFTs"
+   },
+   {
+    "c": "MDR-30",
+    "s": "Meropenem-vaborbactam",
+    "q": "**For meropenem-vaborbactam,**\n**give:**\na What vaborbactam is\nb What it is active against, and\nwhat it lacks\nc The dose\nd Approved indications\ne Side effects",
+    "a": "- Vaborbactam: a novel **boronic acid** Ambler Class\nA and C BLI\n- **Active against KPCs; NO MBL activity**\n- Dose: **4 g q8h** (3 h infusion)\n- Approved for **cUTI, cIAI, HABP/VABP**\n- S/E: headache, diarrhoea, phlebitis, rarely seizures"
+   },
+   {
+    "c": "MDR-31",
+    "s": "Imipenem-relebactam",
+    "q": "**For imipenem-cilastatin-releba**\n**ctam, give:**\na What relebactam confers activity\nagainst\nb What it lacks\nc Approved indications\nd Its toxicity advantage\ne Side effects\nf The dose",
+    "a": "- Relebactam confers activity against **ESBL-E, KPC\nand AmpC**\n- **No MBL or OXA activity**\n- Approved for **cUTI, cIAI, HABP/VABP**\n- **Lower rates of nephrotoxicity** with imipenem +\nrelebactam\n- S/E: nausea, vomiting, diarrhoea, increased LFTs\n- Dose: **1 g q6h**"
+   },
+   {
+    "c": "MDR-32",
+    "s": "Eravacycline & plazomicin",
+    "q": "**For eravacycline and**\n**plazomicin, give for each:**\na The class or key property\nb The spectrum\nc The approved indication\nd The dose",
+    "a": "**ERAVACYCLINE**\nTetracycline compound,\nstable against **efflux\npumps and ribosomal\nprotection proteins**\nCovers **MRSA, VRE,\nESBL-E, CRE (incl. NDM\nstrains)**, Acinetobacter\nDose: **1 mg/kg q12h** (60\nmin infusion)\nS/E: nausea, vomiting\n**PLAZOMICIN**\nActivity against **CRE\n(KPC and MBL)**, MDR P.\naeruginosa, A. baumannii\n**Synergistic** with other\nagents against MDR\norganisms\nApproved for **cUTI**\nDose: **15 mg/kg q24h** (30\nmin infusion)",
+    "watch": "Eravacycline is one of the few agents active against NDM\nstrains - unusual, since NDM defeats most of this drug list."
+   },
+   {
+    "c": "MDR-33",
+    "s": "Cefiderocol",
+    "q": "**For cefiderocol, give:**\na The spectrum\nb Approved indications\nc What the CREDIBLE-CR trial\nshowed\nd The dose",
+    "a": "- Activity against **CRE (KPC and MBL), ESBL-E,\nMDR A. baumannii and P. aeruginosa**\n- Approved for **cUTI, HABP/VABP**\n- **CREDIBLE-CR RCT: clinical efficacy is doubtful**,\nbut it is approved for treatment\n- Dose: **2 g q8h** (3 h infusion)",
+    "watch": "Cefiderocol covers MBL - one of only two options in the\nMBL branch (MDR-12, MDR-15) - yet its own trial evidence is weak.\nBreadth of spectrum and strength of evidence are not the same\nthing."
+   },
+   {
+    "c": "MDR-34",
+    "s": "Sulbactam-durlobactam",
+    "q": "**For sulbactam-durlobactam,**\n**give:**\na The drug type\nb The ATTACK trial population\nc The comparator\nd The mortality result\ne The nephrotoxicity result",
+    "a": "- β-lactam / β-lactamase inhibitor combination;\n**recent FDA approval**\n- **ATTACK trial: 170** patients with HAP, VAP,\nbloodstream infections\n- Sulbactam-durlobactam **vs colistin**\n- Mortality **19%** with sulbactam-durlobactam vs **32%**\nwith colistin\n- Nephrotoxicity significantly lower: **13% vs 38%**"
+   },
+   {
+    "c": "MDR-35",
+    "s": "MBL summary",
+    "q": "**Sort the newer agents by MBL**\n**activity:**\na Which agents LACK MBL activity\nb Which agents RETAIN it\nc What is added to cover MBL\nwhen the agent lacks it",
+    "a": "**Agent** | **MBL activity**\nCeftazidime-avibactam | **NO** — add **aztreonam**\nMeropenem-vaborbactam | **NO**\nImipenem-relebactam | **NO** (also no OXA)\nCeftolozane-tazobactam | **NO** (also no CRE, no OXA)\n**Cefiderocol** | **YES**\n**Eravacycline** | **YES** (incl. NDM strains)\n**Plazomicin** | **YES**\n**Aztreonam-avibactam** | **YES** — stable vs NDM, IMP, VIM",
+    "watch": "This is the organising principle of the whole chapter. Nearly\nevery newer BL-BLI fails against MBL/NDM - which is why NDM\npredominance in India (MDR-07) matters so much clinically."
+   }
+  ],
+  "D04B": [
+   {
+    "c": "CAP-38",
+    "s": "Special situations",
+    "q": "**Build the empiric regimens for suspected Pseudomonas and suspected\nMRSA.**",
+    "a": "**Suspicion** | **Empirical antibiotic**\n**Pseudomonas** | Antipseudomonal β-lactam (pip-tazo, cefepime, imipenem, or meropenem) + ciprofloxacin OR levofloxacin 750 mg OR: β-lactam + azithro + aminoglycoside OR: β-lactam + quinolone + aminoglycoside\n**MRSA** | **Vancomycin** or **Linezolid**",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ "real_neet": [
+  {
+   "year": "2024",
+   "item": "MRSA with thrombocytopenia: vancomycin (linezolid lowers platelets)",
+   "topic": "MDR"
+  },
+  {
+   "year": "2025",
+   "item": "DTR Pseudomonas, colistin-sensitive: cefiderocol",
+   "topic": "MDR"
+  },
+  {
+   "year": "2025",
+   "item": "MRSA drug of choice: vancomycin",
+   "topic": "MDR"
+  }
+ ]
+}

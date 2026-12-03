@@ -1,0 +1,172 @@
+{
+ "verdict": "pass with fixes: no factual errors against IDSA 2024; 5 fixes bring in the IDSA 2026 update (NDM, Stenotrophomonas, DTR Pseudomonas pneumonia); rest are clarity and the requested Ambler letters",
+ "fixes": [
+  {
+   "card": "RS-03",
+   "field": "a",
+   "find": "(extended-spectrum β-lactamase; serine)",
+   "replace": "(extended-spectrum β-lactamase; Ambler class A, serine)",
+   "severity": "style",
+   "source": "Requested addition: Ambler class letters (Bush-Jacoby/Ambler classification; DocT explanations for L002 and L008 use 'class A/B/D')",
+   "reason": "Adds the class letter; ESBLs (TEM, SHV, CTX-M) are class A."
+  },
+  {
+   "card": "RS-03",
+   "field": "a",
+   "find": "**AmpC** (serine)",
+   "replace": "**AmpC** (class C, serine)",
+   "severity": "style",
+   "source": "Requested addition: Ambler class letters (Bush-Jacoby/Ambler classification; DocT explanations for L002 and L008 use 'class A/B/D')",
+   "reason": "AmpC is class C."
+  },
+  {
+   "card": "RS-03",
+   "field": "a",
+   "find": "(Klebsiella pneumoniae carbapenemase; serine)",
+   "replace": "(Klebsiella pneumoniae carbapenemase; class A, serine)",
+   "severity": "style",
+   "source": "Requested addition: Ambler class letters (Bush-Jacoby/Ambler classification; DocT explanations for L002 and L008 use 'class A/B/D')",
+   "reason": "KPC is class A."
+  },
+  {
+   "card": "RS-03",
+   "field": "a",
+   "find": "(New Delhi metallo-β-lactamase; zinc)",
+   "replace": "(New Delhi metallo-β-lactamase; class B, zinc)",
+   "severity": "style",
+   "source": "Requested addition: Ambler class letters (Bush-Jacoby/Ambler classification; DocT explanations for L002 and L008 use 'class A/B/D')",
+   "reason": "NDM is class B (metallo)."
+  },
+  {
+   "card": "RS-03",
+   "field": "a",
+   "find": "**OXA-48** (serine)",
+   "replace": "**OXA-48** (class D, serine)",
+   "severity": "style",
+   "source": "Requested addition: Ambler class letters (Bush-Jacoby/Ambler classification; DocT explanations for L002 and L008 use 'class A/B/D')",
+   "reason": "OXA-48 is class D."
+  },
+  {
+   "card": "RS-03",
+   "field": "a",
+   "find": "All β-lactams, carbapenems included",
+   "replace": "All β-lactams",
+   "severity": "style",
+   "source": "Density cap in BRIEF (~1,050 characters of answer JSON)",
+   "reason": "Trim to pay for the class letters; the 'same' line already says KPC is a carbapenemase."
+  },
+  {
+   "card": "RS-03",
+   "field": "a",
+   "find": "A **carbapenemase** is one that cuts carbapenems",
+   "replace": "A **carbapenemase** cuts carbapenems",
+   "severity": "style",
+   "source": "Density cap in BRIEF",
+   "reason": "Trim to pay for the class letters; meaning unchanged."
+  },
+  {
+   "card": "RS-03",
+   "field": "a",
+   "find": "The new inhibitor combinations",
+   "replace": "New inhibitor combinations",
+   "severity": "style",
+   "source": "Density cap in BRIEF",
+   "reason": "Trim to pay for the class letters; meaning unchanged."
+  },
+  {
+   "card": "RS-04",
+   "field": "trap.text",
+   "find": "Carbapenem-resistant Klebsiella in VAP:",
+   "replace": "Carbapenem-resistant Klebsiella in ventilator-associated pneumonia (VAP):",
+   "severity": "unclear",
+   "source": "I1 final.json uses 'VAP' but never expands it; BRIEF: no term before it is built",
+   "reason": "First use of VAP in I2; later cards (RS-05, RS-09, RS-13) rely on it."
+  },
+  {
+   "card": "RS-06",
+   "field": "a",
+   "find": "**Ceftazidime-avibactam + aztreonam**, or **cefiderocol**",
+   "replace": "**Ceftazidime-avibactam + aztreonam** (or aztreonam-avibactam as one product), or **cefiderocol**",
+   "severity": "outdated",
+   "source": "IDSA 2026 guidance on antimicrobial-resistant Gram-negative infections (Aug 2026; read through Guideline Central and ContagionLive summaries, primary idsociety.org page could not be opened)",
+   "reason": "IDSA 2026 adds aztreonam-avibactam for NDM-producing Enterobacterales with a slight preference over the two-drug pair; the route card should at least name it. Bank key (pair) stays first."
+  },
+  {
+   "card": "RS-08",
+   "field": "a",
+   "find": "A single aztreonam-avibactam product does the same job.",
+   "replace": "A single aztreonam-avibactam product does the same job; IDSA 2026 slightly prefers it where available. Banks key the two-drug pair.",
+   "severity": "outdated",
+   "source": "IDSA 2026 guidance on antimicrobial-resistant Gram-negative infections (Aug 2026; read through Guideline Central and ContagionLive summaries, primary idsociety.org page could not be opened)",
+   "reason": "The writer could not verify the 2026 update; it exists and states a slight preference for aztreonam-avibactam, with ceftazidime-avibactam + aztreonam still reasonable. DocT L008/G002 key the pair, so the pair stays the taught answer."
+  },
+  {
+   "card": "RS-09",
+   "field": "q",
+   "find": "e The pneumonia trial",
+   "replace": "e The pneumonia trial and the dose",
+   "severity": "style",
+   "source": "BRIEF: every part of the answer must be asked by the stem",
+   "reason": "Answer line e gives the dose and renal adjustment, which the stem did not ask."
+  },
+  {
+   "card": "RS-12",
+   "field": "a",
+   "find": "Ceftolozane-tazobactam **3 g 8-hourly** (I1).",
+   "replace": "Ceftolozane-tazobactam **3 g 8-hourly** (I1). IDSA 2026 favours it over ceftazidime-avibactam for pneumonia.",
+   "severity": "outdated",
+   "source": "IDSA 2026 guidance on antimicrobial-resistant Gram-negative infections (Aug 2026; read through Guideline Central and ContagionLive summaries, primary idsociety.org page could not be opened)",
+   "reason": "2026 update adds comparative data supporting ceftolozane-tazobactam for DTR Pseudomonas pneumonia. The three first-choice drugs and cefiderocol's place are otherwise unchanged in what I could read."
+  },
+  {
+   "card": "RS-13",
+   "field": "a",
+   "find": "minocycline or cefiderocol",
+   "replace": "minocycline (a tetracycline) or cefiderocol",
+   "severity": "unclear",
+   "source": "BRIEF: no term before it is built; I1 names tetracyclines and doxycycline only",
+   "reason": "Minocycline is first used here and again in RS-14 without a gloss."
+  },
+  {
+   "card": "RS-13",
+   "field": "a",
+   "find": "Meropenem + colistin as the pair.",
+   "replace": "Meropenem + colistin as the whole regimen for proven CRAB: no better than colistin alone (AIDA, OVERCOME trials).",
+   "severity": "unclear",
+   "source": "IDSA 2024/2026 CRAB section (polymyxin-meropenem without a third agent not suggested); AIDA 2018, OVERCOME 2022",
+   "reason": "As written, a flat 'never' sat next to rows that recommend sulbactam-durlobactam + a carbapenem and an empirical colistin-based combination. The rule is narrower: the two-drug pair for proven CRAB adds nothing."
+  },
+  {
+   "card": "RS-14",
+   "field": "a",
+   "find": "**TMP-SMX**; in severe infection add minocycline, levofloxacin or cefiderocol",
+   "replace": "**TMP-SMX**: the classic and bank answer",
+   "severity": "outdated",
+   "source": "IDSA 2026 guidance on antimicrobial-resistant Gram-negative infections (Aug 2026; read through Guideline Central and ContagionLive summaries, primary idsociety.org page could not be opened)",
+   "reason": "The 'add a second drug when severe' rule is the 2024 version. The 2026 update names cefiderocol alone as preferred for invasive infection; TMP-SMX stays as the classic/exam answer the brief asks for."
+  },
+  {
+   "card": "RS-14",
+   "field": "a",
+   "find": "Ceftazidime-avibactam + aztreonam",
+   "replace": "**Cefiderocol alone**: IDSA 2026 prefers it for invasive infection. Or aztreonam-avibactam + a second drug; minocycline, levofloxacin",
+   "severity": "outdated",
+   "source": "IDSA 2026 guidance on antimicrobial-resistant Gram-negative infections (Aug 2026; read through Guideline Central and ContagionLive summaries, primary idsociety.org page could not be opened)",
+   "reason": "2026: cefiderocol monotherapy preferred for invasive S. maltophilia (basis: susceptibility and animal data); aztreonam-avibactam, preferably with a second agent, is the alternative."
+  }
+ ],
+ "ok_cards": [
+  "RS-01",
+  "RS-02",
+  "RS-05",
+  "RS-07",
+  "RS-10",
+  "RS-11",
+  "RS-15",
+  "RS-16",
+  "RS-17",
+  "RS-18",
+  "RS-19"
+ ],
+ "notes": "GUIDELINE VERSION. A newer IDSA update exists: the 2026 guidance on antimicrobial-resistant Gram-negative infections (released Aug 2026). The writer's notes say it could not be verified; it is real. I could not open the primary idsociety.org page (permission prompt timed out: https://www.idsociety.org/practice-guideline/amr-guidance/), so the 2026 points below come from Guideline Central and ContagionLive summaries, not the full text. Changes that touch this section: (1) NDM: aztreonam-avibactam added with a slight preference over ceftazidime-avibactam + aztreonam; both reasonable (RS-06, RS-08 fixed; bank key unchanged). (2) Stenotrophomonas: cefiderocol alone preferred for invasive infection; aztreonam-avibactam, preferably with a second agent, as alternative (RS-14 fixed; TMP-SMX kept as classic/bank answer; where TMP-SMX now ranks in 2026 I could not read). (3) DTR Pseudomonas: data favouring ceftolozane-tazobactam over ceftazidime-avibactam for pneumonia (RS-12 one clause added). (4) CRAB: order unchanged; sulbactam-durlobactam + a carbapenem is the clear priority, alternatives only as a bridge; RS-13 already says this. Not confirmed from 2026 text and left on the 2024 wording: KPC order, OXA-48, the 9 g/day sulbactam dose, MBL-producing Pseudomonas, AmpC organism list (2026 adds Hafnia alvei as moderate risk; not needed), ESBL (2026 adds piperacillin-tazobactam as an alternative for complicated UTI only; the MERINO rule for bacteraemia stands). VERIFIED AND LEFT AS WRITTEN: MERINO 12.3% vs 3.7% 30-day mortality; ATTACK 19% vs 32% deaths and 13% vs 38% kidney injury (both arms had imipenem background); CREDIBLE-CR Acinetobacter subgroup 50% vs 18%; REPROVE non-inferiority in nosocomial pneumonia incl. VAP; cefiderocol 2 g 8-hourly over 3 h; ceftazidime-avibactam 2.5 g + aztreonam 2 g 8-hourly over 3 h together; ceftolozane-tazobactam 3 g 8-hourly; daptomycin 8-12 mg/kg for VRE bacteraemia; eight-drug DTR definition; VanA/VanB/VanC table (teicoplanin, D-Ala-D-Lac vs D-Ala-D-Ser, transferability, species, inducibility); MRSA map and its two real-NEET lines; IDSA/ATS 2016 VAP risk factors. BANK KEYS KEPT BUT QUALIFIED (writer's notes 1-9): all nine checked and agreed. Point 6 (Stenotrophomonas) is the only one changed, for the 2026 update. SOURCE-CARD CORRECTIONS: all agreed - AmpC organisms (E. cloacae, K. aerogenes, C. freundii) and AmpC is not an ESBL; OXA-48 is not the Acinetobacter enzyme (CRAB carries OXA-23/-24/-58 types, OXA-51 native); DTR by the eight-drug definition; cefiderocol remains an option outside the urinary tract; no polymyxin monotherapy taught for CRAB. REAL-NEET CLAIMS: only RS-12 and RS-16 traps and the section divider cite real NEET; all three items are in real_neet.json. L007's '2025 Recall' source is correctly labelled a DocT paper. No removals needed. TRAP 'FROM' LINES: all 13 checked against questions.json source, cohort and your_result; every cohort 0/null reads 'cohort % not available'. No option splits, no mnemonics found. RS-03 after the Ambler fixes: answer JSON is 1048 characters (was 1034), paid for by three small trims. The first cut-list entry ('Ambler class letters ... replaced') is now out of date and the notes paragraph 'GUIDELINE CHOICES' should say IDSA 2026 was checked; neither is card text, so no fix entry. NOT CHANGED, judgement calls: RS-17 trap says ceftaroline covers 'no Enterococcus' (it has some in-vitro E. faecalis activity, none useful and none against E. faecium; consistent with I1 BD-05). RS-15 'only ceftaroline binds PBP2a' ignores ceftobiprole, consistent with I1 BD-04. ARDS and COPD are used unexpanded in RS-05; left as known to the readers."
+}

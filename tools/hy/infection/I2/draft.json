@@ -1,0 +1,697 @@
+{
+ "section": {
+  "code": "I2",
+  "title": "Resistance: from enzyme to drug",
+  "why_here": "The real NEET-SS asked resistance three times in two years: MRSA with low platelets → vancomycin, because linezolid lowers platelets (2024); DTR Pseudomonas, colistin-sensitive → cefiderocol (2025); MRSA drug of choice → vancomycin (2025). DocT asks it as \"which enzyme, which drug\": NDM → ceftazidime-avibactam + aztreonam twice, CRAB → cefiderocol twice, β-lactamase as the Gram-negative mechanism three times. In GT9 HT left the VanA question blank and guessed the NDM and CRAB drugs; Naven got CRAB right on 1 Dec. This section builds how bugs resist, then the enzyme table, so each drug choice becomes a lookup and not a guess.",
+  "inside": [
+   "How bugs beat drugs",
+   "Gram-negative enzymes → drug",
+   "The hard non-fermenters",
+   "Resistant Gram-positives",
+   "Look-alikes"
+  ],
+  "facts_line": "21 DocT questions (15 library, 6 GT) · 3 real NEET-SS items (2024–25) · 19 cards"
+ },
+ "blocks": [
+  {
+   "title": "How bugs beat drugs",
+   "cards": [
+    {
+     "id": "RS-01",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Four ways to resist",
+     "q": "How a bug resists an antibiotic.\na What must a drug do to kill?\nb Which four mechanisms stop it?\nc Which one is commonest against β-lactams in Gram-negatives?\nd Where do resistance genes sit, and why does that matter?",
+     "a": [
+      "a **Get in, stay in, stay intact and bind its target.**",
+      "b **Enzyme**: the bug cuts the drug. **β-lactamases** cut β-lactams.",
+      "b **Changed target**: the drug no longer binds (MRSA, VRE). A variant is **bypass**: the bug uses a spare enzyme or pathway the drug cannot block.",
+      "b **Closed porin**: the drug cannot enter. **Efflux pump**: the drug enters normally and is actively pumped out. One pump can expel several drug classes.",
+      "c **β-lactamase production.**",
+      "d **Chromosome**: passed only to daughter cells. **Plasmid**: a small DNA ring that copies itself into other bacteria, even other species, so resistance spreads through a unit."
+     ],
+     "click": "A drug must get in, stay in, stay whole and bind; every resistant bug has blocked one of those four steps.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "RS-02",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "β-lactamases and their inhibitors",
+     "q": "β-lactamases.\na What does a β-lactamase do?\nb What are the two kinds of active site?\nc What is a β-lactamase inhibitor?\nd Which inhibitors are old and which are new?\ne What can no inhibitor block, and which drug escapes it?",
+     "a": [
+      "a It cuts the **β-lactam ring**, the part that binds the PBP. The cut drug is inert.",
+      "b **Serine** enzymes cut with a serine amino acid. **Metallo-β-lactamases (MBLs)** cut with a **zinc** ion.",
+      "c A second molecule given with the β-lactam. The enzyme binds the inhibitor instead, so the partner drug survives.",
+      "d Old: **clavulanate, tazobactam, sulbactam**. They block only the weaker serine enzymes.",
+      "d New: **avibactam** (with ceftazidime), **vaborbactam** (with meropenem), **relebactam** (with imipenem). They also block stronger serine enzymes.",
+      "e **Zinc enzymes**: every inhibitor in clinical use fits a serine site. Zinc enzymes cannot cut one β-lactam: **aztreonam**, a Gram-negative-only drug in a class of its own (monobactam)."
+     ],
+     "click": "An inhibitor is a decoy for serine enzymes, so a zinc enzyme ignores every inhibitor we have.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "RS-03",
+     "type": "compare",
+     "verb": "MAP",
+     "title": "The five enzymes",
+     "q": "The five β-lactamases to know: what does each cut, what still works, and where is it found?",
+     "a": {
+      "cols": [
+       "",
+       "Cuts",
+       "Still works",
+       "Found in"
+      ],
+      "same": "All are β-lactamases of Gram-negatives. A **carbapenemase** is one that cuts carbapenems: KPC, NDM, OXA-48.",
+      "rows": [
+       [
+        "**ESBL** (extended-spectrum β-lactamase; serine)",
+        "Penicillins, **cephalosporins including ceftriaxone**, aztreonam",
+        "**Carbapenems**",
+        "E. coli, Klebsiella; plasmid"
+       ],
+       [
+        "**AmpC** (serine)",
+        "Penicillins, ceftriaxone, ceftazidime; ignores old inhibitors",
+        "**Cefepime**, carbapenems",
+        "**Enterobacter cloacae, Klebsiella aerogenes, Citrobacter freundii**; chromosome"
+       ],
+       [
+        "**KPC** (Klebsiella pneumoniae carbapenemase; serine)",
+        "All β-lactams, carbapenems included",
+        "The new inhibitor combinations",
+        "Klebsiella; plasmid; USA"
+       ],
+       [
+        "**NDM** (New Delhi metallo-β-lactamase; zinc)",
+        "All β-lactams **except aztreonam**",
+        "Aztreonam, if protected (RS-08)",
+        "Klebsiella, E. coli; plasmid; **dominant in India**"
+       ],
+       [
+        "**OXA-48** (serine)",
+        "Penicillins and carbapenems; weak on cephalosporins",
+        "Ceftazidime-avibactam",
+        "Klebsiella; plasmid; India, Europe"
+       ]
+      ]
+     },
+     "why": "ESBL and AmpC stop short of carbapenems. The three carbapenemases do not, and NDM's zinc site also escapes every inhibitor (RS-02).",
+     "trap": {
+      "text": "\"Gram-negative sepsis resistant to β-lactams: which mechanism?\" **β-lactamase production.** The other options are true mechanisms written backwards: increased PBP affinity, lack of efflux pumps, enhanced permeability.",
+      "from": "DocT Critical Care Group Grand Test 1 · 79% right · DocT All India Mock 1 (2025) · 77% right · DocT GT 4 · 82% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "RS-04",
+     "type": "qa",
+     "verb": "MAP",
+     "title": "Reading the resistance names",
+     "q": "Resistance names.\na Names that say which drug has failed\nb CRE: its two mechanisms\nc Names that count how much has failed\nd DTR",
+     "a": [
+      "a **MRSA**: methicillin-resistant Staph. aureus. **VRE**: vancomycin-resistant Enterococcus. **CRE**: carbapenem-resistant Enterobacterales, the gut Gram-negatives. **CRAB**: carbapenem-resistant Acinetobacter baumannii.",
+      "b A **carbapenemase on a plasmid** (KPC, NDM, OXA-48): the usual cause in Klebsiella. Less often an ESBL or AmpC **plus a closed porin**; no carbapenemase is found.",
+      "c **MDR** (multidrug-resistant): resistant to drugs in **three or more classes**. **XDR**: only one or two classes still work. **PDR**: none works.",
+      "d **Difficult-to-treat resistance**: resistant to **every first-line β-lactam and fluoroquinolone**. Only reserve or toxic drugs remain."
+     ],
+     "why": "\"CRE\" says only that the carbapenem failed. The enzyme behind it picks the drug, so always ask the lab which carbapenemase.",
+     "trap": {
+      "text": "Carbapenem-resistant Klebsiella in VAP: keyed **acquisition of plasmid carbapenemases**. \"ESBL alone\" spares carbapenems. DocT calls porin loss a Pseudomonas and Acinetobacter route; in Klebsiella it works only together with an ESBL or AmpC.",
+      "from": "DocT All India Mock 1 (2025) · 71% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "RS-05",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Who carries a resistant bug",
+     "q": "Resistance risk: what does each clue in the history predict?",
+     "a": {
+      "rows": [
+       [
+        "**Antibiotics in the last 90 days** (IV above all)",
+        "The **strongest** risk factor for any MDR bug."
+       ],
+       [
+        "**5 days or more in hospital** before the infection; long ICU stay; invasive devices",
+        "Hospital flora have replaced the patient's own: MDR Gram-negatives, MRSA."
+       ],
+       [
+        "Known **colonisation** with an MDR bug; high local resistance rates",
+        "Cover that bug in the first regimen."
+       ],
+       [
+        "VAP that starts with **septic shock, ARDS or new dialysis**",
+        "Counts as MDR risk (IDSA/ATS 2016)."
+       ],
+       [
+        "**Bronchiectasis, cystic fibrosis**, severe COPD with repeated infections",
+        "**Pseudomonas**: it colonises damaged airways, returns each time and gathers resistance."
+       ],
+       [
+        "Age over 60, a 2-day ICU stay",
+        "Not risk factors alone. Mechanical ventilation adds risk, but less than prior antibiotics."
+       ]
+      ]
+     },
+     "why": "Antibiotics do not create resistance; they **select** it. Each course kills the susceptible flora and leaves the resistant bugs to take over.",
+     "trap": {
+      "text": "\"Most important risk factor for MDR infection in ICU\": **prior antibiotics within 90 days**, over mechanical ventilation, age above 60 and a 2-day ICU stay. Bronchiectasis with repeated resistant Gram-negative infections: **Pseudomonas**, over Acinetobacter and ESBL gut bugs.",
+      "from": "DocT Group Grand Test 2 · cohort % not available · DocT GT8 Q136 · cohort % not available · Naven right · HT guessed it"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Gram-negative enzymes → drug",
+   "cards": [
+    {
+     "id": "RS-06",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "Enzyme → drug",
+     "q": "Resistant gut Gram-negatives (E. coli, Klebsiella, Enterobacter): which drug for each enzyme?",
+     "a": {
+      "rows": [
+       [
+        "**ESBL**",
+        "**Carbapenem** (meropenem). Not piperacillin-tazobactam, even if it tests susceptible."
+       ],
+       [
+        "**AmpC** bug: Enterobacter cloacae, Klebsiella aerogenes, Citrobacter freundii",
+        "**Cefepime.** Not ceftriaxone."
+       ],
+       [
+        "**KPC**",
+        "**Meropenem-vaborbactam or ceftazidime-avibactam.** Imipenem-relebactam also works."
+       ],
+       [
+        "**OXA-48**",
+        "**Ceftazidime-avibactam.** Vaborbactam and relebactam do not block it."
+       ],
+       [
+        "**NDM** or another zinc enzyme",
+        "**Ceftazidime-avibactam + aztreonam**, or **cefiderocol**, a cephalosporin that enters through the bug's iron channels (RS-11)."
+       ],
+       [
+        "No new β-lactam is active or available",
+        "A **polymyxin** (colistin) with a second drug. Last resort: more kidney injury and more deaths than the new drugs."
+       ]
+      ]
+     },
+     "why": "Match the inhibitor to the enzyme (RS-02). Avibactam blocks KPC and OXA-48; vaborbactam and relebactam block only KPC; nothing blocks zinc.",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "RS-07",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "ESBL and AmpC: when the report misleads",
+     "q": "ESBL and AmpC.\na How does an ESBL look on the report?\nb Drug for ESBL bacteraemia\nc The trial\nd Why does piperacillin-tazobactam fail?\ne What goes wrong with AmpC bugs?\nf Drug for AmpC bugs",
+     "a": [
+      "a **Ceftriaxone resistant, carbapenem susceptible.** Piperacillin-tazobactam often tests susceptible.",
+      "b **Meropenem.** Not piperacillin-tazobactam, cefepime or ceftriaxone.",
+      "c **MERINO (2018)**: ceftriaxone-resistant E. coli or Klebsiella in blood. 30-day deaths **12.3% on piperacillin-tazobactam vs 3.7% on meropenem**.",
+      "d Tazobactam is overwhelmed by a heavy bacterial load or a second enzyme.",
+      "e The AmpC gene **switches on during β-lactam treatment**. Ceftriaxone tests susceptible on day 1 and fails within days.",
+      "f **Cefepime**: AmpC cuts it poorly. A carbapenem if cefepime tests resistant."
+     ],
+     "why": "Both enzymes cut ceftriaxone and spare carbapenems. AmpC also spares cefepime; ESBL does not (RS-03).",
+     "trap": {
+      "text": "ESBL Klebsiella bacteraemia with shock, already on piperacillin-tazobactam: **escalate to meropenem**. Continuing it is the lure when it tests susceptible. Tigecycline is not a blood drug; ceftriaxone is cut by the ESBL.",
+      "from": "DocT GT 5 · 76% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "RS-08",
+     "type": "ladder",
+     "verb": "TRACE",
+     "title": "NDM: why aztreonam is added",
+     "q": "NDM-producing Klebsiella: trace the reasoning behind ceftazidime-avibactam plus aztreonam, step by step.",
+     "a": {
+      "steps": [
+       "NDM is a **zinc** enzyme. It cuts every β-lactam **except aztreonam**.",
+       "**No inhibitor blocks zinc.** Ceftazidime-avibactam alone fails; so does meropenem-vaborbactam.",
+       "Aztreonam alone also fails: NDM bugs nearly always carry an **ESBL or AmpC as well**, and those cut aztreonam.",
+       "**Avibactam blocks the ESBL and AmpC.** Aztreonam survives and kills. Ceftazidime is only avibactam's carrier.",
+       "Give the two **at the same time**, 8-hourly, each over 3 hours: ceftazidime-avibactam 2.5 g + aztreonam 2 g. A single aztreonam-avibactam product does the same job.",
+       "Alternative: **cefiderocol** alone (RS-11)."
+      ]
+     },
+     "why": "Aztreonam is the one β-lactam a zinc site cannot cut (RS-02). Avibactam guards it from the serine enzymes that travel with NDM.",
+     "trap": {
+      "text": "NDM Klebsiella in blood: **ceftazidime-avibactam + aztreonam**. Ceftazidime-avibactam alone and meropenem-vaborbactam alone both fail against zinc. High-dose tigecycline gives poor blood levels.",
+      "from": "DocT Group Grand Test 4 · cohort % not available · DocT GT9 Q115 · cohort % not available · HT guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "RS-09",
+     "type": "qa",
+     "verb": "DISCRIMINATE",
+     "title": "Ceftazidime-avibactam: true or false",
+     "q": "Ceftazidime-avibactam.\na What is it?\nb How does avibactam bind the enzyme?\nc Which enzymes does it cover?\nd What does it miss?\ne The pneumonia trial",
+     "a": [
+      "a **Ceftazidime** (a 3rd-generation cephalosporin with Pseudomonas cover) + **avibactam**, a new inhibitor that is not itself a β-lactam.",
+      "b **Reversibly.** The enzyme does not cut it; it comes off intact and blocks again. The old inhibitors are destroyed as they block.",
+      "c **ESBL, AmpC, KPC and OXA-48.**",
+      "d **Zinc enzymes** (NDM and its relatives VIM and IMP), Acinetobacter, **Gram-positives and anaerobes**.",
+      "e **REPROVE**: **non-inferior to meropenem** in hospital-acquired pneumonia, VAP included. Dose 2.5 g 8-hourly; reduce in renal failure."
+     ],
+     "why": "Avibactam fits serine sites only (RS-02), so its cover ends where zinc begins.",
+     "trap": {
+      "text": "True statement: **non-inferior to meropenem in trials of hospital and ventilator pneumonia**. False: \"active against metallo-β-lactamase producers\", \"binds irreversibly via hydrolysis\", \"strong Gram-positive and anaerobic activity\".",
+      "from": "DocT GT 2 · cohort % not available"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "The hard non-fermenters",
+   "cards": [
+    {
+     "id": "RS-10",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Non-fermenters: each resists its own way",
+     "q": "The resistant non-fermenters.\na Why do the new inhibitor combinations often fail here?\nb How does Pseudomonas resist?\nc How does Acinetobacter resist?\nd What are Stenotrophomonas and Burkholderia cepacia born with?",
+     "a": [
+      "a They were built against gut-bug enzymes. Non-fermenters also use **porins, pumps and enzymes of their own**.",
+      "b It closes the porin that admits carbapenems, runs **efflux pumps** and overproduces its own AmpC. Often no carbapenemase is found.",
+      "c **CRAB** makes its own OXA carbapenemases (not OXA-48), sometimes NDM, and closes porins. **Avibactam, vaborbactam and relebactam do not block its enzymes.**",
+      "c One old inhibitor, **sulbactam**, kills Acinetobacter directly by binding its PBPs.",
+      "d **Stenotrophomonas**: a built-in zinc enzyme, so carbapenems never work (I1). **B. cepacia**, a water bug of damaged lungs and lines: born resistant to **colistin and aminoglycosides**."
+     ],
+     "click": "For a resistant gut bug you ask which enzyme; for a non-fermenter you ask which bug, because each one has its own drug.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "RS-11",
+     "type": "qa",
+     "verb": "TRACE",
+     "title": "Cefiderocol",
+     "q": "Cefiderocol.\na How does it get in?\nb Which enzymes cut it?\nc What does it cover and miss?\nd Where is it the answer?\ne Its weak point\nf Dose",
+     "a": [
+      "a It carries an iron-binding side chain (a **siderophore**). The bug pulls it in through its **iron transport channels**, past closed porins.",
+      "b Very few: it resists **serine and zinc enzymes** alike.",
+      "c Covers resistant Gram-negatives: CRE, DTR Pseudomonas, CRAB, Stenotrophomonas. **No Gram-positives, no anaerobes.**",
+      "d **Zinc-enzyme (NDM) bugs**, and any resistant Gram-negative once the new inhibitor combinations have failed.",
+      "e **CRAB.** In the CREDIBLE-CR trial, Acinetobacter patients died more often on cefiderocol than on best available therapy (50% vs 18%). In CRAB, pair it with a second drug.",
+      "f **2 g 8-hourly, each dose over 3 hours.**"
+     ],
+     "why": "Closed porins and inhibitor-proof enzymes do not stop a drug that enters by another door and is hard to cut (RS-01).",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "RS-12",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "DTR Pseudomonas",
+     "q": "DTR Pseudomonas.\na Definition\nb First-choice drugs\nc The pneumonia dose\nd Place of cefiderocol\ne Place of colistin\nf Pseudomonas with a zinc enzyme",
+     "a": [
+      "a Resistant to **all** of: piperacillin-tazobactam, ceftazidime, cefepime, aztreonam, meropenem, imipenem, ciprofloxacin and levofloxacin.",
+      "b **Ceftolozane-tazobactam, ceftazidime-avibactam or imipenem-relebactam**, one drug, once it tests active. Ceftolozane is a cephalosporin that resists Pseudomonas AmpC and pumps.",
+      "c Ceftolozane-tazobactam **3 g 8-hourly** (I1).",
+      "d **Next in line** when those three are resistant or unavailable. **Ahead of colistin** whenever both are offered.",
+      "e **Last resort**, even when it tests susceptible: kidney injury, poor lung levels, unreliable testing. Still usable for bladder infection.",
+      "f **Cefiderocol.** No inhibitor blocks zinc."
+     ],
+     "why": "Pseudomonas resists by porin, pump and AmpC (RS-10). Ceftolozane resists those; cefiderocol enters through the iron channels instead.",
+     "trap": {
+      "text": "Real NEET 2025: DTR Pseudomonas, reported **colistin-sensitive**: the answer was **cefiderocol**. A susceptible colistin result does not make colistin the drug; a new β-lactam is chosen first.",
+      "from": "NEET-SS 2025"
+     },
+     "plus": false
+    },
+    {
+     "id": "RS-13",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "CRAB: which drug when",
+     "q": "Carbapenem-resistant Acinetobacter (CRAB): what do you do in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Grown from the airway, **no signs of infection**",
+        "**Colonisation.** Do not treat; isolate the patient."
+       ],
+       [
+        "Proven infection",
+        "**Sulbactam-durlobactam + a carbapenem.** Durlobactam is a new inhibitor that shields sulbactam from CRAB's OXA enzymes."
+       ],
+       [
+        "That drug is not available",
+        "**High-dose ampicillin-sulbactam** (9 g of sulbactam a day) **+ a second drug**: polymyxin B, minocycline or cefiderocol."
+       ],
+       [
+        "The options are new inhibitor combinations, an aminoglycoside and cefiderocol",
+        "**Cefiderocol**: the only one with CRAB activity."
+       ],
+       [
+        "**Empirical** choice: VAP with septic shock, a recent carbapenem, and a unit with high CRAB rates",
+        "**Colistin-based combination.** Not meropenem alone, not piperacillin-tazobactam."
+       ],
+       [
+        "Never",
+        "A single drug for severe infection. Meropenem + colistin as the pair. Ceftolozane-tazobactam or meropenem-vaborbactam."
+       ]
+      ]
+     },
+     "why": "Sulbactam kills Acinetobacter; the other new inhibitors do not touch its enzymes (RS-10). ATTACK trial, sulbactam-durlobactam vs colistin: deaths 19% vs 32%, kidney injury 13% vs 38%.",
+     "trap": {
+      "text": "CRAB pneumonia resistant to ceftazidime-avibactam and meropenem-vaborbactam: keyed **cefiderocol**. Ceftolozane-tazobactam is a Pseudomonas drug, meropenem-vaborbactam a KPC drug, plazomicin an aminoglycoside. DocT calls cefiderocol the drug of choice; current guidance puts sulbactam-based pairs first.",
+      "from": "DocT Group GT 1 Dec Q95 · 74% right · Naven right · DocT GT9 Q143 · cohort % not available · HT guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "RS-14",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Stenotrophomonas vs Burkholderia cepacia",
+     "q": "Compare Stenotrophomonas maltophilia with Burkholderia cepacia: typical patient, born resistance, first drug and alternatives.",
+     "a": {
+      "cols": [
+       "",
+       "Stenotrophomonas",
+       "B. cepacia"
+      ],
+      "same": "Both are water bugs that infect ventilated lungs and lines. Both resist most β-lactams. **TMP-SMX is the classic first drug for both.**",
+      "rows": [
+       [
+        "Typical patient",
+        "Long ICU stay **on a carbapenem**",
+        "Cystic fibrosis; contaminated fluids; lines and valves"
+       ],
+       [
+        "Born resistant to",
+        "**Carbapenems**, aminoglycosides",
+        "**Colistin**, aminoglycosides"
+       ],
+       [
+        "First drug",
+        "**TMP-SMX**; in severe infection add minocycline, levofloxacin or cefiderocol",
+        "**TMP-SMX**"
+       ],
+       [
+        "Alternatives",
+        "Ceftazidime-avibactam + aztreonam",
+        "**Meropenem**, ceftazidime, minocycline"
+       ],
+       [
+        "Bank answer",
+        "TMP-SMX",
+        "\"Carbapenems, TMP-SMX\""
+       ]
+      ]
+     },
+     "why": "Stenotrophomonas carries a zinc carbapenemase, so meropenem selects it. B. cepacia has none, so meropenem still works (RS-10).",
+     "trap": {
+      "text": "B. cepacia endocarditis: keyed **carbapenems, TMP-SMX**. Colistin and an aminoglycoside are wrong because it is born resistant to both. A fluoroquinolone is only a back-up.",
+      "from": "DocT GT 6 · 88% right"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Resistant Gram-positives",
+   "cards": [
+    {
+     "id": "RS-15",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Gram-positives rebuild the target",
+     "q": "Resistant Gram-positives.\na How does vancomycin work?\nb How does MRSA resist β-lactams?\nc How does VRE resist vancomycin?\nd What are VISA and VRSA?",
+     "a": [
+      "a It grips the **D-Ala-D-Ala** end of the wall's building block, so the wall cannot be cross-linked. **Teicoplanin** is its sister drug; both are glycopeptides.",
+      "b The **mecA** gene makes a new PBP, **PBP2a**, that β-lactams cannot bind. Only ceftaroline binds it.",
+      "c **van genes** (vanA, vanB) rebuild the end as **D-Ala-D-Lac**. Vancomycin grips it about 1,000 times more weakly.",
+      "d **VISA** (vancomycin-intermediate Staph. aureus): a **thickened wall** soaks up the drug; no van gene. **VRSA**: Staph. aureus that has picked up vanA. Both are rare."
+     ],
+     "click": "No enzyme cuts the drug here; the bug rebuilds the part the drug grips, so the answer is a drug with a different target.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "RS-16",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "MRSA: which drug when",
+     "q": "MRSA: which drug in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Serious MRSA infection, nothing else stated",
+        "**Vancomycin**: the drug of choice. Teicoplanin is the alternative glycopeptide."
+       ],
+       [
+        "**Pneumonia**",
+        "Vancomycin or **linezolid**. **Never daptomycin.**"
+       ],
+       [
+        "**Low platelets**",
+        "**Vancomycin.** Linezolid lowers platelets further."
+       ],
+       [
+        "Bacteraemia or endocarditis with vancomycin failing, or MIC 2 or more",
+        "**High-dose daptomycin.** If the lungs are also infected: linezolid or ceftaroline."
+       ],
+       [
+        "Kidney injury; or the patient takes an SSRI",
+        "Kidney: linezolid (lung) or daptomycin (blood). SSRI: avoid linezolid."
+       ],
+       [
+        "MRSA not found; MSSA grown",
+        "Stop the MRSA drug. MSSA: **cefazolin or cloxacillin**, which kill faster than vancomycin."
+       ]
+      ]
+     },
+     "why": "All these drugs avoid PBP2a (RS-15). Their fingerprints (I1) choose between them: linezolid hits marrow, daptomycin is inactivated by surfactant, vancomycin hits the kidney.",
+     "trap": {
+      "text": "Real NEET 2024: MRSA with thrombocytopenia: **vancomycin**, because linezolid lowers platelets. Real NEET 2025: MRSA drug of choice: **vancomycin**. DocT's version offers ceftriaxone, amoxicillin-clavulanate and piperacillin-tazobactam: all β-lactams, none binds PBP2a.",
+      "from": "NEET-SS 2024 · NEET-SS 2025 · DocT 2025 Recall paper · cohort % not available"
+     },
+     "plus": false
+    },
+    {
+     "id": "RS-17",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "VRE: which drug when",
+     "q": "Vancomycin-resistant Enterococcus (VRE): what is the rule in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Which species",
+        "Nearly always **E. faecium**, which also resists ampicillin."
+       ],
+       [
+        "**Bacteraemia or endocarditis**",
+        "**High-dose daptomycin** (8–12 mg/kg): it kills the bug."
+       ],
+       [
+        "Urine, abdomen or wound; or daptomycin cannot be used",
+        "**Linezolid**: it only halts growth, but reaches tissues well."
+       ],
+       [
+        "The isolate tests ampicillin-susceptible (usually E. faecalis)",
+        "**Ampicillin** still works."
+       ],
+       [
+        "Teicoplanin tests susceptible (the VanB type, RS-19)",
+        "Daptomycin or linezolid are still preferred: resistance to teicoplanin can appear on treatment."
+       ],
+       [
+        "Never",
+        "**Any cephalosporin, ceftaroline included** (I1). Tigecycline for blood. Ampicillin for E. faecium."
+       ]
+      ]
+     },
+     "why": "The rebuilt wall end defeats only the glycopeptides (RS-15). Daptomycin hits the membrane and linezolid the ribosome.",
+     "trap": {
+      "text": "VRE faecium in blood with septic shock: **daptomycin**. Ampicillin fails against E. faecium. Tigecycline gives low blood levels. Ceftaroline covers MRSA but no Enterococcus.",
+      "from": "DocT Antimicrobials · 58% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Look-alikes",
+   "cards": [
+    {
+     "id": "RS-18",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "KPC vs NDM vs OXA-48",
+     "q": "Compare the three carbapenemases: active site, what each new drug does, and where each is common.",
+     "a": {
+      "cols": [
+       "",
+       "KPC",
+       "NDM",
+       "OXA-48"
+      ],
+      "same": "All are plasmid carbapenemases of Klebsiella and E. coli. The report reads CRE for all three; only an enzyme test tells them apart.",
+      "rows": [
+       [
+        "Active site",
+        "Serine",
+        "**Zinc**",
+        "Serine"
+       ],
+       [
+        "Ceftazidime-avibactam",
+        "**Works**",
+        "**Fails alone**",
+        "**Works**"
+       ],
+       [
+        "Meropenem-vaborbactam, imipenem-relebactam",
+        "**Work**",
+        "Fail",
+        "**Fail**"
+       ],
+       [
+        "Aztreonam",
+        "Cut",
+        "**Not cut**; needs avibactam against the ESBL carried with it",
+        "Not cut by OXA-48, but usually cut by an ESBL carried with it"
+       ],
+       [
+        "Cefiderocol",
+        "Works; alternative",
+        "**Works; a first choice**",
+        "Works; alternative"
+       ],
+       [
+        "Where common",
+        "USA",
+        "**India**",
+        "India, Europe"
+       ]
+      ]
+     },
+     "why": "Avibactam fits every serine carbapenemase; vaborbactam and relebactam fit KPC only; nothing fits zinc (RS-02).",
+     "trap": {
+      "text": "The NDM stem lists the KPC answer (meropenem-vaborbactam alone) and the OXA-48 answer (ceftazidime-avibactam alone) as options. Read the enzyme first; only the aztreonam combination fits zinc.",
+      "from": "DocT GT9 Q115 · cohort % not available · HT guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "RS-19",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "VanA vs VanB vs VanC",
+     "q": "Compare the three vancomycin-resistance types of Enterococcus: vancomycin, teicoplanin, wall change, gene and species.",
+     "a": {
+      "cols": [
+       "",
+       "VanA",
+       "VanB",
+       "VanC"
+      ],
+      "same": "All rebuild the D-Ala-D-Ala end, so vancomycin grips poorly.",
+      "rows": [
+       [
+        "Vancomycin",
+        "**High-level resistance** (MIC 64 or more)",
+        "Resistant; level varies",
+        "Low-level resistance"
+       ],
+       [
+        "Teicoplanin",
+        "**Resistant**",
+        "**Susceptible**",
+        "Susceptible"
+       ],
+       [
+        "New wall end",
+        "D-Ala-D-Lac",
+        "D-Ala-D-Lac",
+        "D-Ala-D-Ser"
+       ],
+       [
+        "Gene",
+        "**Plasmid; transferable**",
+        "Chromosome or plasmid; transferable",
+        "Chromosome; **not transferable**"
+       ],
+       [
+        "Species",
+        "E. faecium, E. faecalis",
+        "E. faecium, E. faecalis",
+        "E. gallinarum, E. casseliflavus: born with it"
+       ]
+      ]
+     },
+     "why": "Vancomycin switches on the VanB genes but teicoplanin does not, so teicoplanin still works. Both drugs switch on VanA.",
+     "trap": {
+      "text": "Enterococcus faecium, vancomycin MIC above 64, teicoplanin resistant: **VanA**. VanB leaves teicoplanin active. VanC is low-level and not transferable. VISA is a Staph. aureus wall change, not an Enterococcus gene.",
+      "from": "DocT GT9 Q127 · cohort % not available · HT left it blank · DocT All India Mock 1 (2025) · 41% right"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "I2-L001": "RS-19",
+  "I2-L002": "RS-04",
+  "I2-L003": "RS-13",
+  "I2-L004": "RS-05",
+  "I2-L005": "RS-13",
+  "I2-L006": "RS-07",
+  "I2-L007": "RS-16",
+  "I2-L008": "RS-08",
+  "I2-L009": "RS-09",
+  "I2-L010": "RS-14",
+  "I2-L011": "RS-01 (trap on RS-03)",
+  "I2-L012": "RS-05",
+  "I2-L013": "RS-17",
+  "I2-L014": "RS-01 (trap on RS-03)",
+  "I2-L015": "RS-01 (trap on RS-03)",
+  "I2-G001": "RS-13",
+  "I2-G002": "RS-08",
+  "I2-G003": "RS-19",
+  "I2-G004": "RS-13",
+  "I2-G005": "RS-05",
+  "I2-G006": "RS-01"
+ },
+ "cut": [
+  "Ambler class letters (A, B, C, D): replaced by the one split that explains drug choice, serine vs zinc. No question in this set asks a class letter; DocT explanations use them, so the checker may want '(class B)' added to NDM in RS-03.",
+  "Minor enzyme names (TEM, SHV, CTX-M, GES, GIM, OXA-23/-51 by number) and the Enterobacterales family tree (CCM06 MDR-03, MDR-05): not asked. VIM and IMP appear once, in RS-09, because the L009 explanation names them.",
+  "Epidemiology numbers (CCM06 MDR-01, MDR-02: carbapenem-resistance rates; ICMR figures from the old page) and the NDM-1 history (2009, Swedish traveller, EDTA inhibition; MDR-07): not asked.",
+  "Carbapenemase detection (CCM06 MDR-10: phenotypic vs PCR, Carba NP), reading a culture report in six steps, rapid panels (MALDI-TOF, BioFire) and colistin testing by broth microdilution from the old page: no question here; a lab-methods card would be the first to add if a later section needs it.",
+  "MIC breakpoints (CCM06 MDR-14 aztreonam, MDR-20 Acinetobacter) and the CCM07 MIC material that I1 deferred: no I2 question needs them.",
+  "CRE with no carbapenemase (ertapenem resistant, meropenem susceptible → extended-infusion meropenem): the mechanism is in RS-04; the drug rule was dropped from RS-06 to keep the polymyxin last-resort row.",
+  "Dose and toxicity tables for every reserve drug (CCM06 MDR-24 to MDR-26, MDR-29 to MDR-32): kept only the doses a stem could ask (ceftazidime-avibactam + aztreonam, cefiderocol, sulbactam 9 g/day, ceftolozane-tazobactam 3 g). Dropped: eravacycline, plazomicin (appears only as a wrong option, explained in the RS-13 trap), minocycline and tigecycline doses, colistin and polymyxin B loading doses and the colistin-vs-polymyxin B handling.",
+  "Trial detail beyond the headline: MERINO size, ATTACK design (kept deaths and kidney injury only), CREDIBLE-CR overall figures, APEKS-NP, observational data for ceftazidime-avibactam + aztreonam, resistance-emergence rates on each KPC drug.",
+  "DTR Pseudomonas by urinary site (CCM06 MDR-18: single-dose aminoglycoside for cystitis): only 'colistin still usable for bladder infection' is kept.",
+  "CRAB sterile vs non-sterile site algorithm with devices (CCM06 MDR-21): reduced to the colonisation row in RS-13; device rules belong to I3. NDM-CRAB and post-transplant branches from the old page: not asked.",
+  "Durations of therapy (CCM06 MDR-27): I1 BD-23 and I3.",
+  "Full IDSA/ATS VAP MDR risk list with empirical regimens (and CCM D04B CAP-38 Pseudomonas/MRSA empirical pairs): RS-05 keeps the risk factors; the regimens belong to I3/I4.",
+  "Separate vancomycin vs linezolid vs daptomycin compare table: I1 BD-14 already is that table. RS-16 gives the by-situation map and points back to it.",
+  "MRSA extras: community vs hospital strains, oral drugs for skin infection (TMP-SMX, clindamycin, doxycycline), decolonisation, vancomycin trough vs AUC (I1 BD-08): not asked.",
+  "VRE extras: VanD/E/G types, quinupristin-dalfopristin, oritavancin, VRE screening and isolation: not asked.",
+  "All tricks, chants and mnemonics on the old page (and its 'IDSA 2026' ordering of drugs): dropped as instructed."
+ ],
+ "notes": "OUT OF SCOPE: none. All 21 questions (15 library, 6 GT) map to an I2 card. L011, L014 and L015 are answered by the foundation RS-01; their trap sits on RS-03 because foundations carry no trap.\n\nBANK KEYS OVERRULED: none.\n\nBANK KEYS KEPT BUT QUALIFIED:\n1. I2-L005 / G001 / G004 (RS-13). Key cefiderocol stands: of the four options only cefiderocol has CRAB activity. DocT's takeaway calls it 'the drug of choice for CRAB'. IDSA 2024 prefers sulbactam-durlobactam + a carbapenem, then high-dose ampicillin-sulbactam + a second agent, and keeps cefiderocol for refractory cases inside a combination (CREDIBLE-CR: 50% vs 18% deaths in the Acinetobacter subgroup). The card teaches the current order and names the bank key. The stem's 'resistant to ceftazidime-avibactam and meropenem-vaborbactam' is no real information: neither has CRAB activity anyway.\n2. Real NEET 2025 'DTR Pseudomonas, colistin-sensitive → cefiderocol' (RS-12). IDSA 2024 lists ceftolozane-tazobactam, ceftazidime-avibactam and imipenem-relebactam first and cefiderocol as the alternative. The recall gives no options; the card teaches the three first, cefiderocol next, and 'cefiderocol ahead of colistin whenever both are offered', which fits the recalled answer.\n3. I2-L010 (RS-14). Key 'Carbapenems, TMP-SMX' stands. Standard texts put TMP-SMX first and meropenem, ceftazidime or minocycline as alternatives; levofloxacin is also an accepted alternative, so option C is weaker rather than false. DocT's explanation ('belongs to Pseudomonas group') is loose. Colistin and aminoglycoside are wrong for intrinsic resistance.\n4. I2-L003 (RS-13). Key colistin-based combination stands for empirical VAP with shock, prior meropenem and high CRAB prevalence (DocT cites the IJCCM 2024 antibiotic guideline; IDSA/ATS 2016 also allows a polymyxin where it is the only active class). IDSA 2024 covers targeted therapy, where colistin is a partner, not the backbone. Both are on the card as separate rows.\n5. I2-L002 (RS-04). Key stands. DocT says porin loss is 'not the primary mechanism in Enterobacteriaceae'. True for Klebsiella, but ESBL or AmpC plus porin loss is the second recognised CRE mechanism (also in CCM06 MDR-09), so the card teaches both.\n6. Stenotrophomonas (RS-14, no question in this set). The brief asks for TMP-SMX. IDSA 2024 advises two agents (TMP-SMX, minocycline, levofloxacin, cefiderocol) or ceftazidime-avibactam + aztreonam for moderate to severe infection. Card: TMP-SMX first, add a second drug when severe.\n7. I2-L013 (RS-17). Key daptomycin stands. The stem's patient was admitted with pneumonia, but the infection treated is the bacteraemia; the card states daptomycin for blood and high dose (8–12 mg/kg).\n8. I2-L001 / G003: stem writes the MIC as 'mg/mL'; the unit is mg/L. I2-L007: the explanation letters its options A, C, D; key C stands.\n9. I2-L009 (RS-09): avibactam binding is covalent but reversible and without hydrolysis; the card says 'reversibly, not cut'.\n\nSOURCE CARDS CORRECTED WHILE REUSING (CCM06): MDR-08 labels AmpC as '(ESBL)' and MDR-11 lists AmpC pathogens as E. coli, A. baumannii, Klebsiella with piperacillin-tazobactam among drugs it resists; the card uses the IDSA AmpC organisms (E. cloacae, K. aerogenes, C. freundii). MDR-12 places OXA-48 in Acinetobacter; CRAB carries OXA-23/-24/-51 types, so RS-10 says 'its own OXA carbapenemases (not OXA-48)'. MDR-17 defines DTR by five drug groups; RS-12 uses the eight-drug definition (Kadri 2018, IDSA). MDR-18 says cefiderocol drops out outside the urinary tract; IDSA 2024 keeps it as the alternative there. MDR-22 allows polymyxin B alone for mild CRAB; RS-13 says no single drug for severe infection and does not teach monotherapy.\n\nGUIDELINE CHOICES: IDSA 2024 guidance throughout, as the brief directs. Naven's old page cites an 'IDSA 2026' update (fixed aztreonam-avibactam preferred for NDM, meropenem-vaborbactam ranked first for KPC, cefiderocol alone for Stenotrophomonas). I could not verify it and did not use its ordering; the only trace is one line in RS-08 that a single aztreonam-avibactam product exists (approved EU 2024, US 2025). MERINO figures: 23/187 (12.3%) vs 7/191 (3.7%). ATTACK: 19% vs 32% mortality, 13% vs 38% nephrotoxicity. MDR/XDR/PDR follow Magiorakos 2012 (MDR: non-susceptible to at least one agent in three or more categories).\n\nTERMS BUILT FOR LATER SECTIONS, with the card that builds each: β-lactamase, inhibitor, serine vs zinc/metallo (MBL), aztreonam (RS-02); ESBL, AmpC, carbapenemase, KPC, NDM, OXA-48 (RS-03); MRSA, VRE, CRE, CRAB, MDR, XDR, PDR, DTR (RS-04); cefiderocol (glossed in RS-06, built in RS-11); ceftolozane-tazobactam and DTR Pseudomonas (RS-12); sulbactam (RS-10) and sulbactam-durlobactam (RS-13); D-Ala-D-Ala, mecA/PBP2a, van genes, VISA, VRSA (RS-15). Colonisation is used in RS-05 and RS-13 in its plain sense (I1 BD-20 uses it too); I3 should define it formally.\n\nFORM NOTES: foundations RS-01, RS-02, RS-10, RS-15 open blocks 1, 3 and 4; block 2 leans on RS-02/RS-03 and block 5 on all of them. Traps appear only where a real question shows one; RS-06 and RS-11 have none. No option splits are claimed. Cohort 0 or null is written 'cohort % not available'. Plus cards: RS-09 (single trial question) and RS-14 (B. cepacia, 88% right, one question). 19 cards against a 12–14 budget: the overage is the four foundations plus the three look-alike/route cards the brief names; first candidates to fold if the count must drop are RS-09 (into RS-18 as a trap) and RS-04 (into RS-03's 'same' line)."
+}
