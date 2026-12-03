@@ -1,0 +1,309 @@
+{
+ "verdict": "pass with fixes: 2 errors, 3 outdated, 7 unclear, 20 style. No bank key needs overruling; the writer's 19 qualified keys and 9 source-card corrections all check out. Guideline numbers are correct apart from the items fixed.",
+ "fixes": [
+  {
+   "card": "SECTION",
+   "field": "section.why_here",
+   "find": "CoNS in line infection",
+   "replace": "coagulase-negative staphylococci in line infection",
+   "severity": "style",
+   "source": "BRIEF.md (no term before it is built)",
+   "reason": "CoNS is first defined on IU-07; the divider comes before it."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.why_here",
+   "find": "no PEP after an HCV needlestick",
+   "replace": "no post-exposure prophylaxis after a hepatitis C needlestick",
+   "severity": "style",
+   "source": "BRIEF.md (no term before it is built)",
+   "reason": "PEP is first defined on IU-23."
+  },
+  {
+   "card": "IU-02",
+   "field": "q",
+   "find": "early route, late route and what prevention targets",
+   "replace": "early route, late route, rare route and what prevention targets",
+   "severity": "style",
+   "source": "BRIEF.md (every part of the answer must be asked by the stem)",
+   "reason": "The table has a \"Rare route\" row the stem did not ask for."
+  },
+  {
+   "card": "IU-04",
+   "field": "a",
+   "find": "Carotid puncture; lowest overall with ultrasound",
+   "replace": "Carotid puncture; rare with ultrasound",
+   "severity": "unclear",
+   "source": "3SITES trial, NEJM 2015 (mechanical complications: subclavian 2.1%, jugular 1.4%, femoral 0.7%) - from memory, not re-fetched",
+   "reason": "\"Lowest overall\" is not true of the jugular site: the femoral site had the fewest mechanical complications. Ultrasound makes carotid puncture rare; that is all the cell should claim."
+  },
+  {
+   "card": "IU-06",
+   "field": "a",
+   "find": "**Antibiotic or povidone-iodine ointment**: selects Candida and resistance",
+   "replace": "**Antibiotic or povidone-iodine ointment**: selects Candida and resistance. Exception: long-term haemodialysis catheter sites",
+   "severity": "unclear",
+   "source": "SHEA/IDSA/APIC 2022 CLABSI compendium (PMC9096710), fetched 4 Dec 2026 (antimicrobial ointment listed for haemodialysis catheter insertion sites); CDC 2011",
+   "reason": "As a flat \"do not\" the row contradicts CDC/SHEA, which keep povidone-iodine or triple-antibiotic ointment for haemodialysis catheter sites. An \"except\" stem could test this."
+  },
+  {
+   "card": "IU-06",
+   "field": "trap.text",
+   "find": "ICU dialysis lines: **no routine antibiotic ointment** at the exit site.",
+   "replace": "ICU dialysis lines: **no routine antibiotic ointment** at the exit site. Long-term haemodialysis catheters are the one place guidelines allow it.",
+   "severity": "unclear",
+   "source": "SHEA/IDSA/APIC 2022 CLABSI compendium (PMC9096710), fetched 4 Dec 2026; KDIGO AKI 2012 (no topical antibiotics for non-tunnelled dialysis catheters in ICU) - KDIGO from memory",
+   "reason": "Keeps the DocT key (I3-L052, ICU RRT catheter) while stopping the reader from over-generalising it to chronic dialysis catheters."
+  },
+  {
+   "card": "IU-07",
+   "field": "q",
+   "find": "d Who gets Candida and Gram-negatives?",
+   "replace": "d Who gets Candida and Gram-negatives?\ne Indian ICU data",
+   "severity": "style",
+   "source": "BRIEF.md (lettered lines must match the stem)",
+   "reason": "The answer had two \"d\" lines; the Indian-surveillance line was not asked by the stem."
+  },
+  {
+   "card": "IU-07",
+   "field": "a",
+   "find": "d Indian ICU surveillance often finds",
+   "replace": "e Indian ICU surveillance often finds",
+   "severity": "style",
+   "source": "BRIEF.md",
+   "reason": "Relabel the second \"d\" line to match the new stem line."
+  },
+  {
+   "card": "IU-08",
+   "field": "a",
+   "find": "a The **same organism** in peripheral blood and in the line, with more bugs on the line side.",
+   "replace": "a The **same organism** in line and peripheral blood, with more on the line side.",
+   "severity": "style",
+   "source": "BRIEF.md (qa answer <= 90 words)",
+   "reason": "Trim; no fact lost."
+  },
+  {
+   "card": "IU-08",
+   "field": "a",
+   "find": "the peripheral bottle, drawn together: the line is the source.",
+   "replace": "the peripheral bottle, both drawn together.",
+   "severity": "style",
+   "source": "BRIEF.md (qa answer <= 90 words)",
+   "reason": "Trim; \"the line is the source\" is already the stem of line a and the why."
+  },
+  {
+   "card": "IU-08",
+   "field": "a",
+   "find": "over 5 times in European definitions",
+   "replace": "over 5 times in some texts",
+   "severity": "unclear",
+   "source": "IDSA 2009 CRBSI guideline (>=3:1); I3-G009/L048 source is Oh's Intensive Care Manual (>5), not a European definition",
+   "reason": "\"European definitions\" is an attribution I could not support; the >5 figure in the bank comes from a textbook."
+  },
+  {
+   "card": "IU-14",
+   "field": "a",
+   "find": "MDR risk: prior IV antibiotics, or day 5 or later. Or over 10% of unit Gram-negatives resist that drug",
+   "replace": "MDR risk: prior IV antibiotics, day 5 or later, or VAP starting with septic shock, ARDS or new dialysis. Or over 10% of unit Gram-negatives resist that drug",
+   "severity": "error",
+   "source": "IDSA/ATS 2016 HAP/VAP guideline, MDR risk factors for VAP; I2 RS-05 row 4",
+   "reason": "The row left out three of the five IDSA risk factors, and the trap then taught that shock does not count. That contradicts I2 RS-05 (\"VAP that starts with septic shock, ARDS or new dialysis counts as MDR risk\")."
+  },
+  {
+   "card": "IU-14",
+   "field": "trap.text",
+   "find": "Day 4, shock, no prior antibiotics, low carbapenem resistance: **piperacillin-tazobactam**; shock alone does not justify colistin.",
+   "replace": "Day 4, shock, no prior antibiotics, low carbapenem resistance: DocT keys **piperacillin-tazobactam**, because every other option holds colistin and shock alone does not justify colistin. IDSA counts shock as MDR risk: given the option, add a second antipseudomonal drug and MRSA cover.",
+   "severity": "error",
+   "source": "IDSA/ATS 2016; I3-L005 explanation (IJCCM 2024 antibiotic guidelines); I2 RS-05",
+   "reason": "Key kept and named as a bank key; current guidance stated so a differently-built real question is still answered correctly."
+  },
+  {
+   "card": "IU-15",
+   "field": "trap.text",
+   "find": "Real NEET 2025: susceptible Pseudomonas VAP → **meropenem**; colistin, amikacin and meropenem + amikacin are wrong.",
+   "replace": "Real NEET 2025: susceptible Pseudomonas VAP → **meropenem**, colistin kept in reserve. In DocT's recall the other lures are amikacin and meropenem + amikacin.",
+   "severity": "style",
+   "source": "real_neet.json (\"Susceptible Pseudomonas VAP: meropenem (colistin reserved)\"); I3-L029 is a DocT recall paper",
+   "reason": "The full option list comes from the DocT recall, not from real_neet.json."
+  },
+  {
+   "card": "IU-17",
+   "field": "a",
+   "find": "Plus **IV cefotaxime for 4 days** and surveillance swabs.",
+   "replace": "Plus **IV cefotaxime for 4 days**.",
+   "severity": "style",
+   "source": "BRIEF.md (qa answer <= 90 words)",
+   "reason": "Trim; surveillance swabs are not tested by any question and are already on IU-03."
+  },
+  {
+   "card": "IU-17",
+   "field": "a",
+   "find": "Adding vancomycin for MRSA risks **VRE**.",
+   "replace": "Added vancomycin risks **VRE**.",
+   "severity": "style",
+   "source": "BRIEF.md (qa answer <= 90 words)",
+   "reason": "Trim; no fact lost."
+  },
+  {
+   "card": "IU-17",
+   "field": "a",
+   "find": "deaths 27.0% vs 29.1% in SuDDICU 2022, not significant.",
+   "replace": "deaths 27.0% vs 29.1% (SuDDICU 2022, not significant).",
+   "severity": "style",
+   "source": "SuDDICU, JAMA 2022 (PubMed 36286097): 27.0% vs 29.1%, OR 0.91, 95% CI 0.82-1.02, P=.12 - numbers confirmed",
+   "reason": "Trim only; the trial numbers are correct."
+  },
+  {
+   "card": "IU-20",
+   "field": "a",
+   "find": "no laxatives. Never a formed stool.",
+   "replace": "no laxatives.",
+   "severity": "style",
+   "source": "BRIEF.md (qa answer <= 90 words)",
+   "reason": "Trim; \"unformed\" already says it."
+  },
+  {
+   "card": "IU-20",
+   "field": "a",
+   "find": "positive in carriers too.",
+   "replace": "positive in carriers.",
+   "severity": "style",
+   "source": "BRIEF.md (qa answer <= 90 words)",
+   "reason": "Trim."
+  },
+  {
+   "card": "IU-20",
+   "field": "a",
+   "find": "No repeat test within 7 days.",
+   "replace": "No repeat within 7 days.",
+   "severity": "style",
+   "source": "BRIEF.md (qa answer <= 90 words)",
+   "reason": "Trim."
+  },
+  {
+   "card": "IU-20",
+   "field": "a",
+   "find": "**ileus** (the bowel stops moving), or **toxic megacolon** (colon over 6 cm with systemic toxicity).",
+   "replace": "**ileus** (bowel stops moving) or **toxic megacolon** (colon over 6 cm plus toxicity).",
+   "severity": "style",
+   "source": "BRIEF.md (qa answer <= 90 words)",
+   "reason": "Trim; both terms are still defined."
+  },
+  {
+   "card": "IU-21",
+   "field": "q",
+   "find": "C. difficile infection: which treatment in each situation?",
+   "replace": "C. difficile infection: which treatment in each situation? Last row: what the scope shows in toxic megacolon.",
+   "severity": "style",
+   "source": "BRIEF.md (every part of the answer must be asked by the stem)",
+   "reason": "The last row is an endoscopic finding, not a treatment; the stem now asks for it."
+  },
+  {
+   "card": "IU-21",
+   "field": "a",
+   "find": "Metronidazole only if neither is available.",
+   "replace": "Metronidazole only for non-severe disease when neither is available.",
+   "severity": "unclear",
+   "source": "IDSA/SHEA 2021 focused update (oral metronidazole: alternative for non-severe initial episode only); source card CDI-21",
+   "reason": "The row covers non-severe and severe disease; metronidazole is never the fallback for severe disease."
+  },
+  {
+   "card": "IU-21",
+   "field": "a",
+   "find": "**Bezlotoxumab**, an antibody to toxin B, can be added.",
+   "replace": "**Bezlotoxumab**, an antibody to toxin B, can be added (its maker stopped supply in 2025).",
+   "severity": "outdated",
+   "source": "Antimicrob Steward Healthc Epidemiol 2025, \"Navigating recurrent C. difficile infection without bezlotoxumab\" (search result); writer's own note",
+   "reason": "IDSA 2021 still names it, so it stays, but the reader should know it is no longer sold. No newer IDSA/SHEA C. difficile guideline was found."
+  },
+  {
+   "card": "IU-21",
+   "field": "trap.text",
+   "find": "Real NEET 2025, drug of choice: **oral vancomycin**. IV fidaxomicin",
+   "replace": "Real NEET 2025 asked the drug of choice with **IV fidaxomicin** as a lure; DocT's recall keys **oral vancomycin**. IV fidaxomicin",
+   "severity": "style",
+   "source": "real_neet.json (\"C. difficile drug of choice (IV fidaxomicin trap)\") - it does not record the keyed answer; I3-L025 is the DocT recall",
+   "reason": "The keyed answer comes from the DocT recall paper, so it must not be presented as the real-exam key."
+  },
+  {
+   "card": "IU-22",
+   "field": "a",
+   "find": "after touching a patient, after touching the surroundings.",
+   "replace": "after touching a patient or the surroundings.",
+   "severity": "style",
+   "source": "BRIEF.md (qa answer <= 90 words)",
+   "reason": "Trim; all five WHO moments still listed."
+  },
+  {
+   "card": "IU-22",
+   "field": "a",
+   "find": "It samples under 1% of moments, and",
+   "replace": "It samples few moments, and",
+   "severity": "unclear",
+   "source": "WHO hand-hygiene monitoring guidance - the \"<1%\" figure could not be verified",
+   "reason": "Trim and removal of an unverified number; the point (small sample) stays."
+  },
+  {
+   "card": "IU-22",
+   "field": "a",
+   "find": "Volume of rub used per 1,000 patient-days",
+   "replace": "Rub volume used per 1,000 patient-days",
+   "severity": "style",
+   "source": "BRIEF.md (qa answer <= 90 words)",
+   "reason": "Trim."
+  },
+  {
+   "card": "IU-23",
+   "field": "a",
+   "find": "About **1.8%**",
+   "replace": "**1.8%** in older data; **0.2%** in recent series",
+   "severity": "outdated",
+   "source": "CDC MMWR 2020;69(RR-6) HCV exposure guidance (percutaneous about 0.2%; 1.8% is the older figure), fetched 4 Dec 2026",
+   "reason": "Either number can appear as an option; CDC now quotes 0.2%."
+  },
+  {
+   "card": "IU-23",
+   "field": "a",
+   "find": "HIV test at baseline, 6 weeks, 12 weeks and 6 months",
+   "replace": "HIV test at baseline, 6 weeks and 12 weeks; older schedules add 6 months",
+   "severity": "outdated",
+   "source": "2025 US PHS occupational HIV PEP guideline (Infect Control Hosp Epidemiol 2025;46:863-73), via Univ. of Washington summary: final test at 12 weeks; 28 days; start within 72 h; dolutegravir or bictegravir + tenofovir + emtricitabine/lamivudine",
+   "reason": "The 2013 schedule ended at 6 months; the 2025 update ends testing at 12 weeks. The regimen, 28 days and 72-hour limit on the card are current."
+  },
+  {
+   "card": "IU-25",
+   "field": "a",
+   "find": "Also not recommended: probiotics, silver-coated or special-cuff tubes",
+   "replace": "Also not recommended: probiotics, silver-coated or special-cuff tubes, automated cuff-pressure control",
+   "severity": "unclear",
+   "source": "SHEA/IDSA/APIC 2022 VAP compendium, Table 2 (PMC10903147), fetched 4 Dec 2026 (\"generally not recommended\": automated control of cuff pressure, frequent cuff-pressure monitoring)",
+   "reason": "IU-16 teaches cuff pressure 20-30 cmH2O as a rule; the reader should know SHEA 2022 does not list cuff-pressure devices as a VAP measure."
+  },
+  {
+   "card": "IU-27",
+   "field": "trap.text",
+   "find": "Real NEET 2025: drug of choice, with **IV fidaxomicin** and IV vancomycin as lures.",
+   "replace": "Real NEET 2025: drug of choice, with **IV fidaxomicin** as the lure; DocT's recall adds IV vancomycin.",
+   "severity": "style",
+   "source": "real_neet.json; I3-L025 (DocT recall)",
+   "reason": "real_neet.json records only the IV fidaxomicin trap; IV vancomycin as an option comes from the DocT recall."
+  }
+ ],
+ "ok_cards": [
+  "IU-01",
+  "IU-03",
+  "IU-05",
+  "IU-09",
+  "IU-10",
+  "IU-11",
+  "IU-12",
+  "IU-13",
+  "IU-16",
+  "IU-18",
+  "IU-19",
+  "IU-24",
+  "IU-26"
+ ],
+ "notes": "VERIFIED ONLINE (4 Dec 2026): SHEA/IDSA/APIC 2022 VAP compendium Table 2 (essential: avoid intubation, minimise sedation, mobility, head of bed 30-45, toothbrushing without chlorhexidine, early enteral feeding, circuit change only if soiled; additional: SDD/SOD in low-resistance units, subglottic drainage for >48-72 h, early tracheostomy, post-pyloric feeding; not recommended: chlorhexidine oral care, probiotics, special cuffs, automated/frequent cuff-pressure control, silver tubes, kinetic beds, prone, chlorhexidine bathing, stress-ulcer prophylaxis; no recommendation: closed suction). Subglottic drainage: VAP about 44% lower, no effect on ventilator days or stay ('about half' on IU-16 is acceptable). SHEA 2022 CLABSI compendium (chlorhexidine dressing and bathing essential over 2 months of age; subclavian preferred in ICU, avoided if dialysis likely; alcoholic chlorhexidine at least 2%; transparent dressing 7 days, gauze 2 days; no prophylaxis; no routine replacement; coated lines, locks and haemodialysis-site ointment as additional). CDC 2020 HCV guidance (no PEP; HCV RNA at 3-6 weeks, anti-HCV at 4-6 months; risk 0.2% vs older 1.8%). CDC HBV table (responder nothing; unvaccinated HBIG x1 + vaccine; non-responder after two series HBIG x2 one month apart). SuDDICU 2022 (27.0% vs 29.1%, OR 0.91, P=.12; 4-day IV course). 2025 US PHS occupational HIV PEP guideline exists and replaces 2013: regimen on IU-23 is current; follow-up testing now ends at 12 weeks (fixed).\nNEWER VERSIONS: none found for IDSA 2009 CRBSI, IDSA/ATS 2016 HAP/VAP or IDSA/SHEA 2021 C. difficile; all three remain the current documents. The full text of the 2025 US PHS guideline (PMC12616222) could not be opened (fetch permission not answered); its content was taken from the University of Washington and UIC summaries.\nCHECKED FROM MEMORY, NOT RE-FETCHED: IDSA 2009 CRBSI numbers (differential time to positivity >=2 h; quantitative ratio >=3:1; tip >15 CFU; always-remove list; CoNS 5-7 days, lock 10-14 days; S. aureus >=14 days; enterococcus 7-14; Gram-negatives 7-14; Candida 14 days after first negative culture; persistent bacteraemia >72 h); IDSA/ATS 2016 (>=48 h, no CPIS with about 65% sensitivity/specificity, no procalcitonin to start, 7 days, monotherapy for susceptible Pseudomonas unless in septic shock, no aminoglycoside monotherapy, tracheobronchitis not treated); IDSA/SHEA 2017/2021 C. difficile (fidaxomicin 200 mg twice daily or vancomycin 125 mg four times daily for 10 days; fulminant vancomycin 500 mg four times daily + IV metronidazole, rectal vancomycin for ileus; two-step testing; severity cut-offs; 48 h after diarrhoea; recurrence 15% vs 25%); IDSA 2009 CAUTI and IDSA 2016 candiduria; meningococcal prophylaxis doses; splenectomy 2-week rule; Merrer 2001 thrombosis figures (about 2% vs 20%). All agree with the cards.\nQUALIFIED BANK KEYS (writer's notes 1-19): all 19 handled correctly. Only no. 5 (I3-L005, shock + piperacillin-tazobactam) needed a change: the card had dropped septic shock from the MDR list instead of naming the bank key (fixed on IU-14). No. 7 (subglottic drainage, Vincent vs Oh) is resolved correctly with SHEA 2022. No. 6 (HME): SHEA 2022 does not mention humidifier type at all; the card's wording is safe.\nSOURCE CARDS TAUGHT AGAINST (CLABSI-09, -16, -17, -22, -28; VAP-12, -32/33, -38; CDI-21): all nine corrections are right. CLABSI-09's 'NEET 25 recall' chip is a DocT recall; the real-exam answer per real_neet.json is CoNS.\nREAL NEET CLAIMS: every 'Real NEET' statement maps to an item in real_neet.json. Three traps (IU-15, IU-21, IU-27) gave option lists or a keyed answer that come only from the DocT recall paper; reworded. real_neet.json does not record the keyed answer for the C. difficile item, so IU-21 now attributes 'oral vancomycin' to DocT's recall.\nTRAP 'from' LINES: all sources and cohort % match questions.json; every cohort 0 or missing reads 'cohort % not available'; your_result tags match.\nTERMS / MNEMONICS: no mnemonics found. Terms used before being built: CoNS and PEP on the divider (fixed). 'Lavage amylase' appears in the IU-02 trap before BAL is expanded on IU-13; left, as both readers are anaesthetists.\nLEFT AS IS (judgement): IU-09 calls guidewire exchange 'not a treatment' - IDSA 2009 allows it for haemodialysis catheters with no other access, but the bank keys it wrong twice and the simplification is safe for MCQs. IU-16 keeps cuff pressure 20-30 cmH2O as a rule although SHEA 2022 does not list cuff-pressure monitoring as a VAP measure (flagged on IU-25 instead). IU-05 'chlorhexidine above 0.5%' is the CDC 2011 wording; SHEA 2022 says at least 2%, which the same line also gives. IU-07 and IU-10 unchanged. Density after fixes: largest answer is IU-02 at 1,027 characters, IU-23 at about 1,010; all four long qa answers are now 88-90 words (IU-08 88, IU-17 90, IU-20 90, IU-22 90) with no tested fact lost.\n"
+}

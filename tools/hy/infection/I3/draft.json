@@ -1,0 +1,1160 @@
+{
+ "section": {
+  "code": "I3",
+  "title": "What the ICU gives the patient",
+  "why_here": "This is the highest-yield infection section: the real NEET-SS asked 10 of its 30 infection items here. 2024: soap and water for C. difficile; chlorhexidine-alcohol for skin. 2025: the 2022 VAP bundle, the C. difficile drug of choice, CoNS in line infection, the subclavian site, meropenem for susceptible Pseudomonas VAP, no PEP after an HCV needlestick, electronic hand-hygiene monitoring and MSSA bacteraemia for at least 14 days. In GT8 you both picked \"limiting antibiotics\" when the answer was routine chlorhexidine mouthwash. HT missed the Pseudomonas line-infection duration in GT9. Most of the rest (MSSA duration, antibiotic lock, subglottic drainage, fulminant C. difficile, biofilm) you got right by guessing. The section builds how a device becomes an infection, then the rules for lines, the ventilator, the catheter, C. difficile and hands, and ends with the three pairs that cost marks.",
+  "inside": [
+   "How a device becomes an infection",
+   "Lines: CLABSI",
+   "The ventilator: VAP",
+   "Catheters and candiduria",
+   "C. difficile",
+   "Hands and needles",
+   "Look-alikes"
+  ],
+  "facts_line": "73 DocT questions (63 library, 10 GT) · 10 real NEET-SS items (2024–25) · 27 cards"
+ },
+ "blocks": [
+  {
+   "title": "How a device becomes an infection",
+   "cards": [
+    {
+     "id": "IU-01",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Biofilm: why devices get infected",
+     "q": "Device infection.\na What does a device give a bug?\nb What is a biofilm?\nc Why do antibiotics fail against it?\nd What follows for treatment?",
+     "a": [
+      "a A **way past the skin or the cough**, and a plastic surface that no white cell patrols. True for a line, a breathing tube and a urinary catheter.",
+      "b Bugs stick to the plastic within hours and coat themselves in **slime** (glycocalyx). The patient's fibrin adds a scaffold. That colony is the **biofilm**.",
+      "c The slime slows drug entry, and bugs deep inside lie **dormant**. Antibiotics kill dividing bugs. Killing a biofilm needs 100–1,000 times the usual level.",
+      "d The blood can be sterilised while the device keeps **reseeding** it. So the device comes out, or the drug must sit inside it at a huge concentration."
+     ],
+     "click": "A device infection is a biofilm infection: antibiotics clear the blood, but only removal clears the plastic.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "IU-02",
+     "type": "compare",
+     "verb": "TRACE",
+     "title": "Line and tube: the routes in",
+     "q": "Compare how bugs reach a central line and a ventilated lung: source, early route, late route and what prevention targets.",
+     "a": {
+      "cols": [
+       "",
+       "Central line",
+       "Endotracheal tube"
+      ],
+      "same": "Both start with **colonisation**: bugs settle on a surface without harming the patient. Infection follows when they pass the barrier.",
+      "rows": [
+       [
+        "Source",
+        "**Skin** at the insertion site; staff hands on the hub",
+        "**Mouth and stomach**, which fill with hospital Gram-negatives within days"
+       ],
+       [
+        "Early route",
+        "**Outside the line** (extraluminal): skin bugs track along it. Dominant in the first 7–10 days",
+        "**Macroaspiration**: a large volume at once, during coma or intubation"
+       ],
+       [
+        "Late route",
+        "**Inside the line** (intraluminal): bugs enter at the **hub** with each access. Dominant after about 10 days",
+        "**Microaspiration**: secretions pool above the cuff and leak past its folds"
+       ],
+       [
+        "Rare route",
+        "Seeding from the blood; contaminated infusate",
+        "Blood spread; contaminated circuits or nebulisers"
+       ],
+       [
+        "Prevention targets",
+        "Skin antisepsis and site first; **hub care** and early removal later",
+        "Head up, drain above the cuff, **take the tube out sooner**"
+       ]
+      ]
+     },
+     "why": "Biofilm (IU-01) forms on whichever surface the bugs reach first: the outside of a new line, the inside of an old one.",
+     "trap": {
+      "text": "VAP on day 3: keyed **microaspiration of secretions**; 'aspiration of gastric contents' is the lure. Fever and infiltrate within 48 hours of intubation after a seizure, lavage amylase high: **aspiration before intubation**, not leak past the cuff.",
+      "from": "DocT GT 5 · 83% right · DocT GT 5 · 84% right · DocT All India Mock 1 (2025) · 81% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-03",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "Where the bug came from",
+     "q": "ICU infections are classed by carriage. Compare primary endogenous, secondary endogenous and exogenous infection.",
+     "a": {
+      "cols": [
+       "",
+       "Primary endogenous",
+       "Secondary endogenous",
+       "Exogenous"
+      ],
+      "same": "The label depends on **carriage**: whether surveillance swabs of throat and gut grew the bug before it caused infection, and since when.",
+      "rows": [
+       [
+        "Carried on admission",
+        "**Yes**",
+        "No",
+        "No"
+       ],
+       [
+        "Carried before the infection",
+        "Yes",
+        "**Yes: acquired in the ICU**, then infects",
+        "**Never**: no colonisation step"
+       ],
+       [
+        "Typical bugs",
+        "The patient's own: pneumococcus, Haemophilus, MSSA, E. coli",
+        "Hospital bugs: Pseudomonas, Klebsiella, Acinetobacter, MRSA",
+        "The same hospital bugs, straight from hands or equipment"
+       ],
+       [
+        "Timing",
+        "First week",
+        "After the first week",
+        "Any time"
+       ],
+       [
+        "Blocked by",
+        "A short early antibiotic course (IU-17)",
+        "**Hand hygiene**; decontamination of throat and gut (IU-17)",
+        "**Hand hygiene**; clean equipment"
+       ]
+      ]
+     },
+     "why": "Colonisation usually comes before infection (IU-02). When it was skipped, the bug was carried straight in from outside.",
+     "trap": {
+      "text": "Pseudomonas absent on admission, on swabs by day 4, pneumonia on day 6: **secondary endogenous**. 'Primary' needs carriage on admission. 'Exogenous' needs no colonisation first. 'Colonisation only' is wrong once pneumonia has started.",
+      "from": "DocT GT 4 · 58% right · DocT GT 2 · 60% right · DocT Group Grand Test 1 · cohort % not available"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Lines: CLABSI",
+   "cards": [
+    {
+     "id": "IU-04",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Line site: subclavian, jugular, femoral",
+     "q": "Compare the three central line sites: infection, thrombosis, mechanical risk, and when each is chosen or avoided.",
+     "a": {
+      "cols": [
+       "",
+       "Subclavian",
+       "Internal jugular",
+       "Femoral"
+      ],
+      "same": "All reach a central vein. Infection risk follows the bug count on the skin over the site.",
+      "rows": [
+       [
+        "Infection",
+        "**Lowest**",
+        "Middle",
+        "**Highest**"
+       ],
+       [
+        "Thrombosis",
+        "**Lowest** (about 2%)",
+        "Middle",
+        "**Highest** (about 20%)"
+       ],
+       [
+        "Mechanical risk",
+        "**Pneumothorax** most; bleeding cannot be compressed",
+        "Carotid puncture; lowest overall with ultrasound",
+        "Arterial puncture; compressible"
+       ],
+       [
+        "Choose it",
+        "ICU line when infection risk decides",
+        "**Dialysis catheter** (right side first); coagulopathy",
+        "Emergency; no other site"
+       ],
+       [
+        "Avoid it",
+        "Dialysis or kidney failure: it **narrows the vein** and ruins a future fistula",
+        "Tracheostomy secretions nearby",
+        "Obese adults; whenever another site is possible"
+       ]
+      ]
+     },
+     "why": "The chest wall is dry and flat with few bugs. The neck lies near oral secretions. The groin is moist and near stool. Skin bugs take the extraluminal route (IU-02).",
+     "trap": {
+      "text": "Real NEET 2025: least infection = **subclavian**. DocT's 'except' stem: the measure that does not improve outcomes is **use of the femoral site**. For an ICU dialysis catheter DocT accepts routine internal jugular placement.",
+      "from": "NEET-SS 2025 · DocT 2025 Recall paper · cohort % not available · DocT Procedures, Techniques & POCUS · 88% right · DocT Group GT 7 · 75% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-05",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Skin antiseptic before a line",
+     "q": "Compare the three skin antiseptics used before central line insertion: speed, lasting effect, effect of blood, verdict and cautions.",
+     "a": {
+      "cols": [
+       "",
+       "Chlorhexidine in alcohol",
+       "Povidone-iodine",
+       "Chlorhexidine in water"
+      ],
+      "same": "All kill skin bugs before the needle passes. First choice: **chlorhexidine above 0.5% in alcohol** (usually 2% in 70% alcohol).",
+      "rows": [
+       [
+        "Speed of kill",
+        "**Fast**: the alcohol",
+        "Slow: needs 2 minutes of contact",
+        "Slow"
+       ],
+       [
+        "Lasting effect",
+        "**Hours**: chlorhexidine binds the skin",
+        "None",
+        "Hours"
+       ],
+       [
+        "Blood or pus on the skin",
+        "Still works",
+        "**Inactivated**",
+        "Still works"
+       ],
+       [
+        "Verdict",
+        "**Best**: about half the line infections seen with povidone-iodine",
+        "Only when chlorhexidine cannot be used",
+        "Mucosa or broken skin, where alcohol cannot go"
+       ],
+       [
+        "Cautions",
+        "Let it **dry fully**; avoid under 2 months of age; never on eye, ear or meninges",
+        "Iodine allergy",
+        "—"
+       ]
+      ]
+     },
+     "why": "Alcohol kills the skin bugs at once. Chlorhexidine keeps killing those that regrow under the dressing, where the extraluminal route starts (IU-02).",
+     "trap": {
+      "text": "Real NEET 2024: best skin antiseptic = **chlorhexidine-alcohol**. DocT's 'except' stem: the wrong statement is **povidone-iodine skin preparation before an elective central line**.",
+      "from": "NEET-SS 2024 · DocT 2025 Recall paper · cohort % not available"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-06",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "CLABSI prevention: do and do not",
+     "q": "Preventing CLABSI (central line-associated bloodstream infection): at each stage, what is recommended and what is not?",
+     "a": {
+      "cols": [
+       "",
+       "Do",
+       "Do not"
+      ],
+      "same": "SHEA 2022. Each step blocks the skin route or the hub route, or shortens line days.",
+      "rows": [
+       [
+        "Before",
+        "Insert only for a clear indication; **daily chlorhexidine bath** in ICU",
+        "—"
+       ],
+       [
+        "Insertion",
+        "Hand hygiene; **maximal sterile barriers** (cap, mask, gown, gloves, full-body drape); chlorhexidine-alcohol; ultrasound; checklist",
+        "Femoral site; **antibiotic prophylaxis**"
+       ],
+       [
+        "Dressing",
+        "**Chlorhexidine-impregnated dressing**; transparent dressing changed every 7 days, gauze every 2",
+        "**Antibiotic or povidone-iodine ointment**: selects Candida and resistance"
+       ],
+       [
+        "Hub",
+        "Scrub with antiseptic before every access",
+        "—"
+       ],
+       [
+        "Every day",
+        "Ask if the line is still needed; **remove early**",
+        "**Replacement at fixed intervals**; routine guidewire exchange"
+       ],
+       [
+        "If rates stay high",
+        "Antiseptic- or antibiotic-coated lines; antibiotic lock for long-term lines",
+        "These for every patient"
+       ]
+      ]
+     },
+     "why": "A new line at a fixed interval adds a fresh puncture without lowering infection. A wire passed through an old track drags its biofilm onto the new line (IU-01).",
+     "trap": {
+      "text": "Not a routine measure: **replacing lines at fixed intervals**. Strongest site intervention: **chlorhexidine sponge dressing**, over povidone-iodine ointment and weekly guidewire change. ICU dialysis lines: **no routine antibiotic ointment** at the exit site.",
+      "from": "DocT Group Grand Test 2 · cohort % not available · DocT Group Grand Test 4 · cohort % not available · DocT Group GT 7 · 75% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-07",
+     "type": "qa",
+     "verb": "MAP",
+     "title": "Which bugs infect lines",
+     "q": "Line infection organisms.\na Order of frequency\nb Why does the first one lead?\nc That bug in a blood culture: infection or contaminant?\nd Who gets Candida and Gram-negatives?",
+     "a": [
+      "a **Coagulase-negative staphylococci (CoNS)**, mainly Staph. epidermidis, first. Then **Staph. aureus**, enterococci, Candida and Gram-negative rods.",
+      "b CoNS lives on everyone's skin and makes thick slime on plastic. Away from a device it is weak.",
+      "c **Same CoNS in two or more separate sets**: true infection. **One bottle only**: a skin contaminant from the draw.",
+      "d **Candida**: parenteral nutrition, long broad antibiotics, femoral lines. **Gram-negatives**: femoral lines, neutropenia, long ICU stay.",
+      "d Indian ICU surveillance often finds Klebsiella and Acinetobacter ahead. The exam answer stays CoNS."
+     ],
+     "why": "Skin is the source of most line infections (IU-02), so the commonest skin bug is the commonest cause.",
+     "trap": {
+      "text": "Real NEET 2025: commonest CLABSI organism = **CoNS**, not Staph. aureus. DocT also writes it as **MRSE**, methicillin-resistant Staph. epidermidis: most hospital CoNS resist methicillin, so vancomycin is the empirical drug.",
+      "from": "NEET-SS 2025 · DocT 2025 Recall paper · cohort % not available"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-08",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Proving the line is the source",
+     "q": "Diagnosing CRBSI (catheter-related bloodstream infection).\na What must be shown?\nb Differential time to positivity\nc Paired quantitative cultures\nd Catheter tip culture\ne How to draw the cultures",
+     "a": [
+      "a The **same organism** in peripheral blood and in the line, with more bugs on the line side.",
+      "b Line bottle flags **2 hours or more before** the peripheral bottle, drawn together: the line is the source.",
+      "c Colony counts (CFU, colony-forming units): line blood **3 times or more** the peripheral count (IDSA 2009); over 5 times in European definitions.",
+      "d **Over 15 CFU** from a rolled tip: colonised. It proves CRBSI only if peripheral blood grows the same bug.",
+      "e Before antibiotics; one set through the line, one from a vein; equal volumes; labelled."
+     ],
+     "why": "Blood drawn through the line washes bugs off the biofilm (IU-01). A bigger starting count reaches the machine's detection level sooner.",
+     "trap": {
+      "text": "Line bottle positive at 10 hours, peripheral at 18, both Staph. epidermidis: **CRBSI confirmed**. Central culture 3 hours earlier: the criterion is **differential positivity over 2 hours**. 'Colonisation over 15 CFU' and 'catheter over 7 days' do not prove CRBSI.",
+      "from": "DocT GT9 Q117 · cohort % not available · HT right · DocT GT8 Q140 · cohort % not available · Naven right, HT guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-09",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Remove the line or save it",
+     "q": "A line is infected: remove it or try to save it? (A tunnelled line runs under the skin to a cuff and stays for months, for dialysis or chemotherapy. It infects less often than an ordinary line.)",
+     "a": {
+      "rows": [
+       [
+        "A **short-term** ICU line with CRBSI",
+        "**Remove** in almost every case. New line at a new site."
+       ],
+       [
+        "Shock, pus or tunnel infection, endocarditis, infected clot, or blood still positive **after 72 hours** of the right drug",
+        "**Remove**, whatever the bug."
+       ],
+       [
+        "**Staph. aureus, Pseudomonas, Candida, mycobacteria**",
+        "**Always remove.** Salvage fails and relapse is common."
+       ],
+       [
+        "**CoNS** in a **long-term tunnelled line**, patient stable, access limited",
+        "**Salvage**: systemic antibiotic **plus antibiotic lock** for 10–14 days."
+       ],
+       [
+        "What a lock is",
+        "Concentrated antibiotic, usually with heparin, left filling the lumen between uses."
+       ],
+       [
+        "Guidewire exchange, thrombolytic infusion, steroids",
+        "**Not treatments.**"
+       ]
+      ]
+     },
+     "why": "Biofilm shelters the bugs (IU-01). Removal is the cure. A lock reaches biofilm-killing levels inside the lumen, and only weak bugs such as CoNS yield to it.",
+     "trap": {
+      "text": "Staph. aureus on a 3-day trauma line, cultures now negative, transthoracic echo normal: next step is **central line removal**. Lock therapy and 7 days of antibiotics are wrong. CoNS in a dialysis line with no other access: **antibiotic lock**, not thrombolytic or guidewire exchange.",
+      "from": "DocT Group GT 2 (Open for All) · 39% right · DocT Group GT 1 Dec Q83 · 96% right · Naven guessed it · DocT GT7 Q20 · cohort % not available · Naven guessed it, HT right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-10",
+     "type": "compare",
+     "verb": "ROUTE",
+     "title": "Line infection by organism",
+     "q": "CRBSI by organism: what happens to the line, which drug, and for how long? Durations assume an uncomplicated course.",
+     "a": {
+      "cols": [
+       "",
+       "Line",
+       "Drug",
+       "Duration"
+      ],
+      "same": "Count from the **first negative blood culture**. Any deep focus (endocarditis, infected clot, bone): **4–6 weeks**.",
+      "rows": [
+       [
+        "CoNS",
+        "Remove, or salvage a long-term line",
+        "Vancomycin",
+        "**5–7 days** if removed; 10–14 with a lock if kept"
+       ],
+       [
+        "Staph. aureus",
+        "**Remove**",
+        "MSSA: cefazolin or cloxacillin. MRSA: vancomycin or daptomycin",
+        "**At least 14 days**"
+       ],
+       [
+        "Enterococcus",
+        "Remove a short-term line",
+        "Ampicillin; vancomycin if resistant",
+        "7–14 days"
+       ],
+       [
+        "Gram-negative rods, **Pseudomonas**",
+        "**Remove**",
+        "One active β-lactam",
+        "**7 days** (IDSA 2009 range: 7–14)"
+       ],
+       [
+        "Candida",
+        "**Remove**",
+        "An echinocandin, the first-line IV antifungal (I5)",
+        "**14 days** after the first negative culture; examine the eyes"
+       ]
+      ]
+     },
+     "why": "Staph. aureus and Candida seed valves, bone and eyes silently, so they get the long, counted courses. Gram-negatives rarely do (I1 BD-23).",
+     "trap": {
+      "text": "Pseudomonas line infection, cultures positive, no complications: keyed **7 days**. '14 days' is the Staph. aureus number. '4–6 weeks' needs a deep focus. '3–5 days' is too short for bacteraemia.",
+      "from": "DocT GT9 Q132 · cohort % not available · HT got it wrong · DocT All India Mock 1 (2025) · 44% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-11",
+     "type": "ladder",
+     "verb": "TRACE",
+     "title": "Staph. aureus in the blood",
+     "q": "Staph. aureus bacteraemia from a line: list the steps in order, ending with how the duration is chosen.",
+     "a": {
+      "steps": [
+       "Gram-positive cocci **in clusters** on the first report: staphylococci. Give **vancomycin** (or daptomycin) until MRSA is excluded.",
+       "Staph. aureus confirmed: **remove the line**.",
+       "Repeat blood cultures every 24–48 hours **until negative**. That day starts the count.",
+       "**Echo in every case.** Transoesophageal echo (TEE, probe in the oesophagus) sees small vegetations that transthoracic echo misses.",
+       "MSSA: switch to **cefazolin or cloxacillin**.",
+       "Uncomplicated (I1 BD-23: line out, clear by 72 hours, TEE clean, no implant, no deep focus): **at least 14 days IV**. Any item missing: **4–6 weeks**."
+      ]
+     },
+     "why": "Staph. aureus sticks to valves and bone during even brief bacteraemia. The steps look for seeding; 14 days treats seeding too small to see.",
+     "trap": {
+      "text": "Real NEET 2025: MSSA bacteraemia = **at least 14 days**. Line out and TEE negative: minimum **2 weeks**, not 5 days or 6 weeks. With β-lactam allergy DocT keys **linezolid + a fluoroquinolone**, and linezolid again for MRSA on dialysis. Guidelines prefer vancomycin or daptomycin for blood.",
+      "from": "NEET-SS 2025 · DocT Group GT 1 Dec Q82 · 62% right · Naven guessed it · DocT All India Mock 2 (2025) · 66% right · DocT Antimicrobials · 49% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "The ventilator: VAP",
+   "cards": [
+    {
+     "id": "IU-12",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "How a ventilated lung gets infected",
+     "q": "Ventilator-associated pneumonia (VAP).\na Definition\nb How do bugs get past the cuff?\nc What does the stomach add?\nd Early versus late: which bugs?\ne Pneumonia within 48 hours of intubation",
+     "a": [
+      "a Pneumonia that starts **48 hours or more after intubation**.",
+      "b The tube holds the cords open and stops cough. Secretions **pool above the cuff** and leak down its folds: **microaspiration**. Biofilm inside the tube adds more.",
+      "c Acid normally sterilises it. **Acid-suppressing drugs and tube feeds raise the pH**, bugs grow, and lying flat lets them reflux to the throat.",
+      "d **Early** (first 4 days): the patient's own susceptible bugs. **Late** (day 5 onward): Pseudomonas, Acinetobacter, Klebsiella, MRSA.",
+      "e Not VAP: it was **aspirated before or during intubation**. High **amylase** in lavage fluid marks it."
+     ],
+     "click": "VAP is aspiration in slow motion: colonised secretions leak past the cuff, so prevention means fewer bugs above it, less leak and fewer tube days.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "IU-13",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Diagnosing VAP",
+     "q": "VAP diagnosis.\na Clinical criteria\nb Which sample?\nc Quantitative thresholds\nd What not to use\ne The same picture without an infiltrate\nf When to start antibiotics",
+     "a": [
+      "a **New or progressive infiltrate** plus two of: fever, high or low white count, **purulent secretions**. Oxygenation often worsens.",
+      "b **Endotracheal aspirate**, semi-quantitative culture (IDSA/ATS 2016). Bronchoscopic sampling is optional: it narrows therapy but does not change survival.",
+      "c If counted: aspirate **10⁵**, lavage (BAL) **10⁴**, protected brush **10³** CFU/mL.",
+      "d **CPIS** (a six-item pneumonia score; about 65% sensitive and specific), procalcitonin or CRP to decide on starting.",
+      "e **Ventilator-associated tracheobronchitis**: usually not treated.",
+      "f **At once**, after the sample is taken. Do not wait for the result."
+     ],
+     "why": "A colonised airway grows bugs in every ventilated patient (IU-12). The infiltrate and the purulence, not the culture, say it is pneumonia.",
+     "trap": {
+      "text": "ARDS with fever, leucocytosis, purulent secretions and new infiltrates: most important first step is **early empirical antibiotics**. 'Gram stain before therapy' and 'wait for culture confirmation' both delay treatment.",
+      "from": "DocT All India Mock 1 (2025) · 93% right"
+     },
+     "plus": true
+    },
+    {
+     "id": "IU-14",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "Empirical antibiotics for VAP",
+     "q": "Suspected VAP: which empirical regimen in each situation? (MDR risk factors: I2 RS-05.)",
+     "a": {
+      "rows": [
+       [
+        "Every VAP",
+        "Cover **Staph. aureus, Pseudomonas and gut Gram-negatives**."
+       ],
+       [
+        "No MDR risk factor, low unit resistance",
+        "**One antipseudomonal β-lactam**: piperacillin-tazobactam or cefepime. It also covers MSSA."
+       ],
+       [
+        "MDR risk: prior IV antibiotics, or day 5 or later. Or over 10% of unit Gram-negatives resist that drug",
+        "**Two antipseudomonal drugs of different classes**: β-lactam + ciprofloxacin, levofloxacin or amikacin."
+       ],
+       [
+        "MRSA risk, or over 10–20% of unit Staph. aureus is MRSA",
+        "Add **vancomycin or linezolid**."
+       ],
+       [
+        "High local ESBL rate",
+        "The β-lactam is **meropenem**."
+       ],
+       [
+        "Colistin; anaerobe or atypical cover",
+        "Colistin only with carbapenem-resistance risk (I2 RS-13). **No metronidazole, no azithromycin.**"
+       ]
+      ]
+     },
+     "why": "Late VAP is hospital flora (IU-12). Two classes raise the chance that one drug is active; both are reviewed on day 3 (I1 BD-22).",
+     "trap": {
+      "text": "Day 8 VAP: **vancomycin + cefepime**, not ceftriaxone + azithromycin or cefepime + metronidazole. Day 4, shock, no prior antibiotics, low carbapenem resistance: **piperacillin-tazobactam**; shock alone does not justify colistin. Prior antibiotics plus MRSA risk: β-lactam + linezolid + levofloxacin for **7 days**.",
+      "from": "DocT Group GT 2 (Open for All) · 68% right · DocT Group Grand Test 2 · cohort % not available · DocT GT 6 · 20% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-15",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Culture back: narrow, then stop",
+     "q": "VAP after the culture returns: which drug, and for how long?",
+     "a": {
+      "rows": [
+       [
+        "Pseudomonas **susceptible** to a β-lactam, patient not in shock",
+        "**That β-lactam alone.** Drop the second drug."
+       ],
+       [
+        "Susceptible to meropenem, amikacin and colistin",
+        "**Meropenem alone.** Colistin stays in reserve: kidney injury, poor lung levels. An aminoglycoside alone never treats pneumonia."
+       ],
+       [
+        "Still in septic shock",
+        "Keep two active drugs until the shock resolves."
+       ],
+       [
+        "MRSA not grown, nasal screen negative",
+        "**Stop vancomycin**: MRSA is unlikely (I1 BD-22)."
+       ],
+       [
+        "Duration",
+        "**7 days**, Pseudomonas included (IDSA/ATS 2016). Stop on clinical response; procalcitonin may help. Not CPIS."
+       ],
+       [
+        "Pseudomonas VAP with only **partial improvement on day 7**",
+        "DocT keys **extend beyond 7 days**. A slow response is the accepted reason to pass 7."
+       ]
+      ]
+     },
+     "why": "Once the bug and its susceptibility are known, a second drug adds toxicity, not cure. Non-fermenters relapse more than other bugs after short courses.",
+     "trap": {
+      "text": "Real NEET 2025: susceptible Pseudomonas VAP → **meropenem**; colistin, amikacin and meropenem + amikacin are wrong. In DocT's day-7 stem the lures are tigecycline (poor in VAP) and ceftriaxone (no Pseudomonas cover).",
+      "from": "NEET-SS 2025 · DocT 2025 Recall paper · cohort % not available · DocT GT 5 · 89% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-16",
+     "type": "ifthen",
+     "verb": "TRACE",
+     "title": "VAP prevention: what each measure blocks",
+     "q": "VAP prevention: what does each measure block, and what is the rule?",
+     "a": {
+      "rows": [
+       [
+        "**Fewer tube days**",
+        "Avoid intubation (high-flow oxygen, mask ventilation). **Light sedation, daily sedation hold and spontaneous breathing trial.** Early mobilisation."
+       ],
+       [
+        "**Head of bed 30–45°**",
+        "Less reflux from the stomach. Supine with feeds running is the worst position."
+       ],
+       [
+        "**Subglottic drainage tube**",
+        "A suction port above the cuff empties the pool. For patients expected to need over 48–72 hours. VAP falls by about half; deaths and ventilator days do not."
+       ],
+       [
+        "**Cuff pressure 20–30 cmH₂O**",
+        "Below 20: leak. Above 30: tracheal injury."
+       ],
+       [
+        "**Mouth and nose**",
+        "**Toothbrushing** daily. Oral, not nasal, intubation (sinusitis)."
+       ],
+       [
+        "**Circuit**",
+        "Change only when soiled or faulty. Condensate: **heat-moisture exchanger**; drain water away from the patient. No saline instillation."
+       ]
+      ]
+     },
+     "why": "Each measure lowers the bug load above the cuff, the leak past it, or the days the tube stays (IU-12).",
+     "trap": {
+      "text": "Condensation in the tubing: **heat-moisture exchanger**, not daily tubing change. Recurrent aspiration on feeds: **semirecumbent position**, not raising gastric pH or nasal intubation. Most strongly supported in DocT's list: **subglottic drainage**, over saline instillation, 48-hourly circuit change and H2 blockers.",
+      "from": "DocT GT 4 · 97% right · DocT Group Grand Test 6 · cohort % not available · DocT GT9 Q113 · cohort % not available · HT guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-17",
+     "type": "qa",
+     "verb": "DISCRIMINATE",
+     "title": "Preventive antibiotics: SDD, SOD and the coma patient",
+     "q": "Antibiotics used to prevent VAP.\na Selective digestive decontamination (SDD): aim\nb SDD: the parts\nc Selective oropharyngeal decontamination (SOD)\nd Risks\ne Status\nf Comatose patient just intubated",
+     "a": [
+      "a Kill aerobic Gram-negatives and yeasts in throat and gut; **spare the anaerobes**, which keep newcomers out.",
+      "b Mouth paste and gastric suspension of **polymyxin + tobramycin + amphotericin B**, none absorbed. Plus **IV cefotaxime for 4 days** and surveillance swabs.",
+      "c **The mouth paste only.** No gastric or IV part.",
+      "d It selects what it misses: **enterococci and MRSA**. Adding vancomycin for MRSA risks **VRE**.",
+      "e Fewer VAPs; deaths 27.0% vs 29.1% in SuDDICU 2022, not significant. SHEA 2022: **only where resistance is low**.",
+      "f **A β-lactam for 48 hours or less** lowers early pneumonia."
+     ],
+     "why": "SDD treats colonisation, the step before infection (IU-03). Its IV part covers bugs already aspirated at intubation.",
+     "trap": {
+      "text": "Not used in SDD: **meropenem**. SDD vs SOD: **SDD adds the gastric and IV parts**. In a high-MRSA unit the named risk is **VRE from the added vancomycin**, not colistin resistance. After coma intubation: **48-hour β-lactam**, not 'no antibiotics'.",
+      "from": "DocT GT 6 · 80% right · DocT Group GT 7 · 61% right · DocT Group Grand Test 4 · cohort % not available · DocT Critical Care Group Grand Test 1 · 92% right · DocT Group Grand Test 1 · cohort % not available"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Catheters and candiduria",
+   "cards": [
+    {
+     "id": "IU-18",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Urinary catheter: bacteria, Candida, and when to treat",
+     "q": "A catheterised ICU patient grows bacteria or Candida in the urine. What do you do in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Bacteria in urine, **no symptoms**",
+        "**Colonisation.** No treatment, no routine cultures. Exceptions: pregnancy, urological surgery."
+       ],
+       [
+        "Fever with no other source, or flank or suprapubic pain; urine grows 10³ CFU/mL or more",
+        "**Catheter-associated urinary infection.** Change a catheter older than 2 weeks. Culture from the new one. Treat **7 days**; 10–14 if slow."
+       ],
+       [
+        "**Candida in urine**, no symptoms",
+        "Colonisation in nearly all. **Remove or change the catheter; no antifungal.**"
+       ],
+       [
+        "Candiduria treated anyway",
+        "Neutropenia, very low birth weight, or a urological procedure ahead."
+       ],
+       [
+        "Symptomatic Candida cystitis",
+        "**Fluconazole** for 14 days. Echinocandins reach urine poorly."
+       ],
+       [
+        "Prevention",
+        "Insert only for an indication; closed drainage; bag below the bladder; **remove early**. No prophylactic antibiotics; no routine changes."
+       ]
+      ]
+     },
+     "why": "Biofilm coats every catheter within days (IU-01), so growth in the urine is expected. Only symptoms mark infection.",
+     "trap": null,
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "C. difficile",
+   "cards": [
+    {
+     "id": "IU-19",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "C. difficile: spore, antibiotic, toxin",
+     "q": "Clostridioides difficile infection.\na What is the bug?\nb Why do antibiotics cause it?\nc How does it damage the colon?\nd Who is at risk?\ne The epidemic strain",
+     "a": [
+      "a A Gram-positive anaerobic rod that forms **spores**. Spores survive heat, drying and **alcohol**, and travel on hands and surfaces.",
+      "b Normal colonic bacteria keep it out. **Antibiotics kill them**; swallowed spores then germinate and multiply.",
+      "c **Toxins A and B** kill colonic cells: watery diarrhoea, then **pseudomembranes**, yellow-white plaques of dead cells and fibrin. Spores make no toxin.",
+      "d **Any recent antibiotic**; clindamycin, fluoroquinolones, cephalosporins and carbapenems most. Also age over 65, **hospital stay beyond 2 weeks**, acid suppression.",
+      "e **NAP1/BI/027**: more toxin, fluoroquinolone-resistant, causes outbreaks and rapid deterioration."
+     ],
+     "click": "C. difficile needs an antibiotic that empties the colon of competitors and a spore that reaches the mouth, so control means fewer antibiotics and spore-free hands.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "IU-20",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Testing for C. difficile and grading it",
+     "q": "C. difficile diagnosis.\na Whom to test\nb The three tests\nc The two-step rule\nd What not to do\ne Severe disease\nf Fulminant disease",
+     "a": [
+      "a New **unformed stool, 3 or more in 24 hours**, no laxatives. Never a formed stool.",
+      "b **GDH** (an enzyme every C. difficile makes): sensitive screen. **Toxin immunoassay**: specific, misses some. **PCR** for the toxin gene: positive in carriers too.",
+      "c GDH and toxin together. Both positive: infection. Both negative: not. **Discordant: PCR decides.**",
+      "d No repeat test within 7 days. **No test of cure**: stool stays positive for weeks.",
+      "e White count **15,000 or more**, or creatinine **above 1.5 mg/dL**.",
+      "f Shock, **ileus** (the bowel stops moving), or **toxic megacolon** (colon over 6 cm with systemic toxicity)."
+     ],
+     "why": "Carriers hold the bug without toxin damage (IU-19). A gene test alone cannot tell a carrier from a patient.",
+     "trap": {
+      "text": "Profuse diarrhoea after clindamycin: **C. difficile**, not Bacteroides fragilis. Most important ICU risk factor: **broad-spectrum antibiotics**, over H2 blockers and enteral feeds. NAP1/BI/027: 'epidemic strain' and 'rapid deterioration' are both true.",
+      "from": "DocT GT 5 · 89% right · DocT Group Grand Test (PYQ-based) · cohort % not available · DocT GT 6 · 83% right"
+     },
+     "plus": true
+    },
+    {
+     "id": "IU-21",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "C. difficile: treatment by episode and severity",
+     "q": "C. difficile infection: which treatment in each situation?",
+     "a": {
+      "rows": [
+       [
+        "Every case",
+        "**Stop the causing antibiotic** if possible. No antimotility drugs."
+       ],
+       [
+        "First episode, non-severe or severe",
+        "**Oral fidaxomicin** 200 mg twice daily, or **oral vancomycin** 125 mg four times daily, for **10 days**. Metronidazole only if neither is available."
+       ],
+       [
+        "**Fulminant**",
+        "**Vancomycin 500 mg four times daily by mouth or gastric tube + IV metronidazole.** With ileus add **rectal vancomycin**. Early surgeon: colectomy, or loop ileostomy with lavage."
+       ],
+       [
+        "First recurrence (within 8 weeks)",
+        "**Fidaxomicin**, or tapered and pulsed vancomycin. **Bezlotoxumab**, an antibody to toxin B, can be added."
+       ],
+       [
+        "Second or later recurrence",
+        "The same, or **faecal microbiota transplant**."
+       ],
+       [
+        "Toxic megacolon, scoped for bleeding",
+        "**Extensive friable ulceration.** Scope only if essential: perforation risk."
+       ]
+      ]
+     },
+     "why": "The bug and its toxin sit in the colon lumen (IU-19), so the drug must be there. Fidaxomicin spares normal flora, so relapse is rarer: about 15% vs 25%.",
+     "trap": {
+      "text": "Real NEET 2025, drug of choice: **oral vancomycin**. IV fidaxomicin does not exist; IV vancomycin never reaches the colon. Had oral fidaxomicin been offered, IDSA 2021 prefers it. Fulminant with ileus: oral vancomycin alone, fidaxomicin alone and IV metronidazole alone are all wrong.",
+      "from": "NEET-SS 2025 · DocT 2025 Recall paper · cohort % not available · DocT GT7 Q55 · cohort % not available · both of you guessed it"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Hands and needles",
+   "cards": [
+    {
+     "id": "IU-22",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Hand hygiene and how it is measured",
+     "q": "Hand hygiene.\na When: the WHO five moments\nb Rub or wash?\nc Direct observation\nd Electronic monitoring\ne Product use",
+     "a": [
+      "a **Before** touching a patient and before a clean or aseptic task. **After** body-fluid exposure, after touching a patient, after touching the surroundings.",
+      "b **Alcohol rub**, 20–30 seconds: faster, so staff comply. **Soap and water**, 40–60 seconds: soiled hands and **spores** (C. difficile).",
+      "c The WHO **gold standard**. It samples under 1% of moments, and staff behave better when watched (the **Hawthorne effect**).",
+      "d Sensors on dispensers and badges count events **all day with no observer** and can prompt staff. They cannot judge technique.",
+      "e Volume of rub used per 1,000 patient-days: cheap, indirect."
+     ],
+     "why": "Staff hands carry hospital bugs from one patient to the next (IU-03). Cleaning them is the single most effective barrier to cross-infection.",
+     "trap": {
+      "text": "Real NEET 2025 asked electronic hand-hygiene monitoring. DocT: Pseudomonas VAP with no prior colonisation means cross-contamination; the answer is **strict hand hygiene**, not routine decolonisation, antibiotic prophylaxis or weekly sterilisation.",
+      "from": "NEET-SS 2025 · DocT GT 5 · 94% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-23",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Needlestick: HIV, hepatitis B, hepatitis C",
+     "q": "Needlestick from an infected source: compare HIV, hepatitis B and hepatitis C for risk, post-exposure prophylaxis (PEP), timing and follow-up.",
+     "a": {
+      "cols": [
+       "",
+       "HIV",
+       "Hepatitis B",
+       "Hepatitis C"
+      ],
+      "same": "First aid for all: wash with soap and water; do not squeeze. Report at once. Test the source.",
+      "rows": [
+       [
+        "Risk per needlestick",
+        "About **0.3%**",
+        "Up to **30%** if unvaccinated",
+        "About **1.8%**"
+       ],
+       [
+        "PEP",
+        "**Three antiretrovirals for 28 days**: tenofovir + emtricitabine or lamivudine + dolutegravir",
+        "Responder to vaccine (anti-HBs 10 mIU/mL or more): **nothing**. Unvaccinated: **HBIG (hepatitis B immunoglobulin) + vaccine**. Non-responder after two vaccine courses: HBIG twice, a month apart",
+        "**None**: no vaccine, no immunoglobulin, no antiviral PEP"
+       ],
+       [
+        "Timing",
+        "**Within hours**; no use after 72 hours. Stop if the source tests negative",
+        "HBIG within 24 hours; up to 7 days",
+        "—"
+       ],
+       [
+        "Follow-up",
+        "HIV test at baseline, 6 weeks, 12 weeks and 6 months",
+        "Anti-HBs after the vaccine course",
+        "**HCV RNA at 3–6 weeks**; antibody at 4–6 months. Early infection is cured by antivirals"
+       ]
+      ]
+     },
+     "why": "PEP exists where a drug or antibody can stop the virus before it settles. For HCV none is proven, and early infection is curable, so follow-up testing replaces PEP.",
+     "trap": {
+      "text": "Real NEET 2025: HCV needlestick → **no PEP**; follow-up testing only.",
+      "from": "NEET-SS 2025"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-24",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Isolation, contacts and the spleen",
+     "q": "Infection prevention beyond hands: what is the rule in each situation?",
+     "a": {
+      "rows": [
+       [
+        "MRSA, VRE, CRE, CRAB, **C. difficile**",
+        "**Contact precautions**: single room or cohort, gloves and gown, dedicated equipment."
+       ],
+       [
+        "Meningococcus, influenza, pertussis",
+        "**Droplet precautions**: surgical mask within 1–2 m. Meningococcus: until 24 hours of effective antibiotic."
+       ],
+       [
+        "Tuberculosis, measles, chickenpox",
+        "**Airborne precautions**: N95 respirator, negative-pressure room."
+       ],
+       [
+        "Close contact of meningococcal disease (household, kissing, unmasked intubation)",
+        "**Ciprofloxacin 500 mg once.** Or rifampicin 12-hourly for 2 days; or ceftriaxone 250 mg IM once."
+       ],
+       [
+        "Splenectomy vaccines: timing",
+        "**2 weeks before** a planned operation; **at least 2 weeks after** an emergency one."
+       ],
+       [
+        "Splenectomy vaccines: which",
+        "Pneumococcal, meningococcal, Haemophilus influenzae type b, yearly influenza: the capsulated bugs the spleen clears."
+       ]
+      ]
+     },
+     "why": "The route of spread sets the barrier. Just after emergency surgery the antibody response is poor, so the vaccines wait 2 weeks.",
+     "trap": {
+      "text": "Emergency splenectomy, 'which vaccines immediately?': **none now; wait at least 2 weeks**. Meningococcal contact: **single-dose ciprofloxacin**; 'rifampicin 7 days' and 'ceftriaxone 5 days' carry the wrong durations.",
+      "from": "DocT Group GT 2 (Open for All) · 31% right · DocT Group Grand Test 5 · cohort % not available"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Look-alikes",
+   "cards": [
+    {
+     "id": "IU-25",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "VAP bundle: what 2022 dropped and what it kept",
+     "q": "VAP prevention bundle: compare the older bundles with the SHEA 2022 update, measure by measure.",
+     "a": {
+      "cols": [
+       "",
+       "Older bundles",
+       "SHEA 2022"
+      ],
+      "same": "Both aim at less aspiration and fewer ventilator days. **Limiting antibiotics** and avoiding intubation were never dropped.",
+      "rows": [
+       [
+        "Head of bed 30–45°",
+        "Yes",
+        "**Essential**"
+       ],
+       [
+        "Daily sedation hold + breathing trial",
+        "Yes",
+        "**Essential**, with light sedation and early mobilisation"
+       ],
+       [
+        "Mouth care",
+        "**Chlorhexidine** rinse",
+        "**Toothbrushing, without chlorhexidine**"
+       ],
+       [
+        "Stress ulcer and clot prophylaxis",
+        "Listed as bundle items",
+        "**Not VAP measures**: no effect on VAP"
+       ],
+       [
+        "Subglottic drainage",
+        "Basic practice in 2014",
+        "**Additional**: VAP falls; deaths and ventilator days do not"
+       ],
+       [
+        "Never in either",
+        "Routine circuit changes; prophylactic broad antibiotics; supine position",
+        "Also not recommended: probiotics, silver-coated or special-cuff tubes"
+       ]
+      ]
+     },
+     "why": "Chlorhexidine lowered counted VAPs, but pooled trials hinted at more deaths, perhaps from aspirated antiseptic. Toothbrushing lowers VAP without that signal.",
+     "trap": {
+      "text": "'Not routinely recommended for VAP prevention': **routine chlorhexidine oral care**. Limiting antibiotic exposure is still accepted. Older stems list chlorhexidine as correct; there the wrong option is a worse one: routine circuit changes, supine position or prophylactic antibiotics.",
+      "from": "DocT GT8 Q143 · cohort % not available · both of you picked limiting antibiotics · DocT Critical Care Group Grand Test 1 · 85% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-26",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "CLABSI vs CRBSI vs colonisation vs contamination",
+     "q": "A patient with a central line has a positive culture. Compare the five readings: what each means, how the cultures look, and what you do.",
+     "a": {
+      "cols": [
+       "",
+       "Means",
+       "Cultures",
+       "Action"
+      ],
+      "same": "All start with a positive culture in a patient who has a central line.",
+      "rows": [
+       [
+        "**CLABSI**",
+        "A **surveillance** label: bloodstream infection, line in over 2 days, no other source found",
+        "Blood positive; no proof the line is the source",
+        "Count it. It **overestimates** true line infection"
+       ],
+       [
+        "**CRBSI**",
+        "A **clinical** diagnosis: the line is the proven source",
+        "Same bug from line and vein; line bottle **2 hours or more earlier**",
+        "Treat; remove or salvage (IU-09)"
+       ],
+       [
+        "**Colonised line**",
+        "Bugs on the line, patient not infected by them",
+        "Tip or line culture positive; **peripheral blood negative**",
+        "No antibiotics"
+       ],
+       [
+        "**Contamination**",
+        "A skin bug entered the bottle at the draw",
+        "CoNS in **one bottle** of several",
+        "Ignore; repeat if unsure"
+       ],
+       [
+        "**Another source**",
+        "Bacteraemia from urine, abdomen or lung",
+        "Both bottles flag **together**, or peripheral first",
+        "Treat that source"
+       ]
+      ]
+     },
+     "why": "The line bottle leads only when the line carries the biofilm (IU-08). Equal timing means the blood itself is the common source.",
+     "trap": {
+      "text": "Staph. epidermidis in both bottles, the line bottle 8 hours ahead. Wrong options: 'line colonised, source elsewhere' and 'both contaminants'. Paired growth rules out contamination; the time gap rules out another source.",
+      "from": "DocT Group Grand Test 4 · cohort % not available · DocT GT9 Q117 · cohort % not available · HT right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IU-27",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "C. difficile: right route, right hands",
+     "q": "C. difficile: for each drug and each control measure, what works and what fails?",
+     "a": {
+      "cols": [
+       "",
+       "Works",
+       "Fails"
+      ],
+      "same": "C. difficile makes toxin in the colon lumen and leaves as spores. The drug must reach the lumen; hands and surfaces must lose the spores.",
+      "rows": [
+       [
+        "Vancomycin",
+        "**Oral**, gastric tube or rectal: not absorbed, stays in the colon",
+        "**IV**: does not enter the colon"
+       ],
+       [
+        "Fidaxomicin",
+        "**Oral** only",
+        "**IV: no such preparation**"
+       ],
+       [
+        "Metronidazole",
+        "**IV** reaches the colon through bile and the inflamed wall: the IV partner in fulminant disease",
+        "Alone, in severe or fulminant disease"
+       ],
+       [
+        "Hands",
+        "**Soap and water**: washes spores off",
+        "**Alcohol rub**: spores survive"
+       ],
+       [
+        "Room",
+        "Single room, gloves and gown until 48 hours after diarrhoea stops; **chlorine** cleaning",
+        "Ordinary detergent"
+       ],
+       [
+        "Prevention",
+        "Fewer antibiotics (stewardship, I1)",
+        "Probiotics; routinely stopping acid suppression"
+       ]
+      ]
+     },
+     "why": "Oral vancomycin works because it is not absorbed. Alcohol kills growing bacteria but not a dormant spore (IU-19).",
+     "trap": {
+      "text": "Real NEET 2024: C. difficile control = **soap-and-water handwashing**. Real NEET 2025: drug of choice, with **IV fidaxomicin** and IV vancomycin as lures. DocT: alcohol gel is ineffective against **C. difficile**; it does kill staphylococci, streptococci and enterococci.",
+      "from": "NEET-SS 2024 · NEET-SS 2025 · DocT Group GT 7 · 80% right"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "I3-L001": "IU-16",
+  "I3-L002": "IU-10",
+  "I3-L003": "IU-25",
+  "I3-L004": "IU-06",
+  "I3-L005": "IU-14",
+  "I3-L006": "IU-09",
+  "I3-L007": "IU-16",
+  "I3-L008": "IU-09",
+  "I3-L009": "IU-21",
+  "I3-L010": "IU-03",
+  "I3-L011": "IU-15",
+  "I3-L012": "IU-02",
+  "I3-L013": "IU-19",
+  "I3-L014": "IU-12",
+  "I3-L015": "IU-22",
+  "I3-L016": "IU-14",
+  "I3-L017": "IU-09",
+  "I3-L018": "IU-24",
+  "I3-L019": "IU-15 (rule built on BD-22, I1)",
+  "I3-L020": "IU-14 (first step also on IU-13)",
+  "I3-L021": "IU-19",
+  "I3-L022": "IU-17",
+  "I3-L023": "out of scope (GI, not infection: the stem and key are ischaemic colitis; the concept label 'fulminant C. difficile' is wrong)",
+  "I3-L024": "IU-21",
+  "I3-L025": "IU-21",
+  "I3-L026": "IU-07",
+  "I3-L027": "IU-04",
+  "I3-L028": "IU-25",
+  "I3-L029": "IU-15",
+  "I3-L030": "IU-05",
+  "I3-L031": "IU-04",
+  "I3-L032": "IU-06",
+  "I3-L033": "IU-08",
+  "I3-L034": "IU-17",
+  "I3-L035": "IU-25",
+  "I3-L036": "IU-16",
+  "I3-L037": "BD-22 (I1); restated on IU-15",
+  "I3-L038": "IU-11",
+  "I3-L039": "IU-12",
+  "I3-L040": "IU-03",
+  "I3-L041": "IU-14",
+  "I3-L042": "IU-17",
+  "I3-L043": "IU-19",
+  "I3-L044": "IU-16",
+  "I3-L045": "IU-08",
+  "I3-L046": "IU-25",
+  "I3-L047": "IU-04",
+  "I3-L048": "IU-08",
+  "I3-L049": "IU-25",
+  "I3-L050": "IU-11",
+  "I3-L051": "IU-14",
+  "I3-L052": "IU-06",
+  "I3-L053": "IU-27 (also IU-22)",
+  "I3-L054": "IU-17",
+  "I3-L055": "IU-16",
+  "I3-L056": "IU-01",
+  "I3-L057": "IU-19",
+  "I3-L058": "IU-15",
+  "I3-L059": "IU-14",
+  "I3-L060": "IU-17",
+  "I3-L061": "IU-03",
+  "I3-L062": "IU-14",
+  "I3-L063": "IU-24",
+  "I3-G001": "IU-11",
+  "I3-G002": "IU-09",
+  "I3-G003": "IU-16",
+  "I3-G004": "IU-08",
+  "I3-G005": "IU-10",
+  "I3-G006": "IU-09",
+  "I3-G007": "IU-21",
+  "I3-G008": "IU-01",
+  "I3-G009": "IU-08",
+  "I3-G010": "IU-25"
+ },
+ "cut": [
+  "Epidemiology numbers for CLABSI and VAP (rates per 1,000 days, attributable mortality, extra length of stay): no question asks them.",
+  "CPIS scoring table item by item: the score is not recommended; only its name, purpose and ~65% accuracy are kept (IU-13).",
+  "BAL vs protected brush sensitivity/specificity and the pros and cons of bronchoscopy: one line of thresholds kept (IU-13).",
+  "Exit-site vs tunnel infection (2 cm rule), phlebitis vs septic thrombophlebitis definitions, infection severity coding scale: not asked; 'tunnel infection → remove' kept as one row (IU-09).",
+  "Skin-prep scrub and dry times, port-cap change intervals, maximal-barrier item list beyond one bracket: procedural detail, not asked.",
+  "Antibiotic lock recipes and concentrations; ethanol locks.",
+  "Coated catheter types (minocycline-rifampin, chlorhexidine-silver) and evidence grades: kept as one 'if rates stay high' row (IU-06).",
+  "Host and catheter risk-factor lists for CRBSI (TPN, multilumen, emergency insertion): partly folded into IU-07d; the rest not asked.",
+  "VAP non-modifiable risk factors, oropharyngeal flora shift detail, host-defence list: covered by the mechanism on IU-12.",
+  "Silver-coated tube trial numbers; kinetic beds; prone position; closed suction; early tracheostomy; post-pyloric feeding: 2022 'additional/not recommended' items never asked; silver and special cuffs named once on IU-25.",
+  "Inhaled colistin and treatment of carbapenem-resistant VAP: belongs to I2 (RS-12, RS-13).",
+  "HAP in non-ventilated patients as a separate entity: treated with the same rules; not split out.",
+  "C. difficile history timeline, case definitions by onset (3 days / 28 days / 12 weeks), toxin gene names (tcdA/tcdB/tcdC), LAMP, cell cytotoxicity assay and toxigenic culture: not asked.",
+  "Jalan's criteria and CT signs of toxic megacolon (accordion, target, thumbprinting); surgical trigger list: belongs to the GI deck; megacolon defined in one line (IU-20f).",
+  "Bezlotoxumab dose and half-life; FMT routes and contraindications; extended-pulsed fidaxomicin schedule.",
+  "CAUTI bundle detail, catheter alternatives (condom, intermittent), and the candiduria vs candidaemia pair: the pair is reserved for I5; one plus card kept (IU-18).",
+  "Standard precautions, PPE donning order, hand-rub technique steps.",
+  "HIV PEP alternative regimens, mucosal exposure risk (0.09%), source-unknown algorithms; HBV schedule for a partly vaccinated worker.",
+  "Pneumococcal vaccine sequencing after splenectomy and antibiotic prophylaxis for asplenia: host-defence topic, only timing kept (IU-24).",
+  "Febrile neutropenia empirical timing (existing card D05C IC-54): belongs to the immunocompromised-host section."
+ ],
+ "notes": "I2: /home/claude/hyinf/I2/final.json was present before this draft was finished and was read (diffed against the I2 draft read earlier); references to RS-05, RS-12, RS-13 and RS-16 match the final text.\n\nOUT OF SCOPE (1): I3-L023. Labelled 'Fulminant C. difficile with ileus: management' but the stem (COPD, blood-tinged diarrhoea, colonic wall thickening) and DocT's explanation are ischaemic colitis, key D (NG decompression, IV antibiotics, urgent colonoscopy). It is a GI question, not an infection question.\nI3-L018 (post-splenectomy vaccine timing) and I3-L063 (meningococcal contact prophylaxis) are tagged IPC in this set, so they are covered on one plus card (IU-24) and not sent elsewhere. If a later section (CNS infection, immunocompromised host) also builds them, IU-24 rows 4–6 can be dropped.\n\nIN-SCOPE QUESTIONS NOT COVERED: none.\n\nBANK KEYS OVERRULED: none outright.\n\nBANK KEYS KEPT BUT QUALIFIED:\n1. I3-L011 / L058 (Pseudomonas VAP, partial improvement at day 7 → 'extend beyond 7 days'). IDSA/ATS 2016 recommends 7 days for all VAP including non-fermenters, and allows longer courses for slow clinical response. IU-15 teaches 7 days as the rule and names the DocT key as the slow-response exception. DocT's takeaway '10–14 days for Pseudomonas' is not taught as a rule (neuro NM-15 already keys 14-day options wrong).\n2. I3-L002 / G005 (Pseudomonas CRBSI → 7 days). IDSA 2009 says 7–14 days; newer bacteraemia trials support 7 (I1 BD-23b). IU-10 gives 7 days and shows the IDSA range.\n3. I3-L038 (β-lactam allergy, Gram-positive cocci in clusters → linezolid + fluoroquinolone). Key stands only because the vancomycin option was paired with ceftriaxone. IDSA 2009 advises against empirical linezolid for CRBSI; vancomycin or daptomycin is standard (I2 RS-16). IU-11 teaches vancomycin and names the DocT key in the trap.\n4. I3-L050 (MRSA CLABSI on haemodialysis → linezolid). DocT's reason is 'no renal dose change' (true, I1 BD-13). For MRSA bacteraemia vancomycin dosed by levels, or daptomycin, remains standard; linezolid only halts growth. The 'AVERT trial' cited in the stem is not a trial of this question. Named in the IU-11 trap.\n5. I3-L005 (day-4 VAP in septic shock → piperacillin-tazobactam alone). Key stands among the options (all others contain colistin). IDSA/ATS 2016 counts septic shock at VAP onset as an MDR risk factor and would add a second antipseudomonal drug and MRSA cover; no such option exists. IU-14 teaches the IDSA rows and the 'no colistin without carbapenem-resistance risk' rule (IJCCM 2024, cited by DocT).\n6. I3-L001 / L055 (condensate → heat-moisture exchanger). Key kept. Trials show no consistent VAP difference between HME and heated humidifiers, and SHEA 2022 states no preference; the card presents HME as the answer to condensate, not as a proven VAP measure.\n7. I3-G003 / L036 (Vincent: subglottic drainage 'most strongly supported') vs I3-G010 / L049 (Oh: subglottic drainage tubes 'cannot routinely be recommended'). Resolved with SHEA 2022: an 'additional' practice that halves VAP without changing deaths or ventilator days (IU-16, IU-25). Both keys remain answerable.\n8. I3-L028 and L046: DocT's explanations still list chlorhexidine oral care, stress ulcer and DVT prophylaxis as bundle components (the old IHI bundle). Keys stand (daily sedation interruption; routine circuit changes). IU-25 teaches the 2022 list and tells the reader how to answer old-style stems.\n9. I3-L035 (chlorhexidine 'reduces VAP but possible mortality increase') and I3-L049 / G010 ('no longer routinely recommended'): consistent with SHEA 2022; taught on IU-25.\n10. I3-L003: INICC bundle quotes cuff pressure 'about 20 cmH2O (minimal occlusive)'; the card teaches the 20–30 range.\n11. I3-L025: DocT keys oral vancomycin; IDSA/SHEA 2021 prefers oral fidaxomicin. No oral fidaxomicin option exists, so the key stands; IU-21 says so. The explanation's option letters are scrambled.\n12. I3-L030: option D ('CLABSI needs removal and at least 2 weeks of parenteral antibiotics') is treated as true by DocT; it is loose (CoNS 5–7 days). The keyed false statement (povidone-iodine) is unaffected.\n13. I3-L043: key D (A and B). Option C (clindamycin resistance) is not NAP1's signature; its marker is fluoroquinolone resistance (IU-19e).\n14. I3-L045 uses a catheter:peripheral colony ratio above 3:1 (IDSA 2009); I3-G009 / L048 (Oh) quote above 5. Both numbers are on IU-08c with their sources.\n15. I3-L017: TEE is also indicated in Staph. aureus bacteraemia, but line removal comes first; IU-09 trap and IU-11 give both.\n16. I3-L060: '48-hour β-lactam after coma intubation'. Key kept; evidence is the older cefuroxime trial, ANTHARTIC (2 days co-amoxiclav after cardiac arrest) and PROPHY-VAP 2023 (single-dose ceftriaxone in brain injury). Taught as '48 hours or less'.\n17. I3-L018: DocT's explanation gives PPSV23 first then PCV13 eight weeks later, which is the reverse of CDC sequencing (conjugate first). The key (wait at least 2 weeks) is unaffected; IU-24 does not teach the sequence.\n18. I3-L009: stem is toxic megacolon in general (the source chapter is inflammatory bowel disease); key 'extensive friable ulceration' kept as one row on IU-21.\n19. I3-L051 cites a 'PACT trial' that has no bearing on the answer; key (meropenem + linezolid) stands.\n\nSOURCE CARDS CORRECTED WHILE REUSING:\nCCM02 CLABSI-09 ranks Enterobacteriaceae above CoNS; the real NEET 2025 answer and standard texts put CoNS first (IU-07). CLABSI-28 says 'no recommendation' for chlorhexidine sponge dressings; SHEA 2022 makes chlorhexidine dressings essential (IU-06). CLABSI-22 allows salvage for Staph. aureus and Gram-negatives in tunnelled lines; IU-09 teaches always-remove for Staph. aureus and Pseudomonas (IDSA 2009; salvage only when no access exists). CLABSI-17 gives vancomycin for all Staph. aureus; MSSA gets cefazolin or cloxacillin (IU-10, IU-11). CLABSI-16 CoNS '4–7 days' → 5–7 days (IDSA). CCM03 VAP-12 uses a 96-hour early/late cut-off; IU-12 uses day 5 (IDSA/ATS). VAP-32/33 teach the IHI bundle with chlorhexidine, stress ulcer and DVT prophylaxis; replaced by SHEA 2022 (IU-25). VAP-38 gives IV cefuroxime in SDD; the classic and SuDDICU regimen uses cefotaxime or ceftriaxone (IU-17). CCM11 CDI-21 lists vancomycin before fidaxomicin; IDSA 2021 prefers fidaxomicin (IU-21).\n\nOTHER CHOICES:\n- 27 cards against a budget of 18–20, as the brief allows: 23 core + 4 plus (IU-13, IU-18, IU-20, IU-24). No in-scope question depends on a plus card alone except L018 and L063 (IU-24); L020 is answered by IU-14 row 1 and L013/L021/L043/L057 by the foundation IU-19.\n- Foundations carry no trap, so the microaspiration and amylase traps (L012, L014, L039) sit on IU-02 and the C. difficile risk traps on IU-20.\n- The real NEET 2025 'electronic hand-hygiene monitoring' item has no recalled stem or options; IU-22 teaches what each monitoring method can and cannot do and does not guess the keyed option.\n- Bezlotoxumab: its maker stopped supply in 2025; kept as one clause because IDSA 2021 and the banks still name it.\n- HCV needlestick risk is given as the classic 1.8% (CDC 2020 quotes about 0.2% in recent series); HIV PEP regimen follows current WHO/CDC practice (dolutegravir-based) rather than the 2013 raltegravir regimen.\n- 'I5' is cited once (echinocandin, IU-10) on the brief's statement that candidaemia is built there.\n"
+}

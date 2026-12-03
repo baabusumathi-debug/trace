@@ -1,0 +1,1003 @@
+{
+ "cards": {
+  "CCM02": [
+   {
+    "c": "CLABSI-01",
+    "s": "Definitions",
+    "q": "**Define CLABSI. What is it used for, and what's its main limitation?**",
+    "a": "BSI in a patient with a central line **in situ, or removed within the past 48 hours**\nAttributed to the line even if it **may have originated elsewhere** (urinary tract, GI tract)\nPrimarily a **surveillance and quality-control** term - not a strict causal diagnosis",
+    "watch": "Definition may OVERESTIMATE the true rate of BSIs - it\ncounts by association, not proven causation."
+   },
+   {
+    "c": "CLABSI-02",
+    "s": "Diagnosis",
+    "q": "**Compare the four laboratory methods used to confirm a central line as\nthe source of a BSI.**",
+    "a": "**Method** | **Threshold / rule**\nSemi-quantitative catheter segment | **>15 CFU** per segment = catheter colonization\nQuantitative catheter segment | **>1,000 CFU** per segment = confirms significant colonization\nPaired quantitative blood cultures | CVC : peripheral ratio ≥ **3 : 1** → catheter is source\nDifferential Time to Positivity (DTP) | CVC culture positive ≥ **2 hrs earlier** than peripheral",
+    "watch": "DTP has LOW SENSITIVITY - cannot be relied on alone to\ndiagnose CRBSI.",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "c": "CLABSI-03",
+    "s": "Diagnosis",
+    "q": "**What are the rules for collecting and labelling blood cultures for\nsuspected CRBSI?**",
+    "a": "Strict **sterile technique**: sterile gloves + proper handwashing mandatory\nAppropriate **draping** before collection\nCollect **at least 10 mL** of blood per culture bottle\nDraw **simultaneously** from CVC and peripheral vein; culture the catheter tip if removed\n**Label clearly** - specify central line vs peripheral source"
+   },
+   {
+    "c": "CLABSI-04",
+    "s": "Diagnosis",
+    "q": "**Handling Coagulase-Negative Staphylococci (CONS) on blood culture -\npathogen or contaminant?**",
+    "a": "**Pattern** | **Interpretation**\nGrowth in 3/4 or 4/4 bottles | **Likely a true pathogen**\nGrowth in 1/4 bottles | **More likely a contaminant**",
+    "watch": "CONS is the classic 'it depends' organism - the pattern\nacross bottles decides, not the organism name alone."
+   },
+   {
+    "c": "CLABSI-05",
+    "s": "Diagnosis",
+    "q": "**Quantitative blood culture is the gold standard. Describe the procedure\nand what a positive result triggers.**",
+    "a": "Blood collected **simultaneously** from central line and peripheral vein, in **at least 2 sets**\nGrowth of **S. aureus, MDR Gram-negative bacteria, Candida, or Acinetobacter** confirms central line infection\nIf detected → **immediate line removal** + start antimicrobial therapy"
+   },
+   {
+    "c": "CLABSI-06",
+    "s": "Terminology",
+    "q": "**Four related terms get confused: phlebitis, septic thrombophlebitis,\ntunnel infection, exit-site infection. Separate them.**",
+    "a": "**Term** | **Definition**\nPhlebitis | Induration / erythema, warmth, pain or tenderness around the exit site\nSeptic thrombophlebitis | Thrombus + vein inflammation **WITH bacteraemia**; vein enlarged, tender, cord-like. Severe → surgical vein removal\nTunnel infection | Tenderness/erythema/induration **>2 cm** FROM the exit site\nExit-site infection | Erythema/induration/tenderness **WITHIN 2 cm** OF the exit site",
+    "watch": "The 2 cm boundary itself is the exam trap - tunnel is\nOUTSIDE it, exit-site is INSIDE it."
+   },
+   {
+    "c": "CLABSI-07",
+    "s": "Clinical features",
+    "q": "**What are the highly suggestive clinical indicators of line sepsis?**",
+    "a": "Presence of an **intravascular line**\n**Localized inflammation or pus** at the catheter site\n**Fever**\n**Haemodynamic instability**\n**Altered mental status**\nClinical **response to antimicrobial therapy**\n**Catheter dysfunction** - resistance to flushing/withdrawal (thrombosis or local infection)"
+   },
+   {
+    "c": "CLABSI-08",
+    "s": "Epidemiology",
+    "q": "**Map the key epidemiology numbers of CRBSI/CLABSI.**",
+    "a": "**90%** of all CRBSIs are associated with **central-line** catheters\nIncidence: approx. **0.8** episodes per **1000 catheter-days**\n~**250,000** CLABSI cases annually in the **US**\nAttributable mortality: **12-25%**"
+   },
+   {
+    "c": "CLABSI-09",
+    "s": "Epidemiology",
+    "q": "**Rank the pathogenic organisms causing CRBSI by frequency.**",
+    "a": "**Organism** | **%**\nEnterobacteriaceae | 18%\nCONS | 16.4%\nEnterococci | 15%\nS. aureus | 13.2%\nCandida species | 13%\nPseudomonas aeruginosa | 4%",
+    "chips": [
+     {
+      "k": "recall",
+      "t": "NEET 25 recall",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "CLABSI-10",
+    "s": "Epidemiology",
+    "q": "**List the common skin contaminants seen on blood culture.**",
+    "a": "Diphtheroids\nBacillus species\nPropionibacterium\nCONS\nViridans group streptococci\nAerococcus\nMicrococcus"
+   },
+   {
+    "c": "CLABSI-11",
+    "s": "Risk factors",
+    "q": "**List the host-related risk factors for CRBSI.**",
+    "a": "Loss of skin integrity (**burns**)\nChronic illnesses\nImmune deficiency (**haematological > solid tumours**)\nTPN\nMalnutrition\nPrevious BSI\nExtremes of age"
+   },
+   {
+    "c": "CLABSI-12",
+    "s": "Risk factors",
+    "q": "**Sort the catheter-related risk factor hierarchy - which option in each\npair carries the HIGHER risk?**",
+    "a": "**Characteristic** | **Higher-risk option**\nInsertion circumstances | Emergency > elective\nSkill of inserter | General > specialized\nInsertion site | Femoral > subclavian\nSkin antisepsis | 70% alcohol / 10% povidone-iodine > 2% CHG\nCatheter lumens | Multilumen > single lumen\nDuration of use | Longer duration = greater risk\nBarrier precautions | Submaximal > maximal",
+    "watch": "Chlorhexidine is the LOWER-risk option here - consistent\nwith CHG cutting CLABSI risk by 49% (CLABSI-27). Don't confuse\nwith '2% CHG in alcohol', the actual preferred prep."
+   },
+   {
+    "c": "CLABSI-13",
+    "s": "Pathogenesis",
+    "q": "**Trace the three routes of catheter contamination, with their relative\ncontribution.**",
+    "a": "**Route** | **Contribution**\nSkin organisms (extraluminal) | **60%**\nContaminated catheter hub | **12%**\nContaminated infusate | **<1%**\nUnknown | **28%**\nPlus: rare **haematogenous seeding** from a distant infection (e.g. UTI)",
+    "watch": "Skin colonization dominates (60%) - contrary to the intuition\nthat hub contamination from injections is the main route."
+   },
+   {
+    "c": "CLABSI-14",
+    "s": "Pathogenesis",
+    "q": "**Biofilms form via host and microbial contributions. What does each\nside supply, and why do biofilms matter clinically?**",
+    "a": "**HOST FACTOR** | **MICROBIAL FACTOR**\nFibrin mesh provides the **scaffold** for biofilm formation | Pathogens produce **glycocalyx** - the slimy material that builds the biofilm\nBiofilms create a **sanctuary** for microorganisms - antibiotics become ineffective\n→ **Catheter removal is essential** for resolving the infection"
+   },
+   {
+    "c": "CLABSI-15",
+    "s": "CVC removal",
+    "q": "**What are the four indications for central line removal? What's the\npayoff if it's removed?**",
+    "a": "**Haemodynamic instability** or persistent sepsis\n**Metastatic infection** - septic thrombophlebitis, osteomyelitis\nInfection with **S. aureus, MDR organisms, or Candida**\n**Persistent bacteraemia** after 72 hours of appropriate antimicrobial therapy\nIf removed: antibiotic therapy succeeds more often, with **reduced mortality** (especially in MDR infections)"
+   },
+   {
+    "c": "CLABSI-16",
+    "s": "Treatment",
+    "q": "**Build the organism-based management table: remove the line? empiric\ntherapy? duration?**",
+    "a": "**Category** | **Remove?** | **Empiric therapy** | **Duration**\nGram-negative | Yes, always | Cephalosporin / Carbapenem / Aminoglycoside | 7-14 days\nCONS | May retain | (per general regimen) | No implant: 4-7d With implant: ≥14d\nFungal (Candida) | Yes, immed. | Echinocandin | 14d from last neg. culture\nSeptic thrombosis | Yes | Systemic Abx + anticoagulation | 4-6 weeks or longer",
+    "watch": "S. aureus is deliberately NOT in this table - it has its own\ntiered rules. See CLABSI-17.",
+    "chips": [
+     {
+      "k": "marrow",
+      "t": "Marrow",
+      "n": 1
+     },
+     {
+      "k": "doct",
+      "t": "DocT",
+      "n": 2
+     },
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "CLABSI-17",
+    "s": "S. aureus",
+    "q": "**S. aureus CRBSI is high-stakes. Build the full management pathway.**",
+    "a": "**Remove the central line immediately**\nAntibiotic: **Vancomycin**; if MIC ≥ 2 µg/mL → **Daptomycin, ceftaroline, or televancin**\nDuration: minimum **14 days** systemic antibiotics\nHigh-risk (endovascular infection/prosthesis, metastatic infection, IE): extend to **3-6 weeks**\n**TEE or TTE strongly advised** to rule out endocarditis\nRepeat blood cultures **during treatment and 1-2 weeks after** completion",
+    "chips": [
+     {
+      "k": "recall",
+      "t": "NEET 25 recall",
+      "n": 1
+     },
+     {
+      "k": "doct",
+      "t": "DocT",
+      "n": 2
+     },
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "c": "CLABSI-18",
+    "s": "Catheter salvage",
+    "q": "**When would you attempt catheter salvage, and what is antibiotic lock\ntherapy?**",
+    "a": "Consider salvage for: **long-term tunnelled catheters** (dialysis access, chemo ports), or **limited vascular access**\nAntibiotic lock: delivers **supratherapeutic** antibiotic concentrations directly into the catheter lumen\nAlways **combine with systemic antibiotics**",
+    "watch": "Antibiotic lock therapy is INEFFECTIVE for S. aureus\ninfections.",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "CLABSI-19",
+    "s": "ID consult",
+    "q": "**When should Infectious Disease consultation be triggered in CRBSI?**",
+    "a": "**MDR infections** requiring specialized regimens\n**Metastatic infections** - endocarditis, osteomyelitis, endophthalmitis\nPatients with **devices or implants** (orthopaedic hardware) needing tailored plans"
+   },
+   {
+    "c": "CLABSI-20",
+    "s": "Tunnelled catheters",
+    "q": "**Why do tunnelled catheters carry a lower infection risk than\nnon-tunnelled ones?**",
+    "a": "Tunnelled catheters have a **cuff** that stimulates **fibrosis**\nFibrosis → **prevents microorganism invasion** along the catheter tract\n→ **Lower risk of infection** overall"
+   },
+   {
+    "c": "CLABSI-21",
+    "s": "Tunnelled - complicated",
+    "q": "**Route management for a complicated tunnelled-catheter infection.**",
+    "a": "**Presentation** | **Management**\nTunnel infection or port abscess | Remove CVC + ID consult Antibiotics **10-14 days**\nSeptic thrombosis, endocarditis, osteomyelitis | Remove CVC + ID consult Antibiotics **4-6 weeks** (**6-8 weeks** for osteomyelitis)"
+   },
+   {
+    "c": "CLABSI-22",
+    "s": "Tunnelled - uncomplicated",
+    "q": "**Route management for an uncomplicated tunnelled-catheter infection,\nby organism.**",
+    "a": "**Organism** | **Regimen**\nCONS | May **retain** CVC + systemic Abx 7d + antibiotic lock 10-14d\nS. aureus | Remove CVC, systemic Abx 14d if TOE-neg. Salvage possible: systemic + lock 14d if TOE-neg\nGram-negative bacilli | Remove CVC, treat 10-14d. Salvage: systemic + antimicrobial lock 14d\nCandida | Remove CVC + antifungal 14d after last positive culture"
+   },
+   {
+    "c": "CLABSI-23",
+    "s": "Follow-up",
+    "q": "**Which organisms mandate follow-up blood cultures, and why?**",
+    "a": "**S. aureus** bacteraemia → rule out infective endocarditis\n**Pseudomonas aeruginosa**\n**Candidaemia** → fundoscopy to rule out candida endophthalmitis"
+   },
+   {
+    "c": "CLABSI-24",
+    "s": "Prevention bundle",
+    "q": "**What are the five key components of the central line bundle?**",
+    "a": "**Hand hygiene**\n**Maximal barrier precautions** (patient + inserter)\n**Chlorhexidine** skin antisepsis\nOptimal catheter site (**subclavian preferred**)\n**Daily assessment** of line necessity + prompt removal when unnecessary",
+    "watch": "The bundle works BECAUSE it's implemented together -\nindividually, each measure is weaker.",
+    "chips": [
+     {
+      "k": "doct",
+      "t": "DocT",
+      "n": 1
+     },
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "CLABSI-25",
+    "s": "Barrier precautions",
+    "q": "**What does 'maximal barrier precautions' mean for the patient, and for\nthe operator?**",
+    "a": "**PATIENT** | **OPERATOR**\nFull-body drape, **head-to-toe** | Mask, cap, long-sleeved sterile gown, sterile gloves, large sterile sheet drape\nHand hygiene beforehand: conventional antiseptic soap + water, **or** alcohol-based hand rub"
+   },
+   {
+    "c": "CLABSI-26",
+    "s": "Skin prep",
+    "q": "**Give the skin prep timing for dry sites vs wet sites before line\ninsertion.**",
+    "a": "**Site type** | **Prep time** | **Dry time**\nDry (subclavian / jugular) | ≥ 30 sec | 30 sec\nWet (femoral / groin) | ≥ 2 min | 1 min\nTechnique: chlorhexidine, **back-and-forth friction scrub**\nEnsure the solution **dries completely** before inserting the line"
+   },
+   {
+    "c": "CLABSI-27",
+    "s": "CHG evidence",
+    "q": "**What is the evidence for chlorhexidine vs povidone-iodine skin prep in\npreventing CLABSI?**",
+    "a": "CHG/alcohol prep is **more effective** than povidone-iodine (Betadine)\nMeta-analysis: CHG reduces CLABSI risk by **49%**\nOverall risk ratio: **0.49** (95% CI 0.28-0.88)",
+    "chips": [
+     {
+      "k": "recall",
+      "t": "NEET 25 recall",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "CLABSI-28",
+    "s": "Advanced prevention",
+    "q": "**What are the evidence-graded technology recommendations, and which\nimpregnated catheters have the most evidence?**",
+    "a": "**Recommendation** | **Grade**\nNo recommendation for CHG-impregnated sponge dressing (do NOT use in neonates) | NR (II)\nUse anti-infective coated CVC if institutional rate stays above goal despite good practice (catheter expected >5 days) | IB\nDon't routinely use antibiotic lock to PREVENT IVDR BSI; consider for recurrent IVDR BSI in long-term IVD patients | II\nImpregnated catheter types with most evidence:\n**Minocycline-Rifampin**, **Chlorhexidine-Silver Sulfadiazine**\nAlternative with less evidence: **Platinum-Silver**\nConsider for catheters expected to stay **>10 days**",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "CLABSI-29",
+    "s": "Port care",
+    "q": "**What is the optimal care protocol for IV injection ports?**",
+    "a": "Cleaning: **10 twists with 70% alcohol** before accessing; let it **air dry naturally** - don't blow or fan it\nCapping: all central line ports **capped when not in use**\nCap replacement: no more often than every **72 hours**, at least once every **7 days**"
+   },
+   {
+    "c": "CLABSI-30",
+    "s": "Dressing care",
+    "q": "**What are the rules for post-insertion dressing care?**",
+    "a": "**Ointments do NOT reduce** CLABSI incidence\nApply sterile dressing **before** removing sterile barriers\n**Transparent dressings** preferred for routine care\nUse **gauze** if there is oozing at the insertion site\nReplace when **damp, loosened, soiled**, or after inspecting the site"
+   },
+   {
+    "c": "CLABSI-31",
+    "s": "Complications",
+    "q": "**Compare thrombotic complication rates: femoral vs subclavian lines.**",
+    "a": "Thrombotic complications: **21%** (femoral) vs **1.9%** (subclavian), **P < 0.001**\nIncludes **2 pulmonary emboli** in the study\nChlorhexidine **significantly reduces** risk of colonization and BSI",
+    "chips": [
+     {
+      "k": "marrow",
+      "t": "Marrow",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "CLABSI-32",
+    "s": "Complications",
+    "q": "**Map the infection severity coding scale for catheter-related\ncomplications.**",
+    "a": "**Code** | **Classification**\nNA | Sterile\n1 | Contamination (<1000 CFU/mL, no clinical sepsis)\n2 | Colonization (≥1000 CFU/mL, no clinical sepsis)\n3 | Clinical sepsis without BSI\n4 | Clinical sepsis with BSI\n5 | Unable to discriminate between codes 2 and 3",
+    "watch": "Codes 2-5 collectively = catheter-related infectious\ncomplications. Codes 3 & 4 = MAJOR complications."
+   }
+  ],
+  "CCM03": [
+   {
+    "c": "VAP-01",
+    "s": "Definitions",
+    "q": "**Define VAP - the timing, the radiology, and the route by which organisms actually get into the lung.**",
+    "a": "Pneumonia occurring **48-72 hours or later** after endotracheal intubation\nRadiology shows **characteristic new infiltrates**\nNow classified as a **Preventable Healthcare Error**\nRoute: ETT **impairs natural protection/clearance** → contamination/colonization of the tube with bacteria → **aspiration of microorganisms** into the lung, directly through the tube or around the cuff"
+   },
+   {
+    "c": "VAP-02",
+    "s": "Epidemiology",
+    "q": "**Map the key epidemiology numbers for VAP.**",
+    "a": "**Second** most common infection in the ICU\n**Most common** infection in mechanically ventilated patients\nContributes to ~**50%** of all hospital-acquired pneumonia\nOccurs in **9-27%** of all ventilated patients\nIncidence **increases with duration** of mechanical ventilation\nRecent estimated mortality: **9-13%**"
+   },
+   {
+    "c": "VAP-03",
+    "s": "Epidemiology",
+    "q": "**VAP increases morbidity through three separate delays. Map each number to its metric.**",
+    "a": "Metric | Increase\nICU length of stay | 5-9 days\nHospital length of stay | up to 12 days\nVentilator duration | 4-8 days\nAlso independently **increases mortality**",
+    "watch": "Three different numbers, three different clocks - hospital LOS (~12d) is the largest and easiest to misattribute to ICU stay or vent duration."
+   },
+   {
+    "c": "VAP-04",
+    "s": "Terminology",
+    "q": "**Distinguish VAP from VAT (Ventilator-Associated Tracheobronchitis).**",
+    "a": "Term | Definition\nVAP | Signs of respiratory infection **WITH** a new/persistent radiographic infiltrate\nVAT | Signs of respiratory infection **WITHOUT** a new radiologic infiltrate",
+    "watch": "Same clinical picture minus the infiltrate = VAT, not VAP."
+   },
+   {
+    "c": "VAP-05",
+    "s": "Risk factors",
+    "q": "**Sort the risk factors for VAP into non-modifiable and modifiable.**",
+    "a": "NON-MODIFIABLE | MODIFIABLE\nMale gender | Supine positioning\nIncreased age | Gastric overdistension\nHistory of COPD | Colonization of ventilator circuits\nTrauma | Low pressure in the ETT cuff\nRecent neurologic surgery | Repeated patient transfers\nARDS | Re-intubation\nComa | "
+   },
+   {
+    "c": "VAP-06",
+    "s": "Pathogenesis",
+    "q": "**How does oropharyngeal flora change from health to critical illness?**",
+    "a": "Normal flora: viridans streptococci, *Haemophilus* species, anaerobes - **AGNB is rare**\nMaintained by salivary flow + content (immunoglobulin, fibronectin)\nIn critical illness, flora shifts to **AGNB and Staph**, driven by:\n→ Mucositis\n→ Decreased salivary flow and immunoglobulin"
+   },
+   {
+    "c": "VAP-07",
+    "s": "Pathogenesis",
+    "q": "**How does gastric colonization lead to aspiration?**",
+    "a": "Normally, gastric acid kills most swallowed bacteria\nConditions that **raise gastric pH** allow colonization: achlorhydria, H2 antagonists, PPIs, enteral nutrition\nReflux of gastric organisms up the oesophagus: recumbency, NG/orogastric tube\n**Micro-aspiration during intubation**\nPooling and trickling of secretions around the cuff",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-08",
+    "s": "Pathogenesis",
+    "q": "**How does the ET cuff itself become a portal of entry for organisms?**",
+    "a": "High-volume, low-pressure cuff inflates to **2-3x normal volume**\n→ creates **ridges and kinks** in the cuff surface\n→ these become a **portal of entry** for microorganisms"
+   },
+   {
+    "c": "VAP-09",
+    "s": "Pathogenesis",
+    "q": "**What are the impaired host defence mechanisms in a ventilated patient?**",
+    "a": "Impaired cough and swallowing\nDecreased ciliary motility\nDecreased cellular and humoral immune response"
+   },
+   {
+    "c": "VAP-10",
+    "s": "Pathogenesis",
+    "q": "**What are the common sources of VAP pathogens?**",
+    "a": "Aspiration\nIntubation procedure\nBiofilm formation\nContaminated secretions\nContaminated respiratory equipment"
+   },
+   {
+    "c": "VAP-11",
+    "s": "Pathogenesis",
+    "q": "**Why is biofilm within the ETT clinically important?**",
+    "a": "Biofilms are **resistant to antibiotics and host defence**\nAllow **accumulation of resistant organisms** on the tube surface\nOrganisms enter the bronchial tree during **suctioning and bronchoscopy**\nBiofilm can **dislodge upon extubation**, seeding the airway directly",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-12",
+    "s": "Microbiology",
+    "q": "**Distinguish early-onset from late-onset VAP - the cutoff, and the organisms on each side.**",
+    "a": "EARLY-ONSET (<96H) | LATE-ONSET (>96H)\nAntibiotic-**sensitive** | Antibiotic-**resistant**\nStrep. pneumoniae, H. influenzae, S. aureus (community pathogens) | Pseudomonas, MRSA, Acinetobacter, ESBL Enterobacter/Klebsiella",
+    "watch": "The cutoff here is 96 hours (4 days) of intubation - a different timepoint from VAP's own 48-72h onset window (VAP-01). Don't conflate the two."
+   },
+   {
+    "c": "VAP-13",
+    "s": "Diagnosis",
+    "q": "**What are the three unresolved controversies in diagnosing VAP?**",
+    "a": "Which clinical criteria should diagnosis rely on?\nWhat is the most practical, cost-effective, and accurate method?\nHow do you differentiate **colonization** from true **infection**?"
+   },
+   {
+    "c": "VAP-14",
+    "s": "Diagnosis",
+    "q": "**What four findings form the basis of the clinical assessment of VAP?**",
+    "a": "Fever: core temp **>38.3°C (101°F)**\nWBC **>10,000** or **<4,000**\nPurulent tracheal secretions\nNew and/or persistent radiographic infiltrate"
+   },
+   {
+    "c": "VAP-15",
+    "s": "CPIS",
+    "q": "**Build the Clinical Pulmonary Infection Score - part 1: Temperature, Leukocytes, Tracheal secretions.**",
+    "a": "Parameter | 0 pts | 1 pt | 2 pts\nTemperature (°C) | 36.5-38.4 | 38.5-38.9 | ≤36 or ≥39\nLeukocytes (/mm3) | 4,000-11,000 | <4,000 or >11,000 | ≥500 band cells\nTracheal secretions | None | Mild / non-purulent | Purulent"
+   },
+   {
+    "c": "VAP-16",
+    "s": "CPIS",
+    "q": "**Build CPIS part 2: Radiographic findings, Culture results, Oxygenation status.**",
+    "a": "Parameter | 0 pts | 2 pts (or 1)\nRadiographic findings | No infiltrate | 1pt: diffuse/patchy • 2pts: localized infiltrate\nCulture (ET aspirate) | No/mild growth | 1pt: moderate/florid growth • 2pts: + organism matches Gram stain\nOxygenation (PaO2:FiO2) | >240 or ARDS | 2pts: ≤240 AND no ARDS",
+    "watch": "Oxygenation has no 1-point tier - it jumps straight from 0 to 2."
+   },
+   {
+    "c": "VAP-17",
+    "s": "CPIS",
+    "q": "**What are the pros and cons of CPIS, and how well does it actually perform?**",
+    "a": "ADVANTAGES | DISADVANTAGES\nEasily calculated at bedside | Can be caused by other conditions\nNo special equipment needed | Can lead to erroneous or overuse of antibiotics\nPooled performance: sensitivity **65%**, specificity **64%** - rated only **moderate**",
+    "watch": "Simple and bedside-friendly, but moderate accuracy - CPIS is a screening aid, not a definitive diagnostic test."
+   },
+   {
+    "c": "VAP-18",
+    "s": "Sampling",
+    "q": "**Map the four microbiological sampling techniques into their two categories.**",
+    "a": "**Non-bronchoscopy guided:** Tracheal aspirate, Mini-BAL\n**Bronchoscopy guided:** BAL, Protected Specimen Brush (PSB)",
+    "chips": [
+     {
+      "k": "marrow",
+      "t": "Marrow",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-19",
+    "s": "Sampling",
+    "q": "**Compare BAL vs PSB - threshold, sensitivity, specificity.**",
+    "a": "Method | Threshold | Sens / Spec\nBAL | >10,000 CFU/mL | 80% / 85%\nPSB | >1,000 CFU/mL | 90% / 95%",
+    "watch": "Higher threshold (BAL) does NOT mean higher accuracy - PSB has the LOWER threshold but the BETTER sensitivity and specificity."
+   },
+   {
+    "c": "VAP-20",
+    "s": "Sampling",
+    "q": "**What are the pros and cons of bronchoscopic sampling methods generally?**",
+    "a": "PROS | CONS\nSpecific area of lung sampled | Technically difficult & expensive\nIdentifies non-infectious lesions | More invasive\nHighly specific | Appropriate size may not be available\nMore accurate than sputum/tracheal aspirate | Time consuming\n | Must be performed by a physician"
+   },
+   {
+    "c": "VAP-21",
+    "s": "Sampling",
+    "q": "**Endotracheal aspirate (ETA): technique, threshold, and why it's the weakest of the sampling methods.**",
+    "a": "Blind technique - suction of endotracheal secretions\nThreshold: **>100,000 CFU/mL** considered positive\nAdvantages: bedside, no special equipment, inexpensive\nDisadvantages: specimen easily contaminated; **low specificity (38-100%)**; **low sensitivity (14-100%)**",
+    "watch": "ETA has the HIGHEST positivity threshold (100,000 CFU/mL) of all three techniques, yet the LEAST reliable accuracy - a higher cut-off doesn't buy accuracy here."
+   },
+   {
+    "c": "VAP-22",
+    "s": "Diagnosis",
+    "q": "**What does IDSA recommend for sampling strategy, and what is the role of biomarkers?**",
+    "a": "Bronchoscopic methods show more sensitivity/specificity but **no improvement** in mortality, hospital LOS, or duration of MV\nHowever, invasive sampling leads to a **narrower antibiotic regimen**\nIDSA suggests **non-invasive sampling with semiquantitative cultures** over invasive/quantitative sampling (weak recommendation, low-quality evidence)\nSerum PCT and CRP are **NOT used to diagnose** VAP; PCT guides **antibiotic de-escalation**\nBAL research markers: IL-1β, IL-8, neutrophil proteases (MMP-8, MMP-9, HNE, sTREM-1)"
+   },
+   {
+    "c": "VAP-23",
+    "s": "Treatment principles",
+    "q": "**What are the core principles of the VAP treatment protocol?**",
+    "a": "Initial therapy is **empiric** - start as soon as VAP is suspected, don't delay\nIndividualize to **institution**: hospital epidemiologic data/antibiogram\nIndividualize to **patient**: risk factors, early vs late onset, prior antibiotic use, renal/liver disease, Gram stain results if available",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-24",
+    "s": "MDR risk",
+    "q": "**What are the five risk factors for MDR VAP?**",
+    "a": "Prior antibiotic use within **90 days**\nSeptic shock at time of VAP\nARDS preceding VAP\n≥**5 days** of hospitalization before VAP onset\nAcute renal replacement therapy prior to VAP onset",
+    "chips": [
+     {
+      "k": "marrow",
+      "t": "Marrow",
+      "n": 1
+     },
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-25",
+    "s": "Empiric therapy",
+    "q": "**Build the empiric regimen classes: early-onset vs late-onset VAP.**",
+    "a": "EARLY-ONSET | LATE-ONSET\n2nd/3rd-gen cephalosporin, OR Fluoroquinolone, OR Aminopenicillin + BLI, OR Ertapenem | (Antipseudomonal cephalosporin OR carbapenem OR BL/BLI) + (Aminoglycoside OR antipseudomonal FQ) + MRSA coverage\nLate-onset backbone = **Antipseudomonal β-lactam + Aminoglycoside/FQ + MRSA coverage**",
+    "chips": [
+     {
+      "k": "doct",
+      "t": "DocT",
+      "n": 1
+     },
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "c": "VAP-26",
+    "s": "Empiric therapy",
+    "q": "**Route the monotherapy vs combination therapy decision for suspected VAP.**",
+    "a": "Risk category | Regimen\nLow MDR risk + low mortality risk | Monotherapy: ertapenem, ceftriaxone, cefotaxime, moxifloxacin, or levofloxacin\nHigh MDR risk/mortality, NO septic shock | Single Gram-negative agent (if active vs >90% Gram-negatives in the ICU) ± MRSA therapy\nHigh MDR risk/mortality, WITH septic shock | Dual Gram-negative (pseudomonal) coverage ± MRSA therapy",
+    "chips": [
+     {
+      "k": "marrow",
+      "t": "Marrow",
+      "n": 1
+     },
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-27",
+    "s": "MRSA vs MSSA",
+    "q": "**Compare MRSA coverage criteria vs MSSA criteria.**",
+    "a": "MRSA COVERAGE | MSSA\n>10-20% of S. aureus isolates are methicillin-resistant | Patient has no risk factors\nLocal prevalence often unknown | <10-20% of isolates are methicillin-resistant\nIDSA: vancomycin OR linezolid | Pip-tazo, cefepime, levofloxacin, imipenem, or meropenem",
+    "watch": "The same '10-20%' figure drives both columns in opposite directions - ABOVE it, cover MRSA; BELOW it, an MSSA regimen suffices.",
+    "chips": [
+     {
+      "k": "recall",
+      "t": "NEET 25 recall",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-28",
+    "s": "Pseudomonas",
+    "q": "**For P. aeruginosa VAP - when is monotherapy acceptable, and when do you need two antipseudomonal agents?**",
+    "a": "MONOTHERAPY OK IF | NEED 2 AGENTS IF\nNot in septic shock | >10% resistant to monotherapy\nSusceptibility results known | Local susceptibility unknown\n<10% of Gram-negative isolates in the unit resistant to monotherapy | Septic shock\n | Mortality risk >25%",
+    "watch": "Aminoglycoside MONOTHERAPY for P. aeruginosa VAP is specifically NOT recommended, even when monotherapy in general would be acceptable.",
+    "chips": [
+     {
+      "k": "recall",
+      "t": "NEET 25 recall",
+      "n": 1
+     },
+     {
+      "k": "doct",
+      "t": "DocT",
+      "n": 1
+     },
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-29",
+    "s": "Carbapenem-resistant",
+    "q": "**What does IDSA recommend for carbapenem-resistant pathogens in VAP?**",
+    "a": "IV **polymyxins** (colistin or polymyxin B) - strong recommendation, moderate-quality evidence\nAdjunctive **inhaled colistin** - weak recommendation, low-quality evidence\nInhaled colistin gives **faster clinical resolution** but **no mortality benefit**",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-30",
+    "s": "Duration",
+    "q": "**What are the rules for duration of antibiotic therapy in VAP?**",
+    "a": "Recommended: **7-day** course of antimicrobial therapy\nAntibiotics should be **de-escalated** rather than kept fixed\nUse **procalcitonin (PCT) + clinical criteria** to guide discontinuation\nDo **NOT** use CPIS to guide discontinuation of antibiotics",
+    "watch": "PCT guides STOPPING antibiotics here - a different role from CPIS, which only aids initial diagnosis and is explicitly NOT for guiding discontinuation.",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "c": "VAP-31",
+    "s": "Overview",
+    "q": "**Trace the full diagnosis-to-treatment algorithm for suspected VAP.**",
+    "a": "Clinical suspicion of VAP\n→ Endotracheal aspirate (semiquant/quant culture) OR Bronchoalveolar lavage (quant culture)\n→ Start empirical antibiotic treatment\n→ Consider stopping antibiotics if cultures negative\n→ Definitive antibiotic treatment\n→ Total duration: **7 days**",
+    "chips": [
+     {
+      "k": "marrow",
+      "t": "Marrow",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-32",
+    "s": "Prevention bundle",
+    "q": "**What are the five elements of the VAP bundle?**",
+    "a": "**Head-of-bed elevation**\n**Oral care with chlorhexidine**\n**Stress ulcer prophylaxis**\n**Deep venous thrombosis (DVT) prophylaxis**\n**Daily sedation assessment + spontaneous breathing trials**",
+    "watch": "Strong evidence: a collaborative, multidisciplinary bundle approach gives >70% improvement in VAP rates - bigger than any single element alone.",
+    "chips": [
+     {
+      "k": "recall",
+      "t": "NEET 25 recall",
+      "n": 1
+     },
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-33",
+    "s": "Prevention bundle",
+    "q": "**What actually defines a 'bundle', and what are its component elements in detail?**",
+    "a": "A group of ventilator-care interventions that, applied **simultaneously**, give **enhanced reduction** in VAP incidence vs implementing each one separately (IHI, 2011)\nComponents: HOB ≥30°; daily sedation interruption with readiness-to-wean assessment; peptic ulcer disease prophylaxis; DVT prophylaxis; thorough daily oral care with subglottic suctioning"
+   },
+   {
+    "c": "VAP-34",
+    "s": "HOB elevation",
+    "q": "**What is the recommendation for head-of-bed elevation, and what's its actual evidence strength?**",
+    "a": "CDC recommends HOB elevation to **30-45°** unless contraindicated\nPrevents aspiration during feeding\nAssociated with a **34% reduction** in VAP",
+    "watch": "Despite the guideline recommendation, the summary evidence table (VAP-41) rates HOB elevation's own trial evidence as 'may lower rates - understudied, few and contradictory trials.' Guideline strength and evidence strength are not the same thing.",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "c": "VAP-35",
+    "s": "Sedation",
+    "q": "**What are the consequences of inadequate daily sedation interruption?**",
+    "a": "Difficulty monitoring neurological status\nIncrease in ventilator days\nProlonged ICU and hospital stay\nIncreased incidence of VAP"
+   },
+   {
+    "c": "VAP-36",
+    "s": "Stress ulcer & DVT",
+    "q": "**What is the trade-off in stress ulcer prophylaxis, and what's known about DVT prophylaxis and VAP?**",
+    "a": "H2 BLOCKERS / PPIS | SUCRALFATE\n→ Raise gastric pH | Doesn't raise pH, but increases risk of GI bleeding by 4%\npromotes bacterial colonization of the stomach |\nDVT prophylaxis: no direct data linking it to reduced VAP rates - VAP falls most when **all** bundle elements are applied together",
+    "watch": "There is no 'safe' choice in stress ulcer prophylaxis - raising gastric pH trades bleeding risk for colonization risk.",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-37",
+    "s": "Oral care",
+    "q": "**Why does daily oral care matter, and what are the two intervention types?**",
+    "a": "Dental plaque becomes a pathogen reservoir due to absent mechanical chewing + reduced saliva\nMechanical intervention: **tooth brushing**\nPharmacological intervention: **chlorhexidine oral rinse**"
+   },
+   {
+    "c": "VAP-38",
+    "s": "Decontamination",
+    "q": "**Build the oral and digestive decontamination regimens.**",
+    "a": "Oral decontamination paste: **2% Gentamicin + 2% Colistin + 2% Vancomycin**, QID\nSelective Decontamination of Digestive tract (SDD) - four components:\n→ 2% Polymyxin + Tobramycin + Amphotericin paste, oral, QID\n→ IV Cefuroxime 1.5g TID for the first 4 days\n→ Targets a limited range of ~15 potentially pathogenic microorganisms (PPMs)\n→ Does NOT cover low-level pathogens: anaerobes, viridans streptococci, enterococci, CONS",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-39",
+    "s": "Device modification",
+    "q": "**What is the evidence for subglottic drainage and silver-coated ETT?**",
+    "a": "Continuous subglottic suctioning (ETT with dedicated lumen above the cuff) may reduce VAP risk\nCuff pressure monitoring is part of the same strategy\nSilver-coated ETT (Cochrane): VAP risk reduced (RR 0.64), VAP within 10 days reduced (RR 0.51), delayed time to VAP onset (HR 0.55)",
+    "watch": "No significant difference in mortality, device-related adverse events, duration of intubation, or length of stay - the silver coating changes VAP incidence, not hard outcomes. Same pattern as CHG for CLABSI: a surrogate marker moves while outcomes that matter don't.",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-40",
+    "s": "Enteral feeding",
+    "q": "**What are the practical rules for enteral feeding in a ventilated patient?**",
+    "a": "Early enteral feeding favours gut integrity\nElevate HOB to 30-45° during feeding\nRoutinely verify feeding tube placement\nNo CDC recommendation for: continuous vs intermittent feeding, or post-pyloric placement",
+    "chips": [
+     {
+      "k": "marrow",
+      "t": "Marrow",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "VAP-41",
+    "s": "Evidence summary",
+    "q": "**Summarise the probable impact of each intervention on VAP rates.**",
+    "a": "Intervention | Impact\nHOB elevation | May lower - understudied, few/contradictory trials\nTapered cuffs / ultrathin cuff | No impact - subclinical aspiration persists\nAutomated cuff pressure monitoring | May lower - understudied\nSubglottic secretion drainage | May lower - no impact on MV duration/LOS/mortality\nOral care with chlorhexidine | Unclear - may increase mortality in some analyses\nSelective oral/digestive decontamination | Likely lowers - also reduces antibiotic use\nProbiotics | Unclear - no signal on double-blind studies\nStress ulcer prophylaxis | May **INCREASE** VAP rates\nVAP prevention bundles | Likely lowers - strongest evidence overall",
+    "watch": "This table is the reality check on everything above it - several individually 'recommended' measures (oral CHG, subglottic drainage, even HOB elevation) show unclear or contradictory evidence in isolation. The bundle has the strongest evidence.",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 3
+     }
+    ]
+   }
+  ],
+  "CCM11": [
+   {
+    "c": "CDI-01",
+    "s": "History",
+    "q": "**Give the historical milestones**\n**of C. difficile:**\na 1893\nb 1935\nc 1970\nd 1978\ne 1979\nf 2016\ng Early 2000s",
+    "a": "**Year** | **Milestone**\n1893 | **Pseudomembranous colitis** described\n1935 | **Bacillus difficile** (Hall and O'Toole)\n1938 | Reclassified as **Clostridium** species\n1970 | **Antibiotic-associated colitis**\n**1978** | **Toxin identified**\n1979 | **Metronidazole and vancomycin** therapy\n2016 | Renamed **Clostridioides difficile**\nEarly 2000s | **BI / NAP1 / ribotype 027**"
+   },
+   {
+    "c": "CDI-02",
+    "s": "Microbiology",
+    "q": "**For the microbiology of C.**\n**difficile, give:**\na Its Gram stain, spore status and\noxygen requirement\nb What spores resist, and what\ndestroys them\nc Whether spores produce toxin\nd The incubation period\ne The route of spread",
+    "a": "**Gram positive, spore-forming, anaerobic**\n**bacillus**\nSpores are **resistant to heat and alcohol**\n**Spores can be destroyed with SOAP**\nOrganisms **do NOT produce toxins in spore form**\n- they produce toxins once they enter the body\nIncubation period **2-3 days**\nSpreads by **faeco-oral route / ingestion of spores**",
+    "watch": "Alcohol hand rub does NOT kill C. difficile spores - this is\nwhy soap and water is mandated (CDI-19), unlike almost every other\nhospital organism."
+   },
+   {
+    "c": "CDI-03",
+    "s": "Toxins",
+    "q": "**Separate toxin A from toxin B**\n**in C. difficile:**\na Their gene names\nb Their toxic action\nc Their relative virulence\nd Their clinical effect",
+    "a": " | **Toxin A (TcdA)** | **Toxin B (TcdB)**\nAction | **ENTEROTOXIC** | **CYTOTOXIC**\nVirulence | — | **10× more virulent**\nEffect | Increases inflammation, intestinal fluid permeability → **watery diarrhoea** | **Colonocyte death**\nMost strains produce **both toxin A and B**; some\nproduce **only toxin B**\n**Most common nosocomial diarrhoea**",
+    "watch": "Toxin-B-only strains exist, which is why tcdB is the PCR\ntarget (CDI-17) - testing for toxin A alone would miss them."
+   },
+   {
+    "c": "CDI-04",
+    "s": "Hypervirulent strain",
+    "q": "**For the hypervirulent strain,**\n**give:**\na Its three names\nb Its three characteristics\nc The number of known strains\nd The virulence factors",
+    "a": "**BI / NAP1 / ribotype 027** - the epidemic strain\nWider **spectrum of manifestation**\n**Antibiotic resistance** is a major concern\n(fluoroquinolones)\n**Higher rate of recurrence**\nMore than **400 strains** of C. difficile\nVirulence factors: toxins, adherence factors,\nproteins (Tcd)",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "CDI-05",
+    "s": "Case definitions",
+    "q": "**Separate the three C. difficile**\n**case definitions by their time**\n**criteria:**\na Health care onset\nb Community onset health care\nassociated\nc Community onset",
+    "a": "**Definition** | **Criterion**\n**Health care onset** | Laboratory identified events collected **>3 days after admission** to the facility\n**Community onset, health care associated** | CDI occurring **within 28 days after discharge** from hospital (post-discharge cases)\n**Community onset** | Disease in patients **not hospitalized during the 12 weeks** prior to diagnosis",
+    "watch": "Three different time windows: 3 days, 28 days, 12 weeks.\nAll three are needed to classify a case correctly."
+   },
+   {
+    "c": "CDI-06",
+    "s": "Risk factors",
+    "q": "**Give the risk factors for CDI**\n**under:**\na Patient factors\nb Exposure\nc Antibiotics that disrupt normal\nflora\nd Non-antibiotic drugs and\ninterventions",
+    "a": "**Patient factors** | **Exposure** | **Disruption of flora**\n**Age >65** | **>2 weeks hospital stay** | **Antibiotics: 3rd/4th gen cephalosporins, quinolones, carbapenems, clindamycin**\nIBD (3%) |  | PPI\nHIV |  | H2 blockers\nFemale sex |  | Surgery\nObesity |  | Chemotherapy\nHaematopoietic transplant |  |\nLiver/renal disease |  |",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "c": "CDI-07",
+    "s": "Pathophysiology",
+    "q": "**Trace the pathophysiology**\n**of CDI in five steps.**",
+    "a": "1. **Antibiotic therapy**\n→\n2. **Disruption of colonic microflora**\n→\n3. **C. difficile exposure and colonization**\n→\n4. **Release of toxin A (enterotoxin) and toxin**\n**B (cytotoxin)**\n→\n5. **Mucosal injury and inflammation**"
+   },
+   {
+    "c": "CDI-08",
+    "s": "Spectrum",
+    "q": "**Give the spectrum of CDI**\n**manifestation and the care**\n**setting for each:**\na Mild\nb Moderate\nc Severe\nd Fulminant\ne Asymptomatic carrier",
+    "a": "**Form** | **Management setting**\nMild | **OPD management**\nModerate | —\nSevere | **Hospital / ICU** management\nFulminant | Hospital / ICU / **life-saving surgery**\nAsymptomatic carrier | **Carries spores but does NOT produce toxins**"
+   },
+   {
+    "c": "CDI-09",
+    "s": "Non-severe CDI",
+    "q": "**For mild-moderate**\n**(non-severe) CDI, give:**\na The diarrhoea criterion\nb The % with low grade fever\nc The other features",
+    "a": "**Watery diarrhoea: >3 stools / 24 hrs**\n**Low grade fever: 15%**\nNausea, vomiting\nAbdominal cramps; abdominal pain"
+   },
+   {
+    "c": "CDI-10",
+    "s": "Severe CDI",
+    "q": "**For severe CDI, give the five**\n**defining features:**\na The creatinine criterion\nb The WBC criterion\nc The albumin criterion\nd The metabolic finding\ne The abdominal finding",
+    "a": "**Increased creatinine >1.5× premorbid level**\n**WBC >15,000**\n**Albumin <2.5 g/dL**\n**Lactic acidosis**\nDiffuse abdominal pain; fever"
+   },
+   {
+    "c": "CDI-11",
+    "s": "Fulminant CDI",
+    "q": "**For fulminant/complicated**\n**CDI, give the four features.**\n**Also give the features of**\n**pseudomembranous colitis:**\na The four fulminant features\nb What pseudomembranes look like\nand their size\nc Which other infections cause\nthem\nd How they are graded",
+    "a": "**Fulminant: hypotension/shock • ileus • toxic**\n**megacolon • perforation**\n**Pseudomembranous colitis:** inflammation of\ncolon with **yellow-white plaques** in intestinal\nmucosa; mild patchy erythema, friable mucosa\nPseudomembranes can be **up to 2 cm**, scattered or\nconfluent. Confirm with scopy and histology\nAlso found in **Shigella, Salmonella,**\n**Campylobacter, CMV, HIV** infections\n**Graded 1-3** by depth of involvement"
+   },
+   {
+    "c": "CDI-12",
+    "s": "Recurrence",
+    "q": "**For recurrence of C. difficile,**\n**give:**\na The definition with its time\nwindow\nb The incidence\nc The four risk factors",
+    "a": "**Reappearance of symptoms within 2-8 weeks**\nfollowing completion of therapy, after complete\nresolution of symptoms\nIncidence **25%**; increased risk of further\nrecurrences; sometimes due to **persistence of**\n**spores**\nRisk factors: **continuation of antibiotics** •\nantacids/PPI • old age • **lack of antibody-mediated**\n**immune response to toxin B**",
+    "watch": "The lack of anti-toxin-B antibody is why bezlotoxumab\n(CDI-24), a monoclonal against toxin B, reduces recurrence."
+   },
+   {
+    "c": "CDI-13",
+    "s": "Sampling",
+    "q": "**For sampling in CDI, give:**\na The sample type\nb How fast the toxin degrades, and\nthe storage requirement\nc What to send if the patient has\nileus\nd A caveat about stool assay after\nrecovery",
+    "a": "Sample: **LOOSE STOOL**\n**Toxin degrades in 2 hours** - store sample at **4°C**\nIf ileus: **rectal swab** for toxin assay / anaerobic\nculture\n**Stool assay may remain positive after recovery**"
+   },
+   {
+    "c": "CDI-14",
+    "s": "Diagnostic criteria",
+    "q": "**For the diagnosis of CDI, give:**\na The clinical plus laboratory\ncriterion\nb The three situations where repeat\ntesting has NO role",
+    "a": "**Diarrhoea >3 episodes in 24 hrs** AND lab\nevidence, OR radiographic evidence of ileus/toxic\nmegacolon, OR colonoscopy/histopathology\n**No role of repeat testing** in:\n→\n**<7 days** during the same episode of diarrhoea\n→\nWhile **on treatment** for C. difficile\n→\n**Asymptomatic carriers**"
+   },
+   {
+    "c": "CDI-15",
+    "s": "Test performance",
+    "q": "**Give the sensitivity, specificity**\n**and substance detected for:**\na Toxigenic culture\nb Nucleic acid amplification tests\nc Glutamate dehydrogenase\nd Cell culture cytotoxicity\nneutralization assay\ne Toxin A and B enzyme\nimmunoassays",
+    "a": "**Test** | **Sens.** | **Spec.** | **Detects**\nToxigenic culture | High | **Low** | Vegetative cells or spores (**gold std**)\nNAAT | High | Low/mod | Nucleic acid (toxin genes)\nGDH | High | **Low** | Common antigen\n**Cell culture cytotoxicity** | **High** | **High** | **Free toxins (gold std)**\nToxin A/B EIA | **Low** | Moderate | Free toxins",
+    "watch": "Cell culture cytotoxicity is the ONLY test high in both\nsensitivity and specificity. GDH is sensitive but not specific - which is\nwhy it must always be paired with a toxin test."
+   },
+   {
+    "c": "CDI-16",
+    "s": "Gold standards",
+    "q": "**Compare anaerobic culture**\n**with cell culture cytotoxic**\n**assay:**\na What each can distinguish\nb Which is more sensitive than EIA\nc Which is the gold standard\nd The sample and turnaround time\nfor each",
+    "a": "**Anaerobic culture** | **Cell culture cytotoxic assay**\nSensitive | Sensitive AND specific\n**Does NOT differentiate toxigenic from non-toxigenic** → need EIA/NAAT to confirm toxigenic strain | **Detects BOTH microbe and toxin**\nUseful for **epidemiologic studies** | **More sensitive than EIA.**\n | **GOLD STANDARD**\nStool / rectal swab. | Stool / rectal swab.\nLong turnaround time | Long turnaround time"
+   },
+   {
+    "c": "CDI-17",
+    "s": "Rapid tests",
+    "q": "**For the rapid diagnostic tests,**\n**give:**\na Why GDH alone is insufficient\nb The advantage and drawback of\nNAAT\nc The RT-PCR gene targets, and\nwhy tcdB is chosen\nd The caution with LAMP",
+    "a": "**GDH alone is insufficient** for diagnosis - must be\npaired with a test for toxin. Rapid, variable\nsensitivity and specificity\n**NAAT:** rapid but more expensive than EIA. Highly\nsensitive and specific for presence of toxigenic C.\ndifficile, but **may increase detection of**\n**COLONIZATION and not true CDI**\n**RT-PCR targets tcdB or tcdC genes** - because\n**tcdA-negative/tcdB-positive strains can cause**\n**disease**\n**LAMP** targets tcdA or tcdB genes.\ntcdA-positive/tcdB-negative is not well described in\nhuman disease; caution in interpreting negative\nresults based on tcdA testing alone"
+   },
+   {
+    "c": "CDI-18",
+    "s": "Diagnostic algorithm",
+    "q": "**Give the detailed diagnostic**\n**algorithm:**\na The two initial tests\nb The action if GDH+/Toxin+\nc The action if results are\ndiscordant\nd The action if tcdB gene is positive\ne The action if GDH−/Toxin−",
+    "a": "Perform **EIA for GDH** and **EIA for toxin A and B** in\nthe stool sample\n**Result** | **Action**\n**GDH+ / Toxin+** | **Testing consistent with CDI**\n**GDH+ / Toxin−**\nor **GDH− / Toxin+** | Discordant → **perform PCR for tcdB gene**. tcdB+ → consistent with CDI. tcdB− → not consistent\n**GDH− / Toxin−** | **Testing NOT consistent with CDI**"
+   },
+   {
+    "c": "CDI-19",
+    "s": "Prevention",
+    "q": "**Per IDSA, give the prevention**\n**and control measures under:**\na The five STRONG\nrecommendations\nb The two measures with NO role\nc The one WEAK recommendation",
+    "a": "**STRONG:**\n→\n**Private rooms with dedicated toilet / isolation room**\n→\n**Contact precautions - gloves and gown**\n→\n**Hand hygiene with SOAP AND WATER**\n→\n**Antibiotic stewardship**\n→\n**Restrict quinolones / clindamycin / cephalosporins**\n**NO ROLE:** discontinuation of PPIs as a preventive\nmeasure; **probiotics in prevention**\n**WEAK:** continue precaution measures for **48 hrs**\n**after diarrhoea has resolved**",
+    "watch": "Two plausible-sounding measures have NO role - stopping\nPPIs and giving probiotics. Both are classic MRQ distractors.",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "c": "CDI-20",
+    "s": "When to treat",
+    "q": "**For CDI treatment, give:**\na The threshold that warrants\ntreatment\nb Whether asymptomatic carriers\nare treated\nc The duration in non-severe\npatients\nd The surgical options for fulminant\ndisease",
+    "a": "Warrants treatment when there are **>3 episodes of**\n**diarrhoea AND a positive diagnostic assay**\n**Asymptomatic carriers require NO treatment**\nDuration **10 days** in non-severe patients; longer in\nsevere and fulminant cases\nSurgical: **total colectomy**, or **diversion loop**\n**ileostomy with colonic lavage**"
+   },
+   {
+    "c": "CDI-21",
+    "s": "IDSA regimens",
+    "q": "**Per IDSA, give the**\n**recommended treatment for:**\na Initial episode, non-severe — with\nthe WBC and creatinine criteria\nb Initial episode, severe — with its\ncriteria\nc Initial episode, fulminant — with\nits criteria",
+    "a": "**Episode** | **Criteria** | **Treatment**\n**Non-severe** | WBC ≤**15,000** AND creatinine **<1.5 mg/dL** | **VAN 125 mg QID × 10 d**\nOR **FDX 200 mg BD × 10 d**\nAlternate: metronidazole 500 mg TDS × 10 d\n**Severe** | WBC ≥**15,000** OR creatinine **>1.5 mg/dL** | **VAN 125 mg QID × 10 d**\nOR **FDX 200 mg BD × 10 d**\n**Fulminant** | Hypotension or shock, ileus, megacolon | **VAN 500 mg QID** PO or NG.\nIf ileus, add **rectal VAN**.\n**IV metronidazole 500 mg q8h** together with oral or rectal VAN",
+    "watch": "Metronidazole is only an ALTERNATE in non-severe\ndisease when the preferred agents are unavailable - but becomes\nessential, and INTRAVENOUS, in fulminant disease with ileus.",
+    "chips": [
+     {
+      "k": "recall",
+      "t": "NEET 25 recall",
+      "n": 1
+     },
+     {
+      "k": "marrow",
+      "t": "Marrow",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "c": "CDI-22",
+    "s": "Fidaxomicin",
+    "q": "**For fidaxomicin, give:**\na Its drug class and derivation\nb Its action and mechanism\nc Its absorption\nd Its side effect\ne The two trial conclusions versus\nvancomycin\nf The 2021 IDSA position",
+    "a": "Recommended by FDA **2011**. A **macrolide**\n**antibiotic** derived from actinomycetes\n**Bactericidal**; MOA: **inhibits RNA synthesis**\n**No systemic absorption**. Side effect: transaminitis\n(<5%)\nTrial: clinical cure rates with fidaxomicin were\n**NON-INFERIOR** to vancomycin\nFidaxomicin had a **significantly LOWER rate of**\n**RECURRENCE**\n**IDSA 2021 update: fidaxomicin > vancomycin**\n**even for NON-SEVERE cases**; and in severe\ncases FDX > VAN",
+    "watch": "Fidaxomicin's advantage is in RECURRENCE, not in initial\ncure - it was only non-inferior for cure. That single distinction is what\nchanged the 2021 guideline."
+   },
+   {
+    "c": "CDI-23",
+    "s": "Vancomycin & recurrence",
+    "q": "**Give:**\na The oral vancomycin dose, and\nwhen systemic absorption\nbecomes a concern\nb The treatment for a FIRST\nrecurrence\nc The options for MULTIPLE\nrecurrences",
+    "a": "Vancomycin **PO 125 mg q6h**. If the patient has\n**deranged renal function, vancomycin can be**\n**absorbed systemically** - monitoring is needed\n**1st recurrence:** **fidaxomicin** - standard (10 days)\nor **extended-pulsed regimen (~20 days)** - rather\nthan a standard course of vancomycin (conditional\nrecommendation, low certainty)\n**Multiple recurrences:** vancomycin in a **tapered**\n**and pulsed** regimen; vancomycin followed by\n**rifaximin**; **FMT**; in addition to fidaxomicin"
+   },
+   {
+    "c": "CDI-24",
+    "s": "Bezlotoxumab & FMT",
+    "q": "**Give:**\na What bezlotoxumab is and its\ntarget\nb When it is used\nc Its dose, half-life and duration of\ncover\nd Its caution\ne The FMT indication and cure rate\nf The FMT contraindications",
+    "a": "**Bezlotoxumab: monoclonal antibody against**\n**TOXIN B**, FDA approved 2016\nFor a **recurrent CDI episode within the last 6**\n**months**, as a **co-intervention with**\n**standard-of-care antibiotics**. Decreases\nrecurrence\n**Dose 10 mg/kg IV**; half-life **18 days**; **1 injection**\n**covers 3 months**\n**Caution in patients with heart failure**\n**FMT:** recommended for **recurrent** C. difficile\ninfection. Cure rate **70-90%**\nRoutes: oral capsule, NG tube, colonoscopy,\nenema\n**Contraindicated in immunocompromised and**\n**IBD patients**; avoid in neutropenia; risk of infection;\ndonor selection important"
+   },
+   {
+    "c": "CDI-25",
+    "s": "Toxic megacolon",
+    "q": "**For toxic megacolon, give:**\na Its incidence and mortality\nb The pathogenesis\nc The four Jalan's criteria (any 3\nneeded)\nd The additional requirement\ne The radiological diameter",
+    "a": "Incidence **0.4 to 4.3%**; **mortality 38-80%**\nRisk factors: malignancy, COPD,\nimmunosuppression, renal disease\nPathogenesis: **mucosal injury and neural**\n**damage lead to dilatation**\n**Jalan's criteria - any 3 of:** fever >101.5 • HR\n>120/min • WBC >10,500 • Hct <60% of normal\n**PLUS any one of:** dehydration, hypotension,\nelectrolyte disturbance, altered mentation\n**WITH radiologic evidence of dilated colon (6-7**\n**cm)**",
+    "chips": [
+     {
+      "k": "gt",
+      "t": "DocT GT",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "c": "CDI-26",
+    "s": "Imaging & surgery",
+    "q": "**Give:**\na The investigation of choice and\nthe diagnostic colonic diameter\nb The named radiological signs\nc The four indications for\ncolonoscopy\nd The key surgical triggers",
+    "a": "**CECT abdomen: investigation of choice**. **Colon dilatation >6 cm = toxic megacolon**\nSigns: pericolonic fat stranding • loss of haustrations • air fluid levels • **thumb printing** (scalloping of bowel wall) • air under diaphragm • mural thickening (mucosal oedema) • **target sign** (mucosal hyperaemia) • **accordion sign** (thickening of mucosal folds)\n**Colonoscopy:** high suspicion despite repeated negative assays • when prompt diagnosis is needed before lab results • failure to respond to antibiotics • atypical presentation (ileus, acute abdomen, or **leukocytosis without diarrhoea**)\n**Surgery may be needed if:** hypotension • fever ≥38.5°C • ileus or significant distension • peritonitis • ≥ altered mental status • **WBC 20,000 • lactate >2.2 mmol/L** • ICU admission • end organ failure",
+    "watch": "Note the two different colon diameters in this chapter: >6 cm\non CECT defines toxic megacolon, but Jalan's criteria quote 6-7 cm,\nand the earlier adjunctive-tools table says >7 cm.",
+    "chips": [
+     {
+      "k": "marrow",
+      "t": "Marrow",
+      "n": 1
+     }
+    ]
+   }
+  ],
+  "D05C": [
+   {
+    "c": "IC-54",
+    "s": "Empiric timing",
+    "q": "**What are the timing rules\nfor empiric antibacterial\ntherapy in FN?**",
+    "a": "- Empiric antimicrobial therapy **after blood cultures**\n- Initiated **within 1 hour**\n- Two IV approaches: **monotherapy** (empirical\ntreatment of choice) or **dual therapy**",
+    "chips": [
+     {
+      "k": "recall",
+      "t": "NEET 25 recall",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ "real_neet": [
+  {
+   "year": "2024",
+   "item": "C. difficile infection control: soap-and-water handwashing",
+   "topic": "CDI"
+  },
+  {
+   "year": "2024",
+   "item": "Best skin antiseptic before procedures: chlorhexidine-alcohol",
+   "topic": "LINE"
+  },
+  {
+   "year": "2025",
+   "item": "VAP prevention bundle (2022 update)",
+   "topic": "VAP"
+  },
+  {
+   "year": "2025",
+   "item": "C. difficile drug of choice (IV fidaxomicin trap)",
+   "topic": "CDI"
+  },
+  {
+   "year": "2025",
+   "item": "Commonest CLABSI organism: coagulase-negative staph",
+   "topic": "LINE"
+  },
+  {
+   "year": "2025",
+   "item": "Central line site with least infection: subclavian",
+   "topic": "LINE"
+  },
+  {
+   "year": "2025",
+   "item": "Susceptible Pseudomonas VAP: meropenem (colistin reserved)",
+   "topic": "VAP"
+  },
+  {
+   "year": "2025",
+   "item": "HCV needlestick: no PEP",
+   "topic": "IPC"
+  },
+  {
+   "year": "2025",
+   "item": "Electronic hand-hygiene monitoring",
+   "topic": "IPC"
+  },
+  {
+   "year": "2025",
+   "item": "MSSA bacteraemia: duration at least 14 days",
+   "topic": "LINE"
+  }
+ ]
+}
