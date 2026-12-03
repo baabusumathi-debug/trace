@@ -52,10 +52,14 @@ SHADES = {
 }
 def shade(code): return [HexColor(x) for x in SHADES.get(code, SHADES['I1'] if str(code).startswith('I') else SHADES['N1'])]
 
+SUBJ = {'N': 'neuro', 'I': 'infection'}
+
 def md(s):
     s = html.escape(str(s), quote=False)
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
     s = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<i>\1</i>', s)
+    # Poppins has no Greek: draw β, α, γ, μ etc. in DejaVu (keeps bold/italic via the DV family)
+    s = re.sub(r'([\u0370-\u03ff\u2264\u2265\u2192\u2191\u2193])', r'<font name="DV">\1</font>', s)
     return s
 
 def P(text, size=11, font='DV', color=INK, lead=1.38, align=TA_LEFT, space=0, raw=False):
@@ -266,7 +270,7 @@ def divider(c, sec):
     c.setFillColor(Mid); c.rect(0, 0, W, H, fill=1, stroke=0)
     c.setFillColor(S); c.circle(W + 20, H - 40, 150, fill=1, stroke=0)
     c.setFillColor(T); c.circle(-30, 60, 120, fill=1, stroke=0)
-    c.setFillColor(INK); c.setFont('PopB', 8.5); c.drawString(M, H - 110, spaced('section ' + sec['code'][1:]) + '   ·   ' + spaced('neuro high yield'))
+    c.setFillColor(INK); c.setFont('PopB', 8.5); c.drawString(M, H - 110, spaced('section ' + sec['code'][1:]) + '   ·   ' + spaced(SUBJ.get(sec['code'][0], 'neuro') + ' high yield'))
     flows = [P(sec['title'], 28, 'PopB', INK, 1.12, space=12), P(sec.get('facts_line', ''), 9.2, 'PopM', INK, 1.35, space=12),
              P(sec.get('why_here', ''), 10.6, 'Pop', INK, 1.45, space=16)]
     for k, b in enumerate(sec.get('inside', []), 1):
@@ -280,7 +284,7 @@ def cover(c, deck):
     S, Mid, T = shade(deck.get('cover_code', 'N0'))
     c.setFillColor(S); c.rect(0, 0, W, H, fill=1, stroke=0)
     c.setFillColor(Mid); c.circle(W - 10, H - 160, 120, fill=1, stroke=0)
-    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced('hy rapid-fire  ·  neuro'))
+    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced('hy rapid-fire  ·  ' + SUBJ.get(str(deck.get('cover_code', 'N0'))[0], 'neuro')))
     flows = [P(deck['title'], 26, 'PopB', white, 1.15, space=10), P(deck.get('lead', ''), 10.2, 'Pop', white, 1.45, space=16)]
     for k, s in enumerate(deck.get('sections', []), 1):
         flows.append(R(f'<font name="PopB">{k}</font>&nbsp;&nbsp;&nbsp;<b>{md(s[0])}</b><br/><font size="8">{md(s[1])}</font>', 10.6, 'Pop', white, 1.3, space=8))

@@ -1,0 +1,208 @@
+{
+ "verdict": "pass_with_fixes",
+ "fixes": [
+  {
+   "card": "SECTION",
+   "field": "section.why_here",
+   "find": "and three real items came from this section:",
+   "replace": "and three real NEET-SS items (two in 2024, one in 2025) came from this section:",
+   "severity": "unclear",
+   "source": "real_neet.json",
+   "reason": "The sentence read as if all three real items were on the December 2025 paper; two are 2024 and one is 2025."
+  },
+  {
+   "card": "BD-02",
+   "field": "a",
+   "find": "**Enzymes that cut β-lactams** (β-lactamases)",
+   "replace": "**Enzymes that cut penicillin-type drugs** (β-lactamases)",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "'β-lactams' is first defined in BD-03; BD-02 comes before it."
+  },
+  {
+   "card": "BD-02",
+   "field": "a",
+   "find": "Inside our cells → pneumonia",
+   "replace": "Inside or on airway cells → pneumonia",
+   "severity": "unclear",
+   "source": "Mandell: Mycoplasma pneumoniae is an extracellular, wall-less organism",
+   "reason": "Legionella is intracellular but Mycoplasma is not; the 'resists by' cell already says 'no wall, or hidden inside cells'."
+  },
+  {
+   "card": "BD-04",
+   "field": "a",
+   "find": "MRSA, Stenotrophomonas. **Ertapenem",
+   "replace": "MRSA, Stenotrophomonas, Enterococcus faecium. **Ertapenem",
+   "severity": "unclear",
+   "source": "Sanford Guide spectrum tables",
+   "reason": "'All of the above' includes the Enterococcus cover of the ampicillin row; carbapenems do not cover E. faecium (and meropenem is weak on enterococci generally)."
+  },
+  {
+   "card": "BD-05",
+   "field": "a",
+   "find": "Every penicillin, cephalosporin and carbapenem, **including",
+   "replace": "Every penicillin, cephalosporin (except ceftaroline) and carbapenem, **including",
+   "severity": "unclear",
+   "source": "BD-04 'same' line; ceftaroline label",
+   "reason": "BD-04 has just taught ceftaroline as the exception; 'every cephalosporin' contradicted it."
+  },
+  {
+   "card": "BD-08",
+   "field": "q",
+   "find": "drugs, target, post-antibiotic effect and dosing.",
+   "replace": "drugs, target, post-antibiotic effect, dosing and the bank's label.",
+   "severity": "style",
+   "source": "Brief: every part of the answer is asked by the stem",
+   "reason": "The table has a 'Bank label' row the stem did not ask for."
+  },
+  {
+   "card": "BD-09",
+   "field": "a",
+   "find": "Lipophilic drugs (fluoroquinolones, linezolid, macrolides)",
+   "replace": "Lipophilic (fat-soluble) drugs (fluoroquinolones, macrolides, clindamycin)",
+   "severity": "error",
+   "source": "Roberts & Lipman, Crit Care Med 2009;37:840 (linezolid grouped with hydrophilic drugs; Vd about total body water); linezolid underexposure in sepsis/ARC is documented",
+   "reason": "Linezolid is not a lipophilic drug whose levels sepsis leaves alone; clindamycin is a safe example. Also defines 'lipophilic', which was used unbuilt."
+  },
+  {
+   "card": "BD-10",
+   "field": "a",
+   "find": "24.9% vs 26.8%, not significant",
+   "replace": "24.9% with continuous vs 26.8% with intermittent infusion, not significant",
+   "severity": "unclear",
+   "source": "BLING III, JAMA 2024 (Dulhunty): 24.9% vs 26.8%, P=0.08",
+   "reason": "Numbers are correct but the arms were not named."
+  },
+  {
+   "card": "BD-10",
+   "field": "a",
+   "find": "risk ratio **0.86**",
+   "replace": "risk ratio for death **0.86**, favouring prolonged infusion",
+   "severity": "unclear",
+   "source": "Abdul-Aziz et al., JAMA 2024: 18 RCTs, 9,108 patients, 90-day mortality RR 0.86 (0.72–0.98)",
+   "reason": "Figure verified (BLING III + 17 others = 18 trials); outcome and direction were missing."
+  },
+  {
+   "card": "BD-10",
+   "field": "trap.text",
+   "find": "In the GT9 version clearance is only 120: same answer.",
+   "replace": "In the GT9 version clearance is only 120, below the 130 cut-off: same answer, because a β-lactam is time-driven at any clearance.",
+   "severity": "unclear",
+   "source": "I1-G005 / I1-L028 stem (CrCl 120 mL/min); ARC defined as >130 mL/min/1.73 m²",
+   "reason": "DocT calls 120 'augmented'; the card should say why the key still holds without ARC."
+  },
+  {
+   "card": "BD-12",
+   "field": "q",
+   "find": "Antibiotic dosing when the kidneys fail",
+   "replace": "Drug dosing when the kidneys fail",
+   "severity": "style",
+   "source": "Brief: no answer beyond its stem",
+   "reason": "The last row covers cisatracurium and propofol, which are not antibiotics."
+  },
+  {
+   "card": "BD-14",
+   "field": "a",
+   "find": "Slow the infusion, antihistamine, continue",
+   "replace": "Stop the infusion, antihistamine, restart slower",
+   "severity": "unclear",
+   "source": "Vancomycin infusion reaction management (Sanford; UpToDate)",
+   "reason": "Standard handling is stop, antihistamine, restart at a slower rate; the drug is not abandoned."
+  },
+  {
+   "card": "BD-17",
+   "field": "a",
+   "find": "**azoles** (fluconazole)",
+   "replace": "**azole antifungals** (fluconazole)",
+   "severity": "style",
+   "source": "Brief: no term before it is built",
+   "reason": "'Azoles' has not been introduced; fungi and their drugs come in I5."
+  },
+  {
+   "card": "BD-20",
+   "field": "a",
+   "find": "**De-escalation**, procalcitonin to stop, rapid diagnostics, unit antibiogram",
+   "replace": "**De-escalation** (narrow or stop once results return), procalcitonin (blood marker of bacterial infection) to stop, rapid diagnostics, unit antibiogram (local susceptibility table)",
+   "severity": "unclear",
+   "source": "Brief: de-escalation is a term this section must build; no term before it is built",
+   "reason": "De-escalation, procalcitonin and antibiogram were all first used here with no definition."
+  },
+  {
+   "card": "BD-22",
+   "field": "q",
+   "find": "Antibiotic review at 48–72 hours.",
+   "replace": "De-escalation: the antibiotic review at 48–72 hours.",
+   "severity": "style",
+   "source": "Brief: name terms consistently for I2–I7",
+   "reason": "The card that teaches de-escalation never used the word."
+  },
+  {
+   "card": "BD-22",
+   "field": "a",
+   "find": "Stop below 0.5 ng/mL or after an 80% fall, if the patient is improving.",
+   "replace": "Stop below 0.5 ng/mL or after a fall of 80% or more from its peak, if the patient is improving.",
+   "severity": "unclear",
+   "source": "SAPS (de Jong, Lancet ID 2016) and PRORATA stopping rules; SSC 2021",
+   "reason": "Threshold verified; the 80% is measured from the peak value."
+  },
+  {
+   "card": "BD-22",
+   "field": "a",
+   "find": "A negative screen rules out MRSA pneumonia in over 95%.",
+   "replace": "A negative screen rules out MRSA pneumonia in about 96% (about 95% in ventilator pneumonia).",
+   "severity": "unclear",
+   "source": "Parente et al., Clin Infect Dis 2018 meta-analysis: NPV 96.5% overall, 98.1% CAP/HCAP, 94.8% VAP",
+   "reason": "'Over 95%' is not true for VAP (94.8%); give the pooled figure."
+  },
+  {
+   "card": "BD-23",
+   "field": "a",
+   "find": "(BALANCE 2025: 7 as good as 14; Staph. aureus excluded)",
+   "replace": "(BALANCE 2025, all bloodstream infections except Staph. aureus: 7 days as good as 14)",
+   "severity": "unclear",
+   "source": "BALANCE, NEJM 2025;392:1065 (online Nov 2024): 3,608 patients, 90-day death 14.5% vs 16.1%, non-inferior",
+   "reason": "BALANCE was not a Gram-negative-only trial; result and exclusion verified."
+  },
+  {
+   "card": "BD-23",
+   "field": "trap.text",
+   "find": "DocT keys **≥14 days**; 7 days is the wrong option.",
+   "replace": "DocT keys **≥14 days**: 7 days suits pneumonia alone, not bacteraemia. Fourteen days is the floor; a deep focus or immunosuppression usually means longer.",
+   "severity": "unclear",
+   "source": "I1-L024; IDSA 2011 MRSA guideline definition of uncomplicated S. aureus bacteraemia",
+   "reason": "Line f teaches 4–6 weeks for complicated disease; without this the DocT key looks like a contradiction. The key is right only as a minimum."
+  },
+  {
+   "card": "BD-24",
+   "field": "trap.text",
+   "find": "delafloxacin is sold for MRSA.",
+   "replace": "delafloxacin is the quinolone with MRSA cover, not the reference drug for Pseudomonas.",
+   "severity": "unclear",
+   "source": "Delafloxacin (Baxdela) label: MRSA and P. aeruginosa both listed",
+   "reason": "'Sold for MRSA' implied no Pseudomonas activity; it has some, but ciprofloxacin remains the keyed and reference answer."
+  },
+  {
+   "card": "BD-25",
+   "field": "q",
+   "find": "dosing and the valproate interaction.",
+   "replace": "dosing, partner drug and the valproate interaction.",
+   "severity": "style",
+   "source": "Brief: no answer beyond its stem",
+   "reason": "The table has a 'Partner' (cilastatin) row the stem did not ask for."
+  }
+ ],
+ "ok_cards": [
+  "BD-01",
+  "BD-03",
+  "BD-06",
+  "BD-07",
+  "BD-11",
+  "BD-13",
+  "BD-15",
+  "BD-16",
+  "BD-18",
+  "BD-19",
+  "BD-21"
+ ],
+ "notes": "No wrong keyed answer, dose or threshold found. Verified as written: vancomycin load 20–35 mg/kg and AUC 400–600 (IDSA/ASHP/SIDP 2020); amikacin 25–30 mg/kg once daily, peak >60 mg/L, 8–10 × MIC; ARC >130 mL/min/1.73 m²; PCT stop <0.5 ng/mL or ≥80% fall; BLING III 24.9% vs 26.8% and pooled RR 0.86 (18 trials); BALANCE 7 vs 14 days; VAP 7 days, STOP-IT about 4 days, S. aureus bacteraemia ≥14 days from first negative culture and 4–6 weeks if complicated; the renal no-change / reduce lists in BD-13; β-lactam ladder and born-resistant gaps; cipro > levo > moxi (none) for Pseudomonas; imipenem highest seizure risk, ertapenem no Pseudomonas/Acinetobacter; all drug fingerprints; IDSA/SHEA 2016 core stewardship strategies and non-components. Bank-key decisions upheld: I1-L009 (DocT key A is false; loading dose is never reduced; C and D are the true statements, so 9% right reflects a mis-keyed or EXCEPT item); I1-L019 vancomycin label; I1-L028/G005 (CrCl 120 is not ARC, key still right on time-dependence; trap now says so); I1-L024 (≥14 days is a floor; trap now says so); I1-L018, L020, L021, G002 qualifications are sound. Real-NEET claims appear only in BD-13, BD-20, BD-22 and the divider, all matching real_neet.json; '2025 Recall' is labelled a DocT paper. Every trap 'from' matches its question's source and cohort %; all cohort-0 items (GT9, Grand Test 2/4, 2025 Recall) read 'cohort % not available'; no '0% right'; no invented option splits; no mnemonics. One real error: BD-09 listed linezolid as a lipophilic drug unaffected by sepsis. The rest are clarity fixes (unbuilt terms: β-lactam in BD-02, de-escalation/procalcitonin/antibiogram in BD-20, azoles in BD-17; three stems missing a row their table answers). Left as is, judged acceptable: 'co-amoxiclav' and Serratia appear in BD-05 without being introduced; BD-08 uses 'extended / continuous infusion' two cards before BD-10 defines the durations; BD-23e says cultures clear 'within 2–3 days' (IDSA wording is 2–4 days). After fixes the densest answers are BD-20 and BD-02/BD-04, all at or under about 1,050 characters."
+}
