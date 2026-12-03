@@ -40,8 +40,17 @@ SHADES = {
     'N6': ('#D9A400', '#FFD54F', '#FFF8DC'),   # sedation: bright yellow
     'N7': ('#B07A00', '#E3A832', '#FBEFD6'),   # stroke: amber
     'N8': ('#9C7C00', '#CFB53B', '#F8F2D4'),   # coma/cord: brass
+    # infection = shades of green (proposed 4 Dec; confirm with Naven). Section number and name are always printed.
+    'I0': ('#1E6B45', '#4FA77A', '#E3F2EA'),   # deck cover: deep green
+    'I1': ('#2E7D4F', '#5DB386', '#E6F4EC'),
+    'I2': ('#3B7A2A', '#78B35E', '#EAF4E3'),
+    'I3': ('#1F7A6B', '#4DB3A2', '#E1F3F0'),
+    'I4': ('#4E7F1E', '#8DBA4F', '#EEF5E1'),
+    'I5': ('#2A6E5A', '#5FA894', '#E4F1EC'),
+    'I6': ('#356B2F', '#6DA866', '#E7F1E5'),
+    'I7': ('#5A7A26', '#97B45C', '#F0F4E2'),
 }
-def shade(code): return [HexColor(x) for x in SHADES.get(code, SHADES['N1'])]
+def shade(code): return [HexColor(x) for x in SHADES.get(code, SHADES['I1'] if str(code).startswith('I') else SHADES['N1'])]
 
 def md(s):
     s = html.escape(str(s), quote=False)
@@ -268,7 +277,7 @@ def divider(c, sec):
     c.showPage()
 
 def cover(c, deck):
-    S, Mid, T = shade('N0')
+    S, Mid, T = shade(deck.get('cover_code', 'N0'))
     c.setFillColor(S); c.rect(0, 0, W, H, fill=1, stroke=0)
     c.setFillColor(Mid); c.circle(W - 10, H - 160, 120, fill=1, stroke=0)
     c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced('hy rapid-fire  ·  neuro'))
@@ -293,7 +302,7 @@ def main(src, out):
         divider(c, sec['section'])
         cards = [cd for b in sec['blocks'] for cd in b['cards']]
         n = len(cards)
-        S = sec['section']; short = f"HY Neuro · Section {S['code'].lstrip('N')} · {S.get('short', S['title'])}"
+        S = sec['section']; short = f"{d['deck'].get('short', 'HY Neuro')} · Section {S['code'][1:]} · {S.get('short', S['title'])}"
         for i, cd in enumerate(cards, 1):
             q_page(c, cd, S, i, n, short)
             a_page(c, cd, S, i, n, short)
