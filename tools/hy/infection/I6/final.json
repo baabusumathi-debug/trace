@@ -1,0 +1,708 @@
+{
+ "section": {
+  "code": "I6",
+  "title": "The immunocompromised host",
+  "why_here": "The real NEET-SS asked this section six times in two years. 2024: commonest opportunistic infection after liver transplant → CMV; absolute contraindication to lung transplant → active infection. 2025: febrile neutropenia still febrile at day 4 → add an echinocandin; why cultures go before antibiotics; CD4-based prophylaxis; commonest cause of respiratory failure in the oncology ICU → pneumonia. DocT repeats CMV pneumonitis → ganciclovir (3 times) and persistent febrile neutropenia → antifungal (2). The cohort lost most on antiretrovirals when the gut route is lost (3% right), the β-D-glucan false positive in HIV respiratory failure (21%) and CMV pneumonitis with a negative blood PCR (38%). Naven guessed cerebral toxoplasmosis on 1 Dec. Both of you got chronic granulomatous disease right only by guessing, and both missed eculizumab. The section builds the four defences once, so the missing one names the bug. Then febrile neutropenia, transplant and HIV get their rules. It ends with the hosts and the CMV drugs that get mixed up.",
+  "inside": [
+   "Which defence is missing",
+   "Febrile neutropenia",
+   "Transplant and CMV",
+   "HIV in the ICU",
+   "Look-alikes"
+  ],
+  "facts_line": "32 DocT questions (30 library, 2 GT) · 6 real NEET-SS items (2024–25) · 18 cards"
+ },
+ "blocks": [
+  {
+   "title": "Which defence is missing",
+   "cards": [
+    {
+     "id": "IM-01",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Four defences",
+     "q": "Host defence against infection.\na Barriers\nb Neutrophils\nc T cells\nd Antibody, complement and the spleen\ne What is an opportunistic infection?",
+     "a": [
+      "a Skin, gut lining and normal flora keep bugs out. Lines, broad antibiotics and **mucositis** (chemotherapy ulcers of mouth and gut) break them.",
+      "b **Neutrophils** swallow bacteria and moulds, then kill them with an **oxidative burst**: the enzyme **NADPH oxidase** makes superoxide inside the cell. They also make pus.",
+      "c **T cells.** **CD4 helper cells** switch on macrophages and killer T cells against bugs that live **inside cells** (viruses such as cytomegalovirus (CMV), Toxoplasma, TB) and against Pneumocystis. HIV destroys CD4 cells, so the **CD4 count** measures the loss.",
+      "d **Antibody** coats bugs that wear a slippery sugar **capsule**. **Complement** proteins (C1–C9) add to the coat, and **C5–C9 punch holes** in the bug: the membrane attack complex (MAC). The **spleen** filters coated bugs from blood.",
+      "e Infection by a bug too weak to harm a normal host."
+     ],
+     "click": "Each defence guards against its own set of bugs, so naming the missing defence names the bug.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "IM-02",
+     "type": "compare",
+     "verb": "MAP",
+     "title": "Missing defence → bug",
+     "q": "For each missing defence, give who loses it and which bugs come.",
+     "a": {
+      "cols": [
+       "",
+       "Lost in",
+       "Bugs that come"
+      ],
+      "same": "Each host lacks one main defence. A stem cell transplant loses two in turn: neutrophils first, then T cells.",
+      "rows": [
+       [
+        "**Neutrophils** (count under 500/µL)",
+        "Chemotherapy, leukaemia, aplastic anaemia",
+        "**Gram-negative rods incl. Pseudomonas**, staphylococci. After a week or more: **Candida, Aspergillus**"
+       ],
+       [
+        "**T cells**",
+        "HIV, transplant drugs (tacrolimus), long steroids, lymphoma, cyclophosphamide",
+        "**PJP, CMV**, herpes viruses, Cryptococcus, **Toxoplasma**, TB, Listeria, Nocardia"
+       ],
+       [
+        "**Antibody**",
+        "Myeloma, chronic lymphocytic leukaemia, rituximab",
+        "**Encapsulated bacteria**: pneumococcus, Haemophilus"
+       ],
+       [
+        "**Spleen**",
+        "Splenectomy, sickle cell disease",
+        "The same bugs, as sudden overwhelming sepsis. Vaccines: I3 IU-24"
+       ],
+       [
+        "**Terminal complement** (C5–C9)",
+        "Inherited; the drug **eculizumab**",
+        "**Neisseria**: recurrent meningococcal disease"
+       ],
+       [
+        "**Neutrophil killing**",
+        "Chronic granulomatous disease (CGD)",
+        "**Staph. aureus, Aspergillus**, Nocardia, Serratia"
+       ]
+      ]
+     },
+     "why": "Each bug is cleared by one defence above all (IM-01). High-dose steroids hit twice: they silence T cells and switch off neutrophils (I5 FG-01).",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "IM-03",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "PJP with HIV vs PJP without HIV",
+     "q": "Compare Pneumocystis pneumonia (PJP) in HIV with PJP in other T-cell failure: host, onset, organism load and test, markers, deaths and prophylaxis.",
+     "a": {
+      "cols": [
+       "",
+       "With HIV",
+       "Without HIV"
+      ],
+      "same": "Same fungus, same T-cell failure, same drug: TMP-SMX (I5 FG-15). Same CT: bilateral ground-glass. With thickened septa on top it is called **crazy paving**. CMV adds small nodules (IM-10).",
+      "rows": [
+       [
+        "Host",
+        "**CD4 under 200**, no prophylaxis",
+        "Prednisolone 20 mg or more for a month; **cyclophosphamide**; transplant, months 1–6; lymphoma chemotherapy"
+       ],
+       [
+        "Onset",
+        "Weeks",
+        "**Days**; faster respiratory failure"
+       ],
+       [
+        "Organism load",
+        "High: stain of induced sputum or lavage (BAL) is positive",
+        "Low: stain can be negative. **BAL PCR or immunofluorescence**"
+       ],
+       [
+        "Markers",
+        "β-D-glucan and LDH raised; neither is specific",
+        "The same"
+       ],
+       [
+        "Deaths",
+        "10–20%",
+        "**30–50%**"
+       ],
+       [
+        "Prophylaxis",
+        "Daily TMP-SMX (IM-12)",
+        "TMP-SMX during long high-dose steroids; 6–12 months after transplant"
+       ]
+      ]
+     },
+     "why": "Without HIV the lung holds fewer organisms but more inflammation. So tests miss it and the lung fails faster.",
+     "trap": {
+      "text": "HIV, CD4 100, β-D-glucan over 200, lavage negative for Pneumocystis: which could raise the glucan? DocT keys **meropenem** (a β-lactam false positive). **Cryptococcus and Blastomyces make almost no glucan**; vancomycin does not react. Later studies rarely confirm the β-lactam effect; albumin and immunoglobulin are surer causes (I5 FG-18). After severe influenza with diffuse interstitial infiltrates, DocT keys **PJP → BAL immunofluorescence or PCR**, on the diffuse picture. The usual mould after severe influenza is Aspergillus, often without classic nodules (I5 FG-11).",
+      "from": "DocT Group GT 2 (Open for All) · 21% right · DocT Infections (Part 3) · 50% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IM-04",
+     "type": "qa",
+     "verb": "MAP",
+     "title": "Respiratory failure in the oncology ICU",
+     "q": "Acute respiratory failure in a cancer or other immunocompromised patient.\na Commonest cause\nb Infectious versus non-infectious share\nc Which infections\nd How the cause is sought\ne Who does worst",
+     "a": [
+      "a **Pneumonia.** Bacterial pneumonia leads.",
+      "b **Infectious about 60%; non-infectious about 25%**: heart failure, drug or radiation lung injury, tumour spread, alveolar haemorrhage. No cause is found in about 15%.",
+      "c Bacterial about one third of all cases; fungal about 7%; viruses. **Two infections together are common.**",
+      "d **Non-invasive tests first**: sputum, nasal viral PCR, urine antigens, serum galactomannan and β-D-glucan, **early CT**, echo. Bronchoscopy with lavage if still unclear and the oxygen need allows it.",
+      "e Those with **no cause found**. Reducing immunosuppression matters as much as the antimicrobial."
+     ],
+     "why": "The missing defence (IM-02) and the CT pattern together name most causes before any culture returns.",
+     "trap": {
+      "text": "Real NEET 2025: commonest cause of respiratory failure in the oncology ICU → **pneumonia**. The recall holds no options. The non-infectious causes in line b are the natural rivals.",
+      "from": "NEET-SS 2025"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Febrile neutropenia",
+   "cards": [
+    {
+     "id": "IM-05",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Febrile neutropenia: silent and fast",
+     "q": "Febrile neutropenia.\na Definition\nb Counting and grading the neutrophils\nc Why is it an emergency?\nd Why may fever be the only sign?\ne Which bugs?",
+     "a": [
+      "a **Fever**: one oral temperature of **38.3°C** or more, or **38.0°C** or more for 1 hour. **Neutropenia**: absolute neutrophil count (ANC) **under 500/µL**, or expected to fall below 500 within 48 hours.",
+      "b ANC = white count × (neutrophils % + band forms %) ÷ 100. Under 500 is severe; **under 100 profound**; over **7 days** prolonged.",
+      "c Chemotherapy also strips the gut lining. Gut Gram-negatives enter the blood with nothing to stop them: shock within hours.",
+      "d Pus, redness, swelling and the X-ray shadow are all made by neutrophils. Without them infection is silent: **fever alone**.",
+      "e Cultures grow a bug in only about a quarter. **Gram-negative rods** (E. coli, Klebsiella, **Pseudomonas**) kill fastest and lead in Indian series. Skin staphylococci lead in Western series. **Candida and Aspergillus** come after a week or more."
+     ],
+     "click": "No neutrophils means no signs and no brake, so fever alone is treated as sepsis within the hour.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "IM-06",
+     "type": "ladder",
+     "verb": "TRACE",
+     "title": "Febrile neutropenia: first hour to day 7",
+     "q": "High-risk febrile neutropenia: list the steps from the first hour to day 7, and when antibiotics stop.",
+     "a": {
+      "steps": [
+       "**Blood cultures before antibiotics**: one set from the central line, one from a vein. Purpose: name the bug and its susceptibility, to **target and later narrow** therapy. They never delay the dose.",
+       "**First dose within 1 hour: one antipseudomonal β-lactam, alone.** Piperacillin-tazobactam, cefepime or meropenem; cefoperazone-sulbactam in Indian guidance.",
+       "No vancomycin, second Gram-negative drug or antifungal on day 1 without a trigger (IM-07).",
+       "Review at 48–72 hours. Culture positive: target it. Still febrile but stable: **keep the same drug**. Fever alone is no reason to change antibiotics.",
+       "**Still febrile at day 4–7**, neutropenia set to continue: CT of chest and sinuses, galactomannan, and **add an empirical antifungal**: an **echinocandin** (caspofungin) or liposomal amphotericin.",
+       "CT shows a halo sign: the antifungal is **voriconazole** (I5 FG-10).",
+       "Stop when afebrile for 48 hours and ANC is over 500. European guidance stops earlier in a stable patient."
+      ]
+     },
+     "why": "There are no signs to wait for (IM-05). After 4–7 days of antibiotics, a lasting fever is more likely a fungus than a missed bacterium.",
+     "trap": {
+      "text": "Real NEET 2025: unresponsive at day 4 → **add an echinocandin**. It also asked why cultures go before antibiotics; DocT's recall keys **to guide targeted therapy and de-escalation**, not to delay treatment, confirm fever or decide ICU admission. DocT's day-4 item: **add antifungal therapy**; not observe, not an antiviral, not stopping antibiotics. Fever at 72 hours with nodules and a halo sign: **voriconazole**, not caspofungin and not bronchoscopy first.",
+      "from": "NEET-SS 2025 (two items) · DocT 2025 Recall paper · cohort % not available · DocT Infections (Part 1) · 71% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IM-07",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Febrile neutropenia: when to add or change",
+     "q": "Febrile neutropenia on a single β-lactam: when is a drug added or changed, and when are oral therapy and G-CSF used?",
+     "a": {
+      "rows": [
+       [
+        "**Septic shock or pneumonia**; known carrier of a resistant Gram-negative",
+        "Add a second Gram-negative drug: **amikacin**. Stop it once stable."
+       ],
+       [
+        "Line or skin infection, MRSA carrier, shock, Gram-positive cocci in blood",
+        "Add **vancomycin**; stop at 48–72 hours if no Gram-positive grows. **Never routine.**"
+       ],
+       [
+        "Blood grows **Pseudomonas resistant to the drug in use**; shock or organ failure",
+        "**Stop the failed drug. Give two drugs it is susceptible to: meropenem + amikacin.** Once stable, the β-lactam alone (I3 IU-15)."
+       ],
+       [
+        "Option offers **colistin** first",
+        "Wrong, unless a carbapenem-resistant bug is known."
+       ],
+       [
+        "Low risk: stable, short neutropenia, no other illness (MASCC risk score 21 or more, out of 26)",
+        "Oral ciprofloxacin + amoxicillin-clavulanate is allowed. **Never in acute leukaemia or the ICU.**"
+       ],
+       [
+        "G-CSF (filgrastim)",
+        "Shortens neutropenia; no survival gain. Not routine once fever starts."
+       ]
+      ]
+     },
+     "why": "Pooled trials (71 trials, about 9,000 patients): a β-lactam plus an aminoglycoside gave no survival gain over the β-lactam alone, and more kidney injury.",
+     "trap": {
+      "text": "ANC 300, fever, stable, no focus: **IV cefoperazone-sulbactam**, the antipseudomonal β-lactam on offer. Oral amoxicillin-clavulanate, colistin and vancomycin are wrong. Ceftazidime-resistant Pseudomonas in blood with organ failure: **stop current drugs, start meropenem + amikacin**. Meropenem alone is the lure; DocT wants two active drugs while the patient is in shock.",
+      "from": "DocT Group Grand Test 2 · cohort % not available · DocT Infections (Part 1) · 64% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Transplant and CMV",
+   "cards": [
+    {
+     "id": "IM-08",
+     "type": "ladder",
+     "verb": "TRACE",
+     "title": "Infection after transplant: the timeline",
+     "q": "Infection after solid-organ transplant: trace the three periods in order, then the stem cell transplant clock.",
+     "a": {
+      "steps": [
+       "**Under 1 month: surgical and hospital bugs.** Wound, leaking anastomosis, line, VAP, C. difficile; MRSA, VRE, resistant Gram-negatives, Candida. Opportunists are not yet expected.",
+       "**1–6 months: opportunists.** T-cell suppression is at its peak. **CMV is the commonest**; then PJP, Aspergillus, Nocardia, Listeria, Toxoplasma, TB.",
+       "Prophylaxis (valganciclovir against CMV, TMP-SMX against PJP) pushes these later: they appear when it stops.",
+       "**Over 6 months: community bugs**: pneumococcus, urinary infection, influenza. Opportunists return whenever rejection is treated with more immunosuppression.",
+       "**Stem cell transplant.** Before the new marrow works (2–4 weeks): neutropenia, so bacteria, Candida, Aspergillus. From then to day 100: **CMV**, PJP, Aspergillus. After day 100: encapsulated bacteria, zoster.",
+       "**Graft-versus-host disease (GVHD)**, donor immune cells attacking the patient, is treated with steroids and restarts the opportunist clock."
+      ]
+     },
+     "why": "Transplant drugs take weeks to empty the T-cell defence and are heaviest in months 1–6 (IM-02). Before that the patient is a surgical ICU patient.",
+     "trap": {
+      "text": "Real NEET 2024: commonest opportunistic infection after liver transplant → **CMV**. Bacterial infections are commoner overall; CMV leads the opportunists. DocT sets CMV pneumonitis at **day 5** after kidney transplant, earlier than CMV is expected. Answer by the findings (inclusions and CMV PCR on lavage): **ganciclovir**, not aciclovir or foscarnet.",
+      "from": "NEET-SS 2024 · DocT Antimicrobials · 92% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IM-09",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "CMV: infection is not disease",
+     "q": "Cytomegalovirus (CMV).\na What is it?\nb What holds it in check?\nc Who is at highest risk after transplant?\nd CMV infection versus CMV disease\ne Which organs?",
+     "a": [
+      "a A herpes virus. Most adults caught it in childhood (80–90% in India) and carry it **latent** in white cells for life.",
+      "b **T cells.** Suppress them and the virus **reactivates**: transplant drugs, steroids for GVHD, HIV with CD4 under 50.",
+      "c Solid organ: **donor positive, recipient negative (D+/R−)**. The graft brings virus to a host with no immunity. Stem cell: the **CMV-positive recipient**, whose new marrow has no CMV memory.",
+      "d **Infection**: virus found in blood by PCR; the patient may be well. **Disease**: infection plus symptoms. Either **CMV syndrome** (fever, low white cells and platelets) or **tissue-invasive disease**.",
+      "e Gut most often (colitis, oesophagitis); then **pneumonitis**, hepatitis, **retinitis** (HIV). Pneumonitis kills most."
+     ],
+     "click": "CMV in the blood is a warning, not yet a disease; disease needs symptoms or proof in the tissue.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "IM-10",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "CMV pneumonitis: proof and treatment",
+     "q": "CMV pneumonitis.\na Host and timing\nb Picture and CT\nc What proves it\nd Blood CMV PCR is negative\ne Treatment\nf Immunoglobulin\ng Deaths",
+     "a": [
+      "a **Stem cell transplant**, first 100 days and beyond, above all on steroids for GVHD. Also lung transplant. Rare in HIV.",
+      "b Fever, dry cough, hypoxia. CT: bilateral **ground-glass with small nodules**.",
+      "c Evidence **from the lung**. Lavage cells or biopsy with **large cells holding 'owl's-eye' inclusions**: proven. **CMV PCR positive in lavage** with a matching picture: probable; a trace may be harmless shedding.",
+      "d **Does not exclude it.** Tissue disease can run with no virus in blood.",
+      "e **IV ganciclovir 5 mg/kg 12-hourly** for at least 2–3 weeks; reduce immunosuppression. Foscarnet only for resistance or marrow failure (IM-18).",
+      "f Often added in stem cell recipients, and DocT expects it. European guidance finds no proven benefit.",
+      "g About 50%; higher once ventilated."
+     ],
+     "why": "Disease is defined in the tissue, not the blood (IM-09). So the lung sample decides.",
+     "trap": {
+      "text": "Six weeks after stem cell transplant, **blood CMV PCR negative**, lavage shows atypical pneumocytes with intracellular inclusions: **CMV → ganciclovir**. PJP shows cysts, not inclusions. Another DocT item keys 'serum PCR plus histology or BAL PCR' as the standard approach; the lung evidence is what counts. In that item these are false: prophylaxis with letermovir (a CMV-preventing drug, IM-17) lets you ignore CMV; immunoglobulin has no role; risk ends at engraftment (when the new marrow starts to work).",
+      "from": "DocT Infections (Part 1) · 38% right · DocT Grand Test 4 · cohort % not available"
+     },
+     "plus": false
+    },
+    {
+     "id": "IM-11",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Lung transplant: absolute contraindications",
+     "q": "Lung transplant candidates (ISHLT 2021).\na Absolute contraindications: infection\nb Absolute contraindications: other\nc HIV\nd Risk factors that are not absolute",
+     "a": [
+      "a **Active infection**: septic shock; active infection outside the lung or disseminated; **active tuberculosis**; **HIV with a detectable viral load**.",
+      "b Cancer with a high risk of recurrence; **GFR under 40** unless a combined transplant; heart attack or stroke within 30 days; cirrhosis with portal hypertension; acute liver or kidney failure; no potential for rehabilitation; repeated non-adherence; **active smoking, vaping or drug use**.",
+      "c **Controlled HIV** (undetectable virus, CD4 over 200) is accepted in experienced centres. Uncontrolled HIV is absolute.",
+      "d Age over 70; BMI 35 or more, or under 16; Burkholderia cenocepacia or Mycobacterium abscessus in the airway; hepatitis B or C with detectable virus; mechanical ventilation or ECMO before transplant."
+     ],
+     "why": "After transplant the T cells are suppressed on purpose (IM-08). Any infection still active will then spread unopposed.",
+     "trap": {
+      "text": "Real NEET 2024: absolute contraindication to lung transplant → **active infection**, with HIV in the stem. HIV alone is no longer absolute; **uncontrolled** infection is. The recall holds no options.",
+      "from": "NEET-SS 2024"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "HIV in the ICU",
+   "cards": [
+    {
+     "id": "IM-12",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "CD4 count → infection → prophylaxis",
+     "q": "HIV: which opportunistic infection appears below each CD4 count (cells/µL), and what primary prophylaxis is given? (ART = antiretroviral therapy, the three-drug combination that suppresses HIV and lets the CD4 count recover.)",
+     "a": {
+      "rows": [
+       [
+        "Any count",
+        "TB, pneumococcal pneumonia, zoster. TB preventive therapy once active TB is excluded."
+       ],
+       [
+        "**Under 200**, or oral candidiasis at any count",
+        "**PJP.** **TMP-SMX, one double-strength tablet daily.** Stop when CD4 stays over 200 for 3 months on ART."
+       ],
+       [
+        "**Under 100 and Toxoplasma IgG positive**",
+        "**Cerebral toxoplasmosis.** The same daily TMP-SMX covers it. Stop when CD4 stays over 200 for 3 months."
+       ],
+       [
+        "Under 100",
+        "**Cryptococcus.** No routine drug; screen serum cryptococcal antigen and treat if positive."
+       ],
+       [
+        "**Under 50**: MAC (Mycobacterium avium complex)",
+        "Azithromycin weekly was the rule. **No longer given if ART starts at once.**"
+       ],
+       [
+        "Under 50: CMV retinitis; PML (progressive multifocal leukoencephalopathy, a JC virus brain infection)",
+        "No primary prophylaxis. ART is the prevention."
+       ]
+      ]
+     },
+     "why": "Each bug needs a different depth of T-cell loss (IM-01). One TMP-SMX tablet covers both PJP and Toxoplasma because both depend on folate.",
+     "trap": {
+      "text": "Real NEET 2025 asked CD4-based prophylaxis; the recall holds no options. DocT: HIV patient with **CD4 273**, an option adds azithromycin and TMP-SMX prophylaxis: wrong, because the count is above 200.",
+      "from": "NEET-SS 2025 · DocT Group GT 2 (Open for All) · 3% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IM-13",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "ART in the ICU, and IRIS",
+     "q": "A patient with HIV is in the ICU. What is the rule for ART in each situation? (IRIS = immune reconstitution inflammatory syndrome.)",
+     "a": {
+      "rows": [
+       [
+        "On ART; **gut cannot be used at all**",
+        "**Stop all the drugs together; restart all together** when the gut works. No IV regimen exists. Never continue one or two."
+       ],
+       [
+        "The regimen holds a long-acting drug (efavirenz)",
+        "It lingers alone in blood for days: resistance risk. Involve the HIV physician."
+       ],
+       [
+        "Gut works, patient cannot swallow",
+        "**Continue ART by feeding tube.** Check interactions: rifampicin needs dolutegravir twice daily."
+       ],
+       [
+        "New HIV diagnosis with an opportunistic infection",
+        "Treat the infection first; **start ART within 2 weeks**. Wait 4–6 weeks in cryptococcal meningitis, 4–8 in tuberculous meningitis."
+       ],
+       [
+        "Weeks after ART starts: new fever, bigger nodes, infiltrates or brain lesions **while cultures improve**",
+        "**Paradoxical IRIS.** **Continue ART and the antimicrobial; add prednisolone if severe.** Highest risk: CD4 under 100."
+       ],
+       [
+        "Weeks after ART starts: a **new** infection appears",
+        "**Unmasking IRIS**: a silent infection made visible. Treat it; continue ART."
+       ]
+      ]
+     },
+     "why": "Three drugs together leave no resistant mutant alive; one drug alone selects it. IRIS is the returning T cells (IM-01) attacking leftover antigen.",
+     "trap": {
+      "text": "Bowel resection, nil by mouth, on dolutegravir + tenofovir + emtricitabine, CD4 273: **stop all three simultaneously**. 'Continue them intravenously' is impossible. TB improving on cultures but worse six weeks later, after ART began: **IRIS**, not drug-resistant TB, drug pneumonitis or bacterial pneumonia. ART restarted four weeks ago, CD4 80, new infiltrates and nodes, lavage grows TB: again **IRIS**, not cryptococcal meningitis, CMV retinitis or PML.",
+      "from": "DocT Group GT 2 (Open for All) · 3% right · DocT Group Grand Tests 5, 6 and 7 · cohort % not available · DocT Infections (Part 1) · 82% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IM-14",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Cerebral toxoplasmosis",
+     "q": "Cerebral toxoplasmosis.\na Organism and how disease arises\nb Host\nc Picture and imaging\nd How the diagnosis is made\ne First-line treatment\nf Why leucovorin?\ng Alternatives\nh No better in 2 weeks",
+     "a": [
+      "a **Toxoplasma gondii**, a parasite from cat faeces and undercooked meat. It lies dormant as cysts in the brain; disease is **reactivation**.",
+      "b T-cell failure: **HIV with CD4 under 100**, Toxoplasma **IgG positive**, no TMP-SMX prophylaxis.",
+      "c Headache, fever, focal weakness, **seizures**. **Multiple ring-enhancing lesions** with oedema, often in the basal ganglia.",
+      "d The picture plus positive IgG. **Treat and re-scan**; no biopsy first.",
+      "e **Pyrimethamine + sulfadiazine + leucovorin** for at least **6 weeks**, then a lower maintenance dose until CD4 recovers.",
+      "f Pyrimethamine blocks folate use in the parasite and in our marrow. Leucovorin (folinic acid) rescues only the marrow.",
+      "g **High-dose TMP-SMX**; or pyrimethamine + **clindamycin** in sulfonamide allergy.",
+      "h **Brain biopsy**: think lymphoma."
+     ],
+     "why": "Like Pneumocystis, Toxoplasma depends on its folate pathway. Two folate blockers at different steps kill it (I1 BD-03).",
+     "trap": {
+      "text": "Severely immunocompromised, seizures, multiple ring-enhancing lesions, Toxoplasma serology positive: **pyrimethamine-sulfadiazine-leucovorin**. Amphotericin + flucytosine and fluconazole are the cryptococcal regimen (I5 FG-16). Rifampicin + isoniazid treats TB.",
+      "from": "DocT Group GT 1 Dec Q73 · 77% right · Naven guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "IM-15",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "HIV: eye, brain and kidney stems",
+     "q": "Advanced HIV: which diagnosis does each stem clue point to, and what is done?",
+     "a": {
+      "rows": [
+       [
+        "CD4 under 50, painless visual loss, floaters; fundus shows **white retinal necrosis with haemorrhages** ('pizza pie')",
+        "**CMV retinitis.** Valganciclovir; ganciclovir injected into the eye if sight is threatened."
+       ],
+       [
+        "Critically ill HIV patient with CMV disease",
+        "**IV ganciclovir 5 mg/kg 12-hourly.** Oral valganciclovir is unreliable in critical illness."
+       ],
+       [
+        "Fundus: one yellow-white patch in a hazy vitreous ('headlight in fog')",
+        "Toxoplasma retinitis."
+       ],
+       [
+        "Fundus: fast outer retinal necrosis, little inflammation",
+        "Varicella-zoster (progressive outer retinal necrosis)."
+       ],
+       [
+        "Brain: white-matter lesions, **no enhancement, no mass effect**",
+        "**PML** (JC virus). Only ART helps."
+       ],
+       [
+        "Heavy proteinuria, large kidneys, African descent with **APOL1** gene variants",
+        "**HIV-associated nephropathy**: collapsing focal segmental glomerulosclerosis (FSGS). ART + ACE inhibitor."
+       ]
+      ]
+     },
+     "why": "CMV and JC virus are both held by T cells and reactivate only at the lowest counts (IM-12).",
+     "trap": {
+      "text": "CD4 30 with the 'pizza pie' fundus: **CMV retinitis**; toxoplasmosis, HSV and progressive outer retinal necrosis are the offered mimics. APOL1 variants: **HIV-associated nephropathy or FSGS**, not membranous, immune-complex or IgA disease.",
+      "from": "DocT Infections (Part 1) · 65% right · DocT Group GT 7 · 88% right"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Look-alikes",
+   "cards": [
+    {
+     "id": "IM-16",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "No spleen vs complement block vs CGD",
+     "q": "Compare the three hosts with recurrent or overwhelming infection: no spleen, terminal complement block and chronic granulomatous disease (CGD). Give the defect, bugs, picture, test and prevention.",
+     "a": {
+      "cols": [
+       "",
+       "No spleen",
+       "Terminal complement block",
+       "CGD"
+      ],
+      "same": "All three: **normal blood counts and normal T cells**, yet severe infection. The bug names the defect.",
+      "rows": [
+       [
+        "Defect",
+        "No filter for antibody-coated bugs",
+        "C5–C9 cannot form the MAC. Inherited, or **eculizumab** (anti-C5 antibody)",
+        "**NADPH oxidase** missing: neutrophils swallow but make no oxidative burst"
+       ],
+       [
+        "Bugs",
+        "**Encapsulated**: pneumococcus first, Haemophilus, meningococcus",
+        "**Neisseria only**: meningococcus, gonococcus",
+        "**Catalase-positive**: Staph. aureus, **Aspergillus**, Nocardia, Serratia"
+       ],
+       [
+        "Picture",
+        "Sudden overwhelming sepsis, even years later",
+        "**Recurrent** meningococcal disease; on eculizumab **despite vaccination**",
+        "Child with **recurrent deep abscesses**, suppurating nodes"
+       ],
+       [
+        "Test",
+        "Howell-Jolly bodies on blood film",
+        "Total complement activity (CH50) absent",
+        "Dihydrorhodamine flow test"
+       ],
+       [
+        "Prevention",
+        "Vaccines (I3 IU-24), penicillin",
+        "Meningococcal vaccines + penicillin",
+        "Lifelong TMP-SMX + itraconazole"
+       ]
+      ]
+     },
+     "why": "Capsules need antibody and a spleen. Neisseria is killed mainly by the MAC. Catalase-positive bugs destroy their own peroxide, which a CGD neutrophil would otherwise use against them.",
+     "trap": {
+      "text": "On eculizumab, meningococcal shock despite vaccination: **terminal complement blockade**, not absent splenic filtration. No spleen would bring pneumococcus first. Recurrent meningococcal meningitis: **MAC (membrane attack complex) deficiency**, not C1, C3 or C4. Abscesses, then Staph. aureus and Aspergillus pneumonia: **NADPH oxidase deficiency**; CD18 integrin absence is leukocyte adhesion deficiency, where neutrophils cannot leave the blood.",
+      "from": "DocT GT7 Q16 · cohort % not available · both of you got it wrong · DocT GT8 Q19 · cohort % not available · Naven guessed it, HT right · DocT GT8 Q18 · cohort % not available · both guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "IM-17",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "CMV: prophylaxis vs pre-emptive therapy",
+     "q": "Compare the two ways to prevent CMV disease after transplant: what is done, the drug, who gets it, the gain and the cost.",
+     "a": {
+      "cols": [
+       "",
+       "Universal prophylaxis",
+       "Pre-emptive therapy"
+      ],
+      "same": "Both stop CMV **infection** becoming CMV **disease** (IM-09). Neither is treatment of established disease: that is IV ganciclovir plus less immunosuppression.",
+      "rows": [
+       [
+        "What is done",
+        "Antiviral for every at-risk patient from the transplant, for 3–6 months (12 in lung)",
+        "**Weekly blood CMV PCR**; antiviral **only when the viral load rises**, until it clears"
+       ],
+       [
+        "Drug",
+        "Oral valganciclovir. Stem cell: **letermovir**, which spares the marrow",
+        "Oral valganciclovir or IV ganciclovir"
+       ],
+       [
+        "Chosen for",
+        "**D+/R− solid organ**; lung transplant",
+        "**Stem cell transplant**; lower-risk solid organ; D+/R− liver is also accepted"
+       ],
+       [
+        "Gain",
+        "Simple; no virus in blood during the course",
+        "Less drug, less marrow toxicity; the patient builds CMV immunity"
+       ],
+       [
+        "Cost",
+        "Low white count; **late CMV disease** after it stops",
+        "Needs reliable weekly testing"
+       ]
+      ]
+     },
+     "why": "Reactivated virus shows in blood before it damages tissue (IM-09). Prophylaxis blocks it from the start; pre-emptive therapy acts at that warning stage.",
+     "trap": {
+      "text": "Liver transplant, 2 months, fever, low counts, high CMV load; asked which strategy **prevents** life-threatening CMV disease: **weekly PCR with pre-emptive ganciclovir**. 'IV ganciclovir, then reduce immunosuppression' is treatment of established disease. This patient already has CMV syndrome and needs that treatment himself; the question asks only for the preventive strategy. Fluconazole and a switch from tacrolimus to sirolimus are not CMV strategies.",
+      "from": "DocT Infections (Part 1) · 51% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "IM-18",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "Ganciclovir vs valganciclovir vs foscarnet",
+     "q": "Compare the three CMV drugs: route, activation, place, dose and main harm.",
+     "a": {
+      "cols": [
+       "",
+       "Ganciclovir",
+       "Valganciclovir",
+       "Foscarnet"
+      ],
+      "same": "All block CMV **DNA polymerase**. Treat until symptoms resolve and blood PCR is negative, at least 2 weeks. **Aciclovir is too weak for CMV**; ribavirin and oseltamivir do nothing.",
+      "rows": [
+       [
+        "Route",
+        "**IV**",
+        "**Oral**: it is absorbed, then becomes ganciclovir",
+        "IV only"
+       ],
+       [
+        "Activation",
+        "Needs a **viral enzyme (UL97)** to switch it on",
+        "The same",
+        "**None needed**: works when UL97 has mutated"
+       ],
+       [
+        "Place",
+        "**Severe disease**: pneumonitis, critically ill, gut not absorbing",
+        "Mild to moderate disease, step-down, prophylaxis, pre-emptive therapy",
+        "**Ganciclovir resistance** (viral load still rising after 2 weeks), or marrow too suppressed"
+       ],
+       [
+        "Dose",
+        "5 mg/kg 12-hourly; less in renal failure",
+        "900 mg twice daily",
+        "90 mg/kg 12-hourly"
+       ],
+       [
+        "Main harm",
+        "**Marrow suppression**: add G-CSF (I1 BD-18)",
+        "The same",
+        "**Kidney injury; low calcium, magnesium, potassium**; seizures"
+       ]
+      ]
+     },
+     "why": "Ganciclovir must be switched on by a viral enzyme, so one mutation defeats it. Foscarnet binds the polymerase directly, but the kidney pays.",
+     "trap": {
+      "text": "CMV pneumonitis after stem cell or kidney transplant: **ganciclovir**. Foscarnet is offered each time; it is second line and nephrotoxic. Aciclovir, ribavirin and oseltamivir are the other lures. Critically ill HIV patient with CMV: **IV ganciclovir 5 mg/kg 12-hourly**, not oral valganciclovir.",
+      "from": "DocT Infections (Part 2) · 89% right · DocT Antimicrobials · 92% right · DocT Critical Care Group Grand Test 1 · 100% right"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "I6-L001": "IM-18 (also IM-10)",
+  "I6-L002": "IM-07 (also IM-06)",
+  "I6-L003": "FG-15 (I5) (also FG-19)",
+  "I6-L004": "FG-15 (I5)",
+  "I6-L005": "IM-13",
+  "I6-L006": "IM-13 (also IM-12)",
+  "I6-L007": "IM-03 (also FG-18 (I5))",
+  "I6-L008": "FG-15 (I5)",
+  "I6-L009": "IM-03",
+  "I6-L010": "IM-06 (also FG-10 and FG-12 (I5))",
+  "I6-L011": "FG-15 (I5)",
+  "I6-L012": "IM-13",
+  "I6-L013": "IM-17",
+  "I6-L014": "IM-07",
+  "I6-L015": "IM-10",
+  "I6-L016": "IM-03 (also FG-14 (I5))",
+  "I6-L017": "IM-15",
+  "I6-L018": "IM-03 (also FG-14 (I5))",
+  "I6-L019": "IM-05",
+  "I6-L020": "IM-06",
+  "I6-L021": "IM-06",
+  "I6-L022": "FG-14 (I5)",
+  "I6-L023": "IM-10 (also IM-08, IM-17)",
+  "I6-L024": "IM-18 (also IM-15)",
+  "I6-L025": "IM-16",
+  "I6-L026": "IM-16",
+  "I6-L027": "FG-15 (I5)",
+  "I6-L028": "IM-18 (also IM-08, IM-10)",
+  "I6-L029": "FG-15 (I5)",
+  "I6-L030": "IM-15",
+  "I6-G001": "out of scope (neuro deck: the stem in the file is the WFNS grade of subarachnoid haemorrhage, GT 1 Dec Q74; the concept label 'Cerebral toxoplasmosis' belongs to GT 1 Dec Q73, held as I5-G002 and covered by IM-14)",
+  "I6-G002": "IM-16",
+  "I5-G002": "IM-14"
+ },
+ "cut": [
+  "PJP treatment, TMP-SMX dose, steroid thresholds and alternatives: taught in I5 FG-15 and FG-19; the eight PJP treatment and imaging questions here point there.",
+  "Splenectomy vaccines and their timing: I3 IU-24; IM-02 and IM-16 only point to it.",
+  "Ganciclovir leukopenia → G-CSF: I1 BD-18; one cell in IM-18 points to it.",
+  "MASCC and CISNE score items, and the ASCO-IDSA outpatient pathway: only the MASCC cut-off (21) is kept, in IM-07; no question tests the scores.",
+  "History of Gram-positive versus Gram-negative predominance in febrile neutropenia and the AIIMS series figures (D05C IC-49, IC-50): reduced to one line in IM-05.",
+  "Catheter removal rules in neutropenia (D05C IC-60): already in I3 IU-09; granulocyte transfusion and G-CSF doses: not asked.",
+  "Empirical versus pre-emptive (biomarker- and CT-driven) antifungal strategy in neutropenia, and antifungal prophylaxis (posaconazole): no question; IM-06 keeps the day 4–7 rule the real NEET asked.",
+  "Neutropenic enterocolitis: its one question is in I5 (FG-02 trap).",
+  "CMV site frequencies and per-organ incidence table (D05C IC-40, IC-41): reduced to one line in IM-09; cidofovir and maribavir: not asked.",
+  "CMV resistance genetics beyond UL97 (UL54), viral-load thresholds and treatment end-points in detail.",
+  "HSCT non-infectious lung complications (engraftment syndrome, idiopathic pneumonia syndrome, alveolar haemorrhage timing, bronchiolitis obliterans; D05A IC-13): not asked in this file; one line of causes in IM-04.",
+  "HRCT pattern differential table (D05A IC-16): only the PJP, CMV and Aspergillus patterns are kept (IM-03, IM-06).",
+  "Classification of primary and secondary immunodeficiency, lists of drugs by cell line, and reasons the immunocompromised population is growing (D05A IC-04 to IC-08): folded into IM-02.",
+  "Donor-derived infections, BK virus nephropathy, EBV lymphoma (PTLD) and Strongyloides hyperinfection after transplant: not asked.",
+  "Lung transplant referral and listing criteria by disease, and the full ISHLT risk-factor list: only the absolute list and the main risk factors are kept.",
+  "Antiretroviral classes, regimens and side effects; HIV post-exposure prophylaxis (I3 IU-23).",
+  "Alternatives to TMP-SMX for prophylaxis (dapsone, atovaquone, inhaled pentamidine), secondary prophylaxis rules, and CD4 thresholds for candidiasis and zoster.",
+  "Cryptococcal meningitis and TB meningitis management: neuro deck and I5 FG-16; only the ART timing is kept in IM-13.",
+  "Primary CNS lymphoma work-up beyond one line in IM-14; MAC disease treatment; cryptosporidiosis.",
+  "Leukocyte adhesion deficiency, C3 and early classical-pathway deficiency, common variable immunodeficiency: appear only as distractors; one clause on leukocyte adhesion deficiency in the IM-16 trap."
+ ],
+ "notes": "FINISHED SECTIONS READ: N1 final_nmd_trim.json; I1, I2, I3 final.json; I4 draft.json (no final exists); I5 draft.json first, then I5 final.json, which appeared about 4 minutes into writing. The final was diffed against the draft: card ids are unchanged and no edit touches what this section cites (FG-10, FG-11, FG-12, FG-14, FG-15, FG-16, FG-18, FG-19). I5 final removed the word 'mucositis'; it is built here in IM-01.\n\nOUT OF SCOPE (1): I6-G001. The file holds the WFNS subarachnoid grading stem (DocT Group GT 1 Dec Q74, 55% right, Naven blank) under the concept label 'Cerebral toxoplasmosis: pyrimethamine-sulfadiazine'. The real toxoplasmosis question is DocT Group GT 1 Dec Q73, filed as I5-G002 (77% right, Naven right by guessing) and sent here by I5. It is covered by IM-14 and added to coverage as 'I5-G002'. The brief says Naven left toxoplasmosis blank; the data show the blank was Q74 (WFNS) and Q73 was a correct guess, so the IM-14 trap and the divider say 'guessed'.\n\nIN-SCOPE QUESTIONS NOT COVERED: none. Eleven point to I5 cards in whole or part: I6-L003, L004, L008, L011, L022, L027, L029 fully (FG-14, FG-15, FG-19); L007, L010, L016, L018 partly.\n\nBANK KEYS OVERRULED: none.\n\nBANK KEYS KEPT BUT QUALIFIED (7):\n1. I6-L007 (HIV, β-D-glucan over 200, lavage negative; key 'treatment with meropenem', 21%). Kept: of the four options only a β-lactam can plausibly raise the assay; Cryptococcus and Blastomyces make almost no glucan. Qualified in the IM-03 trap: later clinical studies rarely reproduce a β-lactam false positive at treatment doses; I5 FG-18 lists the surer causes (albumin, immunoglobulin, cellulose membranes) and does not list β-lactams. The stem also gives 'T 8.5°C' and 'LDH 100 U/L', which are errors and are ignored.\n2. I6-L009 (after severe influenza → PJP, BAL DFA or PCR; 50%). Kept and taught as 'DocT keys'. The classic opportunist after severe influenza is Aspergillus (I5 FG-11), and secondary bacterial pneumonia is commoner still; DocT's answer rests on the diffuse interstitial infiltrate in the image, which the file does not hold. The IM-03 trap gives the pattern rule (diffuse ground-glass → PJP; nodules → Aspergillus).\n3. I6-L023 (key A: CMV pneumonitis 'requires both a positive serum CMV PCR and histology or positive BAL PCR'). Kept as the best option, but current definitions (Ljungman 2017, CMV Drug Development Forum; ECIL-7) need lung evidence plus a compatible picture and do not require a positive blood PCR. DocT's own I6-L015 has CMV pneumonitis with a negative blood PCR. IM-10 teaches lung evidence as decisive and names the bank wording. Option C of the same item treats 'immunoglobulin has no role' as false; ECIL-7 finds no proven benefit from adding immunoglobulin. IM-10 f gives both.\n4. I6-L014 (ceftazidime-resistant Pseudomonas bacteraemia, neutropenic, multi-organ dysfunction; key meropenem + amikacin over meropenem alone, 64%). Kept: it matches I3 IU-15 (two active drugs while in shock) and I4 PN-15. Definitive combination therapy has no proven survival gain once susceptibility is known; IM-07 says to drop to the β-lactam alone once stable.\n5. I6-L002 (key IV cefoperazone-sulbactam). Kept. It is not an IDSA 2010 or ECIL first-line drug; it is listed in Indian guidance (ISCCM 2024, cited by DocT) and is the only antipseudomonal β-lactam among the options. IM-06 names it as Indian guidance beside piperacillin-tazobactam, cefepime and meropenem.\n6. I6-L013 (key: weekly PCR with pre-emptive ganciclovir, 51%). Kept: the question asks for the preventive strategy. The patient in the stem already has CMV syndrome with a high viral load and himself needs treatment (option B); the IM-17 trap says so. AST 2019 accepts either prophylaxis or pre-emptive therapy in liver recipients.\n7. I6-L028 (CMV pneumonitis 5 days after kidney transplant → ganciclovir, 92%). Key kept; the timing is implausible for CMV (expected after week 3), stated in the IM-08 trap.\n\nOTHER POINTS FOR THE CHECKER:\n- I6-L006 (stop all antiretrovirals together when nil by mouth, 3% right): agrees with DHHS guidance for short interruptions when all drugs have similar half-lives. DocT says no IV antiretrovirals exist; IV zidovudine does, but no IV regimen does, so IM-13 says 'no IV regimen exists'.\n- I6-L011 and I6-L029 key steroids for hypoxic PJP in patients without HIV as mandatory; I5 FG-15 teaches the threshold and notes weaker evidence without HIV. Not restated here.\n- I6-L010: fever at 72 hours (not day 4) with a halo sign → voriconazole; IM-06 step 6 and I5 FG-10/FG-12.\n- Real NEET items with no recalled options (oncology ICU, lung transplant, CD4 prophylaxis, liver transplant CMV): traps state the answer and say the recall holds no options. No option split is invented anywhere.\n- The eculizumab item cited in the IM-16 trap is I7-G018 (DocT GT7 Q16; Naven wrong by guessing, HT wrong); its twin GT8 Q19 is I7-G025 and I6-L026. They sit in I7's file but belong to this section's look-alike pair, as the brief asks. The data hold only right or wrong, so the trap does not say who picked 'absent spleen'.\n- GUIDANCE USED: IDSA 2010 and ECIL-4 (fever definition, monotherapy, vancomycin triggers, day 4–7 antifungal, stopping rules); AST IDCOP 2019 and the 2018 international CMV consensus (prophylaxis versus pre-emptive, durations, foscarnet for UL97 resistance, valganciclovir 900 mg twice daily); Ljungman 2017 CMV disease definitions; ISHLT 2021 (absolute contraindications; controlled HIV listed as a risk factor, detectable viral load absolute); NIH/CDC/IDSA adult HIV opportunistic infection guidelines (PJP under 200, Toxoplasma under 100 with IgG, stop at over 200 for 3 months, no MAC prophylaxis when ART starts at once, ART within 2 weeks of most infections, toxoplasmosis 6 weeks).\n- Figures taken from the Marrow cards and kept approximate: infectious 60% and non-infectious 25% of respiratory failure, bacterial 33%, fungal 7%, undetermined 15%; CMV pneumonitis mortality about 50%; CMV seroprevalence 80–90% in India. PJP deaths 10–20% with HIV and 30–50% without are from standard texts.\n- Plus card (1): IM-15 (retinitis, PML, HIV-associated nephropathy; three questions at 65–100% right). 17 core cards against a budget of 12–14: the six real NEET items, the three look-alike tables the brief names and toxoplasmosis each need a home, and 21 questions need cards of this section.\n- 'Cohort % not available' is written wherever cohort_pct was 0 or null."
+}

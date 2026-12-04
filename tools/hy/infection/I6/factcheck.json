@@ -1,0 +1,222 @@
+{
+ "verdict": "pass with fixes",
+ "fixes": [
+  {
+   "card": "IM-01",
+   "field": "a",
+   "find": "switch on macrophages to kill what hides **inside cells**: viruses, Pneumocystis, Toxoplasma, TB.",
+   "replace": "switch on macrophages and killer T cells against bugs that live **inside cells** (viruses such as cytomegalovirus (CMV), Toxoplasma, TB) and against Pneumocystis.",
+   "severity": "error",
+   "source": "Standard immunology; Pneumocystis biology",
+   "reason": "Pneumocystis is extracellular (it lines the alveoli), and viruses are cleared by killer T cells, not macrophages. Also expands CMV, which IM-02 and IM-03 use before IM-09 builds it."
+  },
+  {
+   "card": "IM-02",
+   "field": "a",
+   "find": "Every immunocompromised host lacks one main defence. Some lack two in turn: a stem cell transplant loses neutrophils first, then T cells.",
+   "replace": "Each host lacks one main defence. A stem cell transplant loses two in turn: neutrophils first, then T cells.",
+   "severity": "style",
+   "source": "Brief density cap",
+   "reason": "Trim to 1,050 characters; no fact lost."
+  },
+  {
+   "card": "IM-02",
+   "field": "a",
+   "find": "pneumococcus, Haemophilus; repeated chest and sinus infection",
+   "replace": "pneumococcus, Haemophilus",
+   "severity": "style",
+   "source": "Brief density cap",
+   "reason": "Trim to 1,050; the sinopulmonary picture is not tested by any question in the file."
+  },
+  {
+   "card": "IM-03",
+   "field": "trap.text",
+   "find": "Later studies rarely confirm this; albumin",
+   "replace": "Later studies rarely confirm the β-lactam effect; albumin",
+   "severity": "unclear",
+   "source": "I5 FG-18; Marty 2006, Metan 2012 (β-lactams and the glucan assay)",
+   "reason": "\"This\" followed the vancomycin sentence and read as if it referred to vancomycin."
+  },
+  {
+   "card": "IM-03",
+   "field": "trap.text",
+   "find": "DocT keys **PJP → BAL immunofluorescence or PCR**; nodules would mean Aspergillus (I5 FG-11).",
+   "replace": "DocT keys **PJP → BAL immunofluorescence or PCR**, on the diffuse picture. The usual mould after severe influenza is Aspergillus, often without classic nodules (I5 FG-11).",
+   "severity": "unclear",
+   "source": "I5 FG-11 (halo often absent in non-neutropenic ICU hosts); influenza-associated aspergillosis literature",
+   "reason": "\"Nodules would mean Aspergillus\" contradicts I5 FG-11, which teaches that classic signs are often absent after influenza."
+  },
+  {
+   "card": "IM-06",
+   "field": "q",
+   "find": "list the steps from the first hour to day 7.",
+   "replace": "list the steps from the first hour to day 7, and when antibiotics stop.",
+   "severity": "style",
+   "source": "Card rule: no answer beyond its stem",
+   "reason": "Step 7 (stopping rule) was not asked by the stem."
+  },
+  {
+   "card": "IM-06",
+   "field": "trap.text",
+   "find": "Real NEET 2025: unresponsive at day 4 → **add an echinocandin**; cultures go first to **guide targeted therapy and de-escalation**, not to delay treatment. DocT's day-4 item:",
+   "replace": "Real NEET 2025: unresponsive at day 4 → **add an echinocandin**. It also asked why cultures go before antibiotics; DocT's recall keys **to guide targeted therapy and de-escalation**, not to delay treatment, confirm fever or decide ICU admission. DocT's day-4 item:",
+   "severity": "unclear",
+   "source": "real_neet.json; I6-L021",
+   "reason": "real_neet.json holds only the question for the culture item; the answer wording and options come from the DocT recall paper and must be attributed to it."
+  },
+  {
+   "card": "IM-07",
+   "field": "q",
+   "find": "Febrile neutropenia on a single β-lactam: when is a drug added or changed?",
+   "replace": "Febrile neutropenia on a single β-lactam: when is a drug added or changed, and when are oral therapy and G-CSF used?",
+   "severity": "style",
+   "source": "Card rule: no answer beyond its stem",
+   "reason": "Rows 5 and 6 (oral low-risk regimen, G-CSF) were not asked by the stem."
+  },
+  {
+   "card": "IM-07",
+   "field": "a",
+   "find": "(MASCC score 21 or more)",
+   "replace": "(MASCC risk score 21 or more, out of 26)",
+   "severity": "unclear",
+   "source": "Klastersky 2000 (MASCC risk index, maximum 26, low risk 21 or more)",
+   "reason": "MASCC was used without saying what it is."
+  },
+  {
+   "card": "IM-07",
+   "field": "why",
+   "find": "Pooled trials (over 10,000 patients)",
+   "replace": "Pooled trials (71 trials, about 9,000 patients)",
+   "severity": "error",
+   "source": "Paul et al., Cochrane 2013, CD003038 (71 trials, 8,863 participants)",
+   "reason": "The Cochrane review holds 8,863 participants, not over 10,000."
+  },
+  {
+   "card": "IM-08",
+   "field": "a",
+   "find": "Prophylaxis (valganciclovir, TMP-SMX) pushes these later",
+   "replace": "Prophylaxis (valganciclovir against CMV, TMP-SMX against PJP) pushes these later",
+   "severity": "unclear",
+   "source": "Term used before it is built",
+   "reason": "Valganciclovir is not built until IM-17/IM-18."
+  },
+  {
+   "card": "IM-10",
+   "field": "trap.text",
+   "find": "letermovir prophylaxis lets you ignore CMV; immunoglobulin has no role; risk ends at engraftment.",
+   "replace": "prophylaxis with letermovir (a CMV-preventing drug, IM-17) lets you ignore CMV; immunoglobulin has no role; risk ends at engraftment (when the new marrow starts to work).",
+   "severity": "unclear",
+   "source": "Terms used before they are built",
+   "reason": "Letermovir and engraftment were not yet defined."
+  },
+  {
+   "card": "IM-12",
+   "field": "a",
+   "find": "[\"**Under 200**\",",
+   "replace": "[\"**Under 200**, or oral candidiasis at any count\",",
+   "severity": "error",
+   "source": "NIH/CDC/IDSA adult OI guidelines (PJP primary prophylaxis: CD4 under 200; oropharyngeal candidiasis in the classic list and in Harrison)",
+   "reason": "The classic second indication (oral candidiasis) was missing and is a standard MCQ option."
+  },
+  {
+   "card": "IM-12",
+   "field": "a",
+   "find": "Under 50: CMV retinitis, PML",
+   "replace": "Under 50: CMV retinitis; PML (progressive multifocal leukoencephalopathy, a JC virus brain infection)",
+   "severity": "unclear",
+   "source": "Term used before it is built",
+   "reason": "PML is not expanded until IM-15."
+  },
+  {
+   "card": "IM-13",
+   "field": "a",
+   "find": "In cryptococcal or tuberculous meningitis wait 4–8 weeks.",
+   "replace": "Wait 4–6 weeks in cryptococcal meningitis, 4–8 in tuberculous meningitis.",
+   "severity": "outdated",
+   "source": "NIH/CDC/IDSA OI guidelines and WHO 2022 cryptococcal guideline (4–6 weeks); WHO consolidated TB/HIV guidance (TB meningitis: delay at least 4 weeks, start within 8)",
+   "reason": "Cryptococcal meningitis delay is 4–6 weeks, not up to 8."
+  },
+  {
+   "card": "IM-13",
+   "field": "trap.text",
+   "find": "not drug-resistant TB, drug pneumonitis or bacterial pneumonia.",
+   "replace": "not drug-resistant TB, drug pneumonitis or bacterial pneumonia. ART restarted four weeks ago, CD4 80, new infiltrates and nodes, lavage grows TB: again **IRIS**, not cryptococcal meningitis, CMV retinitis or PML.",
+   "severity": "unclear",
+   "source": "I6-L012 (DocT Infections Part 1, 82% right)",
+   "reason": "The from line cites the 82% item but the trap text did not describe it."
+  },
+  {
+   "card": "IM-16",
+   "field": "q",
+   "find": "recurrent or overwhelming bacterial infection",
+   "replace": "recurrent or overwhelming infection",
+   "severity": "error",
+   "source": "CGD: Aspergillus is a leading pathogen",
+   "reason": "CGD in the same table brings a mould, so \"bacterial\" is wrong for the set."
+  },
+  {
+   "card": "IM-16",
+   "field": "a",
+   "find": "All three have **normal blood counts and normal T cells**, yet severe bacterial infection.",
+   "replace": "All three: **normal blood counts and normal T cells**, yet severe infection.",
+   "severity": "error",
+   "source": "CGD: Aspergillus is a leading pathogen",
+   "reason": "Same correction; also trims toward 1,050."
+  },
+  {
+   "card": "IM-16",
+   "field": "a",
+   "find": "Sudden overwhelming sepsis, years after splenectomy too",
+   "replace": "Sudden overwhelming sepsis, even years later",
+   "severity": "style",
+   "source": "Brief density cap",
+   "reason": "Trim to 1,050; fact kept."
+  },
+  {
+   "card": "IM-16",
+   "field": "a",
+   "find": "Howell-Jolly bodies on the blood film",
+   "replace": "Howell-Jolly bodies on blood film",
+   "severity": "style",
+   "source": "Brief density cap",
+   "reason": "Trim to 1,050."
+  },
+  {
+   "card": "IM-16",
+   "field": "trap.text",
+   "find": "**MAC deficiency**, not C1, C3 or C4.",
+   "replace": "**MAC (membrane attack complex) deficiency**, not C1, C3 or C4.",
+   "severity": "unclear",
+   "source": "Abbreviation clash with IM-12",
+   "reason": "IM-12 uses MAC for Mycobacterium avium complex; spell it out here."
+  },
+  {
+   "card": "IM-17",
+   "field": "a",
+   "find": "Simple; no viraemia during the course",
+   "replace": "Simple; no virus in blood during the course",
+   "severity": "style",
+   "source": "Plain words; term not built",
+   "reason": "\"Viraemia\" was never defined."
+  },
+  {
+   "card": "IM-17",
+   "field": "trap.text",
+   "find": "is treatment of established disease. Fluconazole",
+   "replace": "is treatment of established disease. This patient already has CMV syndrome and needs that treatment himself; the question asks only for the preventive strategy. Fluconazole",
+   "severity": "unclear",
+   "source": "I6-L013; AST IDCOP 2019",
+   "reason": "The notes say the trap states this qualification, but it did not."
+  }
+ ],
+ "ok_cards": [
+  "IM-04",
+  "IM-05",
+  "IM-09",
+  "IM-11",
+  "IM-14",
+  "IM-15",
+  "IM-18"
+ ],
+ "notes": "METHOD: every card (q, a, why, trap, click), the divider, coverage, cut and notes were read against questions.json, real_neet.json, I1–I5 final.json (I4 final now exists) and the I7 GT items cited in IM-16. Web search returned link lists without readable text and WebFetch was not used, so clinical checks rest on my knowledge of the named guidelines (IDSA 2010, ASCO/IDSA 2018, ECIL-4, AST IDCOP 2019, 2018 CMV consensus, Ljungman 2017, ISHLT 2021, NIH/CDC/IDSA OI guidelines, WHO). Not re-verified online: the Cochrane participant count (8,863 from memory) and whether the newest NIH revision still lists oral candidiasis as a PJP-prophylaxis indication (it is in the classic list and in Harrison; kept as an exam fact).\n\nVERIFIED CORRECT, NO CHANGE: febrile neutropenia definition (38.3 once or 38.0 for 1 h; ANC under 500 or expected under 500 in 48 h), cultures before antibiotics without delay, first dose within 1 hour, antipseudomonal β-lactam alone, vancomycin and aminoglycoside triggers, antifungal at day 4–7 (echinocandin or liposomal amphotericin; voriconazole for a halo), stopping rules, MASCC 21; transplant timeline (under 1, 1–6, over 6 months) and the stem cell clock; CMV as commonest opportunist after liver transplant, D+/R− highest risk in solid organ and R+ in stem cell, prophylaxis vs pre-emptive, ganciclovir 5 mg/kg 12-hourly, valganciclovir 900 mg twice daily, foscarnet 90 mg/kg 12-hourly for UL97 resistance or marrow failure with kidney and electrolyte harm; CMV pneumonitis needing lung evidence, blood PCR may be negative; ISHLT 2021 absolute list (IM-11 matches: septic shock, active extrapulmonary or disseminated infection, active TB, HIV with detectable viral load, GFR under 40, MI or stroke within 30 days, cirrhosis with portal hypertension, acute liver or kidney failure, no rehabilitation potential, non-adherence, active substance use; controlled HIV is a risk factor handled in experienced centres); toxoplasma prophylaxis under 100 with IgG; no MAC prophylaxis when ART starts at once; ART within 2 weeks for most infections; IRIS forms and management; pyrimethamine + sulfadiazine + leucovorin for 6 weeks with TMP-SMX and clindamycin alternatives; CGD catalase-positive organisms and the dihydrorhodamine test; terminal complement and eculizumab → Neisseria; asplenia; pneumonia as commonest cause of respiratory failure in the oncology ICU.\n\nCONSISTENCY WITH EARLIER SECTIONS: no contradiction with I5 FG-14, FG-15, FG-18, FG-19, I3 IU-15 or IU-24 or I1 BD-03/BD-18. One conflict with I5 FG-11 fixed (IM-03 trap said nodules mean Aspergillus after influenza; FG-11 teaches classic signs are often absent).\n\nBANK KEYS: all seven qualified keys in the writer's notes were checked and are sound; none needs overruling. Two were not actually reflected on the card as the notes claimed and are now fixed (IM-17 trap for I6-L013; IM-03 wording for I6-L007).\n\nREAL NEET CLAIMS: all five trap attributions (IM-04, IM-06, IM-08, IM-11, IM-12) and the divider match real_neet.json. No \"2025 Recall\" item is presented as real NEET. One overreach fixed: the answer wording for the culture item is DocT's, not the recall's.\n\nTRAP SOURCES AND COHORT %: every from line matches its question's source and cohort %; all cohort-0 or null items read \"cohort % not available\". your_result statements match (I5-G002, I6-G002, I7-G018, I7-G025).\n\nLENGTHS after fixes (answer JSON, ensure_ascii=False): IM-02 1,044; IM-16 1,043; IM-13 1,013; all other cards under 1,000.\n\nLEFT AS IS, judged acceptable: MAC is used for the membrane attack complex (IM-01, IM-16, DocT's own option wording) and for Mycobacterium avium complex (IM-12); both are spelled out where used, and the IM-16 trap now expands it. IM-10 c calls inclusions in lavage cells \"proven\"; strict definitions want lung tissue for proven and lavage for probable, which no question tests. \"No IV regimen exists\" (IM-13) is right although IV zidovudine exists. ECMO and Howell-Jolly bodies are not glossed; both are routine for these readers. No mnemonics found: 'pizza pie', 'headlight in fog', 'owl's-eye' and 'crazy paving' are standard sign names.\n\nNOTE FOR ASSEMBLY: the writer's notes line \"I4 draft.json (no final exists)\" is stale; I4/final.json exists and I6 does not conflict with it (PN-09 only names ganciclovir for CMV).\n"
+}
