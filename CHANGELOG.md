@@ -23,6 +23,12 @@ This summary helps you orient. It **does not prove** that content is unchanged; 
 
 ---
 
+## T-212 — 2026-12-04 — Claude — live + test — timer (standalone, no app version)
+- **Session breaks.** New **▶ New session** button (main bar, Log, Settings; key N, asks first): files the current session under **Past sessions** and starts the count from zero. Nothing is deleted. Loading a deck with no sections in common (e.g. Neuro ↔ Infection) does this by itself.
+- Log shows **Past sessions** (date, deck, done, skipped, average per card, active time) with a CSV per session; JSON export now includes past sessions.
+- One-time fix: neuro cards still counted in an infection session (after T-211) are filed as a past "HY Neuro" session, so the infection count starts at 0.
+- Checked headless: 132 neuro cards in an infection session → header 0 done, Past sessions shows HY Neuro ✓ 132 · 6.5 min; Space ×2 then N → filed, count 0; no page errors.
+
 ## T-211 — 2026-12-04 — Claude — live + test — timer (standalone, no app version)
 - **Timer now carries the HY Infection deck** (7 sections, 153 cards) as the default, with card IDs matching the printed PDF (BD-01…, RS-, IU-, PN-, FG-, IM-, SI-). Settings has **Load HY Infection (153)** and **Load HY Neuro (149)** in place of "Restore HY Neuro default".
 - A saved session still on the neuro deck switches once to infection at its first card; every logged time is kept (log and CSV/JSON export unchanged). Same file in `timer/` and `test/timer/`.

@@ -124,6 +124,7 @@ td.r,th.r{text-align:right}
       <button id="bFull">⛶ Fullscreen<kbd>F</kbd></button>
       <button id="bLog">☰ Log<kbd>L</kbd></button>
       <button id="bSet">⚙ Settings<kbd>G</kbd></button>
+      <button id="bNewMain">▶ New session<kbd>N</kbd></button>
     </div>
   </footer>
 </div>
@@ -135,9 +136,13 @@ td.r,th.r{text-align:right}
     <button id="bJson">⤓ Export JSON</button>
     <span class="hint">⚑ = one of the 3 slowest cards (shown once 5 are done). Times exclude pauses.</span>
     <span style="flex:1"></span>
+    <button id="bNewSess">▶ New session <kbd>N</kbd></button>
     <button id="bReset" class="danger">⟲ Reset session…</button>
   </div>
   <table><thead><tr><th>#</th><th>Card</th><th>Status</th><th>Start</th><th>End</th><th class="r">Active</th><th class="r">Paused</th><th></th></tr></thead><tbody id="logBody"></tbody></table>
+  <h2 style="margin-top:18px"><span>☰ Past sessions</span></h2>
+  <p class="hint">"New session" files the current one here and starts the count from zero; nothing is deleted. Loading a different deck does this by itself.</p>
+  <table><thead><tr><th>Session</th><th>Deck</th><th class="r">Done</th><th class="r">Skipped</th><th class="r">Avg / card</th><th class="r">Active time</th><th></th></tr></thead><tbody id="pastBody"></tbody></table>
 </div></div>
 
 <div class="overlay" id="setOv"><div class="sheet">
@@ -148,6 +153,7 @@ td.r,th.r{text-align:right}
     <button id="bDeckSave">Save sections</button>
     <button id="bDeckInf">Load HY Infection (153)</button>
     <button id="bDeckNeuro">Load HY Neuro (149)</button>
+    <button id="bNewSess2">▶ New session</button>
     <span class="hint" id="deckMsg"></span>
   </div>
   <hr style="border-color:var(--line)">
@@ -157,7 +163,7 @@ td.r,th.r{text-align:right}
     <button id="bGo">Go to card</button>
     <span class="hint">Jumping restarts the card timer; nothing is logged.</span>
   </div>
-  <p class="hint">Keys: Space done · S skip · P pause · Backspace undo · ← → back/next · F fullscreen · L log · G settings · Esc close.<br>
+  <p class="hint">Keys: Space done · S skip · P pause · Backspace undo · ← → back/next · F fullscreen · L log · G settings · N new session · Esc close.<br>
   Pace = median of the last 5 done cards (target pace until 3 are done). Paused time and skipped cards never count toward pace.<br>
   Everything is saved in this browser as you go. Export CSV/JSON to keep a copy.</p>
 </div></div>
@@ -206,6 +212,18 @@ if (!S.infSwitched){
   if (S.deck.every(d => /^N\d$/.test(d.code))){
     S.deck = DECKS.infection.deck.map(x=>({...x})); S.pos = {s:0, c:1};
     S.card = {start: Date.now(), pausedMs:0}; S.pausedAt = null;
+  }
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){}
+}
+if (!S.pastSplit){
+  S.pastSplit = true;
+  const codes = new Set(S.deck.map(d => d.code));
+  const old = S.events.filter(e => !codes.has(e.section));
+  if (old.length){
+    S.past = S.past || [];
+    S.past.push({ date: old[0].date || S.date, deck: old.every(e => /^N\d$/.test(e.section)) ? 'HY Neuro' : 'Earlier deck', filed: stamp(Date.now()), events: old });
+    S.events = S.events.filter(e => codes.has(e.section));
+    if (!S.events.length) S.date = ymd(new Date());
   }
   try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){}
 }
@@ -270,7 +288,7 @@ function togglePause(){
 }
 
 // ---------- rendering ----------
-function renderAll(){ renderStatic(); renderLog(); tick(); }
+function renderAll(){ renderStatic(); renderLog(); renderPast(); tick(); }
 
 function renderStatic(){
   document.body.classList.toggle('is-paused', !!S.pausedAt);
@@ -381,8 +399,47 @@ function exportCsv(){
 }
 function exportJson(){
   const out = { exported: stamp(Date.now()), session_date: S.date, target_min_per_card: S.target, deck: S.deck,
-    events: cleanEvents().map(e => ({...e, start_time: stamp(e.start), end_time: stamp(e.end)})) };
+    events: cleanEvents().map(e => ({...e, start_time: stamp(e.start), end_time: stamp(e.end)})),
+    past_sessions: (S.past || []).map(p => ({...p, events: p.events.map(e => ({...e, start_time: stamp(e.start), end_time: stamp(e.end)}))})) };
   download(`hy_timer_${S.date}.json`, JSON.stringify(out, null, 2), 'application/json');
+}
+// ---------- sessions: file the current one and start fresh (nothing deleted) ----------
+function deckLabel(deck){
+  const codes = deck.map(d => d.code).join();
+  for (const k in DECKS) if (DECKS[k].deck.map(d => d.code).join() === codes) return DECKS[k].label;
+  return 'Custom deck';
+}
+function archiveEvents(events, deck, date){
+  if (!events.length) return;
+  S.past = S.past || [];
+  S.past.push({ date, deck: deckLabel(deck), filed: stamp(Date.now()), events });
+}
+function newSession(){
+  const t = nowMs();
+  if (!S.events.length && !S.pausedAt){ toast('Session is already empty'); return; }
+  if (!confirm(`Start a new session?\n\nThe current ${S.events.length} logged cards are filed under Past sessions (nothing is deleted) and the count starts from zero.`)) return;
+  archiveEvents(S.events, S.deck, S.date);
+  S.events = []; S.date = ymd(new Date()); S.card = {start:t, pausedMs:0}; S.pausedAt = null;
+  save(); renderAll(); toast('▶ New session · previous one filed under Past sessions');
+}
+function pastCsv(i){
+  const P = S.past[i];
+  const head = ['session_date','card_id','section','status','start_time','end_time','seconds_active','paused_seconds','minutes_active'];
+  const rows = P.events.map(e => [e.date, e.card, e.section, e.status, stamp(e.start), stamp(e.end), e.active, e.paused, (e.active/60).toFixed(2)]);
+  download(`hy_timer_${P.date}_${P.deck.replace(/\W+/g,'_')}.csv`, [head, ...rows].map(r => r.map(csvCell).join(',')).join('\r\n') + '\r\n', 'text/csv');
+}
+function renderPast(){
+  const tb = $('pastBody'); if (!tb) return; tb.innerHTML = '';
+  const P = S.past || [];
+  if (!P.length){ tb.innerHTML = '<tr><td colspan="7" class="hint">none yet</td></tr>'; return; }
+  P.map((p,i) => [p,i]).reverse().forEach(([p,i]) => {
+    const done = p.events.filter(e => e.status === 'done'), act = done.reduce((a,e) => a + (e.active||0), 0);
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${p.date}</td><td>${p.deck}</td><td class="r">✓ ${done.length}</td><td class="r">↷ ${p.events.length - done.length}</td>` +
+      `<td class="r">${done.length ? mins(act/done.length) : '–'}</td><td class="r">${dur(act)}</td><td><button>⤓ CSV</button></td>`;
+    tr.querySelector('button').onclick = () => pastCsv(i);
+    tb.appendChild(tr);
+  });
 }
 function resetSession(){
   if (!confirm(`Reset the session?\n\nThis clears all ${S.events.length} logged cards from this browser (export first if you want them). Deck, current card and settings are kept.`)) return;
@@ -412,6 +469,12 @@ function saveDeck(lines){
   }
   if (!deck.length){ $('deckMsg').textContent = '⚠ Need at least one section'; return; }
   const curCode = atEnd() ? null : S.deck[S.pos.s].code, curC = S.pos.c;
+  const shared = deck.some(d => S.deck.some(o => o.code === d.code));
+  if (!shared && S.events.length){
+    archiveEvents(S.events, S.deck, S.date);
+    S.events = []; S.date = ymd(new Date()); S.card = {start:nowMs(), pausedMs:0}; S.pausedAt = null;
+    toast('▶ New deck · previous session filed under Past sessions');
+  }
   S.deck = deck;
   const s = curCode ? deck.findIndex(d => d.code === curCode) : -1;
   S.pos = clampPos(s >= 0 ? {s, c:curC} : {s:0, c:1});
@@ -449,12 +512,14 @@ const act = {
   done: () => log('done'), skip: () => log('skipped'), pause: togglePause, undo,
   back: () => jump(prevPos(S.pos)), next: () => { if (!atEnd()) jump(nextPos(S.pos)); },
   full: fullscreen, log: () => $('logOv').classList.contains('open') ? closeOv() : openOv('logOv'),
-  set: () => $('setOv').classList.contains('open') ? closeOv() : openSettings()
+  set: () => $('setOv').classList.contains('open') ? closeOv() : openSettings(),
+  newsess: () => newSession()
 };
-[['bDone','done'],['bSkip','skip'],['bPause','pause'],['bUndo','undo'],['bBack','back'],['bNext','next'],['bFull','full'],['bLog','log'],['bSet','set']]
+[['bDone','done'],['bSkip','skip'],['bPause','pause'],['bUndo','undo'],['bBack','back'],['bNext','next'],['bFull','full'],['bLog','log'],['bSet','set'],['bNewMain','newsess']]
   .forEach(([id,a]) => { const b = $(id); b.addEventListener('mousedown', e => e.preventDefault()); b.addEventListener('click', act[a]); });
 document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', closeOv));
 document.querySelectorAll('.overlay').forEach(o => o.addEventListener('click', e => { if (e.target === o) closeOv(); }));
+$('bNewSess').onclick = newSession; $('bNewSess2').onclick = () => { newSession(); closeOv(); };
 $('bCsv').onclick = exportCsv; $('bJson').onclick = exportJson; $('bReset').onclick = resetSession;
 $('bDeckSave').onclick = () => saveDeck($('deckIn').value);
 $('bDeckInf').onclick = () => { $('deckIn').value = deckText(DECKS.infection.deck); saveDeck($('deckIn').value); };
@@ -475,7 +540,7 @@ document.addEventListener('keydown', e => {
     else if (k === 'g' && $('setOv').classList.contains('open')) { e.preventDefault(); closeOv(); }
     return;
   }
-  const map = {' ':'done', s:'skip', p:'pause', Backspace:'undo', ArrowLeft:'back', ArrowRight:'next', f:'full', l:'log', g:'set'};
+  const map = {' ':'done', s:'skip', p:'pause', Backspace:'undo', ArrowLeft:'back', ArrowRight:'next', f:'full', l:'log', g:'set', n:'newsess'};
   if (map[k] && !e.repeat){ e.preventDefault(); act[map[k]](); }
   else if (map[k]) e.preventDefault();
 });
