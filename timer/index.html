@@ -146,7 +146,8 @@ td.r,th.r{text-align:right}
   <textarea id="deckIn" spellcheck="false"></textarea>
   <div class="row">
     <button id="bDeckSave">Save sections</button>
-    <button id="bDeckDefault">Restore HY Neuro default</button>
+    <button id="bDeckInf">Load HY Infection (153)</button>
+    <button id="bDeckNeuro">Load HY Neuro (149)</button>
     <span class="hint" id="deckMsg"></span>
   </div>
   <hr style="border-color:var(--line)">
@@ -167,10 +168,18 @@ td.r,th.r{text-align:right}
 'use strict';
 // ---------- storage (key is per page path so test and live never share a session) ----------
 const KEY = 'hy_timer_v1:' + location.pathname.replace(/index\.html$/, '');
-const DEFAULT_DECK = [
-  ['N1','Neuromuscular',28],['N2','CNS infection',24],['N3','Encephalopathies',18],['N4','Seizures',15],
-  ['N5','TBI/ICP',18],['N6','Sedation',13],['N7','Stroke/ICH/SAH',16],['N8','Coma/cord/signs',17]
-].map(([code,name,count]) => ({code,name,count}));
+const mkDeck = a => a.map(([code,name,count]) => ({code,name,count}));
+// Card IDs match the printed PDFs: HY Infection cards are BD-01…, RS-01… (section prefix + number).
+const DECKS = {
+  infection: { label: 'HY Infection', deck: mkDeck([
+    ['BD','1 Bugs and drugs',25],['RS','2 Resistance: enzyme to drug',19],['IU','3 What the ICU gives the patient',27],
+    ['PN','4 Pneumonia from outside',15],['FG','5 Fungi',22],['IM','6 The immunocompromised host',18],
+    ['SI','7 Site infections and tropical fevers',27]]) },
+  neuro: { label: 'HY Neuro', deck: mkDeck([
+    ['N1','Neuromuscular',28],['N2','CNS infection',24],['N3','Encephalopathies',18],['N4','Seizures',15],
+    ['N5','TBI/ICP',18],['N6','Sedation',13],['N7','Stroke/ICH/SAH',16],['N8','Coma/cord/signs',17]]) }
+};
+const DEFAULT_DECK = DECKS.infection.deck;
 
 const pad = n => String(n).padStart(2,'0');
 const ymd = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
@@ -192,6 +201,14 @@ function load(){
   return fresh();
 }
 let S = load();
+if (!S.infSwitched){
+  S.infSwitched = true;
+  if (S.deck.every(d => /^N\d$/.test(d.code))){
+    S.deck = DECKS.infection.deck.map(x=>({...x})); S.pos = {s:0, c:1};
+    S.card = {start: Date.now(), pausedMs:0}; S.pausedAt = null;
+  }
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){}
+}
 function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){ toast('⚠ Could not save — storage full or blocked'); } }
 
 // ---------- deck positions ----------
@@ -440,7 +457,8 @@ document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click
 document.querySelectorAll('.overlay').forEach(o => o.addEventListener('click', e => { if (e.target === o) closeOv(); }));
 $('bCsv').onclick = exportCsv; $('bJson').onclick = exportJson; $('bReset').onclick = resetSession;
 $('bDeckSave').onclick = () => saveDeck($('deckIn').value);
-$('bDeckDefault').onclick = () => { $('deckIn').value = deckText(DEFAULT_DECK); saveDeck($('deckIn').value); };
+$('bDeckInf').onclick = () => { $('deckIn').value = deckText(DECKS.infection.deck); saveDeck($('deckIn').value); };
+$('bDeckNeuro').onclick = () => { $('deckIn').value = deckText(DECKS.neuro.deck); saveDeck($('deckIn').value); };
 $('bGo').onclick = () => { jump({s:+$('goSec').value, c:+$('goCard').value || 1}); closeOv(); toast('→ ' + cardId(S.pos)); };
 $('stopIn').addEventListener('change', e => { S.stop = e.target.value; save(); tick(); });
 $('targetIn').addEventListener('change', e => { const v = parseFloat(e.target.value); if (v > 0) { S.target = v; save(); tick(); } else e.target.value = S.target; });
