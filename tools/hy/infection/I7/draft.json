@@ -1,0 +1,1203 @@
+{
+ "section": {
+  "code": "I7",
+  "title": "Infections by site, and tropical fevers",
+  "why_here": "The real NEET-SS asked nothing from this section in 2024–25, but DocT asks it constantly: 134 questions. If NEET does ask, it will be an ICU one-liner: which drug, how long, when to operate. Naven lost or guessed most of the endocarditis and soft-tissue questions on 1 Dec: Enterococcus after TAVI, the enterococcal duration, tricuspid signs in injection drug use, Lemierre, dog bite, staphylococcal toxic shock, Babesia. Both of you lost terminal complement deficiency and botulism's incremental response in GT7; those live in I6 and neuro N1. The library's most repeated items are emphysematous pyelonephritis (6), Lemierre (3), dengue fluids (3), necrotising fasciitis → urgent debridement (3) and SBP → third-generation cephalosporin (3). The section sets four questions for every infected patient, answers them site by site, and ends with the six pairs that cost marks.",
+  "inside": [
+   "The four questions",
+   "Endocarditis",
+   "Skin and soft tissue",
+   "Abdomen and urine",
+   "Neck and chest spaces",
+   "Tropical fevers and tuberculosis",
+   "Look-alikes"
+  ],
+  "facts_line": "134 DocT questions (107 library, 27 GT) · not asked by real NEET-SS 2024–25 · 27 cards"
+ },
+ "blocks": [
+  {
+   "title": "The four questions",
+   "cards": [
+    {
+     "id": "SI-01",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Four questions for every infection",
+     "q": "Any infected ICU patient.\na Is it real?\nb Which site and which host?\nc Which bug and which resistance?\nd Which drug, dose and duration?\ne What is source control?",
+     "a": [
+      "a Fever plus a culture is not yet infection. Ask for **organ signs at one site**; a bug with no signs is colonisation (I3).",
+      "b The **site** names the usual bugs (I1 BD-01). The **host** changes the list: prosthetic valve, cirrhosis, diabetes, no spleen, injection drug use.",
+      "c Setting predicts resistance: community bugs are usually susceptible; hospital stay or recent antibiotics bring MRSA and resistant Gram-negatives (I2 RS-05).",
+      "d Choose a drug that **reaches the site and kills there**; dose it by I1; fix the stop date on day 1.",
+      "e **Source control**: physically removing the infected material. Drain pus, cut out dead tissue, remove the device, close the leaking gut. Antibiotics travel in blood, so they cannot enter pus or dead tissue."
+     ],
+     "click": "Each site in this section is the same four answers; where there is pus, dead tissue or a device, the fourth answer starts with a knife or a drain.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Endocarditis",
+   "cards": [
+    {
+     "id": "SI-02",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Endocarditis: the vegetation",
+     "q": "Infective endocarditis.\na What is a vegetation?\nb Why do antibiotics struggle?\nc What follows for treatment?\nd How does it harm the patient?\ne Left-sided versus right-sided",
+     "a": [
+      "a Bacteria in the blood stick to a damaged or artificial valve. Platelets and fibrin cover them: an infected clot called a **vegetation**.",
+      "b The vegetation has **no blood vessels and no white cells**. Bacteria inside are densely packed and slow-growing, like a biofilm (I3 IU-01).",
+      "c Only **bactericidal** drugs (drugs that kill, not just halt growth), **IV, in high dose, for 4–6 weeks**. Some valves also need surgery.",
+      "d **Valve destruction**: new regurgitation, heart failure. **Spread into the valve ring**: abscess, heart block. **Emboli**: pieces break off.",
+      "e **Left** (mitral, aortic): emboli go to brain, spleen, kidney, skin. **Right** (tricuspid): emboli go to the **lungs**."
+     ],
+     "click": "A vegetation is a biofilm on a valve: it sheds bacteria and emboli into the blood, and only weeks of killing drugs or a surgeon can clear it.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "SI-03",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "Endocarditis: bug by setting",
+     "q": "Endocarditis: which organism does each setting predict?",
+     "a": {
+      "rows": [
+       [
+        "**Native valve, any acute case** (including rheumatic valve disease)",
+        "**Staph. aureus**: now the commonest overall (about 30%). Then viridans streptococci, enterococci."
+       ],
+       [
+        "Weeks of low fever after dental work, damaged native valve",
+        "**Viridans streptococci** (mouth bugs, e.g. Strep. mitis): slow, subacute course."
+       ],
+       [
+        "**Injection drug use**",
+        "**Tricuspid valve, Staph. aureus.** Septic lung emboli. Pseudomonas and Candida also occur."
+       ],
+       [
+        "**Prosthetic valve, early** (first year after surgery)",
+        "Bugs put in at the operation or in hospital: **Staph. aureus, CoNS** (I3 IU-07), enterococci, Gram-negatives, Candida."
+       ],
+       [
+        "**After TAVI** (transcatheter aortic valve implantation: the valve is passed up from the groin artery)",
+        "**Enterococcus faecalis** is the characteristic bug, with Staph. aureus."
+       ],
+       [
+        "Prosthetic valve, late (after 1 year)",
+        "Like a native valve: Staph. aureus, streptococci, enterococci."
+       ]
+      ]
+     },
+     "why": "The route of entry names the bug (SI-01 b): skin for staphylococci, mouth for viridans streptococci, gut, urinary tract and groin for enterococci.",
+     "trap": {
+      "text": "Early endocarditis 3 months after TAVI: keyed **Enterococcus faecalis**. Viridans streptococci belong to late, mouth-source, native-valve disease. A rheumatic valve with shock, new regurgitation and painless sole lesions (Janeway lesions): the commonest organism is **Staph. aureus**, not viridans streptococci.",
+      "from": "DocT Group GT 1 Dec Q75 · 41% right · Naven picked viridans strep · DocT Group GT 2 (Open for All) · 20% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-04",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Proving endocarditis: cultures, Duke, echo",
+     "q": "Diagnosing endocarditis.\na Blood cultures\nb The two major Duke criteria\nc Minor criteria\nd Definite and possible\ne TTE or TEE first\nf When TEE is needed",
+     "a": [
+      "a **Three sets, separate sites, before antibiotics.** The bacteraemia is continuous, so timing with fever does not matter.",
+      "b **Microbiology**: a typical organism in 2 or more separate sets. **Imaging**: vegetation, abscess or new prosthetic leak on echo; 2023 adds cardiac CT and PET-CT.",
+      "c Predisposing valve or injection drug use; fever 38°C or more; emboli; immune signs (nephritis, Osler nodes); a culture that falls short of major.",
+      "d **Definite**: 2 major, or 1 major + 3 minor, or 5 minor. **Possible**: 1 major + 1 minor, or 3 minor.",
+      "e **TTE first** (probe on the chest). It misses small vegetations, abscesses and prosthetic valves.",
+      "f **TEE** (I3 IU-11): **prosthetic valve or device**; negative or unclear TTE with suspicion still high; positive TTE, to look for an abscess; Staph. aureus bacteraemia. Still negative: repeat in 5–7 days."
+     ],
+     "why": "The two majors are the two halves of a vegetation (SI-02): the bug in the blood and the mass on the valve.",
+     "trap": {
+      "text": "TTE non-diagnostic; which situation most needs TEE: **prosthetic valve**, whose metal shadows the view from the chest. Rheumatic valve, 10 mm vegetation, **E. coli** in 2 of 3 sets, pyuria: DocT keys **possible**. E. coli is not a typical organism and the urine explains it, so only the imaging major counts. Injection drug user, fever, murmur, lung infiltrates: DocT keys **four culture sets**, TTE, then antibiotics; guidelines say three.",
+      "from": "DocT Group GT 1 Dec Q76 · 71% right · Naven guessed it · DocT GT 6 · 54% right · DocT Specific Cardiac Diseases · 85% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-05",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Staphylococcal and streptococcal endocarditis: drug and duration",
+     "q": "Endocarditis from staphylococci or viridans streptococci: which drug and how long in each situation?",
+     "a": {
+      "rows": [
+       [
+        "**MSSA**, native valve",
+        "**Cloxacillin (oxacillin, nafcillin) or cefazolin, 4–6 weeks.** Not vancomycin: it kills MSSA more slowly."
+       ],
+       [
+        "Gentamicin added for a staphylococcal native valve",
+        "**No.** No benefit, **more kidney injury** (I1 BD-15)."
+       ],
+       [
+        "**MRSA**",
+        "**Vancomycin 6 weeks.** Blood still positive on good levels: **high-dose daptomycin** (I2 RS-16)."
+       ],
+       [
+        "Staphylococci on a **prosthetic valve**",
+        "The same drug **+ rifampicin, 6 weeks or more, + gentamicin for the first 2 weeks**."
+       ],
+       [
+        "**Viridans streptococci**, penicillin MIC 0.12 or less",
+        "**Penicillin G or ceftriaxone, 4 weeks**; 6 weeks on a prosthetic valve."
+       ],
+       [
+        "Viridans streptococci, MIC above 0.12 and below 0.5 (relatively resistant)",
+        "Penicillin or ceftriaxone 4 weeks **+ gentamicin for 2 weeks**. **Kidney disease: drop the gentamicin**; ceftriaxone alone for 4 weeks, or vancomycin."
+       ]
+      ]
+     },
+     "why": "Bacteria inside a vegetation are dormant and unreached by white cells (SI-02). The drug must kill by itself, and β-lactams kill staphylococci and streptococci fastest.",
+     "trap": {
+      "text": "Strep. mitis, MIC 0.3, CKD stage 4. One DocT paper keys **ceftriaxone alone**; another, with no such option, keys **vancomycin alone**. Rule: take the regimen **without gentamicin**; ceftriaxone ranks above vancomycin when both are offered (AHA 2015). MSSA mitral endocarditis: **oxacillin or nafcillin**, not vancomycin, ceftriaxone or daptomycin. MRSA with persistent bacteraemia: **IV daptomycin**; oral linezolid, added gentamicin and rifampicin alone are wrong.",
+      "from": "DocT GT7 Q22 · cohort % not available · Naven guessed it, HT guessed wrong · DocT Grand Tests 5–7 · cohort % not available · DocT Antimicrobials · 61% right · DocT Group GT 1 Dec Q78 · 58% right · Naven guessed it"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-06",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Enterococcal, Gram-negative and culture-negative endocarditis",
+     "q": "Endocarditis that is not staphylococcal or streptococcal: which regimen and duration in each situation?",
+     "a": {
+      "rows": [
+       [
+        "**Enterococcus faecalis**, gentamicin still works on it",
+        "**Ampicillin + gentamicin, 4–6 weeks.**"
+       ],
+       [
+        "E. faecalis with **high-level gentamicin resistance**, or weak kidneys",
+        "**Ampicillin + ceftriaxone, 6 weeks.** Equally effective, and it spares the kidney."
+       ],
+       [
+        "Enterococcus on a **prosthetic valve**",
+        "**6 weeks**, even after the valve has been replaced."
+       ],
+       [
+        "Penicillin allergy or ampicillin resistance",
+        "Vancomycin + gentamicin, 6 weeks. VRE: daptomycin (I2 RS-17)."
+       ],
+       [
+        "**Pseudomonas** on a tricuspid valve (injection drug use)",
+        "**Two active drugs: antipseudomonal β-lactam + aminoglycoside** (cefepime + gentamicin), 6 weeks."
+       ],
+       [
+        "**Culture-negative, early prosthetic valve**",
+        "**Vancomycin + cefepime + gentamicin + rifampicin**: covers staphylococci, enterococci and Gram-negatives."
+       ]
+      ]
+     },
+     "why": "One cell-wall drug only halts an Enterococcus. It needs a partner: gentamicin enters through the damaged wall, or ceftriaxone blocks the PBPs that ampicillin leaves free.",
+     "trap": {
+      "text": "E. faecalis, no high-level gentamicin resistance: keyed **ampicillin + gentamicin for 6 weeks**; '2 weeks' is too short, and amoxicillin + ceftriaxone was offered for only 4. Enterococcal prosthetic-valve endocarditis, stable after surgery: **6 weeks**, not 10 days or 2 weeks. Surgery removes the valve, not the need for the full course. Ceftriaxone alone never treats Enterococcus (I1 BD-05).",
+      "from": "DocT Critical Care Group Grand Test 1 · 86% right · DocT Group GT 1 Dec Q81 · 61% right · Naven picked 10 days · DocT Antimicrobials · 74% right (Pseudomonas) · DocT Grand Test 5 · cohort % not available (culture-negative)"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-07",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Endocarditis: when to operate",
+     "q": "Endocarditis: which findings need valve surgery, and how soon?",
+     "a": {
+      "rows": [
+       [
+        "**Heart failure** from valve destruction; pulmonary oedema or shock",
+        "**Emergency surgery**, within 24 hours. Heart failure is the commonest indication."
+       ],
+       [
+        "**Uncontrolled local infection**: abscess around the valve ring, fistula, **new heart block**, growing vegetation",
+        "**Urgent surgery**, within days. Antibiotics cannot enter an abscess."
+       ],
+       [
+        "Blood cultures still positive after about **a week** of the right drug",
+        "Urgent surgery."
+       ],
+       [
+        "Fungi or multi-resistant bugs; **prosthetic valve with Staph. aureus**",
+        "Surgery expected: drugs alone rarely cure."
+       ],
+       [
+        "Vegetation **10 mm or more** with an embolus despite treatment",
+        "Urgent surgery to prevent the next embolus."
+       ],
+       [
+        "Option: finish 6 weeks of antibiotics first, or lifelong suppression",
+        "**Wrong** when any of the above is present."
+       ]
+      ]
+     },
+     "why": "Surgery is source control for a valve (SI-01 e): it removes the vegetation and abscess that drugs cannot reach, and repairs the leak.",
+     "trap": {
+      "text": "Prosthetic valve endocarditis, **complete heart block**, abscess around the valve ring on TEE, still febrile on antibiotics: **urgent valve surgery**. Continuing antibiotics alone, delaying 6 weeks and lifelong suppression are all wrong. Heart block means the infection has reached the conducting tissue beside the aortic ring.",
+      "from": "DocT GT7 Q21 · cohort % not available · Naven guessed it, HT right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Skin and soft tissue",
+   "cards": [
+    {
+     "id": "SI-08",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "Soft tissue: depth and toxin",
+     "q": "Skin and soft-tissue infection.\na What are the layers, from the surface down?\nb What makes an infection necrotising?\nc Why do antibiotics fail there?\nd What is a superantigen?\ne Why is clindamycin added?",
+     "a": [
+      "a Skin and fat: **cellulitis** (erysipelas is its sharp-edged surface form). **Fascia**, the sheet over muscle: **necrotising fasciitis**. **Muscle**: myonecrosis.",
+      "b Bacterial **toxins** clot the small vessels that cross the fascia. The tissue dies and infection runs along the dead plane, centimetres per hour.",
+      "c Dead, bloodless tissue receives no drug and no white cells (SI-01 e). Only **cutting it out** stops the spread.",
+      "d A toxin that links T cells to antigen-presenting cells **from outside, binding the T-cell receptor directly**, with no antigen processing. Up to 1 in 5 T cells fire together: a cytokine storm with shock and capillary leak.",
+      "e It blocks the bacterial ribosome (I1 BD-03), so **toxin production stops**, even in bugs that have stopped dividing. β-lactams kill only dividing bugs."
+     ],
+     "click": "The depth decides whether a surgeon is needed, and the toxin decides how sick the patient is; pus plays little part in either.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "SI-09",
+     "type": "qa",
+     "verb": "DISCRIMINATE",
+     "title": "Recognising necrotising fasciitis",
+     "q": "Necrotising fasciitis.\na The two bacterial types\nb Early signs\nc Late signs\nd What the surgeon finds\ne LRINEC score: components\nf LRINEC score: use",
+     "a": [
+      "a **Type 1, polymicrobial**: gut aerobes plus anaerobes; diabetes, perineum, after surgery. **Type 2, one bug**: group A Streptococcus, sometimes with Staph. aureus; healthy limb after minor injury.",
+      "b **Pain out of proportion** to the skin signs; tenderness beyond the redness; **woody-hard** swelling; fever, tachycardia. Cellulitis that advances on antibiotics.",
+      "c Dusky skin, **haemorrhagic bullae**, crepitus (gas), **numbness** as skin nerves die, shock.",
+      "d Grey dead fascia, thin **'dishwater' fluid, no true pus**, no bleeding, and a **finger that slides easily** along the fascial plane. Microscopy: clotted perforating vessels.",
+      "e Six blood tests: **CRP, white count, haemoglobin, sodium, creatinine, glucose**.",
+      "f 6 or more: suspect; 8 or more: likely. A low score **does not exclude** it. No score or scan delays surgery."
+     ],
+     "why": "Toxins clot the vessels (SI-08), so the fascia dies before the skin shows it. Hence pain first, skin changes late, and thin fluid in place of pus.",
+     "trap": {
+      "text": "False statement about necrotising fasciitis: **'pus is the hallmark'**. The other three were true: the two types, the finger that dissects easily, clotted perforating vessels. LRINEC includes creatinine, white count and sodium; it does **not** include **procalcitonin**.",
+      "from": "DocT GT 6 · 58% right · DocT Grand Test 2 · cohort % not available"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-10",
+     "type": "ladder",
+     "verb": "TRACE",
+     "title": "Necrotising infection: the first hours",
+     "q": "Suspected necrotising soft-tissue infection with shock: list the steps in order.",
+     "a": {
+      "steps": [
+       "**Resuscitate**: fluids, then vasopressors. Two sets of blood cultures.",
+       "**Antibiotics at once, three parts**: a broad β-lactam (**piperacillin-tazobactam** or meropenem) + **vancomycin** for MRSA + **clindamycin** for toxin.",
+       "**Call the surgeon now.** Diagnosis is clinical and is confirmed at operation.",
+       "**No CT or MRI first** if the picture is clear: imaging delays surgery, and a normal scan does not exclude it.",
+       "**Urgent wide debridement**, within hours. Every hour of delay raises mortality.",
+       "**Return to theatre in 24 hours**, and again until no dead tissue remains.",
+       "Narrow by culture. Group A Streptococcus: **penicillin + clindamycin**; IVIG may be added in streptococcal toxic shock.",
+       "Stop antibiotics when debridement is finished and fever has been gone 48–72 hours."
+      ]
+     },
+     "why": "Antibiotics cannot reach dead fascia (SI-08 c). Debridement is the treatment; the drugs protect the living edge and switch off toxin.",
+     "trap": {
+      "text": "Calf with crepitus, woody feel and bullae, in shock; asked the next step: **immediate surgical debridement**. Vancomycin + clindamycin, a tissue biopsy and hyperbaric oxygen are all slower. Cellulitis advancing after 48 hours of ceftriaxone, with pain out of proportion and numbness: **emergency exploration**, not a switch to meropenem and not an MRI. Groin infection with shock: the keyed order was vasopressors, cultures, three-part antibiotics, surgeon; the option that added **CT or MRI** was wrong. Neck infection with crepitus after dental extraction: **meropenem + vancomycin + clindamycin**; the regimens without clindamycin were the lures.",
+      "from": "DocT 2025 Recall paper · cohort % not available · DocT Procedures, Techniques & POCUS · 86% and 65% right · DocT Group GT 2 (Open for All) · 42% right (groin) and 37% right (neck)"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-11",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "Necrotising infection: clue → bug → drug",
+     "q": "Necrotising soft-tissue infection: which bug does each clue name, and what is added to debridement?",
+     "a": {
+      "rows": [
+       [
+        "**Perineum or scrotum**, diabetic; on an **SGLT2 inhibitor** (gliflozin)",
+        "**Fournier gangrene**: type 1, gut bugs. **Piperacillin-tazobactam + clindamycin + vancomycin.**"
+       ],
+       [
+        "Wound in **sea or estuary water**, or raw oysters; **liver disease**; haemorrhagic bullae",
+        "**Vibrio vulnificus. Doxycycline + ceftazidime** (or ceftriaxone)."
+       ],
+       [
+        "Fresh water",
+        "Aeromonas: doxycycline + ciprofloxacin."
+       ],
+       [
+        "Soil-contaminated injury; **bronze skin, thin brown foul discharge, gas in muscle**",
+        "**Clostridial myonecrosis (gas gangrene)**, C. perfringens. **Penicillin + clindamycin.** Hyperbaric oxygen is an adjunct only."
+       ],
+       [
+        "Healthy limb, minor trauma, Gram-positive cocci in chains",
+        "Group A Streptococcus: penicillin + clindamycin."
+       ],
+       [
+        "**Several abscesses inside muscle**, no gas, Staph. aureus in blood",
+        "**Pyomyositis**: drain every abscess + anti-staphylococcal drug. Not necrotising."
+       ],
+       [
+        "Diabetic foot with bone infection, MRSA carrier",
+        "Mixed bugs: **vancomycin + piperacillin-tazobactam**, debride."
+       ]
+      ]
+     },
+     "why": "The exposure names the bug (SI-01 b). In every necrotising row the drug is added to surgery, never given in its place.",
+     "trap": {
+      "text": "SGLT2 inhibitor + perineal pain + shock: **Fournier gangrene**, not clostridial myonecrosis or Aeromonas. Estuary water: **Vibrio vulnificus**; Pasteurella comes from bites, Burkholderia pseudomallei (melioidosis) from soil. Liver disease, brackish water, bullae: **doxycycline + ceftazidime**. Asked how hyperbaric oxygen helps in gas gangrene, DocT keys 'neutralises alpha-toxin'. More exactly, oxygen **stops the Clostridium making alpha-toxin**; it does not destroy toxin already made.",
+      "from": "DocT GT8 Q78 · cohort % not available · Naven right, HT guessed wrong · DocT GT8 Q79 · cohort % not available · Naven guessed it, HT left it blank · DocT Infections (Part 3) · 47% right · DocT All India Mock 1 (2025) · 93% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-12",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "Bites, black eschars and surgical wounds",
+     "q": "Skin infections with a special cause: what is the bug and the treatment in each?",
+     "a": {
+      "rows": [
+       [
+        "**Dog or cat bite**, cellulitis within a day",
+        "**Pasteurella multocida**, with mouth anaerobes. **Ampicillin-sulbactam** IV (amoxicillin-clavulanate by mouth)."
+       ],
+       [
+        "Dog bite, then **sepsis, DIC or purpura**; patient has **no spleen, alcoholism or cirrhosis**",
+        "**Capnocytophaga canimorsus**, a Gram-negative rod from dog saliva. Same drug: **ampicillin-sulbactam**."
+       ],
+       [
+        "**Painless black eschar** (dry scab of dead skin) with wide soft swelling; livestock or hides; large Gram-positive rods",
+        "**Cutaneous anthrax. Ciprofloxacin** (or doxycycline); add clindamycin if systemic, to stop toxin."
+       ],
+       [
+        "Black eschar with fever and rash after forest or scrub exposure",
+        "Scrub typhus (SI-18)."
+       ],
+       [
+        "**Surgical wound** with pus",
+        "**Open the incision, drain, culture.** Antibiotics only with fever or redness beyond 5 cm."
+       ],
+       [
+        "That wound after bowel surgery, MRSA carrier, febrile",
+        "**Vancomycin + piperacillin-tazobactam**: skin bugs and gut bugs."
+       ]
+      ]
+     },
+     "why": "A bite injects the animal's mouth flora. A surgical wound grows the flora of the organ that was opened (SI-01 b).",
+     "trap": {
+      "text": "Infected colectomy wound, MRSA carrier, fever, redness beyond 5 cm: **open it, culture, vancomycin + piperacillin-tazobactam**. Vancomycin alone misses gut bugs; piperacillin-tazobactam alone misses MRSA. Black eschar with Gram-positive rods: **anthrax → ciprofloxacin + clindamycin**. Necrotising fasciitis is very painful; melioidosis is a Gram-negative rod.",
+      "from": "DocT Group GT 1 (Open for All) · 74% right · DocT Infections (Part 3) · 71% and 90% right"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Abdomen and urine",
+   "cards": [
+    {
+     "id": "SI-13",
+     "type": "compare",
+     "verb": "COMPARE",
+     "title": "Spontaneous vs secondary peritonitis",
+     "q": "Infected ascites in cirrhosis: compare spontaneous bacterial peritonitis (SBP) with secondary peritonitis. PMN = polymorphonuclear cells (neutrophils).",
+     "a": {
+      "cols": [
+       "",
+       "SBP",
+       "Secondary peritonitis"
+      ],
+      "same": "Both: ascitic fluid **PMN 250/mm³ or more**, with fever, pain, confusion or kidney injury. The count makes the diagnosis; culture is not needed to start treatment.",
+      "rows": [
+       [
+        "Source",
+        "**None to operate on.** Gut bugs cross the bowel wall into low-protein ascites",
+        "A **hole or abscess**: perforation, appendix, leaking join"
+       ],
+       [
+        "Bugs",
+        "**One bug**: E. coli first, then Klebsiella, streptococci. **Anaerobes rare**",
+        "**Several bugs**, anaerobes included (Bacteroides fragilis)"
+       ],
+       [
+        "Fluid chemistry",
+        "Protein under 1 g/dL; glucose and LDH near serum values",
+        "Two of: **protein over 1 g/dL, glucose under 50 mg/dL, LDH above the serum upper limit**"
+       ],
+       [
+        "After 48 hours of antibiotics",
+        "PMN count falls",
+        "PMN count does not fall"
+       ],
+       [
+        "Treatment",
+        "**Antibiotic + albumin** (SI-14). No surgery",
+        "**CT, then surgery or drainage**, with anaerobic cover (SI-15)"
+       ]
+      ]
+     },
+     "why": "SBP has no source to remove, so the drug alone cures it. Secondary peritonitis has a source, so the fourth question (SI-01 e) decides.",
+     "trap": {
+      "text": "True statement about SBP: **'the commonest bacteria are E. coli and Klebsiella'**. False: polymicrobial from perforation; high-protein ascites; anaerobes commonest. The definition is PMN **over 250/µL**, not 150, 350 or 500. An albumin gradient or protein level does not diagnose it.",
+      "from": "DocT Acute Abdomen & Peritoneum · 50% right · DocT GT 7 · 81% right · DocT Grand Test 2 · cohort % not available"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-14",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "SBP and infection in cirrhosis",
+     "q": "Spontaneous bacterial peritonitis.\na When to tap\nb First antibiotic\nc Hospital-acquired SBP\nd Albumin: dose and reason\ne Who gains most from albumin\nf Prevention\ng Infection and ACLF",
+     "a": [
+      "a **Any** cirrhotic with ascites who is admitted or worsens: fever, pain, **confusion, kidney injury or shock**. SBP is often silent.",
+      "b **Cefotaxime 2 g 8-hourly or ceftriaxone, 5–7 days**, started as soon as the count is known.",
+      "c Hospital-acquired or recent antibiotics: **piperacillin-tazobactam or a carbapenem**. Aminoglycosides are avoided in cirrhosis.",
+      "d **1.5 g/kg on day 1 and 1 g/kg on day 3.** Kidney failure fell from about 30% to 10%, and deaths fell too.",
+      "e **Creatinine over 1 mg/dL or bilirubin over 4 mg/dL.**",
+      "f After one episode: long-term norfloxacin or co-trimoxazole. Variceal bleed: ceftriaxone for up to 7 days.",
+      "g **ACLF** (acute-on-chronic liver failure): sudden organ failure in a cirrhotic. **Bacterial infection is a leading trigger**, and not only SBP. Suspected infection: **start broad antibiotics at once**."
+     ],
+     "why": "SBP dilates the circulation further and the kidneys lose blood flow (hepatorenal syndrome). Albumin refills the circulation; the antibiotic cannot.",
+     "trap": {
+      "text": "SBP treated with antibiotics; which drug reduces kidney failure: **albumin 1.5 g/kg now and 1 g/kg on day 3**. Terlipressin, midodrine and octreotide treat established hepatorenal syndrome or bleeding. Cirrhotic with ascites, sudden shock and confusion: the cause is **SBP**, not encephalopathy alone. ACLF with a raised white count: first step **broad-spectrum antibiotics**, not lactulose or steroids. SBP: **IV cefotaxime**, not oral ciprofloxacin or ciprofloxacin + metronidazole.",
+      "from": "DocT Group GT 2 (Open for All) · 20% right · DocT Shock · 33% right · DocT Transplantation & Liver Failure · 36% right · DocT Acute Abdomen & Peritoneum · 39% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-15",
+     "type": "ifthen",
+     "verb": "DECIDE",
+     "title": "Abdominal infection: regimen and stop date",
+     "q": "Secondary peritonitis or abdominal abscess: which regimen in each situation, and for how long?",
+     "a": {
+      "rows": [
+       [
+        "Every case",
+        "**Source control first**: operate or drain (SI-01 e). Cover **gut Gram-negatives + anaerobes**."
+       ],
+       [
+        "Community-acquired: perforated appendix or diverticulum. DocT keys this even with hypotension",
+        "**Ceftriaxone + metronidazole.** Metronidazole is the surest drug for Bacteroides fragilis."
+       ],
+       [
+        "Severe sepsis or shock; trauma; hospital-acquired",
+        "**Piperacillin-tazobactam alone** (or a carbapenem). It already covers anaerobes: **adding metronidazole is wrong** (I1 BD-06)."
+       ],
+       [
+        "Past **ESBL** bug; **infected pancreatic necrosis** (gas in the necrosis on CT)",
+        "**Meropenem** (I2 RS-07). Drain step by step; no antibiotics for sterile necrosis."
+       ],
+       [
+        "Non-severe penicillin allergy",
+        "**Ciprofloxacin + metronidazole.**"
+       ],
+       [
+        "Free gas in the bowel wall and abdominal wall, diabetic",
+        "**Clostridium perfringens**: emergency surgery."
+       ],
+       [
+        "Duration after adequate source control",
+        "**About 4 days** (STOP-IT; I1 BD-23). Not 7–14, and not 'until fever settles'."
+       ]
+      ]
+     },
+     "why": "Once the hole is closed and the pus is out, only a small bacterial load is left. Four days treats that as well as eight.",
+     "trap": {
+      "text": "STOP-IT stem: DocT keys **'3 days after source control'**. The trial gave 4 ± 1 days; pick the shortest fixed option. Traumatic perforation with shock: **piperacillin-tazobactam alone**; the same drug plus metronidazole, or plus meropenem, is double cover. 'Most comprehensive anaerobic cover' for faecal peritonitis: DocT keys **ceftriaxone + metronidazole** over piperacillin-tazobactam; clindamycin has lost Bacteroides.",
+      "from": "DocT GastroIntestinal (GI) Bleed · 16% right · DocT Grand Test 2 · cohort % not available · DocT Grand Test 4 · cohort % not available"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-16",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "Kidney infection: reading the stem",
+     "q": "Severe urinary infection: what does each finding mean, and what is done?",
+     "a": {
+      "rows": [
+       [
+        "Diabetic, flank pain, sepsis; **gas in the renal parenchyma** on X-ray or CT",
+        "**Emphysematous pyelonephritis.** E. coli or Klebsiella ferment glucose to gas in dying kidney. **CT** maps it. Antibiotics **+ percutaneous drainage**; nephrectomy if that fails."
+       ],
+       [
+        "Gas only in the collecting system",
+        "Emphysematous pyelitis: milder, antibiotics usually suffice. DocT still keys 'emphysematous pyelonephritis'."
+       ],
+       [
+        "Infected, **obstructed** kidney (stone, pus in a dilated system)",
+        "**Drain urgently**: nephrostomy or ureteric stent."
+       ],
+       [
+        "Pyelonephritis **never improving by 72 hours**",
+        "Image for abscess or obstruction."
+       ],
+       [
+        "Improved for 2 days, then fever returns with **no new symptoms or signs**",
+        "**Drug fever** from the β-lactam. An abscess takes days to weeks and brings pain."
+       ],
+       [
+        "Catheterised patient",
+        "**10³ CFU/mL** counts; **change or remove the catheter**; cover Gram-negatives only (I3 IU-18). Amikacin alone can treat a urinary Pseudomonas (I1 BD-06)."
+       ]
+      ]
+     },
+     "why": "Gas, obstruction and abscess are sources (SI-01 e): the antibiotic works only once they are drained.",
+     "trap": {
+      "text": "Gas in the renal parenchyma of a diabetic: **emphysematous pyelonephritis**, asked six times. Renal abscess, perinephric abscess, pyonephrosis (pus in an obstructed system) and xanthogranulomatous pyelonephritis (a chronic mass with stones) show no gas in the parenchyma. Fever on day 3 of ceftriaxone in an improving patient: **drug fever**, not emerging resistance or abscess.",
+      "from": "DocT Group GT 1 Dec Q89 · 99% right · Naven guessed it · DocT GT7 Q19 · cohort % not available · Naven guessed it, HT right · DocT Group GT 2 (Open for All) · 57% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Neck and chest spaces",
+   "cards": [
+    {
+     "id": "SI-17",
+     "type": "map",
+     "verb": "MAP",
+     "title": "From the face down to the chest",
+     "q": "Head, neck and chest-space infections: for each station give the route of spread, the clue, the bugs and the treatment.",
+     "a": {
+      "stations": [
+       {
+        "name": "Orbit",
+        "features": "From a **sinus**. **Proptosis, painful limited eye movement**; sight at risk. Staph. aureus, streptococci. **Vancomycin + ceftriaxone**; CT; drain any abscess."
+       },
+       {
+        "name": "Jugular vein (Lemierre syndrome)",
+        "features": "Sore throat in a **young adult**, then neck swelling. **Infected clot in the internal jugular vein** sheds **septic lung emboli**. **Fusobacterium necrophorum** (anaerobic Gram-negative rod). Piperacillin-tazobactam or a carbapenem, 3–6 weeks."
+       },
+       {
+        "name": "Deep neck spaces",
+        "features": "From a **tooth or tonsil**. Swelling under the jaw; crepitus if necrotising. Mouth anaerobes, streptococci. **Secure the airway**; debride; **meropenem + vancomycin + clindamycin**."
+       },
+       {
+        "name": "Posterior mediastinum",
+        "features": "From the **oesophagus** (perforation, corrosive) or down from the neck. Air and fluid beside the oesophagus on CT. Mixed mouth flora. Broad cover + drainage or repair."
+       },
+       {
+        "name": "Anterior mediastinum",
+        "features": "After **sternotomy**: wound discharge, unstable sternum. **Staph. aureus (MRSA), CoNS.** Vancomycin + debridement."
+       }
+      ]
+     },
+     "why": "The neck's fascial planes run unbroken into the chest. Infection follows them downward, so the starting point names the bugs (SI-01 b).",
+     "trap": {
+      "text": "Sore throat, jugular vein thrombosis, septic lung emboli: **Fusobacterium necrophorum**, not Staph. aureus or Strep. pyogenes. Corrosive ingestion with air-fluid levels along the oesophagus: **acute posterior mediastinitis**. Anterior mediastinitis: commonest cause **sternotomy**; commonest bug keyed **MRSA**. Orbital cellulitis from sinusitis: **vancomycin + ceftriaxone**; metronidazole is added only for spread into the skull.",
+      "from": "DocT Group GT 1 Dec Q91 · 50% right · Naven picked Staph. aureus · DocT GT9 Q130 · cohort % not available · HT guessed it · DocT GT 6 · 59% right · DocT GT 7 · 50% right · DocT Group GT 2 (Open for All) · 65% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Tropical fevers and tuberculosis",
+   "cards": [
+    {
+     "id": "SI-18",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "Six tropical fevers",
+     "q": "Compare the six tropical fevers that reach the ICU: the clue, the organ picture and the treatment.",
+     "a": {
+      "cols": [
+       "",
+       "Clue",
+       "ICU picture",
+       "Treatment"
+      ],
+      "same": "All: fever, headache, muscle pain and **low platelets** after monsoon or travel. Indian guidance: start **doxycycline + ceftriaxone, plus artesunate if malaria is possible**, while tests are awaited.",
+      "rows": [
+       [
+        "**Falciparum malaria**",
+        "Parasites on smear; no rash",
+        "Coma, acidosis, **hypoglycaemia**, anaemia, kidney injury",
+        "**IV artesunate** (SI-19)"
+       ],
+       [
+        "**Dengue**",
+        "Pain behind the eyes, rash; **haematocrit rises as fever falls**",
+        "**Plasma leak**: effusions, shock; bleeding",
+        "**Careful crystalloid** (SI-20)"
+       ],
+       [
+        "**Leptospirosis**",
+        "Flooded fields; **red eyes, calf pain**",
+        "**Weil disease**: jaundice + kidney failure + lung haemorrhage",
+        "**Penicillin or ceftriaxone**, 7 days"
+       ],
+       [
+        "**Scrub typhus**",
+        "**Eschar** in a skin fold (mite bite); large nodes",
+        "ARDS, confusion, liver and kidney injury",
+        "**Doxycycline**, even with brain signs"
+       ],
+       [
+        "**Tick spotted fever**",
+        "Tick bite; petechial rash **on palms and soles**",
+        "Vasculitis: brain, kidney, shock",
+        "**Doxycycline at once**, at any age"
+       ],
+       [
+        "**Chikungunya**",
+        "**Severe small-joint pain**; no plasma leak",
+        "Rarely severe",
+        "Pain relief only"
+       ]
+      ]
+     },
+     "why": "Three are treatable bacteria and one a treatable parasite, so they are covered blind (SI-01 d). The two viruses need only careful support.",
+     "trap": {
+      "text": "Fever, rash, joint pain, **then** hypotension, oedema and breathlessness: **dengue shock → careful fluids**. Chikungunya does not leak plasma; rickettsia has no leak phase. Wading in flooded fields, jaundice, oliguria: **leptospirosis; Weil disease**. Eschar with confusion: **scrub typhus → doxycycline**, not ceftriaxone. Small-joint pain with stable haematocrit: **chikungunya**.",
+      "from": "DocT Infections (Part 3) · 28% right (dengue shock) · 86% (Weil) · 78% (scrub typhus) · 63% (chikungunya) · 83% (spotted fever)"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-19",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Severe falciparum malaria",
+     "q": "Severe malaria.\na What makes it severe: clinical\nb What makes it severe: laboratory\nc What is not a criterion\nd Drug and dose\ne Kidney or liver failure\nf Supportive rules\ng After discharge",
+     "a": [
+      "a Coma or repeated seizures, prostration, shock, pulmonary oedema, bleeding, jaundice.",
+      "b **Glucose under 40 mg/dL**; acidosis (bicarbonate under 15 or **lactate 5 or more**); creatinine over 3 mg/dL; haemoglobin under 7 g/dL; **parasites in over 10% of red cells**.",
+      "c **Fever, mild anaemia, low platelets**, parasitaemia under 5%.",
+      "d **IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily**; at least 24 hours. Then a full 3-day oral **ACT** (artemisinin-based combination therapy).",
+      "e **Artesunate needs no dose change.** Quinine, the old drug, needs a dose cut, releases insulin and lengthens QT.",
+      "f Check glucose often. **Restrict fluids** in adults: the lung leaks. No exchange transfusion, steroids or mannitol.",
+      "g Haemoglobin at day 7–14: artesunate can cause **delayed haemolysis**."
+     ],
+     "why": "Infected red cells stick in small vessels and block flow, and the parasite burns glucose. So organs fail, lactate rises and glucose falls.",
+     "trap": {
+      "text": "Glucose 35 mg/dL, lactate 6.2, parasite count 12%: the listed feature that confirms severity is **hypoglycaemia**. 'Fever and anaemia', 'mild thrombocytopenia' and 'parasitaemia under 5%' are not criteria. Not true of malarial kidney injury: **'artesunate requires dose adjustment'**. Cerebral malaria: **IV artesunate then oral ACT**, not quinine + doxycycline, chloroquine or exchange transfusion.",
+      "from": "DocT Critical Care Group Grand Test 1 · 62% right · DocT GT 7 · 29% right · DocT Infections (Part 3) · 89% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-20",
+     "type": "ladder",
+     "verb": "TRACE",
+     "title": "Dengue: three phases, careful fluids",
+     "q": "Dengue: trace the three phases and the fluid rule in each.",
+     "a": {
+      "steps": [
+       "**Febrile phase, days 1–3.** High fever, pain behind the eyes, rash. NS1 antigen is positive from day 1; IgM from day 5. Oral fluids, paracetamol; **no NSAIDs**.",
+       "**Critical phase, days 4–6, as the fever falls.** Capillaries leak plasma for 24–48 hours: **haematocrit rises 20% or more**, platelets fall, effusions and ascites form.",
+       "Warning signs: abdominal pain, persistent vomiting, lethargy, mucosal bleeding, enlarging liver. Start **isotonic crystalloid 7–10 mL/kg over 1 hour**, then step down.",
+       "Shock with a narrow pulse pressure (20 mmHg or less): **10–20 mL/kg over 1 hour**. Hypotension: the same volume over 15–30 minutes.",
+       "**Titrate to perfusion and haematocrit**, at the lowest rate that works. Haematocrit **falling** without improvement means **bleeding**: give blood.",
+       "**Recovery phase, days 6–10.** The leaked plasma returns. **Stop IV fluids**: more fluid now causes pulmonary oedema.",
+       "Platelets only for bleeding or a count under 10,000. No steroids, no antibiotics."
+      ]
+     },
+     "why": "The leak is brief and reverses by itself. Fluid replaces what leaks; every extra millilitre returns to the lungs in recovery.",
+     "trap": {
+      "text": "Dengue with shock, platelets 30,000 and effusions: **crystalloid resuscitation with close watch for overload**; not platelets and plasma, steroids or antibiotics. Breathlessness with infiltrates and platelets 50,000 after travel: **severe dengue, judicious fluids and watch for leak**. DocT's word is always 'judicious' or 'careful'.",
+      "from": "DocT Infections (Part 3) · 83% and 55% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-21",
+     "type": "ifthen",
+     "verb": "ROUTE",
+     "title": "Rare fever stems",
+     "q": "Uncommon infections: which diagnosis does each clue name, and what is done?",
+     "a": {
+      "rows": [
+       [
+        "Tick bite, haemolysis; **four parasites joined in a cross (tetrad)** inside red cells; worse with no spleen",
+        "**Babesia microti.** Atovaquone + azithromycin; exchange transfusion if severe."
+       ],
+       [
+        "Months of fever, **huge spleen, pancytopenia**; oval bodies inside marrow macrophages",
+        "**Visceral leishmaniasis (kala-azar). Liposomal amphotericin B**, also with HIV."
+       ],
+       [
+        "West Africa; fever, litres of vomit and diarrhoea, bleeding",
+        "**Ebola or another viral haemorrhagic fever. Isolation + fluids and organ support.** Shock is mainly **gut fluid loss**; **encephalopathy** predicts death."
+       ],
+       [
+        "Child, fever, **petechiae turning to purpura**, shock within hours",
+        "**Meningococcaemia**: ceftriaxone at once. Bleeding into both adrenals = **Waterhouse-Friderichsen syndrome**. Hosts: I6 IM-16."
+       ],
+       [
+        "Weak T cells or CGD; lung cavity; **branching, weakly acid-fast Gram-positive rods**",
+        "**Nocardia. TMP-SMX** for months."
+       ],
+       [
+        "After a viral illness: chest pain, raised troponin, diffuse ST change",
+        "Viral myocarditis: classically **Coxsackie B**. Diphtheria and Q fever also cause myocarditis."
+       ]
+      ]
+     },
+     "why": "Each is named by one finding on the smear, stain or skin, and each has one first-line answer.",
+     "trap": {
+      "text": "Tetrads in red cells after tick exposure: **Babesia microti**. Ehrlichia and Anaplasma sit in white cells; Rickettsia rickettsii in vessel lining. Visceral leishmaniasis with HIV: **liposomal amphotericin B**, not stibogluconate, miltefosine or pentamidine. Suspected haemorrhagic fever: **supportive care with strict infection control**, not antibiotics, interferon or convalescent plasma.",
+      "from": "DocT Critical Care Group GT · 65% right · DocT Antimicrobials · 44% right · DocT Infections (Part 3) · 84% right"
+     },
+     "plus": true
+    },
+    {
+     "id": "SI-22",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Tuberculosis in the ICU",
+     "q": "Tuberculosis.\na The four first-line drugs: which kill, which only halt growth?\nb Which injure the liver?\nc Isoniazid liver injury\nd When to stop the drugs\ne How to restart\nf Chest X-ray with weak immunity\ng TB with respiratory failure\nh Worse after starting ART",
+     "a": [
+      "a **Isoniazid** kills fastest (most potent early killing). **Rifampicin** and **pyrazinamide** kill too. **Ethambutol only halts growth.** Aminoglycosides kill.",
+      "b **Isoniazid, rifampicin, pyrazinamide.** Ethambutol does not.",
+      "c **Idiosyncratic**: unpredictable, not dose-related, usually within 2 months. Can cause liver failure. Rifampicin instead raises **bilirubin and alkaline phosphatase**.",
+      "d Jaundice, or ALT over 3 times normal with symptoms, or over 5 times without. **Stop all three.** If treatment cannot wait: ethambutol + a fluoroquinolone + an aminoglycoside.",
+      "e When ALT is under 2 times normal: **one drug at a time. Rifampicin first, then isoniazid**, then pyrazinamide only if the injury was mild.",
+      "f Intact immunity: upper-lobe cavities. **Advanced immunodeficiency: lower-lobe shadows, hilar nodes, effusion, no cavity.**",
+      "g **Bilateral consolidation** predicts death better than cavities.",
+      "h Paradoxical IRIS (I6 IM-13): continue both treatments."
+     ],
+     "why": "Cavities are made by the immune response. Without that response there is no cavity, but the bacteria spread further.",
+     "trap": {
+      "text": "Jaundice on four-drug treatment: the false statement was the one **refusing to bring rifampicin back alone and substitute a quinolone**. Sequential reintroduction, rifampicin first, is the rule. Liver failure 4 weeks into isoniazid: **idiosyncratic drug injury**. 'Most potent' of the four: **isoniazid**. Not bactericidal: **ethambutol**. Transplant recipient, lower-lobe consolidation with hilar nodes: explained by **advanced immunodeficiency**.",
+      "from": "DocT GT 6 · 11% right · DocT GT9 Q129 · cohort % not available · HT right · DocT GT 7 · 55% and 80% right · DocT Grand Test 6 · cohort % not available"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Look-alikes",
+   "cards": [
+    {
+     "id": "SI-23",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "Enterococcus vs viridans streptococci on a valve",
+     "q": "Compare enterococcal with viridans streptococcal endocarditis: source, setting, drug and duration.",
+     "a": {
+      "cols": [
+       "",
+       "Enterococcus faecalis",
+       "Viridans streptococci"
+      ],
+      "same": "Both are Gram-positive cocci in chains and both cause slow, subacute endocarditis. Both can infect native and prosthetic valves.",
+      "rows": [
+       [
+        "Lives in",
+        "**Gut and urinary tract**",
+        "**Mouth**"
+       ],
+       [
+        "Enters after",
+        "Urinary or bowel procedures, groin catheters, hospital care",
+        "Dental work, poor teeth"
+       ],
+       [
+        "Typical setting",
+        "**Elderly; early prosthetic valve; after TAVI**",
+        "Damaged native valve, community; late prosthetic valve"
+       ],
+       [
+        "One β-lactam alone",
+        "**Never enough**: needs gentamicin or ceftriaxone with ampicillin",
+        "**Enough**: penicillin or ceftriaxone"
+       ],
+       [
+        "Native valve",
+        "4–6 weeks",
+        "**4 weeks**"
+       ],
+       [
+        "Prosthetic valve",
+        "**6 weeks**, also after surgery",
+        "6 weeks"
+       ]
+      ]
+     },
+     "why": "Enterococci are only halted by a single cell-wall drug (SI-06). Streptococci are killed by it, so their courses are simpler and shorter.",
+     "trap": {
+      "text": "Two GT questions, one bug. After TAVI the keyed organism is **Enterococcus faecalis**; viridans streptococci were the lure. For enterococcal prosthetic-valve endocarditis the duration is **6 weeks**; '10 days' and '2 weeks' are not endocarditis courses for any organism here.",
+      "from": "DocT Group GT 1 Dec Q75 · 41% right · Naven picked viridans strep · DocT Group GT 1 Dec Q81 · 61% right · Naven picked 10 days"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-24",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "Tricuspid regurgitation: endocarditis vs pulmonary hypertension",
+     "q": "Severe tricuspid regurgitation (TR): compare a valve destroyed by endocarditis with a valve stretched by pulmonary hypertension.",
+     "a": {
+      "cols": [
+       "",
+       "Endocarditis (primary TR)",
+       "Pulmonary hypertension (secondary TR)"
+      ],
+      "same": "Same signs of TR in both: **pansystolic murmur louder on inspiration, large CV waves in the neck veins, pulsatile liver**, oedema and ascites.",
+      "rows": [
+       [
+        "Valve leaflets",
+        "**Damaged**: vegetation, perforation",
+        "**Normal**; the ring is stretched by a dilated right ventricle"
+       ],
+       [
+        "Host",
+        "**Injection drug use**; central line or pacemaker lead",
+        "Left heart disease, chronic lung disease, lung clots"
+       ],
+       [
+        "Onset",
+        "Days to weeks, **with fever**",
+        "Months to years, no fever"
+       ],
+       [
+        "Lungs",
+        "**Septic emboli**: several nodules, some with cavities; pleuritic pain",
+        "No nodules; large pulmonary arteries"
+       ],
+       [
+        "Bug or cause",
+        "Staph. aureus",
+        "None"
+       ],
+       [
+        "Treatment",
+        "Antibiotics for weeks; surgery rarely",
+        "Treat the cause; diuretics"
+       ]
+      ]
+     },
+     "why": "Vegetations on the right side embolise to the lungs (SI-02 e). Fever plus lung nodules therefore marks endocarditis, whatever the murmur.",
+     "trap": {
+      "text": "Injection drug user with **fever**, oedema, ascites, an inspiratory pansystolic murmur, CV waves and a pulsatile liver: the cause of the TR is **infective endocarditis**. Pulmonary hypertension is the commonest cause of TR overall, but the host and the fever name the valve infection.",
+      "from": "DocT Group GT 1 Dec Q149 · 84% right · Naven picked pulmonary hypertension"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-25",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "Septic lung emboli: Lemierre vs right-sided staphylococcal infection",
+     "q": "Septic lung emboli from an infected vein or valve: compare Lemierre syndrome with right-sided Staph. aureus infection.",
+     "a": {
+      "cols": [
+       "",
+       "Lemierre syndrome",
+       "Right-sided Staph. aureus infection"
+      ],
+      "same": "Both: fever, pleuritic chest pain and **several lung nodules, some with cavities**. In both, the source is an infected clot upstream of the lungs.",
+      "rows": [
+       [
+        "Bug",
+        "**Fusobacterium necrophorum**: anaerobic Gram-negative rod of the throat",
+        "**Staph. aureus**: skin"
+       ],
+       [
+        "Host",
+        "**Healthy teenager or young adult**",
+        "Injection drug use; central line"
+       ],
+       [
+        "What came first",
+        "**Sore throat** days earlier",
+        "Injection, or a line in place"
+       ],
+       [
+        "Infected clot sits in",
+        "**Internal jugular vein**: tender swelling at the angle of the jaw",
+        "**Tricuspid valve**, or the vein around a line"
+       ],
+       [
+        "Drug",
+        "Piperacillin-tazobactam, a carbapenem, or ceftriaxone + metronidazole",
+        "Cloxacillin or cefazolin; vancomycin for MRSA"
+       ],
+       [
+        "Source control",
+        "Drain neck or lung collections; anticoagulation is debated",
+        "Remove the line (I3 IU-09)"
+       ]
+      ]
+     },
+     "why": "The first illness names the bug (SI-01 b): a sore throat gives a throat anaerobe, a needle or line gives a skin staphylococcus.",
+     "trap": {
+      "text": "Sore throat, then neck swelling, jugular vein thrombosis and septic lung emboli in a 19-year-old: **Fusobacterium necrophorum**. Staph. aureus is the usual cause of septic lung emboli in general, which makes it the lure; here the throat and the jugular vein decide. The library asks this three times.",
+      "from": "DocT Group GT 1 Dec Q91 · 50% right · Naven picked Staph. aureus · DocT GT9 Q130 · cohort % not available · HT guessed it · DocT All India Mock 1 (2025) · 39% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-26",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "Toxic shock: staphylococcal vs streptococcal vs C. sordellii",
+     "q": "Compare the three toxic shock syndromes: source, local findings, blood cultures, special clues and treatment.",
+     "a": {
+      "cols": [
+       "",
+       "Staphylococcal",
+       "Streptococcal (group A)",
+       "Clostridium sordellii"
+      ],
+      "same": "All are **toxin diseases**: sudden shock, capillary leak and organ failure, far worse than the local infection looks. Staphylococcal and streptococcal toxins are **superantigens** (SI-08 d).",
+      "rows": [
+       [
+        "Source",
+        "**Tampon, nasal packing, surgical wound**",
+        "**Deep soft-tissue infection**, often necrotising",
+        "**After medical abortion or childbirth**"
+       ],
+       [
+        "Local findings",
+        "**Minimal: little or no pus**",
+        "**Severe pain**, necrosis",
+        "Little"
+       ],
+       [
+        "Blood cultures",
+        "Usually **negative**",
+        "Positive in about 60%",
+        "Usually negative"
+       ],
+       [
+        "Clue",
+        "**Diffuse red rash** that peels 1–2 weeks later",
+        "Rash less common; death rate 30% or more",
+        "**No fever, no rash; very high white count**; Gram-positive spore-forming rods"
+       ],
+       [
+        "Treatment",
+        "**Remove the packing**; anti-staphylococcal drug + clindamycin",
+        "Debride; penicillin + clindamycin; IVIG",
+        "Surgery; penicillin + clindamycin"
+       ]
+      ]
+     },
+     "why": "The toxin acts through the blood, far from where it is made (SI-08). So the wound can look clean while the patient is in shock.",
+     "trap": {
+      "text": "Shock and red rash after nasal packing, only scant serous drainage; why so little pus? **Toxin-mediated systemic disease.** 'Profound neutropenia' also removes pus, but the stem gives no reason for it. Streptococcal toxic shock, mechanism of the cytokine surge: **direct T-cell receptor binding** (superantigen), not endotoxin lipid A, which belongs to Gram-negatives. Shock after medical abortion with spore-forming rods: **C. sordellii**.",
+      "from": "DocT Group GT 1 Dec Q65 · 66% right · Naven picked profound neutropenia · DocT Group GT 1 Dec Q64 · 26% right · Naven guessed it · DocT Group GT 1 Dec Q66 · 72% right · Naven right"
+     },
+     "plus": false
+    },
+    {
+     "id": "SI-27",
+     "type": "compare",
+     "verb": "DISCRIMINATE",
+     "title": "Dog-bite sepsis: which drug covers what",
+     "q": "Sepsis after a dog bite: compare ampicillin-sulbactam, clindamycin alone, and cefazolin or oxacillin, bug by bug.",
+     "a": {
+      "cols": [
+       "",
+       "Ampicillin-sulbactam",
+       "Clindamycin alone",
+       "Cefazolin or oxacillin"
+      ],
+      "same": "A bite injects several mouth bugs together, so the empirical drug must cover all of them. All three drugs cover skin staphylococci and streptococci.",
+      "rows": [
+       [
+        "**Pasteurella multocida**",
+        "**Yes**",
+        "**No**",
+        "Unreliable"
+       ],
+       [
+        "**Capnocytophaga canimorsus**",
+        "**Yes**",
+        "Yes",
+        "**No**"
+       ],
+       [
+        "Mouth anaerobes",
+        "**Yes**",
+        "Yes",
+        "No"
+       ],
+       [
+        "Place",
+        "**Empirical choice** for any bite",
+        "Only for **proven Capnocytophaga alone** with penicillin allergy",
+        "None"
+       ],
+       [
+        "Also needed",
+        "Wound washout; rabies and tetanus prophylaxis",
+        "—",
+        "—"
+       ]
+      ]
+     },
+     "why": "Sulbactam shields ampicillin from the β-lactamases of mouth bugs (I2 RS-02). One drug then covers the Gram-negative rods, the anaerobes and the cocci.",
+     "trap": {
+      "text": "Alcoholic man, dog bite, fever, DIC, Gram-negative rods in blood: **ampicillin-sulbactam**. Clindamycin alone does kill Capnocytophaga, which makes it tempting, but it misses Pasteurella and is not empirical therapy. Oxacillin and cefazolin miss Capnocytophaga.",
+      "from": "DocT Group GT 1 Dec Q98 · 66% right · Naven picked clindamycin alone"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "I7-L001": "SI-17",
+  "I7-L002": "SI-21",
+  "I7-L003": "SI-25",
+  "I7-L004": "SI-13",
+  "I7-L005": "SI-09",
+  "I7-L006": "SI-15",
+  "I7-L007": "SI-16 (CAUTI rules: I3 IU-18)",
+  "I7-L008": "SI-26",
+  "I7-L009": "SI-26",
+  "I7-L010": "SI-21",
+  "I7-L011": "SI-21",
+  "I7-L012": "SI-03",
+  "I7-L013": "SI-04",
+  "I7-L014": "SI-05",
+  "I7-L015": "SI-05",
+  "I7-L016": "SI-06",
+  "I7-L017": "SI-16",
+  "I7-L018": "SI-27",
+  "I7-L019": "SI-24",
+  "I7-L020": "SI-21",
+  "I7-L021": "out of scope (I4 PN-09)",
+  "I7-L022": "SI-22",
+  "I7-L023": "SI-16",
+  "I7-L024": "SI-07",
+  "I7-L025": "SI-05",
+  "I7-L026": "SI-14",
+  "I7-L027": "SI-10",
+  "I7-L028": "SI-17",
+  "I7-L029": "SI-10",
+  "I7-L030": "SI-03",
+  "I7-L031": "SI-16",
+  "I7-L032": "SI-06",
+  "I7-L033": "SI-21",
+  "I7-L034": "SI-20",
+  "I7-L035": "SI-12",
+  "I7-L036": "SI-18",
+  "I7-L037": "SI-11",
+  "I7-L038": "SI-18",
+  "I7-L039": "SI-08",
+  "I7-L040": "cut (single-ask, non-ICU)",
+  "I7-L041": "SI-18",
+  "I7-L042": "SI-18",
+  "I7-L043": "SI-20",
+  "I7-L044": "SI-19",
+  "I7-L045": "SI-12",
+  "I7-L046": "SI-18",
+  "I7-L047": "SI-14",
+  "I7-L048": "SI-21",
+  "I7-L049": "SI-22",
+  "I7-L050": "SI-12",
+  "I7-L051": "SI-10",
+  "I7-L052": "SI-15",
+  "I7-L053": "cut (single-ask, non-ICU)",
+  "I7-L054": "SI-14",
+  "I7-L055": "SI-22",
+  "I7-L056": "SI-19",
+  "I7-L057": "SI-11",
+  "I7-L058": "SI-11",
+  "I7-L059": "SI-04",
+  "I7-L060": "SI-09",
+  "I7-L061": "SI-21",
+  "I7-L062": "cut (single-ask, non-ICU)",
+  "I7-L063": "SI-15",
+  "I7-L064": "SI-14",
+  "I7-L065": "SI-22",
+  "I7-L066": "cut (single-ask, non-ICU)",
+  "I7-L067": "SI-17",
+  "I7-L068": "SI-11",
+  "I7-L069": "SI-19",
+  "I7-L070": "SI-11",
+  "I7-L071": "SI-10",
+  "I7-L072": "SI-10",
+  "I7-L073": "SI-11",
+  "I7-L074": "SI-11",
+  "I7-L075": "SI-14",
+  "I7-L076": "SI-13",
+  "I7-L077": "SI-11",
+  "I7-L078": "SI-11",
+  "I7-L079": "SI-15",
+  "I7-L080": "SI-15",
+  "I7-L081": "SI-05",
+  "I7-L082": "SI-10",
+  "I7-L083": "SI-16 (also I1 BD-06)",
+  "I7-L084": "SI-14",
+  "I7-L085": "SI-11",
+  "I7-L086": "SI-21",
+  "I7-L087": "SI-06",
+  "I7-L088": "SI-22",
+  "I7-L089": "SI-19",
+  "I7-L090": "SI-13",
+  "I7-L091": "SI-17",
+  "I7-L092": "SI-22",
+  "I7-L093": "SI-15",
+  "I7-L094": "cut (single-ask, non-ICU)",
+  "I7-L095": "SI-16",
+  "I7-L096": "SI-16 (CAUTI rules: I3 IU-18)",
+  "I7-L097": "SI-06",
+  "I7-L098": "SI-16 (CAUTI rules: I3 IU-18)",
+  "I7-L099": "SI-21",
+  "I7-L100": "SI-16",
+  "I7-L101": "SI-15",
+  "I7-L102": "SI-14",
+  "I7-L103": "SI-13",
+  "I7-L104": "SI-04",
+  "I7-L105": "SI-15",
+  "I7-L106": "cut (single-ask, non-ICU)",
+  "I7-L107": "SI-18",
+  "I7-G001": "SI-26",
+  "I7-G002": "SI-26",
+  "I7-G003": "SI-26",
+  "I7-G004": "SI-21",
+  "I7-G005": "SI-21 (stem is the Babesia question; its concept label, asplenia, is taught in I6 IM-16 and I3 IU-24)",
+  "I7-G006": "out of scope (stem in the record is Hunt and Hess grading, neuro; its concept label, Babesia, is taught in SI-21)",
+  "I7-G007": "SI-03",
+  "I7-G008": "SI-04",
+  "I7-G009": "SI-05",
+  "I7-G010": "SI-06",
+  "I7-G011": "SI-16",
+  "I7-G012": "SI-25",
+  "I7-G013": "out of scope (neuro N1)",
+  "I7-G014": "SI-27",
+  "I7-G015": "SI-24",
+  "I7-G016": "SI-22",
+  "I7-G017": "SI-25",
+  "I7-G018": "out of scope (I6 IM-16)",
+  "I7-G019": "SI-16",
+  "I7-G020": "SI-07",
+  "I7-G021": "SI-05",
+  "I7-G022": "out of scope (neuro N1)",
+  "I7-G023": "out of scope (neuro N1)",
+  "I7-G024": "SI-22 (rule in I6 IM-13)",
+  "I7-G025": "out of scope (I6 IM-16)",
+  "I7-G026": "SI-11",
+  "I7-G027": "SI-11"
+ },
+ "cut": [
+  "Smallpox (I7-L040): single ask, eradicated disease. DocT keys 'isolation and vaccinia immunoglobulin'; that key is doubtful (vaccinia immunoglobulin treats vaccine complications; smallpox care is isolation, tecovirimat and vaccinating contacts). Not taught.",
+  "HBV reactivation under immunosuppression (I7-L053): single ask; belongs to liver failure, not infection by site.",
+  "Pharyngitis with a negative rapid streptococcal test → throat culture (I7-L062): outpatient question.",
+  "Non-gonococcal urethritis organisms (I7-L066), common cold → rhinovirus (I7-L094), RSV bronchiolitis → supportive care (I7-L106): single asks, non-ICU.",
+  "Typhoid and melioidosis: never the keyed answer in the library, only distractors. Melioidosis is named once in a trap (SI-11) as a Gram-negative soil bug.",
+  "Leptospirosis and scrub typhus detail from CCM09 (serology, MAT titres, Weil-Felix, mite life cycle, ICMR criteria) and dengue detail from CCM10 (antibody-dependent enhancement, group A/B/C classification, tourniquet test, HLH criteria): no question needs it; one table row each plus the dengue ladder.",
+  "Duke-ISCVID 2023 fine print (typical-organism lists, PET-CT timing, the surgical major criterion) and endocarditis dosing in mg/kg: beyond a one-liner.",
+  "LRINEC point values, Fournier severity index, emphysematous pyelonephritis CT classes, right-sided endocarditis 2-week regimen, HACEK and Coxiella endocarditis: not asked.",
+  "Botulism, meningitis and encephalitis, CAUTI rules, SARS-CoV-2 entry, asplenia and complement deficiency: taught in neuro N1/N2, I3, I4 and I6; pointed to, not re-taught."
+ ],
+ "notes": "27 cards (ceiling 30): 3 foundation, 9 ifthen, 5 qa, 2 ladder, 1 map, 7 compare; 3 plus cards (SI-12, SI-21, SI-22). Endocarditis is written from the questions plus AHA 2015 and ESC 2023 (Duke-ISCVID 2023); there was no source deck. Dengue fluid rates follow Naven's CCM10 cards (Indian national guidance). BANK KEYS QUALIFIED OR OVERRULED. (1) I7-L025 vs I7-G021: same stem (Strep. mitis MIC 0.3, CKD 4), two keys: library keys vancomycin monotherapy (no ceftriaxone-alone option offered), GT7 keys ceftriaxone monotherapy. SI-05 teaches 'take the gentamicin-free regimen; ceftriaxone ranks above vancomycin' (AHA 2015: ceftriaxone alone IIb if ceftriaxone-susceptible; vancomycin for β-lactam intolerance). (2) I7-L105: DocT keys '3 days after source control' for STOP-IT; the trial was 4 ± 1 days. SI-15 teaches about 4 days (consistent with I1 BD-23) and names the key. (3) I7-L057: DocT keys hyperbaric oxygen 'neutralises alpha-toxin'; SI-11 says it stops toxin production and names the key. (4) I7-L059: explanation empty; key 'possible endocarditis'. SI-04 gives the reasoning (E. coli non-typical with a urinary source, so one major + two minor). Counted strictly with a microbiological minor it would reach definite; the card follows the key. (5) I7-L104: DocT keys four blood culture sets; guidelines say three. Named in the SI-04 trap. (6) I7-L095/L100: gas in the renal pelvis keyed as emphysematous pyelonephritis; strictly that is emphysematous pyelitis. SI-16 row 2 says so and names the key. (7) I7-L067 vs I7-L091: L067 keys oesophageal injury → posterior mediastinitis, while L091's explanation places oesophageal perforation in the middle compartment. SI-17 follows the keyed answer (the oesophagus lies in the posterior mediastinum in the classic division). (8) I7-L001: DocT keys MRSA as the commonest post-sternotomy organism; most series say Staph. aureus and CoNS. SI-17 writes 'Staph. aureus (MRSA) and CoNS'. (9) I7-L049: concept label says 'primary pulmonary TB pattern' but the explanation describes upper-lobe cavitary (reactivation) disease; SI-22 f teaches the immunity rule only. (10) I7-L065: explanation empty and option D is garbled; SI-22 teaches the ATS stop/restart rule and reads D as the false statement. (11) I7-L063/L093 key ceftriaxone + metronidazole in a hypotensive patient, while I7-L006 keys piperacillin-tazobactam alone for traumatic perforation with shock; SI-15 keeps both keys and says so in the row. (12) I7-L040 smallpox key is doubtful; cut (see cut list). DATA ISSUES. I7-G005 carries the concept label 'Asplenia' but its stem is the Babesia tetrad question; I7-G006 carries the label 'Babesia' (Naven: blank) but its stem is a Hunt and Hess SAH question. The GT records look shifted by one, so the SI-21 trap cites the library copy (I7-L011, 65%) and no personal result. The brief lists Babesia among Naven's lost items; add 'Naven left it blank' to the SI-21 trap if Q71 is confirmed as the Babesia item. Cohort 0 or missing is written as 'cohort % not available'. Option splits are never stated; Naven's picks are those named in the brief. OUT OF SCOPE: I7-G013, G022, G023 (botulism → neuro N1); I7-G018, G025 (terminal complement → I6 IM-16); I7-L021 (ACE2 → I4 PN-09); I7-G006 (stem mismatch). CAUTI items (L007, L083, L096, L098) are answered in one row of SI-16 that points to I3 IU-18. Waterhouse-Friderichsen (L010, G004) is not in the I6 draft, so it has one row in SI-21 pointing to I6 IM-16 for hosts. I6 was read as draft.json (no final.json yet); its card ids IM-13 and IM-16 are used. Facts worth a fact-check: superantigen 'up to 1 in 5 T cells'; SBP albumin trial figures (kidney failure about 30% → 10%); streptococcal toxic shock blood cultures positive about 60%; artesunate delayed haemolysis timing; Indian empirical tropical-fever cover (doxycycline + ceftriaxone ± artesunate); ESC 2023 surgery timing words (emergency 24 h, urgent within days); TAVI endocarditis → Enterococcus as 'characteristic' (DocT cites Irwin and Rippe)."
+}

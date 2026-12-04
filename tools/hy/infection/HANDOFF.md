@@ -161,3 +161,17 @@ Write a cover `lead` and `how` lines in the neuro style ("Infection is about 18 
 | Voice/density reference | `tools/hy/neuro/N1/final_nmd_trim.json`, `tools/hy/neuro/HY_Neuro_Deck.pdf` |
 | Naven's old infection pages (foundation content to reuse, minus tricks) | "Infection, level by level, with tricks" https://claude.ai/artifact/6gugCcyef9HRtaWDiTSrvc (levels L0–L2 → I1/I2 foundations); "Infection atlas, with tricks" https://claude.ai/artifact/T28UEnERDQWVhZD65548dJ (the four-questions frame → I7 opener) |
 | Raw DocT library (if ever needed) | Naven's Mac `~/Downloads/trace_doct_*.json` (stage with the device bridge) |
+
+## Status 4 Dec 2026, 09:40 IST: DECK COMPLETE
+All seven sections final and assembled: `HY Infection.pdf` (153 cards, 135 core + 18 plus, 314 pages), `deck_all.json`, `assemble_inf.py`.
+| Section | Cards | Blind replay vs keys |
+|---|---|---|
+| I1 Bugs and drugs | 25 | 44/45 (miss = DocT's wrong vanco-loading key) |
+| I2 Resistance | 19 | 21/21 |
+| I3 ICU-acquired | 27 | 71/72 (miss = DocT linezolid key for MRSA CRBSI) |
+| I4 Pneumonia | 15 | 22/22 |
+| I5 Fungi | 22 | 45/46 (miss = voriconazole item with no single answer) |
+| I6 Immunocompromised | 18 | 31/31 |
+| I7 Site & tropical | 27 | 120/121 (miss = garbled DocT TB-jaundice key); 6 single-ask Qs cut, 7 pointed to other decks |
+Known data issue: Group GT 1 Dec Q70/Q71 records are shifted by one (Babesia vs Hunt and Hess); SI-21 trap cites the library copy only.
+IDSA 2026 AMR update (Aug 2026) applied in I2 from summaries; KPC/OXA-48 order still on 2024 wording.

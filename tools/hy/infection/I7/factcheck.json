@@ -1,0 +1,526 @@
+{
+ "verdict": "pass with fixes: 56 fixes (3 error, 2 outdated, 9 unclear, 42 style); no bank key or cross-section rule overturned",
+ "fixes": [
+  {
+   "card": "SI-04",
+   "field": "a",
+   "find": "\"a **Three sets, separate sites, before antibiotics.** The bacteraemia is continuous, so timing with fever does not matter.\"",
+   "replace": "\"a **Three sets, separate sites, before antibiotics.**\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (three sets, the two majors, definite vs possible, TEE for a prosthetic valve)."
+  },
+  {
+   "card": "SI-04",
+   "field": "a",
+   "find": "\"b **Microbiology**: a typical organism in 2 or more separate sets. **Imaging**: vegetation, abscess or new prosthetic leak on echo; 2023 adds cardiac CT and PET-CT.\"",
+   "replace": "\"b **Microbiology**: typical organism in 2 or more sets. **Imaging**: vegetation, abscess, new prosthetic leak (echo, CT, PET-CT).\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (three sets, the two majors, definite vs possible, TEE for a prosthetic valve)."
+  },
+  {
+   "card": "SI-04",
+   "field": "a",
+   "find": "\"c Predisposing valve or injection drug use; fever 38°C or more; emboli; immune signs (nephritis, Osler nodes); a culture that falls short of major.\"",
+   "replace": "\"c Valve disease, injection drug use; fever above 38°C; emboli; immune signs; a culture short of major.\"",
+   "severity": "unclear",
+   "source": "Duke-ISCVID 2023 (Fowler, Clin Infect Dis 2023): fever minor is temperature above 38.0°C",
+   "reason": "Fever criterion is \"above 38°C\". \"Osler nodes\" was used without being built; removed in the trim."
+  },
+  {
+   "card": "SI-04",
+   "field": "a",
+   "find": "\"d **Definite**: 2 major, or 1 major + 3 minor, or 5 minor. **Possible**: 1 major + 1 minor, or 3 minor.\"",
+   "replace": "\"d **Definite**: 2 major, 1 major + 3 minor, or 5 minor. **Possible**: 1 major + 1 minor, or 3 minor.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (three sets, the two majors, definite vs possible, TEE for a prosthetic valve)."
+  },
+  {
+   "card": "SI-04",
+   "field": "a",
+   "find": "\"e **TTE first** (probe on the chest). It misses small vegetations, abscesses and prosthetic valves.\"",
+   "replace": "\"e **TTE first** (transthoracic); it misses small vegetations and abscesses.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (three sets, the two majors, definite vs possible, TEE for a prosthetic valve)."
+  },
+  {
+   "card": "SI-04",
+   "field": "a",
+   "find": "\"f **TEE** (I3 IU-11): **prosthetic valve or device**; negative or unclear TTE with suspicion still high; positive TTE, to look for an abscess; Staph. aureus bacteraemia. Still negative: repeat in 5–7 days.\"",
+   "replace": "\"f **TEE** (I3 IU-11): **prosthetic valve or device**; negative TTE with high suspicion; positive TTE, for abscess.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (three sets, the two majors, definite vs possible, TEE for a prosthetic valve). Staph. aureus bacteraemia → echo is already in I3 IU-11."
+  },
+  {
+   "card": "SI-04",
+   "field": "trap.text",
+   "find": "so only the imaging major counts.",
+   "replace": "so the cultures count only as a minor. One major (the vegetation) plus two minors (valve disease, cultures) is possible; no fever above 38°C is documented.",
+   "severity": "unclear",
+   "source": "Duke-ISCVID 2023: non-typical organism needs 3 or more sets for a major; 1 major + 3 minor = definite",
+   "reason": "The draft reasoning ignored the minors. Strict counting gives 1 major + 2 minors (possible) only because the fever is not documented; say so, or the reader mis-counts a similar stem."
+  },
+  {
+   "card": "SI-07",
+   "field": "a",
+   "find": "\"**Emergency surgery**, within 24 hours. Heart failure is the commonest indication.\"",
+   "replace": "\"**Emergency surgery, within 24 hours**, if the oedema or shock resists treatment; otherwise **urgent**, within days. Heart failure is the commonest indication.\"",
+   "severity": "unclear",
+   "source": "ESC 2023 endocarditis guideline, surgery timing: emergency (24 h) only for refractory pulmonary oedema or cardiogenic shock; other heart failure is urgent (3–5 days)",
+   "reason": "The row made every heart-failure case an emergency."
+  },
+  {
+   "card": "SI-09",
+   "field": "a",
+   "find": "\"a **Type 1, polymicrobial**: gut aerobes plus anaerobes; diabetes, perineum, after surgery. **Type 2, one bug**: group A Streptococcus, sometimes with Staph. aureus; healthy limb after minor injury.\"",
+   "replace": "\"a **Type 1, polymicrobial**: gut aerobes plus anaerobes; diabetes, perineum, surgery. **Type 2, one bug**: group A Streptococcus; healthy limb, minor injury.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (two types, pain out of proportion, numbness, no pus, finger test, clotted perforators, six LRINEC items)."
+  },
+  {
+   "card": "SI-09",
+   "field": "a",
+   "find": "\"b **Pain out of proportion** to the skin signs; tenderness beyond the redness; **woody-hard** swelling; fever, tachycardia. Cellulitis that advances on antibiotics.\"",
+   "replace": "\"b **Pain out of proportion** to the skin; **woody-hard** swelling; cellulitis advancing on antibiotics.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (two types, pain out of proportion, numbness, no pus, finger test, clotted perforators, six LRINEC items)."
+  },
+  {
+   "card": "SI-09",
+   "field": "a",
+   "find": "\"c Dusky skin, **haemorrhagic bullae**, crepitus (gas), **numbness** as skin nerves die, shock.\"",
+   "replace": "\"c Dusky skin, **haemorrhagic bullae**, crepitus (gas), **numbness**, shock.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (two types, pain out of proportion, numbness, no pus, finger test, clotted perforators, six LRINEC items)."
+  },
+  {
+   "card": "SI-09",
+   "field": "a",
+   "find": "\"d Grey dead fascia, thin **'dishwater' fluid, no true pus**, no bleeding, and a **finger that slides easily** along the fascial plane. Microscopy: clotted perforating vessels.\"",
+   "replace": "\"d Grey dead fascia, thin **'dishwater' fluid, no true pus**, a **finger that slides easily** along the fascia; clotted perforating vessels.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (two types, pain out of proportion, numbness, no pus, finger test, clotted perforators, six LRINEC items)."
+  },
+  {
+   "card": "SI-09",
+   "field": "a",
+   "find": "\"e Six blood tests: **CRP, white count, haemoglobin, sodium, creatinine, glucose**.\"",
+   "replace": "\"e **CRP, white count, haemoglobin, sodium, creatinine, glucose**.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (two types, pain out of proportion, numbness, no pus, finger test, clotted perforators, six LRINEC items)."
+  },
+  {
+   "card": "SI-09",
+   "field": "a",
+   "find": "\"f 6 or more: suspect; 8 or more: likely. A low score **does not exclude** it. No score or scan delays surgery.\"",
+   "replace": "\"f 6 or more: suspect; 8 or more: likely. A low score **does not exclude** it.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (two types, pain out of proportion, numbness, no pus, finger test, clotted perforators, six LRINEC items)."
+  },
+  {
+   "card": "SI-10",
+   "field": "a",
+   "find": "IVIG may be added",
+   "replace": "IVIG (pooled antibody infusion) may be added",
+   "severity": "unclear",
+   "source": "Brief: no term before it is built",
+   "reason": "IVIG is not built anywhere in I1–I6."
+  },
+  {
+   "card": "SI-10",
+   "field": "trap.from",
+   "find": "DocT 2025 Recall paper",
+   "replace": "DocT '2025 Recall' paper (a DocT paper, not the real exam)",
+   "severity": "style",
+   "source": "Brief: \"2025 Recall\" sources are DocT papers; real_neet.json is empty",
+   "reason": "Removes any reading of this as a real NEET item."
+  },
+  {
+   "card": "SI-14",
+   "field": "a",
+   "find": "\"a **Any** cirrhotic with ascites who is admitted or worsens: fever, pain, **confusion, kidney injury or shock**. SBP is often silent.\"",
+   "replace": "\"a **Any** cirrhotic with ascites who worsens: fever, pain, **confusion, kidney injury or shock**.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (silent SBP with shock, third-generation cephalosporin, albumin doses and trial figures, who gains, ACLF and early antibiotics)."
+  },
+  {
+   "card": "SI-14",
+   "field": "a",
+   "find": "\"b **Cefotaxime 2 g 8-hourly or ceftriaxone, 5–7 days**, started as soon as the count is known.\"",
+   "replace": "\"b **Cefotaxime or ceftriaxone IV, 5–7 days.**\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (silent SBP with shock, third-generation cephalosporin, albumin doses and trial figures, who gains, ACLF and early antibiotics)."
+  },
+  {
+   "card": "SI-14",
+   "field": "a",
+   "find": "\"c Hospital-acquired or recent antibiotics: **piperacillin-tazobactam or a carbapenem**. Aminoglycosides are avoided in cirrhosis.\"",
+   "replace": "\"c Hospital-acquired: **piperacillin-tazobactam or a carbapenem**.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (silent SBP with shock, third-generation cephalosporin, albumin doses and trial figures, who gains, ACLF and early antibiotics)."
+  },
+  {
+   "card": "SI-14",
+   "field": "a",
+   "find": "\"d **1.5 g/kg on day 1 and 1 g/kg on day 3.** Kidney failure fell from about 30% to 10%, and deaths fell too.\"",
+   "replace": "\"d **1.5 g/kg on day 1, 1 g/kg on day 3.** Kidney failure fell from about 30% to 10%; deaths fell too.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (silent SBP with shock, third-generation cephalosporin, albumin doses and trial figures, who gains, ACLF and early antibiotics). Figures checked against Sort 1999 (renal impairment 33% vs 10%; hospital deaths 29% vs 10%)."
+  },
+  {
+   "card": "SI-14",
+   "field": "a",
+   "find": "\"f After one episode: long-term norfloxacin or co-trimoxazole. Variceal bleed: ceftriaxone for up to 7 days.\"",
+   "replace": "\"f After one episode: long-term norfloxacin. Variceal bleed: ceftriaxone.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (silent SBP with shock, third-generation cephalosporin, albumin doses and trial figures, who gains, ACLF and early antibiotics)."
+  },
+  {
+   "card": "SI-14",
+   "field": "a",
+   "find": "\"g **ACLF** (acute-on-chronic liver failure): sudden organ failure in a cirrhotic. **Bacterial infection is a leading trigger**, and not only SBP. Suspected infection: **start broad antibiotics at once**.\"",
+   "replace": "\"g **ACLF** (acute-on-chronic liver failure): sudden organ failure in a cirrhotic. **Infection is a leading trigger**: **start broad antibiotics at once**.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (silent SBP with shock, third-generation cephalosporin, albumin doses and trial figures, who gains, ACLF and early antibiotics)."
+  },
+  {
+   "card": "SI-15",
+   "field": "trap.text",
+   "find": "pick the shortest fixed option.",
+   "replace": "pick the fixed short course counted from source control: 4 days if offered, otherwise the nearest.",
+   "severity": "unclear",
+   "source": "STOP-IT (Sawyer, NEJM 2015): fixed 4 ± 1 days; I1 BD-23",
+   "reason": "\"Shortest fixed option\" would pick 3 days over 4 if both were offered, against I1 BD-23."
+  },
+  {
+   "card": "SI-16",
+   "field": "a",
+   "find": "**change or remove the catheter**; cover Gram-negatives only (I3 IU-18). Amikacin",
+   "replace": "**change or remove the catheter** (I3 IU-18). Empirical cover: Gram-negatives, no routine vancomycin. Amikacin",
+   "severity": "unclear",
+   "source": "I3 IU-18 (final.json); I7-L007 key",
+   "reason": "I3 IU-18 holds the count and the catheter change but no empirical-drug rule; the citation is moved so it covers only what IU-18 says."
+  },
+  {
+   "card": "SI-17",
+   "field": "a",
+   "find": "{\"name\": \"Orbit\", \"features\": \"From a **sinus**. **Proptosis, painful limited eye movement**; sight at risk. Staph. aureus, streptococci. **Vancomycin + ceftriaxone**; CT; drain any abscess.\"}",
+   "replace": "{\"name\": \"Orbit\", \"features\": \"From a **sinus**. **Proptosis, painful limited eye movement**. Staph. aureus, streptococci. **Vancomycin + ceftriaxone**; drain any abscess.\"}",
+   "severity": "style",
+   "source": "Brief: about 1,050 characters of answer JSON",
+   "reason": "Trim (was 1,122). Route, clue, bugs and keyed regimen kept."
+  },
+  {
+   "card": "SI-17",
+   "field": "a",
+   "find": "{\"name\": \"Jugular vein (Lemierre syndrome)\", \"features\": \"Sore throat in a **young adult**, then neck swelling. **Infected clot in the internal jugular vein** sheds **septic lung emboli**. **Fusobacterium necrophorum** (anaerobic Gram-negative rod). Piperacillin-tazobactam or a carbapenem, 3–6 weeks.\"}",
+   "replace": "{\"name\": \"Jugular vein (Lemierre syndrome)\", \"features\": \"Sore throat in a **young adult**, then neck swelling. **Infected clot in the internal jugular vein** sheds **septic lung emboli**. **Fusobacterium necrophorum**. Piperacillin-tazobactam or a carbapenem, 3–6 weeks.\"}",
+   "severity": "style",
+   "source": "Brief: about 1,050 characters of answer JSON",
+   "reason": "Trim. \"Anaerobic Gram-negative rod\" is taught in SI-25."
+  },
+  {
+   "card": "SI-17",
+   "field": "trap.from",
+   "find": " · DocT Group GT 2 (Open for All) · 65% right",
+   "replace": " · DocT Critical Care Group Grand Test 1 · 77% right (MRSA) · DocT Group GT 2 (Open for All) · 65% right",
+   "severity": "error",
+   "source": "questions.json I7-L001 (cohort 77%)",
+   "reason": "The trap text cites the MRSA key (I7-L001) but its source was missing from \"from\"."
+  },
+  {
+   "card": "SI-17",
+   "field": "a",
+   "find": "{\"name\": \"Deep neck spaces\", \"features\": \"From a **tooth or tonsil**. Swelling under the jaw; crepitus if necrotising. Mouth anaerobes, streptococci. **Secure the airway**; debride; **meropenem + vancomycin + clindamycin**.\"}",
+   "replace": "{\"name\": \"Deep neck spaces\", \"features\": \"From a **tooth or tonsil**. Crepitus if necrotising. Mouth anaerobes, streptococci. **Secure the airway**; debride; **meropenem + vancomycin + clindamycin**.\"}",
+   "severity": "style",
+   "source": "Brief: about 1,050 characters of answer JSON",
+   "reason": "Trim."
+  },
+  {
+   "card": "SI-17",
+   "field": "a",
+   "find": "{\"name\": \"Posterior mediastinum\", \"features\": \"From the **oesophagus** (perforation, corrosive) or down from the neck. Air and fluid beside the oesophagus on CT. Mixed mouth flora. Broad cover + drainage or repair.\"}",
+   "replace": "{\"name\": \"Posterior mediastinum\", \"features\": \"From the **oesophagus** (perforation, corrosive) or down from the neck. Air-fluid levels beside the oesophagus. Mixed mouth flora. Broad cover + drainage or repair.\"}",
+   "severity": "style",
+   "source": "Brief: about 1,050 characters of answer JSON",
+   "reason": "Trim; wording now matches the keyed stem."
+  },
+  {
+   "card": "SI-18",
+   "field": "a",
+   "find": "\"All: fever, headache, muscle pain and **low platelets** after monsoon or travel. Indian guidance: start **doxycycline + ceftriaxone, plus artesunate if malaria is possible**, while tests are awaited.\"",
+   "replace": "\"All: fever, muscle pain and **low platelets**. Indian empirical cover: **doxycycline + ceftriaxone, plus artesunate if malaria is possible**.\"",
+   "severity": "style",
+   "source": "Brief: about 1,050 characters of answer JSON",
+   "reason": "Trim (was 1,181). Empirical rule kept; consistent with ISCCM tropical fever guidance."
+  },
+  {
+   "card": "SI-18",
+   "field": "a",
+   "find": "[\"**Falciparum malaria**\", \"Parasites on smear; no rash\", \"Coma, acidosis, **hypoglycaemia**, anaemia, kidney injury\", \"**IV artesunate** (SI-19)\"]",
+   "replace": "[\"**Falciparum malaria**\", \"Parasites on smear\", \"Coma, acidosis, **hypoglycaemia**, kidney injury\", \"**IV artesunate** (SI-19)\"]",
+   "severity": "style",
+   "source": "Brief: about 1,050 characters of answer JSON",
+   "reason": "Trim; detail is in SI-19."
+  },
+  {
+   "card": "SI-18",
+   "field": "a",
+   "find": "[\"**Dengue**\", \"Pain behind the eyes, rash; **haematocrit rises as fever falls**\", \"**Plasma leak**: effusions, shock; bleeding\", \"**Careful crystalloid** (SI-20)\"]",
+   "replace": "[\"**Dengue**\", \"Rash; **haematocrit rises as fever falls**\", \"**Plasma leak**: effusions, shock\", \"**Careful crystalloid** (SI-20)\"]",
+   "severity": "style",
+   "source": "Brief: about 1,050 characters of answer JSON",
+   "reason": "Trim; phases are in SI-20."
+  },
+  {
+   "card": "SI-18",
+   "field": "a",
+   "find": "[\"**Scrub typhus**\", \"**Eschar** in a skin fold (mite bite); large nodes\", \"ARDS, confusion, liver and kidney injury\", \"**Doxycycline**, even with brain signs\"]",
+   "replace": "[\"**Scrub typhus**\", \"**Eschar** (black scab at the mite bite)\", \"ARDS, confusion, liver injury\", \"**Doxycycline**; severe: + azithromycin (INTREST 2023)\"]",
+   "severity": "outdated",
+   "source": "INTREST trial (Varghese et al., NEJM 2023, India): IV doxycycline + azithromycin beat either drug alone in severe scrub typhus",
+   "reason": "Adds the current Indian trial result in a few words; glosses eschar (its only other definition sits on a plus card); \"even with brain signs\" stays in the trap."
+  },
+  {
+   "card": "SI-18",
+   "field": "a",
+   "find": "[\"**Tick spotted fever**\", \"Tick bite; petechial rash **on palms and soles**\", \"Vasculitis: brain, kidney, shock\", \"**Doxycycline at once**, at any age\"]",
+   "replace": "[\"**Tick spotted fever**\", \"Tick bite; petechial rash **on palms and soles**\", \"Vasculitis, shock\", \"**Doxycycline at once**\"]",
+   "severity": "style",
+   "source": "Brief: about 1,050 characters of answer JSON",
+   "reason": "Trim."
+  },
+  {
+   "card": "SI-18",
+   "field": "trap.text",
+   "find": "rickettsia has no leak phase.",
+   "replace": "spotted fever needs a tick bite and a petechial rash on palms and soles.",
+   "severity": "error",
+   "source": "Rickettsial vasculitis does cause capillary leak, oedema and shock (Harrison; Mandell)",
+   "reason": "\"No leak phase\" is false for rickettsioses; the discriminator in the stem is the absent tick bite and petechial rash."
+  },
+  {
+   "card": "SI-19",
+   "field": "a",
+   "find": "\"a Coma or repeated seizures, prostration, shock, pulmonary oedema, bleeding, jaundice.\"",
+   "replace": "\"a Coma, seizures, shock, pulmonary oedema, bleeding, jaundice.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (hypoglycaemia, the non-criteria, artesunate then ACT, no renal adjustment)."
+  },
+  {
+   "card": "SI-19",
+   "field": "a",
+   "find": "\"b **Glucose under 40 mg/dL**; acidosis (bicarbonate under 15 or **lactate 5 or more**); creatinine over 3 mg/dL; haemoglobin under 7 g/dL; **parasites in over 10% of red cells**.\"",
+   "replace": "\"b **Glucose under 40 mg/dL**; **lactate 5 or more**; creatinine over 3 mg/dL; haemoglobin under 7 g/dL; **parasites over 10%**.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (hypoglycaemia, the non-criteria, artesunate then ACT, no renal adjustment). Thresholds match WHO severe-malaria definitions."
+  },
+  {
+   "card": "SI-19",
+   "field": "a",
+   "find": "\"d **IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily**; at least 24 hours. Then a full 3-day oral **ACT** (artemisinin-based combination therapy).\"",
+   "replace": "\"d **IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily**; then oral **ACT** (artemisinin-based combination therapy).\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (hypoglycaemia, the non-criteria, artesunate then ACT, no renal adjustment)."
+  },
+  {
+   "card": "SI-19",
+   "field": "a",
+   "find": "\"e **Artesunate needs no dose change.** Quinine, the old drug, needs a dose cut, releases insulin and lengthens QT.\"",
+   "replace": "\"e **Artesunate: no dose change.** Quinine needs a cut, releases insulin, lengthens QT.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (hypoglycaemia, the non-criteria, artesunate then ACT, no renal adjustment)."
+  },
+  {
+   "card": "SI-19",
+   "field": "a",
+   "find": "\"f Check glucose often. **Restrict fluids** in adults: the lung leaks. No exchange transfusion, steroids or mannitol.\"",
+   "replace": "\"f Check glucose often; **restrict fluids**; no exchange transfusion.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (hypoglycaemia, the non-criteria, artesunate then ACT, no renal adjustment)."
+  },
+  {
+   "card": "SI-19",
+   "field": "a",
+   "find": "\"g Haemoglobin at day 7–14: artesunate can cause **delayed haemolysis**.\"",
+   "replace": "\"g Haemoglobin weekly for 4 weeks: artesunate can cause **delayed haemolysis**.\"",
+   "severity": "unclear",
+   "source": "Post-artesunate delayed haemolysis begins 1–3 weeks after treatment (WHO information note 2013; CDC artesunate guidance: weekly checks to 4 weeks)",
+   "reason": "\"Day 7–14\" would miss cases presenting in week 3."
+  },
+  {
+   "card": "SI-21",
+   "field": "a",
+   "find": "[\"Child, fever, **petechiae turning to purpura**, shock within hours\", \"**Meningococcaemia**: ceftriaxone at once. Bleeding into both adrenals = **Waterhouse-Friderichsen syndrome**. Hosts: I6 IM-16.\"]",
+   "replace": "[\"Child, fever, **petechiae turning to purpura**, shock in hours\", \"**Meningococcaemia**: ceftriaxone at once. Bleeding into both adrenals = **Waterhouse-Friderichsen syndrome**. Hosts: I6 IM-16.\"]",
+   "severity": "style",
+   "source": "Brief: about 1,050 characters of answer JSON",
+   "reason": "Trim (was 1,108)."
+  },
+  {
+   "card": "SI-21",
+   "field": "a",
+   "find": "[\"Weak T cells or CGD; lung cavity; **branching, weakly acid-fast Gram-positive rods**\", \"**Nocardia. TMP-SMX** for months.\"]",
+   "replace": "[\"CGD or weak T cells; lung cavity; **branching, weakly acid-fast rods**\", \"**Nocardia. TMP-SMX** for months.\"]",
+   "severity": "style",
+   "source": "Brief: about 1,050 characters of answer JSON",
+   "reason": "Trim."
+  },
+  {
+   "card": "SI-21",
+   "field": "a",
+   "find": "[\"After a viral illness: chest pain, raised troponin, diffuse ST change\", \"Viral myocarditis: classically **Coxsackie B**. Diphtheria and Q fever also cause myocarditis.\"]",
+   "replace": "[\"After a viral illness: chest pain, troponin rise, ST change\", \"Viral myocarditis: **Coxsackie B**. Diphtheria and Q fever also cause it.\"]",
+   "severity": "style",
+   "source": "Brief: about 1,050 characters of answer JSON",
+   "reason": "Trim."
+  },
+  {
+   "card": "SI-21",
+   "field": "trap.text",
+   "find": "not antibiotics, interferon or convalescent plasma.",
+   "replace": "not antibiotics, interferon or convalescent plasma. Proven Zaire Ebola now also gets monoclonal antibodies; the keyed first step stays supportive care.",
+   "severity": "outdated",
+   "source": "WHO 2022 therapeutics guideline for Ebola virus disease: atoltivimab-maftivimab-odesivimab or ansuvimab",
+   "reason": "\"Supportive only\" is outdated for confirmed Zaire ebolavirus; the key (stem: before viral identification) still stands."
+  },
+  {
+   "card": "SI-21",
+   "field": "a",
+   "find": "[\"West Africa; fever, litres of vomit and diarrhoea, bleeding\", \"**Ebola or another viral haemorrhagic fever. Isolation + fluids and organ support.** Shock is mainly **gut fluid loss**; **encephalopathy** predicts death.\"]",
+   "replace": "[\"West Africa; fever, litres of diarrhoea, bleeding\", \"**Ebola or another viral haemorrhagic fever. Isolation + fluids and organ support.** Shock is mainly **gut fluid loss**; **encephalopathy** predicts death.\"]",
+   "severity": "style",
+   "source": "Brief: about 1,050 characters of answer JSON",
+   "reason": "Trim."
+  },
+  {
+   "card": "SI-21",
+   "field": "a",
+   "find": "[\"Months of fever, **huge spleen, pancytopenia**; oval bodies inside marrow macrophages\", \"**Visceral leishmaniasis (kala-azar). Liposomal amphotericin B**, also with HIV.\"]",
+   "replace": "[\"Months of fever, **huge spleen, pancytopenia**; oval bodies in marrow macrophages\", \"**Visceral leishmaniasis (kala-azar). Liposomal amphotericin B**, also with HIV.\"]",
+   "severity": "style",
+   "source": "Brief: about 1,050 characters of answer JSON",
+   "reason": "Trim."
+  },
+  {
+   "card": "SI-22",
+   "field": "a",
+   "find": "\"a **Isoniazid** kills fastest (most potent early killing). **Rifampicin** and **pyrazinamide** kill too. **Ethambutol only halts growth.** Aminoglycosides kill.\"",
+   "replace": "\"a **Isoniazid** kills fastest. **Rifampicin, pyrazinamide** and aminoglycosides kill. **Ethambutol only halts growth.**\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (isoniazid most potent, ethambutol not bactericidal, aminoglycosides kill, idiosyncratic injury, rifampicin cholestatic pattern, stop and reintroduce rule, immunodeficiency pattern, bilateral consolidation, IRIS)."
+  },
+  {
+   "card": "SI-22",
+   "field": "a",
+   "find": "\"b **Isoniazid, rifampicin, pyrazinamide.** Ethambutol does not.\"",
+   "replace": "\"b **Isoniazid, rifampicin, pyrazinamide.**\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (isoniazid most potent, ethambutol not bactericidal, aminoglycosides kill, idiosyncratic injury, rifampicin cholestatic pattern, stop and reintroduce rule, immunodeficiency pattern, bilateral consolidation, IRIS)."
+  },
+  {
+   "card": "SI-22",
+   "field": "a",
+   "find": "\"c **Idiosyncratic**: unpredictable, not dose-related, usually within 2 months. Can cause liver failure. Rifampicin instead raises **bilirubin and alkaline phosphatase**.\"",
+   "replace": "\"c **Idiosyncratic**: not dose-related, usually within 3 months. Rifampicin raises **bilirubin and alkaline phosphatase**.\"",
+   "severity": "unclear",
+   "source": "ATS 2006 statement on hepatotoxicity of antituberculosis therapy: most isoniazid hepatitis occurs within the first 3 months",
+   "reason": "\"Within 2 months\" was too narrow; also trimmed."
+  },
+  {
+   "card": "SI-22",
+   "field": "a",
+   "find": "\"d Jaundice, or ALT over 3 times normal with symptoms, or over 5 times without. **Stop all three.** If treatment cannot wait: ethambutol + a fluoroquinolone + an aminoglycoside.\"",
+   "replace": "\"d Jaundice, or ALT over 3 times normal with symptoms, 5 times without: **stop all three**.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (isoniazid most potent, ethambutol not bactericidal, aminoglycosides kill, idiosyncratic injury, rifampicin cholestatic pattern, stop and reintroduce rule, immunodeficiency pattern, bilateral consolidation, IRIS). The bridging regimen moves to the trap."
+  },
+  {
+   "card": "SI-22",
+   "field": "a",
+   "find": "\"e When ALT is under 2 times normal: **one drug at a time. Rifampicin first, then isoniazid**, then pyrazinamide only if the injury was mild.\"",
+   "replace": "\"e ALT under 2 times normal: **one at a time, rifampicin first, then isoniazid**.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (isoniazid most potent, ethambutol not bactericidal, aminoglycosides kill, idiosyncratic injury, rifampicin cholestatic pattern, stop and reintroduce rule, immunodeficiency pattern, bilateral consolidation, IRIS)."
+  },
+  {
+   "card": "SI-22",
+   "field": "a",
+   "find": "\"f Intact immunity: upper-lobe cavities. **Advanced immunodeficiency: lower-lobe shadows, hilar nodes, effusion, no cavity.**\"",
+   "replace": "\"f **Advanced immunodeficiency: lower-lobe shadows, hilar nodes, no cavity.**\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (isoniazid most potent, ethambutol not bactericidal, aminoglycosides kill, idiosyncratic injury, rifampicin cholestatic pattern, stop and reintroduce rule, immunodeficiency pattern, bilateral consolidation, IRIS)."
+  },
+  {
+   "card": "SI-22",
+   "field": "a",
+   "find": "\"g **Bilateral consolidation** predicts death better than cavities.\"",
+   "replace": "\"g **Bilateral consolidation** predicts death.\"",
+   "severity": "style",
+   "source": "Brief: qa answer at most about 90 words",
+   "reason": "Trimmed to the 90-word cap; tested facts kept (isoniazid most potent, ethambutol not bactericidal, aminoglycosides kill, idiosyncratic injury, rifampicin cholestatic pattern, stop and reintroduce rule, immunodeficiency pattern, bilateral consolidation, IRIS)."
+  },
+  {
+   "card": "SI-22",
+   "field": "trap.text",
+   "find": "Jaundice on four-drug treatment: the false statement was the one **refusing to bring rifampicin back alone and substitute a quinolone**. Sequential reintroduction, rifampicin first, is the rule.",
+   "replace": "Jaundice on four-drug treatment, asked for the false statement: DocT's keyed option is garbled. The rule it tests: **stop the three liver-toxic drugs, bridge with ethambutol + a quinolone + an aminoglycoside, then restart one at a time, rifampicin first**. Bilirubin and alkaline phosphatase rising alone point to rifampicin.",
+   "severity": "unclear",
+   "source": "ATS 2006 hepatotoxicity statement; ATS/CDC/IDSA 2016 TB treatment guideline; I7-L065 (no explanation, option D unreadable)",
+   "reason": "The draft sentence was as hard to parse as the option. States the rule and the two true options the stem offers."
+  },
+  {
+   "card": "SI-23",
+   "field": "trap.text",
+   "find": "'10 days' and '2 weeks' are not endocarditis courses for any organism here.",
+   "replace": "'10 days' and '2 weeks' are never courses for enterococcal endocarditis.",
+   "severity": "error",
+   "source": "AHA 2015: a 2-week penicillin or ceftriaxone + gentamicin course exists for uncomplicated, highly susceptible viridans streptococcal native-valve endocarditis",
+   "reason": "The blanket statement was wrong for viridans streptococci, the other organism on this card."
+  }
+ ],
+ "ok_cards": [
+  "SI-01",
+  "SI-02",
+  "SI-03",
+  "SI-05",
+  "SI-06",
+  "SI-08",
+  "SI-11",
+  "SI-12",
+  "SI-13",
+  "SI-20",
+  "SI-24",
+  "SI-25",
+  "SI-26",
+  "SI-27"
+ ],
+ "notes": "METHOD. All 27 cards, notes, cut list and coverage read against questions.json (134 items), cards.json and I1–I6 final.json. WebSearch returned link lists without page text and WebFetch was not used, so the guideline checks rest on my own knowledge of AHA 2015, ESC 2023 (Duke-ISCVID 2023), IDSA 2014 SSTI, AASLD/EASL SBP guidance, Sort 1999, STOP-IT 2015, WHO malaria guidelines, WHO/Indian dengue guidance, ATS 2006/2016 TB documents and INTREST 2023. Nothing found contradicts the draft's core rules.\nCROSS-SECTION. Every cited id exists in the final files with matching content: I1 BD-01, BD-03, BD-05, BD-06, BD-15, BD-23; I2 RS-02, RS-05, RS-07, RS-16, RS-17; I3 IU-01, IU-07, IU-09, IU-11, IU-18, IU-24; I4 PN-09; I6 IM-13, IM-16 (the draft's notes say I6 was read as a draft; both ids survive in I6/final.json unchanged in meaning). No contradiction with I1 BD-23 (abdomen about 4 days; complicated Staph. aureus 4–6 weeks), I3 IU-18 (10³ CFU/mL, change the catheter) or I6 IM-13/IM-16. One citation was over-reaching: SI-16 credited the empirical-drug rule to IU-18, which does not hold it (fixed). Waterhouse-Friderichsen is not in I6 final, so its row in SI-21 is not a duplicate.\nTHE 12 BANK KEYS. (1) L025/G021 viridans MIC 0.3 + CKD: draft rule correct (AHA 2015: ceftriaxone alone is a IIb option if susceptible; vancomycin for β-lactam intolerance). (2) L105 STOP-IT '3 days': correct to teach 4; trap advice reworded. (3) L057 HBO: correct, oxygen stops toxin production. (4) L059 'possible': key is defensible only because fever above 38°C is not documented (1 major + 2 minors); trap reasoning rewritten. (5) L104 four sets vs three: correct. (6) L095/L100 gas in the pelvis = emphysematous pyelitis: correct. (7) L067 vs L091: follow the key (posterior). (8) L001 MRSA: 'Staph. aureus (MRSA), CoNS' is right. (9) L049: correct to teach the immunity rule only. (10) L065: option unreadable; trap rewritten to state the ATS rule. (11) L063/L093 vs L006: both keys kept, acceptable. (12) L040 smallpox: cut is right.\nREAL NEET. No card or divider claims a real NEET item; 'not asked by real NEET-SS 2024–25' is correct (real_neet.json is empty). SI-10's source label '2025 Recall' is now marked as a DocT paper.\nTRAP SOURCES. Every 'from' checked against source, cohort_pct and your_result. All cohort 0/None items read 'cohort % not available'. One missing source added (SI-17, I7-L001 77%). No invented option splits. Naven's named picks come from the brief, not the data; the data hold only right/wrong/guessed.\nOPEN DATA ISSUE (not fixable here). I7-G005 (Group GT 1 Dec Q70) carries the Babesia stem, key and the same 65% as the library copy, with 'Naven: right (guessed)'; I7-G006 (Q71) carries the label 'Babesia' but a Hunt and Hess stem, with 'Naven: blank'. The writer cited only the library copy with no personal result; that is the safe choice and is left as is. If Q70 is confirmed as the Babesia item, the SI-21 'from' can read 'DocT Group GT 1 Dec Q70 · 65% right · Naven guessed it'.\nTRIMS. SI-17 1,122 → 1,046; SI-18 1,181 → 1,041; SI-21 1,108 → 1,045 characters of answer JSON. All five qa cards were over 90 words (121–137) and are now 83–90 counting the letter labels: SI-04, SI-09, SI-14, SI-19, SI-22. Dropped as untested: continuous bacteraemia, repeat TEE at 5–7 days, cefotaxime dose, SBP prophylaxis alternatives, bicarbonate threshold, quinine detail beyond one line, pyrazinamide in the restart order, upper-lobe cavity line. The three foundation cards (106–126 words) were left alone; the cap named qa answers.\nCONTENT ADDED. Scrub typhus: severe disease → doxycycline + azithromycin (INTREST, NEJM 2023, an Indian trial likely to be asked). Ebola: monoclonal antibodies for proven Zaire virus (one sentence in the SI-21 trap). Post-artesunate haemolysis: weekly haemoglobin for 4 weeks (onset 1–3 weeks).\nCHECKED AND LEFT. Enterococcus as the commonest organism after TAVI (Regueiro, JAMA 2016: enterococci about 25%, Staph. aureus about 24%); superantigen 'up to 1 in 5 T cells'; streptococcal toxic shock blood cultures positive in about 60% vs under 5% in staphylococcal; Runyon criteria; albumin doses and who gains; severe-malaria thresholds and artesunate dosing; dengue rates (they follow the Indian national guidance in CCM10, slightly higher than WHO 2009's 5–7 mL/kg/h for warning signs); Vibrio and Aeromonas regimens; anthrax; Babesia; liposomal amphotericin; ATS stop thresholds. Terms left unglossed as ordinary clinical vocabulary for a final-year resident: DIC, CKD, NSAID, ALT, proptosis, bullae. No mnemonics found. No answer goes beyond its stem."
+}
