@@ -162,3 +162,13 @@ He likes walking through it section by section by voice, so keep each section sh
 - Work in `/home/claude/hyresp/`. Commit to `tools/hy/revision/` in the repo; push with `git -c push.negotiate=true push`. Commit messages end with the session attribution lines.
 - The Claude project's document storage is **full**. Deliver files with SendUserFile and keep the master copies in the repo.
 - Send Naven each section's PDF as it finishes.
+
+## Status 6 Dec 2026, ~04:00 IST: DECK COMPLETE
+`tools/hy/revision/resp/Resp MV Revision.pdf` — 38 cluster cards in 6 sections (83 pages). Naven waived the section-1 pilot ("no need a pilot, write it") and asked for three changes from the voice review: an ARDS vs asthma vs COPD settings card (R4-05), an oxygen-targets card (R3-06), ECMO troubleshooting in two (R1-07/R1-08).
+- Evidence analysis: Claude Doc https://claude.ai/artifact/UzodAYa7Q4qzYNZ2YgoQxv · data in `resp/` (merged.json, cluster_map.json, real_neet.json).
+- Pipeline: `resp/BRIEF.md` (reusable writer brief for any studied system) → `FACTCHECK.md` → `REPLAY.md` → `FRONTS.md` (front-tightening pass) → `assemble.py` + `revision/render.py` (R0–R6 blues, anchor box, "N to recall" chip).
+- Splits beyond the 34 planned: prone on its own card (R1-03), NIV stop/contraindications (R3-03), obstructive grades/inhalers/pregnancy (R4-02), non-cardiogenic oedema in two (R6-05/R6-06). IDs renumbered sequentially (`id_renumber.json`).
+- Blind replay vs keys: R1 103/105, R2 89/90, R3 67/68 after fixes, R4 42/43, R5 86/86, R6 121/122 — every remaining miss is a DocT key the card overrules and names.
+- Neighbour check: first pass showed fronts cued only the headline items; every front was rewritten so each back item has a cue and a bracketed count; re-check: 96.5% of back items cued (332/344).
+- Timer: `timer/` and `test/timer/` have a "Load Revision Resp & MV (38)" preset (R1–R6).
+- Lesson for the next system: write fronts item-complete from the start (FRONTS.md rules into BRIEF.md), and expect 25–50 items per cluster card.

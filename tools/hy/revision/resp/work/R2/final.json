@@ -1,0 +1,378 @@
+{
+ "section": {
+  "code": "R2",
+  "title": "Reading the ventilator",
+  "short": "Reading the ventilator",
+  "why_here": "Ventilator graphics and mechanics gave 15 real NEET-SS items across 2024 and 2025: auto-PEEP three times in one paper, capnography three times, mode scalars three times. The frame is solid, and Naven lost none of these in the DocT papers. HT lost two (auto-PEEP mechanism; PEEP in cardiogenic oedema) and guessed five (plateau = alveolar pressure, oesophageal balloon, PAV+, HFOV gas transport, APRV T-low). The zone scan added a borrowed auto-PEEP fix and an asynchrony list that stopped at trigger types.",
+  "inside": [
+   "Pressures and compliance",
+   "Auto-PEEP: cause, sign, fix",
+   "Modes from their scalars",
+   "Rescue and smart modes",
+   "Asynchrony: trigger · flow · cycle",
+   "PEEP and the heart",
+   "Capnography"
+  ],
+  "facts_line": "15 real NEET items · 91 library questions · 7 answers lost or guessed · 7 cards"
+ },
+ "blocks": [
+  {
+   "title": "Mechanics",
+   "cards": [
+    {
+     "id": "R2-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Pressures and compliance",
+     "count": 28,
+     "anchor": "Peak pressure both pushes gas through the airways and holds the lung inflated; stop the flow and only the holding (elastic) part is left.",
+     "q": "Say every formula and number before you flip.\na Peak, plateau, peak minus plateau: what each reflects (3)\nb Static and dynamic compliance: formula, what each includes, which is lower; what is needed to split lung from chest wall\nc Peak rises alone, gap same: problem and causes (3); both rise together: problem and causes (3)\nd Time constant: formula, % emptied at 1 and at 3, where it is long\ne Transpulmonary pressure: formula, end-expiratory and end-inspiratory targets, meaning of a negative value\nf Beak, open flow-volume loop, scooped limb: meaning and fix (3)\ng Pressure control: two ways VT rises at the same settings (2)",
+     "a": [
+      "a **Peak** = resistive + elastic pressure. **Plateau** (inspiratory hold, no flow) = **alveolar pressure**; depends only on **compliance**. **Peak − plateau** = transairway pressure (**Paw − Palv**) = **resistance**.",
+      "b **Static** = VT ÷ (**plateau − PEEP**): lung + chest wall. **Dynamic** = VT ÷ (**peak − PEEP**): adds airway resistance, so **dynamic is lower**. Lung and chest wall cannot be split without oesophageal pressure.",
+      "c **Peak up, plateau same** = **resistance**: bronchospasm, secretions, kinked tube. **Both up, gap same** = **compliance**: ARDS, oedema, pneumothorax.",
+      "d **Resistance × compliance** (20 × 0.05 L = 1 s). **1** empties **63%**; **3** empty **95%**. Long in COPD.",
+      "e **Paw − Pes**. End-expiration: **0 to +5** (negative = collapse, raise PEEP). End-inspiration: **below 20–25**.",
+      "f Pressure–volume **beak** = **overdistension**: cut VT or driving pressure. Flow–volume loop **not closing** = **leak**. **Scooped** expiratory limb = obstruction (bronchitis, COPD).",
+      "g Lower resistance (bronchodilator) or higher compliance."
+     ],
+     "why": "Dynamic compliance uses peak pressure, which contains the resistive part; so it is always the lower one and falls alone when airways narrow.",
+     "trap": {
+      "text": "Alveolar pressure on an inspiratory hold is the **plateau itself (24)**. Plateau minus PEEP (18) is the driving pressure; peak (32) still contains resistance.",
+      "from": "DocT GT9 Q72 · HT guessed"
+     },
+     "plus": false
+    },
+    {
+     "id": "R2-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Auto-PEEP: cause, sign, fix",
+     "count": 27,
+     "anchor": "The next breath starts before the lung has emptied, so gas and pressure stay trapped in the alveoli at end-expiration.",
+     "q": "Say the whole set before you flip.\na The cause in two words; three producers, with the minute-ventilation threshold (3)\nb Two ways to see it; how to read the hold value with and without set PEEP; when the hold is valid\nc What it does (5); what changes in pressure control versus volume control\nd Fix in the passive patient (4)\ne Fix in the triggering patient: what, how much, what it cuts and does not cut\nf Sudden hypotension: first move; DocT alarm level for auto-PEEP\ng Exam asks 'mechanism': the answer, and what is only the result",
+     "a": [
+      "a **Incomplete exhalation** (gas trapping = **dynamic hyperinflation**): expiratory time too short for the time constant. Seen with **obstruction** (COPD, asthma; not fibrosis), **high rate**, minute ventilation **above 20 L/min**.",
+      "b Flow–time: **expiratory flow has not reached zero** when the next breath starts. **End-expiratory hold**: airway pressure rises above set PEEP; the rise is the auto-PEEP (no set PEEP, hold shows 8 = auto-PEEP 8; with set PEEP subtract it). Valid only in a passive patient.",
+      "c **Hypotension** (venous return falls); falsely **high wedge pressure**; **missed triggers**; barotrauma; in pressure control **VT falls**, in volume control plateau rises.",
+      "d **Lower the rate** (most effective), lower VT, **shorten inspiration** (higher flow), bronchodilator. All lengthen expiration.",
+      "e **External PEEP at about 80% of auto-PEEP**: for the flow-limited COPD patient; it cuts the trigger load, not the trapping.",
+      "f **Disconnect** from the circuit and let the chest empty.",
+      "g Mechanism asked: answer **insufficient expiratory time**; raised FRC is only the result.",
+      "- DocT classes auto-PEEP as a **Level 3** ventilator alarm."
+     ],
+     "why": "External PEEP only moves the trigger threshold closer to the trapped pressure; a passive patient makes no trigger effort, so it gives nothing and may add pressure.",
+     "trap": {
+      "text": "Borrowed rule: external PEEP at **80% of auto-PEEP** is for the *breathing* COPD patient's trigger work. The passive hypotensive asthmatic needs a **lower rate and longer expiratory time** (disconnect if crashing).",
+      "from": "Zone scan 13 Nov · used 80% rule for a passive asthmatic; DocT GT8 Q37 · HT picked 'increased FRC alone'"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Modes",
+   "cards": [
+    {
+     "id": "R2-03",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Modes from their scalars",
+     "count": 27,
+     "anchor": "A breath is defined by what the ventilator fixes; whatever it does not fix must vary with the lung, and that is what the scalar shows.",
+     "q": "Say each row: what is set, scalar shape, what varies, what ends the breath, plus the extras; and which three modes share decelerating flow.\na Volume control: and the risk of a large fixed VT\nb Pressure control: how to get more VT; what it limits\nc PRVC: what pressure does breath to breath; DocT key wording\nd Pressure support: trigger, cycle threshold\ne Rise time: what it sets, two things it is not\nf Unassisted spontaneous breath: flow shape",
+     "a": {
+      "cols": [
+       "",
+       "Set",
+       "Scalars",
+       "Varies · ends by"
+      ],
+      "same": "Pressure-targeted breaths (pressure control, PRVC, pressure support) all show **decelerating flow**.",
+      "rows": [
+       [
+        "Volume control",
+        "**VT and flow**",
+        "**Square flow**; pressure climbs to a peak",
+        "**Pressure** varies. Volume-cycled. A large fixed VT overdistends: **volutrauma**"
+       ],
+       [
+        "Pressure control",
+        "**Inspiratory pressure**, inspiratory time",
+        "**Square pressure, decelerating flow**",
+        "**VT** varies with compliance and resistance. **Time**-cycled. More VT: **raise inspiratory pressure**. Limits peak pressure"
+       ],
+       [
+        "PRVC",
+        "**Target VT**",
+        "As pressure control; pressure level shifts breath to breath",
+        "Pressure adapts to compliance: lowest that gives the VT. Time-cycled"
+       ],
+       [
+        "Pressure support",
+        "Pressure above PEEP; no rate",
+        "Decelerating flow; every breath patient-triggered",
+        "VT varies. **Flow**-cycled at about **25% of peak flow**"
+       ],
+       [
+        "Rise time",
+        "Pressure breaths only",
+        "Slope of the pressure upstroke",
+        "**Time to reach the set inspiratory pressure**; not the inspiratory time, not cycling"
+       ],
+       [
+        "Spontaneous, unassisted",
+        "Nothing",
+        "**Sine** flow",
+        ""
+       ]
+      ]
+     },
+     "why": "Rise time only sets how fast the target pressure is reached; when the breath ends is a separate setting (time or flow), which is why the two get mixed up.",
+     "trap": {
+      "text": "PRVC never uses a fixed pressure. The **VT is set** and the pressure is re-adjusted each breath; DocT's keyed option reads 'combines volume-controlled ventilation with pressure support, adjusting pressure to deliver a set tidal volume'; it marks 'delivers a fixed tidal volume' wrong.",
+      "from": "DocT Mechanical Ventilation (PRVC key feature) · 58% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "R2-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Rescue and smart modes",
+     "count": 44,
+     "anchor": "Three of these hold the lung open for longer (APRV, inverse ratio, HFOV); three hand the adjusting to the patient's effort or a closed loop (NAVA, PAV+, ASV).",
+     "q": "Name all six and say each one's points before you flip.\na APRV: what it is (2), which part oxygenates, which clears CO2, T-low endpoint and why\nb Inverse ratio: definition, gain (2), costs (3), DocT Recall key error on mean airway pressure\nc NAVA: signal, sensor, three jobs of the signal (3), two advantages (2)\nd PAV+: measures (2), delivers in proportion to (2), what you set, who sets VT; what NAVA and PAV+ both spare versus pressure support\ne ASV: what you set (3), safety cap, advantages (3)\nf HFOV: VT, rate, gas transport (2), expiration, CO2 control, two trials and results (2), jet idea",
+     "a": [
+      "a **High CPAP (P-high)** with brief **releases** to P-low; spontaneous breathing throughout. P-high and T-high **oxygenate**; the **release clears CO2**. End T-low at **50–75% of peak expiratory flow**: **intentional auto-PEEP** prevents derecruitment.",
+      "b **I:E above 1:1**. **Mean airway pressure up**, oxygenation up. Costs: **auto-PEEP, venous return down**, deep sedation.",
+      "c **Diaphragm electrical activity (EAdi)** from **nasogastric-tube electrodes** triggers, sizes and cycles the breath. No pneumatic delay; works **despite leaks**.",
+      "d Measures **resistance and elastance**; gives pressure in proportion to **flow and volume**. Set **% support**; the patient still decides VT.",
+      "- NAVA and PAV+ versus pressure support: proportional, so the **diaphragm keeps working**.",
+      "e Set **%MinVol**, PEEP, FiO2. **Pmax** caps VT. Works in passive patients and weans itself: **fewer clinician interventions**.",
+      "f VT **1–2 mL/kg**, below dead space, at **3–15 Hz**. **Taylor dispersion and pendelluft**, not bulk flow; expiration active. **Lower** frequency clears more CO2. **OSCAR: no benefit** (OSCILLATE: harm). Jet ventilation: same small-VT idea.",
+      "- DocT Recall paper keys 'inverse ratio decreases mean airway pressure': a key error."
+     ],
+     "why": "If T-low let flow fall to zero the lung would empty to P-low and collapse; the release is cut short to trap gas on purpose.",
+     "trap": {
+      "text": "T-low is not set long enough for flow to reach zero and 'complete CO2 removal'. End it at **50–75% of peak expiratory flow**, usually under 1 second.",
+      "from": "DocT GT9 Q62 · HT guessed"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Patient, heart and CO2",
+   "cards": [
+    {
+     "id": "R2-05",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Asynchrony: trigger · flow · cycle",
+     "count": 28,
+     "anchor": "The machine can mismatch the patient at three moments: when the breath starts, while gas is flowing, and when the breath should stop.",
+     "q": "Say all three columns before you flip.\na The seven types in their groups (4 · 1 · 2); which is commonest\nb Looks like: ineffective effort, auto-trigger, flow starvation, delayed cycling, premature cycling (5)\nc Cause: ineffective (2), auto-trigger, reverse trigger, flow starvation, delayed cycling (2), leak in pressure support\nd Fix: trigger (4), flow (2), delayed cycling (setting and range), leak\ne Order of fixes; last resort and its duration",
+     "a": {
+      "cols": [
+       "",
+       "Trigger",
+       "Flow",
+       "Cycle"
+      ],
+      "same": "Fix settings first, then sedation. Last resort: **neuromuscular block, short course 24–48 h**.",
+      "rows": [
+       [
+        "Types",
+        "**Ineffective effort** (commonest), **auto-trigger**, **double** trigger, **reverse** trigger",
+        "**Flow starvation**",
+        "**Premature** and **delayed** cycling"
+       ],
+       [
+        "Looks like",
+        "Visible effort, **no breath**; late pressure dip. Auto-trigger: breaths with no effort",
+        "**Concave (scooped) pressure** trace in volume control",
+        "Delayed: pressure spike at end-inspiration. Premature: double trigger"
+       ],
+       [
+        "Cause",
+        "Ineffective: **auto-PEEP** (COPD), too much support. Auto: leak. Reverse: deep sedation",
+        "Set flow below demand",
+        "Delayed: COPD (flow decays slowly). Large **leak** in pressure support: flow never reaches threshold"
+       ],
+       [
+        "Fix",
+        "**Lower VT** or support, longer expiration, external PEEP, **flow trigger**",
+        "**Raise flow**, or pressure control",
+        "Delayed: **raise expiratory trigger to 40–70%** of peak flow. Leak: **maximum inspiratory time** ends the breath"
+       ]
+      ]
+     },
+     "why": "With auto-PEEP the effort is spent cancelling trapped pressure before the sensor sees anything, so DocT keys lower VT, not a more sensitive trigger.",
+     "trap": {
+      "text": "Asked to classify asynchrony, the answer stopped at the trigger types. The set is **trigger, flow and cycle**: flow starvation and premature/delayed cycling complete it.",
+      "from": "Zone scan 13 Nov · flow and cycle missing"
+     },
+     "plus": false
+    },
+    {
+     "id": "R2-06",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "PEEP and the heart",
+     "count": 22,
+     "anchor": "PEEP raises the pressure around the heart and inside the alveoli: less blood returns, lung vessels are squeezed, and the left ventricle is helped to empty.",
+     "q": "Say the whole set before you flip.\na The four ventricular effects: preload and afterload, right and left (4)\nb Who gains (2) and the DocT-keyed benefit; who loses (3)\nc Pulmonary vascular resistance against lung volume: where lowest, what positive pressure does and how\nd Why urine output falls on high PEEP (3)\ne Raised intra-abdominal pressure: four effects (4); the DocT keys on PEEP level and on VT",
+     "a": [
+      "a **RV preload down** (venous return falls). **RV afterload up** (alveolar vessels squeezed). **LV preload down**. **LV afterload down** (lower transmural pressure).",
+      "b Gains: **LV failure, cardiogenic oedema**; congestion clears and stroke volume can rise. DocT keys **reduced LV preload**; afterload falls too. Loses: **RV dysfunction, pulmonary hypertension, hypovolaemia**; output and blood pressure fall.",
+      "c Lowest at **FRC**; rises above and below it. **Positive-pressure ventilation raises it** by squeezing alveolar capillaries.",
+      "d Even with output restored, renal flow shifts to **juxtamedullary nephrons**, which retain salt and water. Also **ADH up** and **ANP down**.",
+      "e **Airway pressures up** (compliance down), cardiac output down, intracranial pressure up, visceral and renal perfusion down. DocT keys **PEEP at the lowest tolerable level**; not a bigger VT."
+     ],
+     "why": "Afterload is the pressure across the ventricular wall; raising the pressure outside the LV leaves the wall less to push against.",
+     "trap": {
+      "text": "PEEP in cardiogenic oedema does not raise LV afterload; it **lowers** it. The keyed benefit is **reduced LV preload**.",
+      "from": "DocT GT7 Q43 · HT picked 'increased LV afterload'"
+     },
+     "plus": false
+    },
+    {
+     "id": "R2-07",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Capnography",
+     "count": 37,
+     "anchor": "CO2 reaches the sensor only if cells make it, blood carries it to the lung and a breath carries it out; the trace shows which link has failed.",
+     "q": "Say the whole set before you flip.\na Four capnogram phases and the gas in each (4); which point is ETCO2\nb Five abnormal traces and meanings (5); sudden zero: three causes (3)\nc What sets ETCO2 (3); causes of a fall (4) and rise (3); what does not lower it\nd Arterial to end-tidal gap: normal, what widens it, two examples\ne Confirming the tube: definitive test, what X-ray adds, DocT key if capnography is unavailable\nf CPR: number for 'improve compressions', number and pattern for ROSC\ng Mainstream versus sidestream: sensor site and delay (4)",
+     "a": [
+      "a **I** inspiratory baseline: dead-space gas, no CO2. **II** upstroke: dead-space and alveolar gas mix. **III** **alveolar plateau**: uniform alveolar gas; its end is ETCO2. **0** inspiratory downstroke.",
+      "b **Shark fin** = **obstruction** (bronchospasm, kinked tube). **Curare cleft** = spontaneous effort, block wearing off. **Cardiogenic oscillations** = heartbeat ripples. **Rising baseline** = rebreathing. **Sudden zero** = disconnection, oesophagus or arrest.",
+      "c **CO2 production, pulmonary blood flow, alveolar ventilation**. Falls: low output, haemorrhage, embolism, leak. Rises: hypoventilation, fever, ROSC. Obstruction does not lower it.",
+      "d **2–5 mmHg**; widens with **dead space** (embolism, low output).",
+      "e **Waveform capnography** is definitive. X-ray shows **depth** only. DocT keys X-ray when capnography is not an option.",
+      "f **Below 10** or falling: **improve compressions**. Sudden sustained rise, typically to **40 or more** = ROSC.",
+      "g Mainstream: sensor at the airway, **no delay**. Sidestream: sampling line, delayed."
+     ],
+     "why": "During CPR ventilation is fixed, so end-tidal CO2 follows pulmonary blood flow alone: it measures compression quality.",
+     "trap": null,
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "DT1334892": "R2-04",
+  "DT1334897": "R2-03",
+  "DT1334900": "R2-04",
+  "DT1334908": "R2-04",
+  "TS326403": "R2-04",
+  "TS326412": "R2-05",
+  "TS326430": "R2-04",
+  "TS326446": "R2-05",
+  "TS326468": "R2-07",
+  "TS326474": "R2-04",
+  "TS347011": "R2-04",
+  "TS347019": "R2-01",
+  "TS298280": "R2-02",
+  "TS298321": "R2-04",
+  "DT1334930": "R2-03",
+  "DT1334931": "R2-04",
+  "DT1334932": "R2-04",
+  "DT1334933": "R2-03",
+  "DT1334934": "R2-04",
+  "DT1334935": "R2-03",
+  "DT1334940": "R2-03",
+  "DT1334941": "R2-03",
+  "DT1334942": "R2-03",
+  "DT1334943": "R2-04",
+  "DT1334944": "R2-03",
+  "DT1334946": "R2-03",
+  "DT1334947": "R2-04",
+  "DT1334948": "R2-03",
+  "DT1334949": "R2-02",
+  "DT1334950": "R2-01",
+  "DT1334951": "R2-02",
+  "DT1334954": "R2-01",
+  "DT1334956": "R2-06",
+  "DT1334957": "R2-05",
+  "DT1334959": "R2-04",
+  "TS300889": "R2-07",
+  "TS304999": "R2-04",
+  "TS317856": "R2-07",
+  "TS322232": "R2-01",
+  "TS322280": "R2-07",
+  "TS408216": "R2-03",
+  "TS411697": "R2-07",
+  "TS411805": "R2-01",
+  "TS411946": "R2-01",
+  "TS411955": "R2-04",
+  "TS411965": "R2-05",
+  "TS411986": "R2-03",
+  "TS334145": "R2-06",
+  "TS340654": "R2-01",
+  "TS340682": "R2-04",
+  "TS384789": "R2-07",
+  "TS384908": "R2-01",
+  "TS384911": "R2-07",
+  "TS384912": "R2-03",
+  "TS384915": "R2-06",
+  "TS384923": "R2-01",
+  "TS384927": "R2-07",
+  "TS384929": "R2-07",
+  "TS384943": "R2-03",
+  "TS424549": "R2-04",
+  "TS424553": "R2-04",
+  "TS424552": "R2-01",
+  "TS424551": "R2-04",
+  "TS424547": "R2-04",
+  "TS424530": "R2-01",
+  "TS436678": "R2-05",
+  "TS436661": "R2-01",
+  "TS436662": "R2-07",
+  "TS436667": "R2-06",
+  "TS436674": "R2-06",
+  "TS436677": "R2-02",
+  "TS436658": "R2-02",
+  "TS436693": "cut",
+  "TS436710": "R2-07",
+  "TS436634": "R2-05",
+  "TS436635": "R2-04",
+  "TS454607": "R2-06",
+  "TS454608": "R2-01",
+  "TS454602": "R2-01",
+  "TS454604": "R2-04",
+  "TS461151": "R2-05",
+  "TS470185": "R2-05",
+  "TS470186": "R2-04",
+  "TS470187": "R2-02",
+  "TS469347": "R2-07",
+  "TS445823": "R2-02",
+  "TS445822": "R2-03",
+  "TS445761": "R2-02",
+  "TS262467": "R2-05",
+  "DT1334980": "R2-01",
+  "DT1335397": "R2-06"
+ },
+ "real_coverage": {
+  "2024 M2-Q6": "R2-04",
+  "2024 M2-Q7": "R2-03",
+  "2024 M2-Q8": "R2-02",
+  "2024 M2-Q9": "R2-02",
+  "2024 M2-Q10": "R2-02",
+  "2024 M2-Q14": "R2-04",
+  "2024 M2-Q15": "R2-06",
+  "2024 M2-Q17": "R2-07",
+  "2025 M1-Q8": "R2-07",
+  "2025 M2-Q1": "R2-01",
+  "2025 M2-Q3": "R2-01",
+  "2025 M2-Q7": "R2-07",
+  "2025 M2-Q8": "R2-04",
+  "2025 M2-Q15": "R2-03",
+  "2025 M2-Q16": "R2-03"
+ },
+ "cut": [
+  "TS436693: negative-pressure ventilation (iron lung, cuirass) works by an external thoracic vacuum — single ask, historical, belongs to no cluster on this card"
+ ],
+ "notes": "Bank keys overruled or qualified. (1) TS411955 (DocT 2025 Recall paper, IRV): printed key is A 'decreases mean airway pressure'; DocT's own explanation and real NEET 2025 M2-Q8 say IRV increases mean airway pressure and oxygenation. Card R2-04 teaches 'increases' and names the key error. (2) TS411697 (ETT placement): DocT keys chest radiograph because waveform capnography is not among the options; real NEET 2025 M1-Q8 and DAS 2018 make waveform capnography definitive. R2-07 teaches capnography as definitive, X-ray for depth, and names the DocT key. (3) TS424551 (APRV T-low): DocT keys 50–75% of peak expiratory flow; common teaching and CLUSTERS.md say 75%. Card gives 50–75% so both are recognised. (4) DT1335397 (intra-abdominal hypertension): DocT keys 'reduce PEEP to lowest tolerable level'; WSACS 2013 gives no PEEP recommendation and some practice matches PEEP to abdominal pressure. Card labels it as the DocT key. (5) TS454607/TS436674: DocT keys reduced LV preload as the benefit of PEEP in cardiogenic oedema; card adds that LV afterload also falls (real NEET 2024 M2-Q15). (6) TS411946: DocT says beaking needs 'reduction in tidal volume or PEEP'; card follows the real NEET item (cut VT / driving pressure). (7) TS322280: DocT keys phase I as 'inspiratory baseline'; card keeps that label and adds that it is CO2-free dead-space gas (matches the volumetric phase I question TS384927). (8) DT1334957 vs TS262467: for ineffective triggering from auto-PEEP DocT keys 'switch to flow triggering' in one item and 'lower tidal volume' (over 'lower trigger threshold') in another; both are in the Fix cell of R2-05. Placement: TS326430 (proportional modes preserve the diaphragm vs PSV) sits in cluster R2-03 but is answered on R2-04, where NAVA and PAV+ live. Format: the brief caps compare tables at 4 columns, so R2-03 is transposed (modes as rows; set / scalars / varies-and-ends as columns) to hold VC, PC, PRVC, PSV and rise time. Data: cohort_pct = 0 on many GT items was treated as 'not available', never quoted. ETCO2 'which does not influence' (real 2024 M2-Q17): the recalled options are not in the inputs, so the card lists the three determinants rather than guessing the exception. ROSC figure of about 40 mmHg and gap 2–5 mmHg are standard teaching (old card ABG-06 prints 3–5). Alarm Level 3 for auto-PEEP (TS436658) is kept as a one-line bullet on R2-02. Density: R2-04 holds six modes and 24 questions and sits at the cap (1,279 characters); it is the densest card. If it reads slow, split into R2-04a 'Holding the lung open: APRV, inverse ratio, HFOV' and R2-04b 'Effort-led and closed-loop: NAVA, PAV+, ASV'."
+}

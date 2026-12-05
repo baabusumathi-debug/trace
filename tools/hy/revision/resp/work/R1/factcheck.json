@@ -1,0 +1,136 @@
+{
+ "verdict": "pass with fixes",
+ "fixes": [
+  {
+   "card": "SECTION",
+   "field": "section.facts_line",
+   "find": "10 answers lost and 8 guessed",
+   "replace": "10 answers lost and 7 guessed right",
+   "severity": "error",
+   "source": "questions.json your_result",
+   "reason": "your_result holds 10 wrong answers (HT 8, Naven 2) and 7 right-but-guessed (DT1334905, LB603607, TS424319, TS424314, TS454612, TS454596, TS461140). 8 does not match any count (5 of the 10 wrong were also guesses)."
+  },
+  {
+   "card": "R1-03",
+   "field": "a",
+   "find": "**Steroids** early: better oxygenation, compliance, ventilator-free days; no survival gain when late. **Never start after day 14.**",
+   "replace": "**Steroids** early: better oxygenation, compliance, ventilator-free days (DEXA-ARDS: 60-day mortality **21% vs 36%**). Started after day 7 (ARDSNet): more ventilator- and shock-free days, **no survival gain**, more weakness. **Never start after day 14** (mortality rises).",
+   "severity": "outdated",
+   "source": "DEXA-ARDS (Villar, Lancet Respir Med 2020); ARDSNet LaSRS (Steinberg, NEJM 2006); ATS 2024 and SCCM 2024 conditional recommendation for steroids in ARDS",
+   "reason": "As written the line reads as if steroids never improve survival. Early dexamethasone (20 mg x5 d then 10 mg x5 d) cut 60-day mortality 36% -> 21% and added 4.8 ventilator-free days; the 'no survival gain' and 'harm after day 14' results belong to the late-ARDS ARDSNet trial that TS326490 asks about."
+  },
+  {
+   "card": "R1-03",
+   "field": "a",
+   "find": "**Prone** at P/F **<150**, early (**≤48 h**)",
+   "replace": "**Prone** at P/F **<150** (on FiO2 **≥0.6**, PEEP **≥5**), early (**≤36–48 h**)",
+   "severity": "unclear",
+   "source": "PROSEVA (Guérin, NEJM 2013); TS270327 explanation; old card",
+   "reason": "PROSEVA entry was P/F <150 with FiO2 >=0.6, PEEP >=5, VT 6 mL/kg, within 36 h of intubation after 12–24 h stabilisation. The FiO2/PEEP conditions are in the TS270327 explanation and are a standard stem detail; DocT text says 48 h, the trial says 36 h."
+  },
+  {
+   "card": "R1-03",
+   "field": "a",
+   "find": "PROSEVA: mortality",
+   "replace": "PROSEVA: 28-day mortality",
+   "severity": "unclear",
+   "source": "PROSEVA",
+   "reason": "16.0% vs 32.8% is the 28-day figure (90-day 23.6% vs 41.0%); an MCQ can offer both pairs."
+  },
+  {
+   "card": "R1-03",
+   "field": "q",
+   "find": "b Prone: threshold, timing, hours, trial, how it works, contraindication, complications\n",
+   "replace": "b Prone: threshold, timing, hours, trial, how it works, contraindication, complications, what not to do while prone\n",
+   "severity": "style",
+   "source": "FACTCHECK brief: every item in a is asked by q",
+   "reason": "The answer carries 'No recruitment manoeuvres while prone' (real 2025 M2-Q17) but the front never asks for it, so it is the item that will drop."
+  },
+  {
+   "card": "R1-03",
+   "field": "q",
+   "find": "d Recruitment: method, evidence, what to do if BP or SpO2 falls",
+   "replace": "d Recruitment: method, evidence, what to do if BP or SpO2 falls, suction rule",
+   "severity": "style",
+   "source": "FACTCHECK brief",
+   "reason": "Closed-suction rule (PEEP >10 or FiO2 >0.6) is in the answer but not asked on the front."
+  },
+  {
+   "card": "R1-04",
+   "field": "a",
+   "find": "b **Paralysis and prone first.** Prone impossible (unstable spine, chest wounds) → straight to ECMO.",
+   "replace": "b **Paralysis and prone first.** Prone impossible (unstable spine, chest wounds) → straight to ECMO. DocT keys **ECMO over prone** when the stem already says 'refractory despite optimal lung-protective ventilation' (no P/F given).",
+   "severity": "unclear",
+   "source": "DT1334896 (key C, ECMO, with prone as option D); real 2025 M2-Q25; BRIEF rule 'name the key'",
+   "reason": "Writer is right to teach prone first (ESICM 2023, ATS 2024, EOLIA entry required optimisation incl. prone), but the overruled key is only in notes, not on the card. They will meet this stem again in GT4 and need to recognise it."
+  },
+  {
+   "card": "R1-04",
+   "field": "a",
+   "find": "DocT stems key 'P/F **<100**' when 80 is not offered.",
+   "replace": "DocT stems key 'P/F **<100**' (older ELSO: <100 on FiO2 >0.9, Murray 3–4) when 80 is not offered.",
+   "severity": "unclear",
+   "source": "ELSO adult respiratory failure guideline v1.4 (2017) vs ELSO 2021 / EOLIA",
+   "reason": "The <100 key is not random: it is the pre-2021 ELSO 'indicated' threshold (80% predicted mortality). Naming where it comes from lets them pick <80 when offered and <100 when not. Writer's choice of <80 as the taught number is correct."
+  },
+  {
+   "card": "R1-04",
+   "field": "a",
+   "find": "ventilated at high settings **>7 days**; cannot anticoagulate.",
+   "replace": "ventilated at high settings (plateau >30, FiO2 >0.9) **>7 days** (relative); cannot anticoagulate (relative).",
+   "severity": "unclear",
+   "source": "ELSO 2021 VV guideline; DT1334895 explanation",
+   "reason": "ELSO lists these as relative contraindications and defines 'high settings'; only irreversible disease with no transplant option or futile multi-organ failure excludes outright. A 'which is absolute' stem would otherwise be lost."
+  },
+  {
+   "card": "R1-01",
+   "field": "a",
+   "find": "to about **80**, pH **≥7.20–7.25**.",
+   "replace": "to about **80**, pH kept **≥7.20** (ARDSNet raises VT or gives bicarbonate only below **7.15**).",
+   "severity": "unclear",
+   "source": "ARDSNet protocol card; old card ARDS bank line (pH ≥7.20)",
+   "reason": "A floor cannot be a range. Common teaching and the bank line give 7.20; the ARDSNet protocol's only hard number is 7.15 (at rate 35: VT may rise 1 mL/kg, bicarbonate allowed). Both numbers are askable."
+  },
+  {
+   "card": "R1-01",
+   "field": "q",
+   "find": "f Permissive hypercapnia: speed, ceiling, contraindications (2)",
+   "replace": "f Permissive hypercapnia: speed, ceiling, pH floor, contraindications (2)",
+   "severity": "style",
+   "source": "FACTCHECK brief",
+   "reason": "pH floor is in the answer but not asked on the front."
+  },
+  {
+   "card": "R1-06",
+   "field": "a",
+   "find": "Platelets fall >50% around day 4, white clot",
+   "replace": "Platelets fall >50% on day 5–10 (DocT stem: day 4), white clot",
+   "severity": "unclear",
+   "source": "ASH 2018 HIT guideline (4Ts score); TS424321",
+   "reason": "Typical HIT onset is day 5–10 of heparin (earlier only with heparin exposure in the last 30–100 days). 'Day 4' is the stem's number, not the rule."
+  },
+  {
+   "card": "R1-06",
+   "field": "a",
+   "find": "**HIT**: stop heparin, **bivalirudin**.",
+   "replace": "**HIT**: stop all heparin, **bivalirudin** (argatroban equally valid; DocT keys bivalirudin).",
+   "severity": "unclear",
+   "source": "ELSO anticoagulation guideline 2021; ASH 2018; TS424321 (argatroban is distractor C)",
+   "reason": "Argatroban is a guideline-approved HIT agent and is the listed distractor; the card should say why bivalirudin is the keyed pick rather than leave argatroban looking wrong. Writer flagged this in notes only."
+  },
+  {
+   "card": "R1-07",
+   "field": "a",
+   "find": "for long-term comfort, never femoral.",
+   "replace": "for long-term comfort, not femoral.",
+   "severity": "style",
+   "source": "ELSO Red Book 6th ed. (TS454598 explanation)",
+   "reason": "'Never' overstates: the bicaval/cavo-atrial dual-lumen cannula is an upper-body device, but femoral dual-lumen designs exist. 'Not femoral' decides the question without a false absolute."
+  }
+ ],
+ "ok_cards": [
+  "R1-02",
+  "R1-05"
+ ],
+ "notes": "Verdict basis: all seven cards checked line by line against ARDSNet, Berlin 2012, the 2023 global definition, PROSEVA, ROSE/ACURASYS, ART, OSCAR/OSCILLATE, FACTT, DEXA-ARDS/LaSRS, EOLIA, CESAR, ELSO 2021 and ESC 2019 (from knowledge and the old cards; no web lookup was needed). No wrong clinical number was found. 14 fixes: 1 error (section count), 1 outdated (steroids), 8 unclear, 4 style.\n\nVERIFIED CORRECT (no change): VT 6 mL/kg PBW, range 4–8; ARMA 6 vs 12, 31% vs 40%; Pplat <=30 with VT cut to floor 4; driving pressure = Pplat − PEEP, <15; rate <=35; pH goal 7.30–7.45; SpO2 88–95 / PaO2 55–80; PaCO2 rise <=10 mmHg/h to ~80; contraindications raised ICP and severe PH/RV failure; Berlin timing, imaging, origin, grades (201–300 / 101–200 / <=100 on PEEP >=5; 200 = moderate, 100 = severe); 2023 global additions (HFNO >=30 L/min, SpO2/FiO2 <=315 with SpO2 <=97%, lung ultrasound, no device in resource-limited settings); subphenotypes; PROSEVA 16% vs 33% (28-day), >=16 h; ROSE no benefit; ART harm; OSCILLATE harm; FACTT more ventilator-free days, no mortality change; EOLIA <50 for 3 h / <80 for 6 h / pH <7.25 with PaCO2 >=60 for 6 h, 35% vs 46%, P 0.09, stopped early, 28% crossover; CESAR 63% vs 47% and that it tested referral; Gibbon 1953, Hill 1972; ELSO rest settings 25/15, rate 5, FiO2 0.5; flow -> O2 (>=60% of cardiac output; 4 of 6 L/min gives ~88–90%), sweep -> CO2; recirculation, chugging, gas disconnection, oxygenator failure rows; Hagen–Poiseuille r^4; heparin resistance = low antithrombin -> DTI or antithrombin; bleeding commonest; VV trial with sweep off; Harlequin -> VAV; LV distension -> unload; distal perfusion cannula into SFA; VA wean fails at SvO2 <60%; Tokyo ECPR exclusions (<30 °C); (dl)V-V(ca) notation; left subclavian for long-term dual-lumen.\n\nOVERRULED KEYS — who is right:\n(1) TS310935 (pregnancy VT 8–9, 3% right): WRITER RIGHT. No guideline recommends 8–9 mL/kg; lung-protective 6 mL/kg PBW (height-based) is current practice in pregnant ARDS, with PaCO2 kept nearer the pregnancy norm and SaO2 >=95%. Card names the key; keep.\n(2) TS408479 (key C 'improve renal perfusion'): WRITER RIGHT, it is a mis-key; the question's own explanation and real 2025 M2-Q19 give B.\n(3) DT1334887/891/899 (P/F <100) vs DT1334905/TS384781 (<80): WRITER RIGHT to teach <80. <100 is the pre-2021 ELSO threshold; none of the three <100 stems offers 80, so both numbers can be answered from the card (fix adds the origin). DT1334887 marking 'hypercapnia with pH <7.25' wrong is a bank weakness: EOLIA/ELSO accept pH <7.25 with PaCO2 >=60 for 6 h; card a is correct.\n(4) DT1334896 (ECMO over prone): WRITER RIGHT on guidance (prone first; real 2025 M2-Q25, TS270327), but the key was named only in notes; fix puts it on R1-04b.\n(5) TS436625 (V-P ECMO for massive PE): WRITER RIGHT to qualify. V-P is keyed only for the wording 'most specifically addresses RV failure'. In real massive PE the pulmonary bed is obstructed, so a pump delivering into the pulmonary artery cannot restore output; ESC 2019 (IIb) and practice use VA-ECMO with embolectomy or catheter treatment. Card row and trap handle this correctly; both of them picked VA, so the trap is the right one.\nAlso agreed: TS424321 (bivalirudin over argatroban; both valid), TS408529 (DTI keyed, antithrombin also accepted by real 2025 M2-Q22), TS305048 (SaO2 85–90% in explanation; ARDSNet 88–95% kept), TS326440/TS346968 (NIV 'contraindicated in pregnancy' not taught as a rule).\n\nR1-03 DENSITY: AGREE IT IS TOO DENSE. 1,306 characters is over the 1,300 cap before my additions, and the count hides the load: the prone rung alone holds 9 separate recall items and the recruitment rung 6, about 35 facts for a 3–4 minute card with 20 questions and 5 real items behind it. Split into two cards (do not rewrite here):\n - R1-03a 'Prone positioning: every number' (qa, count 7): a threshold with conditions (P/F <150, FiO2 >=0.6, PEEP >=5); b timing and hours (early, >=16 h/day); c PROSEVA (28-day 16% vs 33%); d how it works (dorsal recruitment, more even ventilation, V/Q better; lung compliance up, chest-wall compliance down); e absolute contraindication (unstable spine); f complications (face and eye pressure injury, tube loss); g no recruitment manoeuvres while prone. Questions: DT1334889, DT1334894, DT1334898, DT1334904, DT1334912, TS347047, TS408461, TS384925, TS425278, TS445772, TS270327; real 2024 M2-Q13, 2025 M2-Q17. Trap: null, or TS270327 (59% right; ECMO offered before prone) without any option split.\n - R1-03b 'Severe ARDS: the rescue ladder' (ladder, count 7): base + conservative fluids (FACTT); prone as one line (first rescue step, P/F <150); paralysis (dyssynchrony despite deep sedation, <=48 h; ACURASYS benefit vs ROSE none); recruitment (CPAP 30–40 for 40 s, ART harm, compliance fall = derecruitment, PEEP holds the gain, BP/SpO2 fall -> observe then exclude pneumothorax, closed suction); steroids (with the fix above); VV-ECMO after prone (P/F <80); what does not help (4). Questions: TS326433, DT1335260, TS326490, TS300882, TS334169, TS454618, TS454612, TS454619, TS470184; real 2025 M2-Q14, M2-Q25, M6-Q10. Keeps the zone-scan trap (prone missing).\n The three R1-03 answer fixes add about 190 characters, so they fit only after the split. If the card is kept whole, apply the steroid fix and drop 'almitrine adds by reinforcing hypoxic vasoconstriction' to the cut list (TS470184, single ask) to stay near the cap.\n\nOTHER CHECKS: count matches lettered parts on all six counted cards (10, 9, 7, 9, 10, 8); R1-05 foundation has 4 lines + click as allowed. Anchors are plain mechanism sentences; no mnemonics found. Trap sources all match your_result or SECTION.md: zone scan x3, LB603607 (35%, Naven guessed right), TS454595 (HT picked A = longer tubing), TS436625 (both picked D = VA). No invented option splits. No DocT '2025 Recall' item is called real NEET; all 16 real items are mapped and each is answerable from its card. Coverage: 106/106 questions mapped (105 to cards, 1 cut: TS436630, not a real item, acceptable).\nCoverage spot-check (25 questions, mapped card decides the key): DT1334888, DT1334819, TS436676, TS298231, TS305048, TS326440 (R1-01); TS445810, TS298235, TS326493 (R1-02); TS384925, TS454618, TS326490, TS470184, DT1334889 (R1-03); TS270358, TS436629, TS424322, TS270325, TS334071 (R1-04); TS270352, TS436631, TS424326 (R1-06); TS322337, TS454598, TS424319 (R1-07). Only DT1334896 failed (overruled key not on card; fixed).\n\nLEFT AS IS, for the writer's judgement: (a) R1-06 oxygenator row 'post-membrane PO2 <300' follows the old card (at 100% sweep oxygen); many ELSO-based texts use <200, so treat it as an approximate trigger. (b) 2023 global definition S/F severity bands for intubated patients (<=315, <=235, <=148) are not on R1-02; no question asks them. (c) R1-01f lists two contraindications to permissive hypercapnia; severe metabolic acidosis and haemodynamic instability are also taught, but the real item (2025 M2-Q28) needs only raised ICP. (d) R1-07 'more flow does not fix Harlequin' follows the DocT key (TS424310). R1-04 (1,282), R1-06 (1,289) and R1-07 (1,267) sit just under the cap; the R1-04 fixes add about 190 characters and push it over, so if space is needed drop 'first prolonged run Hill 1972' and '(VT 3–4 mL/kg, plateau <25)'."
+}

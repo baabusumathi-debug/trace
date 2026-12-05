@@ -1,0 +1,133 @@
+{
+ "verdict": "pass with fixes",
+ "fixes": [
+  {
+   "card": "SECTION",
+   "field": "section.why_here",
+   "find": "ten of them airway",
+   "replace": "nine of them airway",
+   "severity": "error",
+   "source": "real_neet.json (topic AIR: 2024 M1-Q1,2,3,4,9,10; 2025 M1-Q4,5,9)",
+   "reason": "Nine of the 14 real items are airway; three are pleura/lung US and two are other."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.facts_line",
+   "find": "18 answers lost or guessed",
+   "replace": "18 questions lost or guessed",
+   "severity": "unclear",
+   "source": "questions.json your_result",
+   "reason": "18 questions carry a wrong or guessed result; counted per answer (Naven + HT) it is 22."
+  },
+  {
+   "card": "SECTION",
+   "field": "coverage",
+   "find": "\"TS347055\": \"R6-05\"",
+   "replace": "\"TS347055\": \"out of scope: stem gives no transfusion or fracture, so the TRALI key cannot be decided from any card\"",
+   "severity": "unclear",
+   "source": "questions.json TS347055 (29% cohort)",
+   "reason": "Stem is only post-trauma hypoxaemia with normal wedge; options include fat embolism. The R6-05 card cannot separate TRALI from fat embolism here, so it should not be counted as covered."
+  },
+  {
+   "card": "R6-01",
+   "field": "a",
+   "find": "severe **hypoxaemia 1**",
+   "replace": "severe **hypoxaemia (SpO2 <80%) 1**",
+   "severity": "unclear",
+   "source": "De Jong et al., AJRCCM 2013 (MACOCHA)",
+   "reason": "The hypoxaemia item has a threshold (SpO2 <80%); the writer note has it but the card dropped it. All other items, points, max 12 and cut-off >=3 are correct."
+  },
+  {
+   "card": "R6-01",
+   "field": "a",
+   "find": "(they inflate the stomach).",
+   "replace": "(they inflate the stomach). DocT keys this as 'given simultaneously'.",
+   "severity": "unclear",
+   "source": "questions.json TS445776; real 2024 M1-Q9",
+   "reason": "Brief asks that a qualified bank key be named so it is recognised; the card teaches the correct sequence but did not name the DocT wording."
+  },
+  {
+   "card": "R6-01",
+   "field": "a",
+   "find": "or burns, denervation and cord injury **after 24–72 h**",
+   "replace": "or burns, denervation, cord injury or long immobility **after 24–72 h**",
+   "severity": "unclear",
+   "source": "questions.json TS262449 (option C, ICU three weeks; explanation: risk rises after ~16 days)",
+   "reason": "Prolonged ICU immobility is the tempting distractor in TS262449 and belongs with the receptor-upregulation group."
+  },
+  {
+   "card": "R6-02",
+   "field": "q",
+   "find": "a DAS plans A to D and the attempt limit",
+   "replace": "a DAS plans A to D, the attempt limit and the goal",
+   "severity": "style",
+   "source": "FACTCHECK brief (nothing in a unasked)",
+   "reason": "The answer gives the goal (oxygenation, TS384786) but the front did not ask for it."
+  },
+  {
+   "card": "R6-02",
+   "field": "q",
+   "find": "Cotton-Myer grades (4)",
+   "replace": "Cotton-Myer grades (4) and the acquired cause",
+   "severity": "style",
+   "source": "FACTCHECK brief (nothing in a unasked)",
+   "reason": "The answer gives prolonged intubation as the acquired cause (TS469515) but the front did not ask for it."
+  },
+  {
+   "card": "R6-03",
+   "field": "a",
+   "find": "Old limits were **1–1.5 L** or **−20 cmH2O**.",
+   "replace": "Fixed limits (**1 L**, **−20 cmH2O**) do not prevent it; **1.5 L** stays the usual ceiling per sitting.",
+   "severity": "unclear",
+   "source": "BTS pleural procedures statement 2023 (from memory, not re-read); Feller-Kopman 2006; TS270357",
+   "reason": "Calling 1.5 L an old limit overstates: the wrong options in TS270357 are 1 L and -20 cmH2O, and UK guidance still uses 1.5 L as the conventional maximum."
+  },
+  {
+   "card": "R6-04",
+   "field": "a",
+   "find": "X-ray shows it by about 6 h; worst at **24–72 h**. Careful crystalloid, not colloid.",
+   "replace": "X-ray can be clear at first and lag **24–48 h**; worst at **24–72 h**, not 6 h. Careful fluids; colloid is no better than crystalloid.",
+   "severity": "unclear",
+   "source": "questions.json LB603610 (initial film clear, key 72 h), TS262509 (develops over 24–48 h; no proven benefit of colloid)",
+   "reason": "The 6 h figure is the option Naven wrongly picked, and both bank items stress a clear first film. The bank says colloid is not preferred, not that it is forbidden."
+  },
+  {
+   "card": "R6-04",
+   "field": "q",
+   "find": "g Pulmonary contusion timing; flail chest care",
+   "replace": "g Pulmonary contusion timing and fluids; flail chest care",
+   "severity": "style",
+   "source": "FACTCHECK brief (nothing in a unasked)",
+   "reason": "The answer gives the fluid rule; the front should ask for it."
+  },
+  {
+   "card": "R6-05",
+   "field": "q",
+   "find": "g Drowning",
+   "replace": "g Drowning; then the gas of silo-filler's disease",
+   "severity": "unclear",
+   "source": "real_neet.json 2025 M2-Q32",
+   "reason": "The real 2025 item (nitrogen dioxide) sits only in the unasked \"same\" line; the front should make them say it."
+  },
+  {
+   "card": "R6-06",
+   "field": "a",
+   "find": "(late bubbles in the left heart)",
+   "replace": "(bubbles reach the left heart late, after **3–6 beats**)",
+   "severity": "unclear",
+   "source": "ERS task force 2004 / ILTS 2016 hepatopulmonary syndrome criteria",
+   "reason": "Late needs its number: after 3 or more cycles is intrapulmonary; within 3 is intracardiac. Note TS317975 words its stem as early appearance yet keys intrapulmonary shunt."
+  },
+  {
+   "card": "R6-06",
+   "field": "anchor",
+   "find": "Each is hypoxaemia with a clean infection screen, and the setting",
+   "replace": "Each is lung failure that is not ordinary pneumonia, and the setting",
+   "severity": "style",
+   "source": "BRIEF (anchor = accurate mechanism sentence)",
+   "reason": "Aspiration and massive haemoptysis are on the card and do not have a clean infection screen."
+  }
+ ],
+ "ok_cards": [],
+ "notes": "Checked every card field, all 146 questions, 14 real items and the writer notes. No mnemonics; counts equal lettered parts on all six cards; every trap source and recorded result matches questions.json; no invented option splits; no false real-NEET claims; coverage has all 146 ids (123 card, 23 cut) and all 14 real items. Numbers confirmed: MACOCHA items/points/max 12/cut-off >=3 (De Jong 2013; consistent with real 2025 M1-Q4, Mallampati III-IV = 5 highest); beard in MOANS; modified LEMON drops Mallampati; suxamethonium 1.5 mg/kg and K +0.5; DAS 3+1 attempts and Plans A-D (DAS 2025 teaching material still prints 'Max 3 + 1 attempts' and a linear A-D ladder, so writer note 8 stands); Cotton-Myer bands; Safar S-shaped airway; Light's criteria; chylothorax TG >110, cholesterol <200; haemothorax 30-70 HU, fluid Hct >50%, massive >1.5 L; lung US signs; deep sulcus and continuous diaphragm; late-pregnancy drain 3rd-4th space; TRALI <6 h with types I/II; HAPE (descent, oxygen, nifedipine); Gurd (tachycardia minor); fat embolism 24-72 h; hepatopulmonary bands; DAH; primary graft dysfunction 72 h; massive haemoptysis. Writer overrules: (1) TS298260 type I is right, key type II is wrong (2019 consensus; same stem keyed type I twice) - agree. (2) sinusoid sign = free-flowing fluid, not proof of a transudate - agree. (3) RSI sequential, not simultaneous - agree; key now named on the card. (4) neurogenic oedema: supportive care is standard, DocT (Irwin and Rippe) keys early diuretic; in that option set B is still the answer - card wording acceptable. (5) real 2025 M1-Q5 / TS411802: strict DAS would attempt a supraglottic airway before front-of-neck access; keep the keyed answer as taught. (6) portopulmonary threshold now mPAP >20 mmHg with raised PVR - agree, no number on card is fine. (7) TRALI within 6 h, not 6-72 h - agree. Not on the card and not asked by any question, so not added: needle-decompression site (ATLS 10: 4th/5th space just anterior to the mid-axillary line in adults; 2nd space mid-clavicular in children) and rocuronium 1.2 mg/kg. Add to R6-04 d and R6-01 d only if space allows. Density: R6-05 answer is 1,374 characters, over the ~1,300 cap; the writer's proposed split (transfusion/neurogenic/negative-pressure/re-expansion vs altitude/drowning/fat embolism/inhaled toxins) is sound if the deck allows a seventh card. Could not re-read online: De Jong 2013 full text and the BTS 2023 pleural statement (pages blocked); those two rest on memory."
+}

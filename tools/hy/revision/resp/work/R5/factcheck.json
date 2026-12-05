@@ -1,0 +1,67 @@
+{
+ "verdict": "pass with minor fixes: no factual error or outdated value found; 3 clarity fixes (two close coverage gaps on low-cohort questions), 3 style fixes",
+ "fixes": [
+  {
+   "card": "R5-02",
+   "field": "a",
+   "find": "e Vital capacity **<15–20 mL/kg** and falling: intubate, even with normal gases.",
+   "replace": "e Vital capacity **<20 mL/kg** (older rule **<15**), or falling fast with rising work: intubate, even with normal gases. GBS is not for BiPAP; the bank intubates at **22** and falling.",
+   "severity": "unclear",
+   "source": "Lawn 2001 20/30/40 rule (VC <20 mL/kg, MIP weaker than −30, MEP <40, or >30% fall); TS310884, TS454601, TS270312",
+   "reason": "'<15–20 and falling' does not decide TS310884 (GBS, VC 22 mL/kg, key = intubate, 50% right): the reader would stop short of intubation. The key is defensible because BiPAP is not advised in GBS and VC is falling with rising work; the card must say so."
+  },
+  {
+   "card": "R5-01",
+   "field": "a",
+   "find": "**Commonest**; PaCO2 normal. COPD, asthma.",
+   "replace": "**Commonest**; PaCO2 normal or low. COPD (still V/Q when PaCO2 is mildly raised), asthma.",
+   "severity": "unclear",
+   "source": "TS326402 / TS298233 (COPD, FEV1 28%, mildly raised PaCO2; key V/Q mismatch; 51% and 41% right); old card ABG-08 'normal or low'",
+   "reason": "The grid separates hypoventilation (PaCO2 high) from V/Q (PaCO2 normal). The twice-asked, low-cohort COPD stem has a mildly raised PaCO2 and offers 'reduced respiratory drive'; the grid as written pushes towards that wrong option."
+  },
+  {
+   "card": "R5-04",
+   "field": "a",
+   "find": "ICU risks: central line, **vasopressors**, sepsis, paralysis.",
+   "replace": "ICU risks: central line, **vasopressors**, sepsis, paralysis. Sudden respiratory failure with **high CVP** and a held blood pressure: PE.",
+   "severity": "unclear",
+   "source": "TS322295 (44% right) and DT1334842 (27% right): BP 140/90, HR 115, CVP 18 → acute PE, not COPD flare",
+   "reason": "Coverage maps both to R5-04 but nothing on the card decides them; asked twice with low cohort scores. Adds about 75 characters (a ≈ 1,270, inside the cap)."
+  },
+  {
+   "card": "R5-04",
+   "field": "q",
+   "find": "g Chest film, lung ultrasound, ICU risk factors",
+   "replace": "g Chest film, lung ultrasound, ICU risk factors, the bedside pressure clue",
+   "severity": "style",
+   "source": "FACTCHECK rule: every part of a is asked by q",
+   "reason": "Keeps the added CVP line asked for on the front."
+  },
+  {
+   "card": "R5-05",
+   "field": "q",
+   "find": "h Supporting the right ventricle",
+   "replace": "h Supporting the right ventricle; the pressure it fails at; the arrest rhythm",
+   "severity": "style",
+   "source": "FACTCHECK rule: nothing in a is unasked (TS326395 mean PAP 40; TS317974 PEA)",
+   "reason": "Row h answers two things the front never asks: the mean PA pressure of 40 and PEA with organised activity."
+  },
+  {
+   "card": "SECTION",
+   "field": "notes",
+   "find": "citing a 2026 AHA guideline I could not verify",
+   "replace": "citing the 2026 AHA/ACC acute PE guideline (published February 2026; it exists)",
+   "severity": "style",
+   "source": "AHA/ACC 2026 Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults (ACC press release 19 Feb 2026; PubMed 41712898)",
+   "reason": "The guideline the bank cites is real; the YEARS 1000/500 thresholds on the card are unchanged."
+  }
+ ],
+ "ok_cards": [
+  "R5-03",
+  "R5-05 (answer)",
+  "R5-01 (all but the V/Q cell)",
+  "R5-02 (all but line e)",
+  "R5-04 (all numbers)"
+ ],
+ "notes": "VERIFIED CORRECT. Wells: 7 items and points (3, 3, 1.5, 1.5, 1.5, 1, 1); two-level ≤4 / >4; three-level <2, 2–6, >6. YEARS: 3 items; 1000 if none, 500 if any. PERC: 8 items, only at probability <15%. D-dimer: sensitivity >95%, age × 10 over 50. 60/60: acceleration time <60 ms with TR gradient <60 mmHg. ESC 2019: high risk = arrest, shock or systolic <90; UFH 80 U/kg then 18 U/kg/h, aPTT 1.5–2.5×; alteplase 100 mg over 2 h; arrest 0.6 mg/kg over 15 min, max 50 mg; rescue = surgical embolectomy or catheter treatment, ECMO as bridge; absolute contraindications (haemorrhagic stroke ever, ischaemic stroke 6 months, CNS tumour, major surgery/trauma 3 weeks, active bleeding); IVC filter only for absolute contraindication to anticoagulation or recurrence on treatment, never routine; pregnancy (LMWH throughout, no warfarin or DOAC, lysis if unstable, at least 6 weeks postpartum and 3 months in all); fluid ≤500 mL; mean PAP about 40. Alveolar gas equation with 47 and 0.8; A–a = age/4 + 4 (60 y → 19). Types III (peri-operative atelectasis) and IV (shock). pH 0.08 per 10; HCO3 1 and 4 per 10 (PaCO2 60 → 32). CaO2/DO2 formulae (TS384939 works out to 292 → 290). West zone orders 1/2/3, wedge in zone 3 at end-expiration, V/Q about 3 apex and 0.6 base, PVR lowest at FRC.\nWRITER'S QUALIFIED KEYS: all nine upheld. (1) Wells 6 vs 9: 9 is the correct sum; TS326473/TS310850 key 6 only because 9 is not offered and their own explanations sum 9. 'Pick 6 only when 9 is not offered' is right; both are high probability. (2) PESI: recomputed 70 + 10 (male) + 10 (lung) + 20 (pulse) + 20 (SpO2) = 130 = class V; bank key IV is the highest option. Cut is acceptable. (3) ARDS keyed V/Q when shunt is not offered: fine. (4) IPF keyed diffusion: fine as worded. (5) Neuromuscular thresholds: see fix 1. (6) Mean PAP 40: wording fine. (7) Enoxaparin over rivaroxaban at intermediate risk with RV dysfunction: consistent with ESC 2019 (parenteral lead-in for intermediate-high). (8) YEARS: standard thresholds; the cited 2026 AHA/ACC guideline exists. (9) Vasopressors as ICU risk: listed.\nREAL NEET: all 11 items in real_neet.json are covered by the mapped cards; no card calls a DocT Recall item real NEET. '11 times in 2024–25' is right.\nTRAPS: every `from` matches the data. R5-01 = TS347052, HT GT9 Q145 wrong (guessed). R5-02 = TS300836, 56%. R5-03 = TS334067, 35%. R5-04 = LB603601, GT8 Q10, both picked D (6). R5-05 = zone scan in SECTION.md. `why` references (GT9 Q57, Q79, Q136) match. No invented option splits. '12 answers lost or guessed' recounted = 12. HT's four GT9 losses confirmed.\nCOUNTS: 7, 8, 7, 7, 8 all equal the lettered parts/rows. No mnemonics; anchors are plain mechanism sentences.\nCOVERAGE spot-check (31 questions): decided by the mapped card: TS317922, TS384931, TS408466, TS424531, TS270323, TS347052, TS384939, DT1335162, TS317890, TS262466 (VT 7.3 mL/kg → rate), TS270356 (VT 5.4 mL/kg → tidal volume), TS454601, TS270312, TS300836, TS334067, TS424532, TS454616, TS326473, LB603601, TS385041, TS385042, TS424047, TS408595, DT1334968, TS369108, TS304947, TS340736, TS424521, TS454523, TS369198, TS262468. Not decided before fixes: TS310884 (fix 1), TS326402/TS298233 (fix 2), TS322295/DT1334842 (fix 3). DT1334910 is an image ABG read; no card text needed.\nNOT FIXED, FOR THE BUILDER: (a) sPESI/PESI and the intermediate-high vs intermediate-low split (troponin) are not on any card; only TS386062 asks and it is cut. If R5-05 is split as the writer offers, add 'PESI III–V or sPESI ≥1 = intermediate; RV dysfunction plus troponin = intermediate-high'. (b) R5-05 g follows the key (anti-Xa at 4 h); ESC 2019 prefers UFH when creatinine clearance is below 30. No room at 1,302 characters. (c) TS304947's explanation says stroke within 3 months (AHA); the card's 6 months is ESC 2019 and the stem (2 months) is absolute under both."
+}

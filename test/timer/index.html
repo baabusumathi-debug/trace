@@ -153,6 +153,7 @@ td.r,th.r{text-align:right}
     <button id="bDeckSave">Save sections</button>
     <button id="bDeckInf">Load HY Infection (153)</button>
     <button id="bDeckNeuro">Load HY Neuro (149)</button>
+    <button id="bDeckResp">Load Revision Resp &amp; MV (38)</button>
     <button id="bNewSess2">▶ New session</button>
     <span class="hint" id="deckMsg"></span>
   </div>
@@ -183,7 +184,11 @@ const DECKS = {
     ['SI','7 Site infections and tropical fevers',27]]) },
   neuro: { label: 'HY Neuro', deck: mkDeck([
     ['N1','Neuromuscular',28],['N2','CNS infection',24],['N3','Encephalopathies',18],['N4','Seizures',15],
-    ['N5','TBI/ICP',18],['N6','Sedation',13],['N7','Stroke/ICH/SAH',16],['N8','Coma/cord/signs',17]]) }
+    ['N5','TBI/ICP',18],['N6','Sedation',13],['N7','Stroke/ICH/SAH',16],['N8','Coma/cord/signs',17]]) },
+  // Revision · Resp & MV (6 Dec): card IDs R1-01… match the printed PDF.
+  resp: { label: 'Revision Resp & MV', deck: mkDeck([
+    ['R1','1 Ventilating the injured lung',8],['R2','2 Reading the ventilator',7],['R3','3 Off the ventilator',6],
+    ['R4','4 Obstructive lungs',5],['R5','5 Gas exchange and PE',5],['R6','6 Airway, pleura and other lungs',7]]) }
 };
 const DEFAULT_DECK = DECKS.infection.deck;
 
@@ -524,6 +529,7 @@ $('bCsv').onclick = exportCsv; $('bJson').onclick = exportJson; $('bReset').oncl
 $('bDeckSave').onclick = () => saveDeck($('deckIn').value);
 $('bDeckInf').onclick = () => { $('deckIn').value = deckText(DECKS.infection.deck); saveDeck($('deckIn').value); };
 $('bDeckNeuro').onclick = () => { $('deckIn').value = deckText(DECKS.neuro.deck); saveDeck($('deckIn').value); };
+$('bDeckResp').onclick = () => { $('deckIn').value = deckText(DECKS.resp.deck); saveDeck($('deckIn').value); };
 $('bGo').onclick = () => { jump({s:+$('goSec').value, c:+$('goCard').value || 1}); closeOv(); toast('→ ' + cardId(S.pos)); };
 $('stopIn').addEventListener('change', e => { S.stop = e.target.value; save(); tick(); });
 $('targetIn').addEventListener('change', e => { const v = parseFloat(e.target.value); if (v > 0) { S.target = v; save(); tick(); } else e.target.value = S.target; });

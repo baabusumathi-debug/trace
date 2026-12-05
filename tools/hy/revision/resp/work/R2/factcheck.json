@@ -1,0 +1,74 @@
+{
+ "verdict": "pass with minor fixes: no factual errors, no outdated figures; 5 clarity fixes and 2 front/back alignment fixes",
+ "fixes": [
+  {
+   "card": "R2-03",
+   "field": "trap.text",
+   "find": "DocT words this as 'volume control combined with pressure regulation'.",
+   "replace": "DocT's keyed option reads 'combines volume-controlled ventilation with pressure support, adjusting pressure to deliver a set tidal volume'; it marks 'delivers a fixed tidal volume' wrong.",
+   "severity": "unclear",
+   "source": "questions.json DT1334941 (key B, option A marked incorrect, 58% right)",
+   "reason": "The quoted phrase is from the explanation, not the keyed option. As written ('the VT is set') the trap steers towards distractor A, which DocT marks wrong; the reader must recognise the keyed wording (B) to score."
+  },
+  {
+   "card": "R2-02",
+   "field": "a",
+   "find": "(hold shows 8 = auto-PEEP 8)",
+   "replace": "(no set PEEP, hold shows 8 = auto-PEEP 8; with set PEEP subtract it). Valid only in a passive patient",
+   "severity": "unclear",
+   "source": "Standard mechanics (total PEEP − set PEEP = auto-PEEP; Tobin, Pilbeam); DT1334951",
+   "reason": "The hold reads total PEEP. 'Hold shows 8 = auto-PEEP 8' is true only at zero set PEEP and contradicts the first half of the line if any PEEP is set; the measurement also needs no patient effort."
+  },
+  {
+   "card": "R2-02",
+   "field": "a",
+   "find": "**Incomplete exhalation**: expiratory time",
+   "replace": "**Incomplete exhalation** (gas trapping = **dynamic hyperinflation**): expiratory time",
+   "severity": "unclear",
+   "source": "questions.json TS436677 (key 'Dynamic hyperinflation'), DT1334951 (key 'Intrinsic PEEP from dynamic hyperinflation')",
+   "reason": "Two mapped questions are keyed by the term 'dynamic hyperinflation', which the card never uses; the reader should meet the keyed word."
+  },
+  {
+   "card": "R2-02",
+   "field": "a",
+   "find": "it cuts the trigger load, not the trapping",
+   "replace": "for the flow-limited COPD patient; it cuts the trigger load, not the trapping",
+   "severity": "unclear",
+   "source": "Tobin, Principles and Practice of Mechanical Ventilation; MacIntyre 1997 (external PEEP ≤ 75–85% of auto-PEEP in expiratory flow limitation)",
+   "reason": "The 80% rule's proper patient is the spontaneously triggering patient with expiratory flow limitation (COPD); in fixed obstruction (asthma) external PEEP can add to hyperinflation. Line e named only 'triggering'."
+  },
+  {
+   "card": "R2-02",
+   "field": "q",
+   "find": "the first move",
+   "replace": "the first move; and the alarm level DocT keys for auto-PEEP",
+   "severity": "style",
+   "source": "FACTCHECK.md rule (nothing in a is unasked); TS436658",
+   "reason": "The 'Level 3 alarm' bullet in the answer was asked by no part of the front."
+  },
+  {
+   "card": "R2-04",
+   "field": "q",
+   "find": "d PAV+: what it measures, what you set",
+   "replace": "d PAV+: what it measures, what you set; what NAVA and PAV+ both spare versus pressure support",
+   "severity": "style",
+   "source": "FACTCHECK.md rule (nothing in a is unasked); TS326430",
+   "reason": "The 'diaphragm keeps working' bullet in the answer was asked by no part of the front."
+  },
+  {
+   "card": "R2-07",
+   "field": "a",
+   "find": "Sudden sustained rise to about **40** = ROSC.",
+   "replace": "Sudden sustained rise, typically to **40 or more** = ROSC.",
+   "severity": "unclear",
+   "source": "AHA 2020 Adult Cardiac Arrest algorithm (ROSC: 'abrupt sustained increase in PETCO2, typically ≥ 40 mmHg'), unchanged in 2025",
+   "reason": "Writer's self-sourced figure is right, but the guideline wording is a floor (≥ 40), not a target of about 40; an MCQ option is likely to read '≥ 40' or '> 40'."
+  }
+ ],
+ "ok_cards": [
+  "R2-01",
+  "R2-05",
+  "R2-06"
+ ],
+ "notes": "Verified against the bank and standard sources. Formulas: static VT/(Pplat−PEEP), dynamic VT/(PIP−PEEP), dynamic lower, 450/(15−5)=45 correct; PIP-only rise = resistance, both up with same gap = compliance correct; time constant R×C, 20×0.05 L = 1 s, 63% at 1 and 95% at 3 correct. Transpulmonary Paw−Pes with 0 to +5 end-expiratory and below 20–25 end-inspiratory matches DocT (TS424552) and EPVent practice. Auto-PEEP: cause, flow-time and end-expiratory-hold signs, consequences, passive fix (rate first), 80% rule kept for the triggering patient, disconnect for a crash all correct; Level 3 alarm matches Pilbeam/MacIntyre classification. Modes: VC/PC/PRVC/PSV rows, PSV flow-cycling at about 25% of peak flow, rise time definition, sine flow correct. APRV 50–75% of peak expiratory flow is the right range (75% is the commonly taught point within it); IRV raises mean airway pressure; NAVA/PAV+/ASV points correct; HFOV 1–2 mL/kg, 3–15 Hz, active expiration, lower frequency clears more CO2, OSCAR no benefit and OSCILLATE harm (both 2013) correct. Asynchrony table correct (double trigger is often classed under premature cycling; the card shows it in both places, which is acceptable). PEEP heart-lung effects match real 2024 M2-Q15; PVR lowest at FRC; juxtamedullary shift, ADH up, ANP down correct. Capnography phases, five traces, three determinants, CPR below 10 mmHg correct. Writer's two self-sourced figures: ROSC about 40 mmHg is right (AHA wording is 'typically 40 or more', fix applied); normal arterial to end-tidal gap 2–5 mmHg is right and standard. The old cards ABG-06 and ABG-12 print 3–5; both are accepted, 2–5 is the commoner option wording, left as is. Qualified keys in notes, decided: (1) TS411955 IRV key A is a key error, writer right. (2) TS411697 chest radiograph is keyed only because capnography is absent from the options; waveform capnography is definitive (DAS 2018, real 2025 M1-Q8), writer right. (3) T-low 50–75% right. (4) DT1335397 lowest tolerable PEEP: WSACS 2013 makes no PEEP recommendation, labelling it as the DocT key is right. (5) LV preload key plus afterload fall: right. (6) Beaking: cut VT or driving pressure, right; DocT's 'or PEEP' is defensible but the real item is followed. (7) Phase I label kept as DocT keys it, with CO2-free dead-space gas added: acceptable. (8) Both fixes for ineffective triggering are on R2-05. Trap sources all match your_result: GT9 Q72 HT guessed, GT8 Q37 HT picked B (FRC alone), GT9 Q62 HT guessed, GT7 Q43 HT picked A; DT1334941 58% right; no invented option splits. facts_line and why_here counts verified (15 real, 91 questions, 2 lost + 5 guessed, Naven none). All 91 questions are in coverage and all 15 real items in real_coverage; no item is called real NEET outside real_neet.json. Counts match the lettered parts on all seven cards. No mnemonics. Answer sizes 886–1,279 characters; fixes add about 150 to R2-02 (to about 1,170), still under the cap. Coverage spot-check (34 questions, all decide the key): TS347019, DT1334954, TS424530, TS424552, TS384923, DT1334980, TS454602, DT1334949, TS436677, TS436658, TS470187, DT1334897, DT1334940, TS384912, TS384943, TS445822, TS326403, TS298321, TS424549, TS424553, TS470186, TS326430, TS326446, TS436634, TS436678, TS262467, DT1334957, DT1334956, TS384915, TS436667, DT1335397, TS384927, TS384929, TS436662. Left alone, for information: 'minute ventilation above 20 L/min' and 'obstruction does not lower end-tidal CO2' are DocT's statements (TS470187, TS384929) and are keyed that way; R2-04 anchor is a grouping sentence rather than a mechanism but is plain and not a mnemonic."
+}

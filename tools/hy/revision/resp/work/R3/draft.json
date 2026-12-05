@@ -1,0 +1,297 @@
+{
+ "section": {
+  "code": "R3",
+  "title": "Off the ventilator",
+  "short": "Off the ventilator",
+  "why_here": "Ten real NEET-SS items in two years sit here: which device gives the highest FiO2 or any PEEP, where NIV fails, and the weaning numbers. The frame is easy; the marks go on cut-offs. The zone scan of 13 Nov showed RSBI written upside down and the readiness numbers missing, and HT lost oxygen-induced hypercapnia on GT9.",
+  "inside": [
+   "Oxygen devices and HFNC",
+   "NIV: helps, fails, intubate",
+   "Weaning ladder: readiness to extubation",
+   "Weaning failure and after extubation",
+   "Oxygen targets across conditions"
+  ],
+  "facts_line": "10 real NEET items · 69 library questions · 5 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Oxygen and non-invasive support",
+   "cards": [
+    {
+     "id": "R3-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Oxygen devices and HFNC",
+     "count": 6,
+     "anchor": "A device gives a reliable FiO2 only when its flow meets the patient's inspiratory flow, and gives pressure only when the circuit is nearly sealed.",
+     "q": "Say every number before you flip.\na FiO2 and flow of the four conventional devices; which is fixed, which is highest (4)\nb Which device makes PEEP, how much, and which gives the best PEEP\nc HFNC: flow, FiO2, its four actions, the one thing it does not do\nd ROX index: formula and cut-off\ne Why PaCO2 rises when a COPD patient gets oxygen (3), and what is not a cause\nf Obese supine patient with basal collapse: the first move",
+     "a": [
+      "a **Nasal cannula** 1–6 L/min: **0.24–0.44** (about **4% per litre**). **Simple (Hudson) mask** 5–10 L/min: **0.30–0.60** (DocT keys 'up to **65%**'). **Venturi**: **fixed** 0.24–0.60, set by the valve. **Non-rebreather** 10–15 L/min: **0.6–0.9**, the **highest of the masks**.",
+      "b **HFNC** only: about **3–5 cmH2O**, mouth closed (near 1 per 10 L/min). Non-rebreather, Venturi, Hudson: **none**. **Best** PEEP: **invasive ventilation** (sealed circuit).",
+      "c Up to **60 L/min**, FiO2 **0.21–1.0**, heated and humidified. **Washes out dead space**; **matches inspiratory flow**; **low PEEP**; humidity aids secretions and comfort. It does **not lower tidal volume** (the rate falls). First choice in hypoxaemia without hypercapnia, or when a mask is not tolerated.",
+      "d **ROX = (SpO2 ÷ FiO2) ÷ RR**. **≥4.88** at 2, 6 or 12 h predicts success.",
+      "e **V/Q mismatch** (oxygen releases hypoxic vasoconstriction; dead space rises), **Haldane effect** (oxygenated Hb carries less CO2), a small fall in drive. **Not** higher CO2 production.",
+      "f **Head up 30–45°**: FRC rises by up to **30%**, before PEEP or proning."
+     ],
+     "why": "The non-rebreather tops the masks because its reservoir and one-way valves stop room air being drawn in; it still gives no PEEP.",
+     "trap": {
+      "text": "Oxygen-induced hypercapnia: 'loss of hypoxic drive' is the old answer and is wrong. DocT keys the Haldane effect as single best; choose 'worsened V/Q mismatch' when it is offered, as texts rank it first.",
+      "from": "DocT GT9 Q68 · HT lost it"
+     },
+     "plus": false
+    },
+    {
+     "id": "R3-02",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "NIV: helps, fails, intubate",
+     "count": 9,
+     "anchor": "NIV works where positive pressure reverses the problem (a tired pump or a wet heart) and fails where the lung itself is stiff and the drive is high.",
+     "q": "For each situation, say what to do and the numbers.\na COPD exacerbation: the pH and PaCO2 window\nb Cardiogenic pulmonary oedema: mode, drug, how afterload falls\nc Conditional uses (5)\nd ILD exacerbation\ne De novo hypoxaemia or ARDS: when allowed, three signs of failure\nf Neutropenic patient: what predicts NIV failure\ng When to intubate\nh Contraindications: absolute (4), relative (4)\ni Four bedside fixes: mouth leak, agitation, nebuliser, low FRC or sleep apnoea",
+     "a": {
+      "rows": [
+       [
+        "a COPD, pH **7.25–7.35**, PaCO2 **>45**",
+        "**BiPAP first**. Better gas by **1–2 h** predicts success."
+       ],
+       [
+        "b Cardiogenic pulmonary oedema",
+        "**CPAP or BiPAP** plus **nitrates**. Higher intrathoracic pressure lowers LV **transmural pressure** (afterload) and venous return."
+       ],
+       [
+        "c Conditional",
+        "Early **immunocompromised**; **post-operative**; **chest trauma**; **high-risk extubation**; COPD hypercapnia after extubation."
+       ],
+       [
+        "d **ILD exacerbation**",
+        "**Not useful**: stiff, non-recruitable lung; failure **>70%**."
+       ],
+       [
+        "e De novo hypoxaemia, ARDS",
+        "**Mild only** (P/F **>200**). Failing: P/F **<150**, VT **>9.5 mL/kg** (**P-SILI**), **HACOR >5** at 1 h; delay harms."
+       ],
+       [
+        "f Neutropenic",
+        "**Severity of illness** (SOFA/APACHE; shock, ARDS). DocT keys **ECOG** status."
+       ],
+       [
+        "g Intubate",
+        "pH **<7.15** (real stem **6.9**), or <7.25 and worsening; somnolent; arrest; shock; no gain by **1–2 h**."
+       ],
+       [
+        "h Contraindications",
+        "Absolute: **arrest, facial trauma or burns, fixed upper airway obstruction, vomiting**. Relative: **altered mental status**, unprotected airway, heavy secretions, shock."
+       ],
+       [
+        "i Fixes",
+        "Nasal mask with mouth leak: **oronasal mask**. Sedation: **dexmedetomidine**. Nebuliser: **in-line, NIV stays on**. Low FRC or sleep apnoea: **CPAP** (BiPAP adds IPAP over EPAP for tidal volume)."
+       ]
+      ]
+     },
+     "why": "In de novo hypoxaemia the mask hides a strong drive: pressure support plus effort gives large tidal volumes, so the lung is injured while the patient looks comfortable.",
+     "trap": {
+      "text": "COPD with pH 7.28 and PaCO2 75 is NIV, not intubation: two DocT questions key NIV for this gas and one keys intubation. Intubate for pH below about 7.15, coma, arrest or failure on NIV.",
+      "from": "DocT COPD QBank (DT1334918) · 23% of users right, key disputed"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Coming off the ventilator",
+   "cards": [
+    {
+     "id": "R3-03",
+     "type": "ladder",
+     "verb": "RECALL ALL",
+     "title": "Weaning ladder: readiness to extubation",
+     "count": 6,
+     "anchor": "Each rung asks one question in order: is the lung good enough, is the patient awake, can the pump carry the load alone, is the airway safe.",
+     "q": "Climb the six rungs; say every number before you flip.\na Readiness screen: oxygenation (3), circulation, sedation\nb Which setting comes down first\nc What is paired with the daily trial\nd The trial: three methods, duration\ne Stop criteria (6) and RSBI: formula, units, cut-off\nf Passed or failed: what next",
+     "a": {
+      "steps": [
+       "a **Screen daily.** Cause resolving; P/F **>150–200**; PEEP **≤5–8**; FiO2 **≤0.4–0.5**; SpO2 >90%. **No or minimal vasopressor**, systolic 90–160, HR ≤140. Awake or light sedation (**RASS −2 to 0**), triggers breaths, coughs.",
+       "b **FiO2 first** (to **0.4–0.5**), **then PEEP**.",
+       "c **Awakening trial paired with breathing trial** every day: shortens ventilation. Not gradual pressure-support weaning, not SIMV.",
+       "d **Trial:** **T-piece**, **CPAP 5**, or **pressure support 5–8**. **30 min** is as good as 120; up to **120 min** in COPD or high risk. **Automatic tube compensation** varies support with flow to cancel tube resistance.",
+       "e **Stop if:** RR **>35**; SpO2 **<90%**; HR **>140** or change **≥20%**; systolic **>180 or <90**; pH **<7.32** or PaCO2 up **>8**; agitation or sweating. **RSBI = RR ÷ VT in litres**; **<105** breaths/min/L passes; measure unassisted.",
+       "f **Passed:** extubate if awake, strong cough, few secretions and **off significant vasopressors** (noradrenaline 35 µg/min bars it). **Failed:** rest on a comfortable mode, find the cause, repeat in **24 h**."
+      ]
+     },
+     "why": "FiO2 falls first because high oxygen is toxic and causes absorption collapse, while PEEP is what keeps the lung open during the trial.",
+     "trap": {
+      "text": "RSBI is RR ÷ VT in litres, not VT ÷ RR: 30 breaths at 0.3 L is 100. Below 105 passes (Yang and Tobin). The readiness numbers were also blank: P/F >150–200, PEEP ≤5–8, FiO2 ≤0.4–0.5.",
+      "from": "Zone scan 13 Nov · wrote VT/RR"
+     },
+     "plus": false
+    },
+    {
+     "id": "R3-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Weaning failure and after extubation",
+     "count": 6,
+     "anchor": "A failed trial is a load the patient cannot carry: find whether the heart, the pump, the nerve and muscle, or the airway gave way.",
+     "q": "Name the cause from the picture, then the numbers.\na Heart: what removing positive pressure does, the clues, treatment\nb COPD with rapid shallow breathing and rising PaCO2: the name, and what it is not\nc Flaccid weakness after sepsis: CIP against CIM on nerve tests; management\nd Predictors of extubation failure (4)\ne Stridor risk: the test, cut-off, drug and timing\nf After extubation: who gets NIV; tracheostomy indications (4), timing, check, late problem",
+     "a": [
+      "a **Weaning-induced pulmonary oedema**: pleural pressure turns negative, so **preload rises and LV afterload rises**. Clues: heart rate and **blood pressure rise**, new crackles, PEEP 10 dropped to 0; may come **30–60 min** in. Left heart disease with COPD. **Diuretic**, nitrate, extubate to NIV.",
+      "b **Respiratory pump insufficiency**: load (resistance, intrinsic PEEP, hyperinflation) exceeds muscle capacity. **Not** low-frequency diaphragm fatigue; not central depression.",
+      "c **CIP**: **CMAP and SNAP both low**, velocity near normal, CSF and CK normal. **CIM**: **CMAP low, SNAP normal**, sensation intact. Both: **tracheostomy and physiotherapy**; no IVIG or plasma exchange.",
+      "d **Peak cough flow ≤60 L/min** (fivefold risk, even with RSBI <105); copious secretions; **GCS <8**; positive fluid balance.",
+      "e **Cuff leak <110 mL** (or <24% of VT): **methylprednisolone 20–40 mg** at least **4 h** before.",
+      "f High risk (COPD, heart failure, age >65): **extubate straight to NIV**. COPD with hypercapnia after extubation: **NIV before re-intubation**. Tracheostomy: prolonged ventilation, unprotected airway, airway oedema or facial trauma, cervical immobilisation. **Early does not lower mortality**. Pulsatile neck: **ultrasound first**. **Granuloma**: suction catheter will not pass."
+     ],
+     "why": "Afterload rises because LV transmural pressure is cavity pressure minus pleural pressure; a negative pleural pressure makes the wall work against more.",
+     "trap": {
+      "text": "Trial failure after PEEP is removed in a heart-failure patient: preload AND afterload both rise. 'Preload up, afterload down' is the tempting wrong pair; afterload falls only when positive pressure is applied.",
+      "from": "DocT Group GT2 (TS270308) · 29% of users right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Synthesis",
+   "cards": [
+    {
+     "id": "R3-05",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "Oxygen targets across conditions",
+     "count": 8,
+     "anchor": "Oxygen is dosed to a saturation band: low enough to spare the CO2 retainer and the injured lung, high only where oxygen itself is the antidote.",
+     "q": "Give the SpO2 (and PaO2) target for each.\na General acutely ill adult\nb COPD or other hypercapnic risk: target, device, re-check\nc ARDS\nd Acute coronary syndrome\ne After cardiac arrest\nf Pregnancy\ng Two conditions that get high-flow oxygen whatever the SpO2\nh Two lungs where oxygen is withheld",
+     "a": {
+      "rows": [
+       [
+        "a General acutely ill",
+        "**94–98%** (BTS). Many ICU guides **92–96%**; turn oxygen down above 96%."
+       ],
+       [
+        "b COPD, obesity hypoventilation, neuromuscular or chest-wall disease",
+        "**88–92%**; **Venturi 24–28%**; blood gas in **30–60 min**. Never 'high flow to >96%'."
+       ],
+       [
+        "c ARDS",
+        "SpO2 **88–95%**, PaO2 **55–80 mmHg** (ARDSNet)."
+       ],
+       [
+        "d Acute coronary syndrome",
+        "Oxygen **only if SpO2 <90%**. At 95%: **withhold**."
+       ],
+       [
+        "e After cardiac arrest",
+        "**100%** until SpO2 reads reliably, then **94–98%**."
+       ],
+       [
+        "f Pregnancy",
+        "**≥95%** (PaO2 >70) for fetal oxygen delivery."
+       ],
+       [
+        "g Carbon monoxide; pneumothorax under observation",
+        "**Non-rebreather 15 L/min** whatever the SpO2. In CO the pulse oximeter reads falsely normal."
+       ],
+       [
+        "h Paraquat, bleomycin lung",
+        "**Withhold** unless SpO2 **<85–88%**."
+       ]
+      ]
+     },
+     "why": "The COPD band is 88–92% because extra oxygen undoes hypoxic vasoconstriction and loads CO2 off haemoglobin, raising PaCO2 within the hour.",
+     "trap": {
+      "text": "Acute coronary syndrome with SaO2 95%: low-flow nasal oxygen looks harmless but is wrong. Oxygen is given only below 90%; extra oxygen constricts coronary vessels.",
+      "from": "DocT All India Mock 1 (TS326510) · 66% of users right"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "DT1334890": "R3-02",
+  "DT1334893": "R3-01",
+  "DT1334901": "R3-02",
+  "DT1334903": "cut",
+  "DT1334906": "R3-01",
+  "DT1334914": "R3-02",
+  "TS326397": "R3-03",
+  "TS326442": "R3-04",
+  "TS326449": "R3-04",
+  "TS326477": "R3-01",
+  "TS326505": "R3-01",
+  "TS326510": "R3-05",
+  "TS326526": "R3-02",
+  "TS347033": "R3-04",
+  "TS347076": "R3-03",
+  "TS347081": "R3-04",
+  "TS347082": "R3-01",
+  "DT1334916": "R3-02",
+  "DT1334917": "R3-02",
+  "DT1334918": "R3-02",
+  "DT1334919": "R3-02",
+  "DT1334920": "R3-02",
+  "DT1334921": "R3-03",
+  "TS298282": "R3-04",
+  "DT1334936": "R3-02",
+  "DT1334937": "R3-01",
+  "DT1334945": "R3-02",
+  "DT1334960": "R3-04",
+  "TS300834": "R3-04",
+  "TS300843": "R3-04",
+  "TS305026": "R3-02",
+  "TS310925": "R3-03",
+  "TS310931": "R3-02",
+  "TS310968": "R3-02",
+  "TS317841": "R3-02",
+  "TS317846": "R3-02",
+  "TS317894": "R3-02",
+  "TS317949": "R3-02",
+  "TS317957": "R3-01",
+  "TS322266": "R3-03",
+  "TS322283": "R3-04",
+  "TS411947": "R3-01",
+  "TS411960": "R3-02",
+  "TS411962": "R3-02",
+  "TS411963": "R3-02",
+  "TS411964": "R3-03",
+  "TS340692": "R3-02",
+  "TS369122": "R3-01",
+  "TS369150": "R3-04",
+  "TS384906": "R3-03",
+  "TS384910": "R3-02",
+  "TS384917": "R3-03",
+  "TS384941": "R3-01",
+  "TS425277": "R3-04",
+  "TS424534": "R3-02",
+  "TS424533": "R3-02",
+  "TS436694": "R3-03",
+  "TS436701": "R3-04",
+  "TS454603": "R3-02",
+  "TS454514": "R3-04",
+  "TS445814": "R3-03",
+  "TS262456": "R3-02",
+  "TS270304": "R3-02",
+  "TS270306": "R3-01",
+  "TS270308": "R3-04",
+  "TS270328": "R3-03",
+  "TS270333": "R3-04",
+  "DT1335415": "R3-01",
+  "DT1334961": "R3-02"
+ },
+ "real_coverage": {
+  "2024 M2-Q1": "R3-03",
+  "2024 M2-Q12": "R3-02",
+  "2024 M2-Q16": "R3-01",
+  "2025 M2-Q6": "R3-01",
+  "2025 M2-Q9": "R3-02",
+  "2025 M2-Q11": "R3-02",
+  "2025 M2-Q12": "R3-02",
+  "2025 M2-Q13": "R3-03",
+  "2025 M2-Q27": "R3-02",
+  "2025 M2-Q35": "R3-01"
+ },
+ "cut": [
+  "DT1334903: high-velocity nasal insufflation (small-bore HFNC variant; high flow, mild pressure, CO2 washout, not oscillation) — single ask, long tail; the keyed option is still recognisable from the HFNC actions on R3-01"
+ ],
+ "notes": "Bank keys overruled or qualified. (1) DT1334918 keys intubation for COPD with pH 7.28, PaCO2 75, PaO2 50, RR 30; the same gas is keyed NIV in DT1334917 and DT1334920. Card teaches NIV (GOLD 2025, ERS/ATS 2017) and names the conflict in the trap. (2) TS411962 (DocT 'recall' paper, not real NEET) keys ECOG performance status as the predictor of NIV failure in neutropenia; the real 2025 item as recorded is severity (SOFA/APACHE). Card teaches severity and names ECOG. (3) TS347082/TS369122 key Haldane effect as the single mechanism of oxygen-induced hypercapnia and mark 'increased dead space' wrong, while TS317957 lists dead space and V/Q as contributors. Card lists V/Q mismatch first (standard physiology), then Haldane, and the trap tells them how to choose. (4) DT1335415 keys simple-mask FiO2 'up to 65%' (paediatric text); card gives 0.30–0.60 and names 65%. (5) TS326505 prints ROX as 'SpO2/FiO2 ×RR', meaning SpO2/FiO2 over RR; card writes it unambiguously. (6) TS322266 option D is a typo ('>1240 bpm', meant >120): the stop criterion is HR >140, on the card. (7) TS326449 keys NIV for COPD with hypercapnic distress after extubation; ERS/ATS 2017 advises against NIV for established post-extubation failure in general, COPD being the accepted exception, so the card limits the rule to COPD. (8) TS454514 keys CIP for flaccid weakness with near-normal velocities and normal CSF though CIM is also an option and no SNAP is given; card gives the SNAP rule, which the stem cannot test. (9) DT1334901 keys NIV only for mild ARDS (P/F 200); card says P/F >200, with failure markers P/F <150, VT >9.5 mL/kg, HACOR >5. Additions not from a question, kept as standard anchors: ROX cut-off 4.88, cuff-leak numbers (named in CLUSTERS.md), Venturi 24–28% and gas re-check, post-arrest, pregnancy, CO/pneumothorax, paraquat/bleomycin rows on R3-05 (rows a, e, f, g, h have no library question; SECTION.md asked for them, except row h, which I added and the checker may drop). Venturi range written 0.24–0.60 (valves reach 60%); the old card ABG-10 says 0.24–0.50. Non-rebreather written 0.6–0.9 (old card 0.40–1.00). TS326477 (head-up for FRC in obesity) sits in cluster R3-01 and is kept as part f, though it is not an oxygen-device fact. TS326510 (ACS oxygen) is covered on R3-05 rather than R3-01. Trap sources: your_result gives no picked option for TS347082, so the trap names the classic wrong answer without claiming HT chose it. Density: R3-02 sits at the 1,300-character cap with nine rows (29 questions, 5 real items in one card). If it reads too heavy, split into R3-02a 'where NIV helps and fails' (rows a–f) and R3-02b 'intubate, contraindications, bedside fixes' (rows g–i)."
+}

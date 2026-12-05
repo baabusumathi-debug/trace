@@ -1,0 +1,133 @@
+{
+ "verdict": "pass with fixes",
+ "fixes": [
+  {
+   "card": "R3-03",
+   "field": "a",
+   "find": "**Trial:** **T-piece**, **CPAP 5**, or **pressure support 5–8**.",
+   "replace": "**Trial:** **pressure support 5–8** (ATS/CHEST 2017 first choice), **T-piece**, or **CPAP 5**.",
+   "severity": "outdated",
+   "source": "ATS/CHEST 2017 liberation guideline (Ouellette/Schmidt), recommendation 1",
+   "reason": "The guideline suggests the first SBT be done with inspiratory pressure augmentation 5–8 cmH2O rather than T-piece or CPAP; the card listed the three as equals, which loses a 'preferred method' MCQ."
+  },
+  {
+   "card": "R3-04",
+   "field": "a",
+   "find": "COPD with hypercapnia after extubation: **NIV before re-intubation**.",
+   "replace": "Established distress after extubation: **re-intubate; NIV delays it** (ERS/ATS 2017). Exception, COPD with hypercapnia: **NIV first**.",
+   "severity": "error",
+   "source": "ERS/ATS 2017 NIV guideline (Rochwerg), post-extubation recommendations; Esteban NEJM 2004",
+   "reason": "Card gave only the COPD exception. The general rule (NIV suggested against for established post-extubation failure, suggested for prevention in high-risk patients) was missing, so the high-risk vs established split could not be answered."
+  },
+  {
+   "card": "R3-04",
+   "field": "a",
+   "find": "Left heart disease with COPD. ",
+   "replace": "",
+   "severity": "style",
+   "source": "density",
+   "reason": "Unasked detail; removed to pay for the post-extubation line (answer stays near the 1,300 cap)."
+  },
+  {
+   "card": "R3-02",
+   "field": "a",
+   "find": "**high-risk extubation**; COPD hypercapnia after extubation.",
+   "replace": "**high-risk extubation** (preventive, not established failure); hypercapnic COPD weaned early to NIV.",
+   "severity": "error",
+   "source": "ERS/ATS 2017 NIV guideline",
+   "reason": "The fifth conditional use in ERS/ATS 2017 is NIV to facilitate weaning in hypercapnic patients; 'COPD hypercapnia after extubation' is not a guideline recommendation (it is the DocT-keyed exception, kept on R3-04 f). Also marks post-extubation NIV as preventive."
+  },
+  {
+   "card": "R3-02",
+   "field": "a",
+   "find": "**BiPAP first**. Better gas",
+   "replace": "**BiPAP first**; not if pH is normal. Better gas",
+   "severity": "unclear",
+   "source": "ERS/ATS 2017 NIV guideline; GOLD 2025",
+   "reason": "ERS/ATS recommends bilevel NIV at pH ≤7.35 and advises against it in hypercapnia without acidosis; the lower bound 7.25 is the classic window, not a guideline floor (row g already covers when to intubate)."
+  },
+  {
+   "card": "R3-02",
+   "field": "a",
+   "find": "failure **>70%**",
+   "replace": "failure rate high (DocT quotes **>70%**)",
+   "severity": "unclear",
+   "source": "TS411963 explanation; published ILD NIV series vary widely",
+   "reason": "The 70% figure comes only from the DocT explanation; the real item needs only 'not useful'."
+  },
+  {
+   "card": "R3-02",
+   "field": "trap.from",
+   "find": "23% of users right, key disputed",
+   "replace": "23% matched DocT's key (intubation); key overruled",
+   "severity": "unclear",
+   "source": "questions.json DT1334918 (cohort_pct 23, key A)",
+   "reason": "'23% right' reads as if 23% chose NIV; they chose the DocT key, which the card overrules."
+  },
+  {
+   "card": "R3-01",
+   "field": "trap.text",
+   "find": "is the old answer and is wrong",
+   "replace": "is the old answer and only a minor part",
+   "severity": "unclear",
+   "source": "Aubier 1980; Robinson 2000; card part e",
+   "reason": "Part e of the same card lists a small fall in drive as one of the three causes; the trap called it wrong outright."
+  },
+  {
+   "card": "R3-01",
+   "field": "a",
+   "find": "**≥4.88** at 2, 6 or 12 h predicts success.",
+   "replace": "**≥4.88** at 2, 6 or 12 h predicts success. Failure: **<2.85** at 2 h, **<3.47** at 6 h, **<3.85** at 12 h.",
+   "severity": "unclear",
+   "source": "Roca et al, AJRCCM 2019",
+   "reason": "Only the success cut-off was given; the failure cut-offs are the other tested half."
+  },
+  {
+   "card": "R3-01",
+   "field": "q",
+   "find": "ROX index: formula and cut-off",
+   "replace": "ROX index: formula, success and failure cut-offs",
+   "severity": "style",
+   "source": "matches the added failure cut-offs",
+   "reason": "Front must ask for everything the back gives."
+  },
+  {
+   "card": "R3-03",
+   "field": "q",
+   "find": "oxygenation (3)",
+   "replace": "oxygenation (4)",
+   "severity": "style",
+   "source": "card R3-03 step a",
+   "reason": "Step a lists four oxygenation items (P/F, PEEP, FiO2, SpO2 >90%)."
+  },
+  {
+   "card": "R3-03",
+   "field": "why",
+   "find": "while PEEP is what keeps the lung open during the trial",
+   "replace": "while PEEP is what keeps the lung open as oxygen comes down",
+   "severity": "unclear",
+   "source": "physiology; a T-piece trial has no PEEP",
+   "reason": "PEEP is not held during a T-piece trial; the reason concerns the order of reduction."
+  },
+  {
+   "card": "R3-05",
+   "field": "a",
+   "find": "**Withhold** unless SpO2 **<85–88%**.",
+   "replace": "**Withhold** unless SpO2 **<85%**; then aim **85–88%** (BTS).",
+   "severity": "unclear",
+   "source": "BTS oxygen guideline 2017 (paraquat, bleomycin)",
+   "reason": "BTS: give oxygen only if saturation falls below 85% and target 85–88%; '<85–88%' blurred trigger and target. Row is correct and exam-standard (paraquat is a common Indian toxicology ask): keep it."
+  },
+  {
+   "card": "R3-05",
+   "field": "q",
+   "find": "get high-flow oxygen whatever",
+   "replace": "get high-concentration oxygen whatever",
+   "severity": "style",
+   "source": "BTS 2017 wording (reservoir mask 15 L/min)",
+   "reason": "'High-flow oxygen' on this section means HFNC (R3-01); the answer is a non-rebreather."
+  }
+ ],
+ "ok_cards": [],
+ "notes": "All numbers checked against ERS/ATS 2017 NIV, ATS/CHEST 2017 liberation, BTS oxygen 2017, GOLD 2025, Yang & Tobin 1991, Roca 2019, Duan 2017 (from knowledge; no web lookup). Confirmed correct as written: device FiO2 (cannula 0.24–0.44, simple mask 0.30–0.60 with DocT's 65% named, Venturi fixed 0.24–0.60, non-rebreather 0.6–0.9 highest), HFNC PEEP 3–5 cmH2O (about 1 per 10 L/min, mouth closed), ROX formula and 4.88, HACOR >5 at 1 h, VT >9.5 mL/kg, COPD NIV window and intubation thresholds (pH <7.15, or <7.25 with deterioration: BTS/ICS 2016), CPE CPAP or BiPAP, readiness numbers, FiO2 before PEEP, SAT+SBT, 30 vs 120 min, all SBT stop criteria (Boles 2007), RSBI = RR ÷ VT in litres <105, peak cough flow ≤60 L/min, cuff leak <110 mL with methylprednisolone 20–40 mg ≥4 h before, CIP/CIM nerve pattern, oxygen targets BTS 94–98, COPD 88–92, ARDSNet 88–95 / PaO2 55–80, ACS <90, pregnancy ≥95, post-arrest 94–98 (ERC/BTS). Writer's qualified keys: (1) DT1334918: writer is right; pH 7.28 / PaCO2 75 is an NIV gas under GOLD 2025 and ERS/ATS 2017, DT1334917 and DT1334920 key NIV for it, and DT1334918's own explanation says 'NIV should be the first intervention'. (2) TS411962: writer is right to teach severity (real_neet.json 2025 M2-Q11; SAPS II/shock/ARDS are the published predictors) and to name ECOG as DocT's key. (3) Haldane vs V/Q, (4) 65% simple mask, (5) ROX notation, (6) TS322266 typo, (8) CIP/CIM, (9) P/F >200: all accepted. (7) accepted but the general rule was missing: fixed on R3-04 f and R3-02 c. Paraquat/bleomycin row: correct (BTS 2017) and exam-standard, kept with the trigger/target separated. Left unchanged but worth knowing: cuff-leak percentage thresholds in the literature run 10–24% (card gives <24%, as the old Marrow line does); high-concentration oxygen for an observed pneumothorax is BTS 2017 teaching that the 2023 BTS pleural guideline no longer backs; AHA post-arrest target is 92–98% (2020) against ERC/BTS 94–98%. Checks passed: 69/69 questions mapped, 10/10 real items mapped, 15 questions spot-checked across the four clusters all decided by their card (TS347081 and TS454514 only as far as the stems allow, as the writer notes); counts match lettered parts after the fixes; trap sources match source, cohort_pct and your_result; no invented option splits; no mnemonics; 'real stem 6.9' is in real_neet.json; facts_line '5 lost or guessed' is correct. Density after fixes: R3-02 about 1,410 and R3-04 about 1,340 characters, both over the ~1,300 cap; R3-02 should take the writer's proposed split (a–f / g–i)."
+}

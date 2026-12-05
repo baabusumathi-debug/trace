@@ -1,0 +1,248 @@
+{
+ "section": {
+  "code": "R4",
+  "title": "Obstructive lungs",
+  "short": "Obstructive lungs",
+  "why_here": "Asthma and COPD questions are mostly cut-offs and which-rule-for-which-patient. Marks went on the ventilator side: applied PEEP in the wrong patient, airway collapse in emphysema, and aerosol delivery.",
+  "inside": [
+   "Acute asthma and AECOPD: drugs, danger signs",
+   "Obstructive lungs: grades, inhalers, pregnancy",
+   "Ventilating the obstructed lung",
+   "Aerosol and humidification on the ventilator",
+   "Three lungs on the ventilator"
+  ],
+  "facts_line": "4 real NEET items · 44 library questions · 5 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Before the tube",
+   "cards": [
+    {
+     "id": "R4-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Acute asthma and AECOPD: drugs, danger signs",
+     "count": 25,
+     "anchor": "A tiring asthmatic stops blowing off carbon dioxide, so the gas that looks normal is the warning; the COPD patient is steered by pH.",
+     "q": "Say every drug, dose and cut-off before you flip.\na Asthma, first hour: salbutamol dose and interval, ipratropium, steroid drug, dose and onset, oxygen target (4)\nb Second-line drug: dose and duration, mechanism, drugs NOT used (2), the sign that means this and not the tube (5)\nc Danger signs: PaCO2, chest sound, speech or alertness, PEFR cut-offs severe and life-threatening (4)\nd AECOPD bundle: bronchodilators, oxygen target, steroid dose and days, antibiotic trigger, NIV criteria (5)\ne Tube instead of NIV: pH cut-off, three other triggers (3), pH for immediate intubation (5)\nf The DocT keys, AECOPD and asthma, and which option to pick (2)",
+     "a": [
+      "a **Salbutamol 2.5 mg** neb every **20 min × 3** + **ipratropium 0.5 mg** with each + **systemic steroid** (prednisolone **40–50 mg**; acts in **4–6 h**). O2 to **93–95%**.",
+      "b **MgSO4 2 g IV over 20 min, once**, if still severe after first-line; it **blocks calcium entry** into bronchial muscle. A low PaCO2 with distress means magnesium, not the tube. **Not** aminophylline or montelukast.",
+      "c PaCO2 **normal (40–42) or rising** = **impending failure**; **silent chest**; cannot speak, exhausted or drowsy; **PEFR ≤ 50%** (< 200 L/min) severe, **< 33%** life-threatening.",
+      "d **SABA ± ipratropium**; O2 **88–92%**; **prednisolone 40 mg × 5 days** (oral = IV); antibiotic if sputum **purulent**; **NIV** if **pH ≤ 7.35** with PaCO2 **≥ 45**.",
+      "e **pH < 7.25 despite NIV**, falling consciousness, arrest or shock. **pH about 6.9: intubate now.**",
+      "- DocT keys \"high-dose IV corticosteroids\" (AECOPD) and \"high-dose inhaled corticosteroids + beta-agonists\" (asthma): these stay the answers. AECOPD: the steroid option. Asthma: the option holding the **beta-agonist**, not systemic steroid alone."
+     ],
+     "why": "Ipratropium is the first-hour add-on because it adds bronchodilation within minutes and cuts admissions; steroids need hours and magnesium waits for failure of first-line.",
+     "trap": {
+      "text": "COPD with pH about 6.9 and a very high PaCO2: the answer is immediate intubation, not NIV. NIV is for pH 7.25–7.35.",
+      "from": "Real NEET 2025 M2-Q9 · COPD pH ~6.9, high PCO2: invasive ventilation, not NIV"
+     },
+     "plus": false
+    },
+    {
+     "id": "R4-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Obstructive lungs: grades, inhalers, pregnancy",
+     "count": 38,
+     "anchor": "The ratio says obstruction, FEV1 says how bad, and exacerbation history, not FEV1, picks the inhaler.",
+     "q": "Say every cut-off and every step before you flip.\na Obstructive: ratio cut-off, timing, diseases (2); restrictive ratio and FVC (2); emphysema film (3) (9)\nb GOLD grades 1–4 by FEV1 (4), and where exactly 50% falls (5)\nc GOLD A, B, E: who qualifies (3), inhaler each (3), when ICS is added (7)\nd GINA Track 1: steps 1–2, 3, 4, 5 drug and dose (4), step-up rule (5)\ne Pregnancy: risks (2), drugs to avoid (2), uterotonics safe (2), treatment by FEV1 (3) (9)\nf The DocT key for mild asthma, the drug its explanation gives, and the GINA 2025 rule (3)",
+     "a": [
+      "a **FEV1/FVC < 0.7** (post-bronchodilator) = **obstructive**: COPD, or asthma if reversible. Restrictive: ratio **normal or high**, FVC low. Emphysema film: **hyperinflation, flat diaphragms, few vessels**.",
+      "b FEV1 % predicted: **≥ 80**, **50–79**, **30–49**, **< 30**. Exactly 50% = **GOLD 2**.",
+      "c **A** (0–1 exacerbation, none admitted, mMRC 0–1): **one bronchodilator**. **B** (mMRC ≥ 2 or CAT ≥ 10): **LABA + LAMA**. **E** (≥ 2 exacerbations or **1 admission**): **LABA + LAMA**; add **ICS only if eosinophils ≥ 300**.",
+      "d Steps 1–2 **as-needed low-dose ICS-formoterol**; 3 **low-dose** maintenance + reliever; 4 **medium-dose**; 5 add **LAMA**, then high dose or biologic. One step at a time.",
+      "e Uncontrolled: **pre-eclampsia** (mother), **low birth weight** (fetus). Avoid **carboprost (15-methyl PGF2α)** and ergometrine; oxytocin and PGE2 are safe.",
+      "e FEV1 **> 80%**: inhaled beta-2 agonist. **60–80%**: add inhaled steroid. **< 60%**: add an **oral steroid** course.",
+      "- DocT keys \"oral steroids\" for mild asthma in pregnancy; its own explanation gives inhaled beta-2 agonist. GINA 2025 goes further: every pregnant asthmatic keeps an **ICS-containing** inhaler."
+     ],
+     "why": "One hospital admission alone puts a COPD patient in group E, yet the inhaler is still LABA + LAMA; ICS raises pneumonia risk, so it is added only when eosinophils are 300 or more.",
+     "trap": {
+      "text": "Uncontrolled on as-needed ICS-formoterol: the step up is regular plus as-needed ICS-formoterol. \"Regular ICS-formoterol + as-needed SABA\" changes track and is wrong.",
+      "from": "DocT DT1334979 · 22% of users right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "On the ventilator",
+   "cards": [
+    {
+     "id": "R4-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Ventilating the obstructed lung",
+     "count": 30,
+     "anchor": "Gas goes in faster than it can leave, so every setting buys expiratory time and nothing chases a normal carbon dioxide.",
+     "q": "Say every number and every step before you flip.\na Who gets the tube (4), the warning that is not a tube, strongest near-fatal predictor (6)\nb Settings: VT, rate, flow, I:E, PEEP, plateau (6)\nc Trapped gas: flow sign, peak-plateau pattern, hold test, VEI with time and risk cut-off (4); pressure control hides (2)\nd PaCO2 72, pH 7.24: action, PaCO2 tolerated, pH floor, what never to raise (4)\ne Hypotension with auto-PEEP: the order (3)\nf Applied PEEP: who, how much, why (2) (4)\ng The DocT key, and when it adds nothing (2)",
+     "a": [
+      "a **Exhaustion, altered sensorium, PaO2 < 60** on oxygen, **PaCO2 rising despite treatment** (a normal PaCO2 alone is a warning, not a tube). Predictor: **previous intubation**.",
+      "b VT **6–8 mL/kg**; rate **8–12**; flow **80–100 L/min**; I:E **1:3 to 1:5**; PEEP **0–5**; plateau **< 30**.",
+      "c Expiratory flow **not back to zero**; **high peak, normal plateau** = resistance; **end-expiratory hold** gives auto-PEEP; **VEI** (volume exhaled in **40–60 s apnoea**) is the only validated measure, risk if **> 20 mL/kg**.",
+      "c Pressure control: peak = pause pressure, so resistance cannot be read; once she breathes, compliance needs **oesophageal pressure**.",
+      "d **Accept it**: PaCO2 **45–80** is tolerated while **pH > 7.2**. Never raise the rate.",
+      "e **Lower the rate** (strongest lever); if collapsing, **disconnect briefly**; only then look for **tension pneumothorax**.",
+      "f Only the **triggering** patient: **just below** auto-PEEP (**about 80%**), never equal or above. It cuts the **threshold load** and **splints airways** like pursed lips.",
+      "- DocT keys \"extrinsic PEEP just below intrinsic\" even in a ventilated asthmatic; in a passive, hypotensive one it adds nothing."
+     ],
+     "why": "Lowering applied PEEP does not release trapped gas, because auto-PEEP sits behind closed airways; only time or disconnection empties it.",
+     "trap": {
+      "text": "Dynamic airway collapse in ventilated emphysema: you both chose \"decrease tidal volume\". The key is pursed-lip breathing, which on the ventilator means low applied PEEP holding the airways open.",
+      "from": "DocT GT7 Q41 · you both picked decrease tidal volume"
+     },
+     "plus": false
+    },
+    {
+     "id": "R4-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Aerosol and humidification on the ventilator",
+     "count": 28,
+     "anchor": "Aerosol reaches the lung only if it rides a slow, large breath through a wide tube with nothing in its path.",
+     "q": "Name every factor before you flip.\na Position: MDI with spacer, jet nebuliser and its distance, mesh distance, and the DocT key distance (4)\nb When to actuate\nc Settings that raise delivery (5)\nd What lowers delivery (4), and the false statement about tube size\ne Mesh versus jet nebuliser (3)\nf HME and heated humidifier: what each is (2), which is default, when HME is wrong (5)\ng Thick bloody secretions: what to switch to, what does not help (2)",
+     "a": [
+      "a **MDI with spacer** in the **inspiratory limb at the Y-piece**. **Jet nebuliser** further back in the inspiratory limb, **at least 30 cm** back from the Y (classic rule, DocT key); a **mesh** nebuliser does best about **15 cm** back.",
+      "b **At the start of inspiration.**",
+      "c **VT > 500 mL**; **slow inspiratory flow**; **long inspiratory time**; **low rate**; **volume control** with a **decelerating** rather than square flow.",
+      "d **HME left in line** (remove it, then replace); **narrow tube < 7 mm**; **high flow**; **humidified gas**. A **larger tube raises** delivery: \"larger tube reduces delivery\" is the false statement.",
+      "e Mesh is **electrically powered**: **no added gas**, so VT, pressure and FiO2 stay as set; **fine particles, little residual drug**, so more is deposited.",
+      "f **HME**: passive, keeps the patient's own heat and moisture, the default. **Heated humidifier**: active. HME is wrong with **thick, bloody or copious secretions**, **hypothermia**, a **large leak**, **high minute ventilation** (adds dead space and resistance), and **during aerosol**.",
+      "- Thick bloody secretions after haemoptysis: **switch to a heated humidifier**; saline through the HME does not help."
+     ],
+     "why": "Humid gas makes particles swell and drop out, yet the humidifier stays on; only the HME, which filters the drug, comes out.",
+     "trap": {
+      "text": "Greatest aerosol delivery is keyed as volume-controlled ventilation: a set tidal volume at steady flow. Pressure control gives variable volumes; a square waveform delivers less than a decelerating one.",
+      "from": "DocT GT7 Q49 · Naven guessed pressure control, HT guessed square waveform"
+     },
+     "plus": false
+    },
+    {
+     "id": "R4-05",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Three lungs on the ventilator",
+     "count": 24,
+     "anchor": "ARDS is a small lung that must be held open; asthma and COPD are full lungs that must be given time to empty.",
+     "q": "Fill all seven rows for ARDS, passive asthma and COPD before you flip. Also the line all three share (3).\na Tidal volume per kg (which weight)\nb Rate: range or ceiling\nc PEEP: the rule, not just a number (table, auto-PEEP fraction, when)\nd Expiratory time: flow and I:E (ARDS: I:E only)\ne Pressure or volume limit (plateau, driving pressure, VEI)\nf High CO2: accepted to which pH; COPD target\ng What kills each, and the extra COPD hazard",
+     "a": {
+      "cols": [
+       "",
+       "ARDS",
+       "Asthma (passive)",
+       "COPD"
+      ],
+      "same": "Small tidal volumes, plateau under 30, and a high PaCO2 accepted for a safe pH.",
+      "rows": [
+       [
+        "a VT",
+        "**6** (4–8) mL/kg PBW",
+        "**6–8** mL/kg",
+        "**6–8** mL/kg"
+       ],
+       [
+        "b Rate",
+        "Up to **35**",
+        "**8–12**",
+        "**10–14**"
+       ],
+       [
+        "c PEEP",
+        "**PEEP/FiO2 table**, higher if moderate–severe",
+        "**0–5**; never to match auto-PEEP",
+        "**~80% of auto-PEEP**, only when **triggering**"
+       ],
+       [
+        "d Flow, I:E",
+        "I:E **1:1–1:3**",
+        "**80–100 L/min**, **1:3–1:5**",
+        "**80–100 L/min**, **1:3–1:5**"
+       ],
+       [
+        "e Limit",
+        "Plateau **≤ 30**, driving **≤ 15**",
+        "Plateau **< 30**, VEI **< 20 mL/kg**",
+        "Plateau **< 30**"
+       ],
+       [
+        "f High CO2",
+        "Accept, pH **≥ 7.25**",
+        "Accept, pH **> 7.2**",
+        "Aim for **baseline** PaCO2 by pH"
+       ],
+       [
+        "g Kills",
+        "**VILI**",
+        "**Dynamic hyperinflation**: hypotension, pneumothorax",
+        "Same, plus **bicarbonate washout** if over-ventilated"
+       ]
+      ]
+     },
+     "why": "The 80% rule lowers trigger work, so it needs a patient who is triggering; a passive lung gains nothing from it.",
+     "trap": {
+      "text": "Borrowed rule: external PEEP at 80% of auto-PEEP was applied to a passive, hypotensive asthmatic. That rule is for the triggering COPD patient; the passive asthmatic needs a lower rate or disconnection.",
+      "from": "Zone scan 13 Nov"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS326435": "R4-03",
+  "TS326460": "R4-02",
+  "TS326483": "R4-04",
+  "TS326537": "R4-02",
+  "TS346953": "R4-01",
+  "TS346982": "R4-01",
+  "DT1334922": "R4-01",
+  "DT1334923": "R4-02",
+  "DT1334924": "R4-02",
+  "DT1334925": "R4-02",
+  "DT1334926": "R4-02",
+  "DT1334955": "R4-04",
+  "TS300829": "R4-03",
+  "TS300867": "R4-02",
+  "TS304984": "R4-03",
+  "TS305007": "R4-03",
+  "TS305086": "R4-02",
+  "TS310904": "R4-01",
+  "TS310943": "R4-04",
+  "TS322226": "R4-02",
+  "TS411961": "R4-02",
+  "TS334137": "R4-02",
+  "TS334191": "cut",
+  "TS369098": "R4-01",
+  "TS369112": "R4-02",
+  "TS384914": "R4-03",
+  "TS425284": "R4-01",
+  "TS424535": "R4-03",
+  "TS436660": "R4-03",
+  "TS436670": "R4-04",
+  "TS436636": "R4-03",
+  "TS454613": "R4-04",
+  "TS454614": "R4-04",
+  "TS454605": "R4-03",
+  "TS461157": "R4-03",
+  "TS445812": "R4-04",
+  "TS262454": "R4-03",
+  "TS270324": "R4-03",
+  "DT1334972": "R4-01",
+  "DT1334973": "R4-01",
+  "DT1334974": "R4-01",
+  "DT1334975": "R4-01",
+  "DT1334977": "R4-01",
+  "DT1334979": "R4-02"
+ },
+ "real_coverage": {
+  "2024 M2-Q11": "R4-04",
+  "2024 M2-Q18": "R4-04",
+  "2025 M2-Q10": "R4-02",
+  "2025 M2-Q9": "R4-01"
+ },
+ "cut": [
+  "TS334191: 'alveolar ducts enlarged' keyed centrilobular emphysema — single ask, no explanation given, and the key is doubtful (centriacinar disease centres on respiratory bronchioles)"
+ ],
+ "notes": "SPLIT: cluster R4-01 holds 26 questions on two unrelated sets (acute drugs and danger signs; spirometry, GOLD grades and groups, GINA steps, pregnancy). One card would exceed the 1,300-character cap about twofold, so the clinic set is written as R4-01b (13 questions and real 2025 M2-Q10). Drop R4-01b only if those 13 questions and the real item move elsewhere. MOVED: TS454605 (pursed-lip breathing, cluster R4-01) is answered on R4-02 part f and is that card's trap, as the task asks it to be explained as applied PEEP. KEYS: (1) TS305086 keys 'oral steroids' for mild asthma in pregnancy; its explanation says inhaled beta-2 agonist; card teaches the latter and names the key. (2) DT1334922 keys 'high-dose IV corticosteroids' for AECOPD; card teaches prednisolone 40 mg for 5 days (GOLD 2025, oral as good as IV) and names the key. (3) DT1334973/DT1334974 key 'high-dose inhaled corticosteroids + beta-agonists' for acute asthma; card teaches SABA + ipratropium + systemic steroid (GINA 2025) and names the key. DT1334973's explanation gives an asthma oxygen target of 88–92%; card uses GINA's 93–95%. (4) TS305007 keys extrinsic PEEP just below intrinsic in a ventilated asthmatic; kept as the recognisable key but qualified: it helps only a triggering patient. (5) TS454613 keys volume control for greatest aerosol delivery (Pilbeam); kept as keyed, since bench data are mixed. (6) TS454614 keys 'electrically powered operation' for the mesh nebuliser; the card gives the consequence (no added gas). SOURCE CHECK: the pH 6.9 COPD item is called 'real 2025' in SECTION.md but is absent from real_neet.json, and the old bank line labels it DocT Recall25. Checker: confirmed real. It is 2025 M2-Q9 in the deck-level real_neet.json (mapped to another section), so the trap source now reads Real NEET 2025 M2-Q9 and real_coverage lists it under R4-01. NUMBERS: nebuliser position given as 15–30 cm from the Y (CLUSTERS.md says about 15 cm; DocT says at least 30 cm). Asthma rate given as 8–12 (DocT) and COPD 10–14 (old card). Chronic CO2 retainer to baseline PaCO2 has no question; it sits in R4-04 row f only. R4-04 restates R1-01 numbers as agreed."
+}

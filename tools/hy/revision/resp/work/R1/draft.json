@@ -1,0 +1,392 @@
+{
+ "section": {
+  "code": "R1",
+  "title": "Ventilating the injured lung",
+  "short": "Injured lung",
+  "why_here": "ARDS and ECMO were 16 real NEET-SS items across 2024 and 2025, six of them ECMO in 2025 alone. The ventilation numbers are known but slipping: the zone scan gave the wrong SpO2 range, left prone out of severe ARDS and passed on EOLIA. ECMO hardware was never learned as a system: HT lost 8 of 16 ECMO answers and Naven 2 of 9, so the circuits are built once before the two troubleshooting cards.",
+  "inside": [
+   "Lung-protective ventilation: every target",
+   "ARDS: definition and grading",
+   "Severe ARDS: the rescue ladder",
+   "VV-ECMO: who, why and the evidence",
+   "ECMO circuits: the foundation",
+   "ECMO trouble I: circuit and blood",
+   "ECMO trouble II: VA problems"
+  ],
+  "facts_line": "16 real NEET items · 106 library questions · 10 answers lost and 8 guessed · 3 zone-scan misses"
+ },
+ "blocks": [
+  {
+   "title": "ARDS",
+   "cards": [
+    {
+     "id": "R1-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Lung-protective ventilation: every target",
+     "count": 10,
+     "anchor": "The ARDS lung is small, not stiff: every target limits the stretch and energy put into the part still open.",
+     "q": "Say every number before you flip.\na Tidal volume, and the trial behind it\nb Plateau pressure, and the move if it is high\nc Driving pressure: formula, limit, why it matters\nd Respiratory rate and pH goal\ne SpO2 and PaO2 targets\nf Permissive hypercapnia: speed, ceiling, contraindications (2)\ng PEEP: what it does, who gets more\nh When plateau pressure misleads (2)\ni Mechanical power\nj Pregnancy: what changes",
+     "a": [
+      "a **6 mL/kg predicted body weight** (range **4–8**). **ARMA**: **6 vs 12** mL/kg PBW, mortality **31% vs 40%**.",
+      "b **≤30 cmH2O**. If higher: **cut VT** by 1 mL/kg (floor **4**) and **recheck plateau**.",
+      "c **Plateau − PEEP** = VT ÷ compliance; keep **<15**. **Low driving pressure** is the ventilator variable that best predicts survival (Amato).",
+      "d Rate up to **35/min**; pH **7.30–7.45**.",
+      "e SpO2 **88–95%**, PaO2 **55–80 mmHg**.",
+      "f Let PaCO2 rise **≤10 mmHg/h**, to about **80**, pH **≥7.20–7.25**. Not with **raised ICP** or **severe pulmonary hypertension / RV failure**.",
+      "g **Recruits alveoli, raises FRC**, stops cyclic collapse, lets FiO2 fall. Minimum **5**; **higher PEEP** for moderate–severe (P/F **≤200**).",
+      "h **Stiff chest wall** (obesity, tense abdomen): pleural pressure is high, so plateau **38** can be a safe **transpulmonary** pressure. **Strong breathing effort**: large transpulmonary swings injure the lung (**P-SILI**) even when airway pressure looks safe.",
+      "i **Energy per breath × respiratory rate** (J/min).",
+      "j SaO2 **≥95%** with FiO2 **<0.6**; intubate early (P/F **≤200**, drowsy). VT stays **6 mL/kg PBW**; DocT keys **8–9**."
+     ],
+     "why": "The oxygen target is modest on purpose: chasing a higher SpO2 costs FiO2 and pressure, and both injure the small open lung.",
+     "trap": {
+      "text": "The ARDS target is SpO2 88–95% with PaO2 55–80 mmHg. 92–96% is the general ICU oxygen range, not the ARDSNet one.",
+      "from": "Zone scan 13 Nov · said 92–96%"
+     },
+     "plus": false
+    },
+    {
+     "id": "R1-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "ARDS: definition and grading",
+     "count": 9,
+     "anchor": "ARDS is acute leaky-capillary oedema in both lungs that the heart does not explain, graded by P/F on at least 5 of PEEP.",
+     "q": "Name all nine and their numbers.\na Berlin: timing\nb Berlin: imaging\nc Berlin: origin of the oedema, and how it is shown\nd Berlin: three grades and the PEEP condition\ne 2023 global definition: additions (4)\nf Direct vs indirect causes\ng Phases, and the picture after 2 weeks\nh Why compliance is low\ni Two subphenotypes",
+     "a": [
+      "a Within **1 week** of an insult or of new symptoms.",
+      "b **Bilateral opacities** on X-ray or CT, not explained by effusion, collapse or nodules.",
+      "c **Not fully explained by cardiac failure or fluid overload**; echo if no risk factor. **No wedge pressure** (≤18 was the old AECC rule). Thermodilution: lung water high in both, **permeability index high only in ARDS**.",
+      "d On PEEP **≥5**: mild **201–300**, moderate **101–200**, severe **≤100**.",
+      "e **HFNO ≥30 L/min** counts; **SpO2/FiO2 ≤315** (if SpO2 ≤97%); **lung ultrasound**; no device needed in low-resource settings.",
+      "f **Direct**: pneumonia, aspiration, inhalation, contusion. **Indirect**: sepsis, **pancreatitis**, trauma, transfusion, HELLP.",
+      "g **Exudative** (week 1: hyaline membranes; neutrophil **reactive oxygen species** open the capillary) → **proliferative** → **fibrotic**. Late: **fibrosing alveolitis**, low compliance, high dead space, pulmonary hypertension, linear opacities.",
+      "h **Baby lung**: fewer aerated units, each with **normal specific compliance**. Not diffuse stiffness.",
+      "i **Hyperinflammatory** (high IL-6/IL-8, more shock and acidosis, **higher mortality**) vs **hypoinflammatory**: the basis of precision treatment."
+     ],
+     "why": "The grades hinge on the edges: exactly 200 is moderate and exactly 100 is severe, so 'P/F 100–200' is never severe.",
+     "trap": {
+      "text": "The neutrophil product that breaks capillary integrity is reactive oxygen species. Complement C3 and interferon gamma are not neutrophil products; platelet factor 4 comes from platelets.",
+      "from": "DocT Group GT 1 Dec Q23 · 35% right · Naven guessed"
+     },
+     "plus": false
+    },
+    {
+     "id": "R1-03",
+     "type": "ladder",
+     "verb": "RECALL ALL",
+     "title": "Severe ARDS: the rescue ladder",
+     "count": 7,
+     "anchor": "Each rung either evens out stress across the lung or buys oxygen; only the first kind has saved lives.",
+     "q": "Climb all seven rungs; give every number.\na Base: ventilation and fluids\nb Prone: threshold, timing, hours, trial, how it works, contraindication, complications\nc Paralysis: when, how long\nd Recruitment: method, evidence, what to do if BP or SpO2 falls\ne Steroids: timing rule\nf ECMO: its place\ng What does not help (4)",
+     "a": {
+      "steps": [
+       "**Base**: 6 mL/kg, higher PEEP. Once shock resolves, **conservative fluids** (FACTT: more ventilator-free days, no mortality gain).",
+       "**Prone** at P/F **<150**, early (**≤48 h**), **≥16 h/day**. PROSEVA: mortality **16% vs 33%**. Dorsal lung recruited, ventilation more even, **V/Q better**; lung compliance up, **chest-wall compliance down**. Absolute bar: **unstable spine**. Harm: **face and eye pressure injury**, tube loss. **No recruitment manoeuvres while prone.**",
+       "**Paralysis** only for **dyssynchrony despite deep sedation**; stop by **48 h**. Routine early use: no benefit (ROSE).",
+       "**Recruitment** is not routine (ART: mortality up). Method: **CPAP 30–40 cmH2O for 40 s**, then step PEEP down; a **compliance fall = derecruitment**; PEEP holds the gain. BP or SpO2 falls: stop and **observe**; if it persists, **exclude pneumothorax**. **Closed suction** if PEEP >10 or FiO2 >0.6.",
+       "**Steroids** early: better oxygenation, compliance, ventilator-free days; no survival gain when late. **Never start after day 14.**",
+       "**VV-ECMO** only **after prone** fails (P/F **<80**).",
+       "**No survival benefit**: **HFOV** (OSCILLATE: harm), **inhaled nitric oxide** (oxygenation only; almitrine adds by reinforcing hypoxic vasoconstriction), routine recruitment, routine early paralysis."
+      ]
+     },
+     "why": "Prone saves lives by spreading stress more evenly (less ventilator injury), not by the better PaO2, so it is used even when oxygen looks adequate at P/F below 150.",
+     "trap": {
+      "text": "Prone is the first rescue step at P/F below 150 and comes before paralysis-for-all, nitric oxide and ECMO. Leaving it out of the severe-ARDS answer loses the mark.",
+      "from": "Zone scan 13 Nov · prone missing from the severe-ARDS answer"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "ECMO",
+   "cards": [
+    {
+     "id": "R1-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "VV-ECMO: who, why and the evidence",
+     "count": 9,
+     "anchor": "VV-ECMO does the gas exchange outside the body so the lung can be rested; it adds no pumping to the heart.",
+     "q": "Say every number before you flip.\na Who: oxygenation and CO2 thresholds\nb Before ECMO, and when to skip that step\nc Who not (3)\nd Ventilator settings on ECMO\ne EOLIA and CESAR\nf Where ECMO came from\ng RV strain in ARDS; bridge to transplant\nh What sets O2, what sets CO2\ni Normal circuit gases; weaning readiness",
+     "a": [
+      "a P/F **<80** despite optimal care (EOLIA: **<50 for 3 h** or **<80 for 6 h**), or **pH <7.25 with PaCO2 ≥60 for 6 h**. DocT stems key 'P/F **<100**' when 80 is not offered.",
+      "b **Paralysis and prone first.** Prone impossible (unstable spine, chest wounds) → straight to ECMO.",
+      "c **Irreversible multi-organ failure**; ventilated at high settings **>7 days**; cannot anticoagulate. Age or COPD alone do not exclude.",
+      "d **Lung rest**: pressure control **25/15**, rate **5**, FiO2 **0.5** (VT 3–4 mL/kg, plateau <25).",
+      "e **EOLIA**: 60-day mortality **35% vs 46%**, **P = 0.09, not significant**, stopped early, **28% crossover**; fewer treatment failures. **CESAR**: transfer to an ECMO centre, disability-free survival **63% vs 47%**.",
+      "f **Cardiopulmonary bypass** (Gibbon **1953**), made to last longer; first prolonged run Hill 1972.",
+      "g RV strain from ARDS: **VV is enough** (correcting hypoxia and CO2 lowers RV afterload). Transplant bridge: **awake ECMO beats intubation**; VA if pulmonary hypertension.",
+      "h **Blood flow → oxygen** (needs **≥60%** of cardiac output; 4 of 6 L/min gives SaO2 about **88%**). **Sweep gas → CO2.**",
+      "i Dark pre-membrane, bright post-membrane blood = **normal**. Wean when **compliance and oxygenation improve**; test with sweep off."
+     ],
+     "why": "More sweep cannot fix hypoxaemia: oxygen delivery is capped by how much of the cardiac output passes through the membrane, so the lever is blood flow.",
+     "trap": {
+      "text": "EOLIA is not a positive trial: 35% vs 46% at 60 days, P = 0.09, stopped early with 28% crossover. CESAR was positive, but it tested transfer to an ECMO centre.",
+      "from": "Zone scan 13 Nov · EOLIA was a pass"
+     },
+     "plus": false
+    },
+    {
+     "id": "R1-05",
+     "type": "foundation",
+     "verb": "BUILD",
+     "title": "ECMO circuits: the foundation",
+     "q": "Build the four circuits.\na What does every circuit do, and what names it?\nb VV and VA: return site, what each supports\nc VP and VAV: return site, what each adds\nd Where does differential hypoxia come from?",
+     "a": [
+      "a Every circuit **drains venous blood** → pump → **membrane lung** → returns it. The **return site** names the circuit and decides what is supported. Notation: drain letter, dash, return letter.",
+      "b **VV**: returns to the **right atrium**. Lungs only; the native heart must pump. **VA**: returns to an **artery** (femoral, flowing backwards up the aorta). **Heart and lungs**; it raises **LV afterload**.",
+      "c **VP**: returns to the **pulmonary artery**, so it **bypasses the RV**; with a membrane lung it also exchanges gas. **VAV**: a VA circuit with a **second return limb to a vein** (jugular), so the blood the native heart ejects is oxygenated too.",
+      "d **Femoral VA only.** The heart recovers but the lungs do not: the **LV ejects dark blood** to the coronaries, brain and right arm, while ECMO blood from below feeds the legs. The two meet at a **mixing zone** in the aorta. In VV, the look-alike is **recirculation**: returned blood sucked straight back into the drain."
+     ],
+     "click": "Ask where the blood is returned: vein rests the lungs, artery carries the heart as well, pulmonary artery steps over the RV.",
+     "why": null,
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "R1-06",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "ECMO trouble I: circuit and blood",
+     "count": 10,
+     "anchor": "Read the circuit in order (drain, pump, membrane, gas, return) and the fault is where the pressure or the colour changes.",
+     "q": "For each finding, name the problem and the fix.\na Good flow, patient hypoxic, drain blood bright\nb Flow falling, line chugging, inlet very negative\nc Sudden hypoxia, blood dark before and after membrane\nd Slow fall in post-membrane PO2, rising pressure drop\ne Flow physics: what raises flow\nf Heparin not working\ng Platelets halve, white clot\nh Commonest complication; bleeding with low fibrinogen\ni VV weaning trial: method and failure sign\nj Cardiac arrest on VV",
+     "a": {
+      "rows": [
+       [
+        "Flow adequate, post-membrane sat 100%, SaO2 low, **pre-membrane sat rising** (65 → 80%)",
+        "**Recirculation** (VV only): **image the cannulas**, separate the tips."
+       ],
+       [
+        "Flow falls at **same pump speed**, inlet pressure more negative, 'chugging'",
+        "**Low preload**: **fluid bolus**. Raising speed worsens it."
+       ],
+       [
+        "**Abrupt** hypoxia, pre- and post-membrane blood both dark",
+        "**Sweep gas disconnected** (after transport): reconnect."
+       ],
+       [
+        "Gradual: post-membrane PO2 **<300**, rising pressure drop",
+        "**Oxygenator thrombosis**: change it."
+       ],
+       [
+        "Flow too low",
+        "Hagen–Poiseuille: flow ∝ **radius⁴**; length and viscosity lower it. Centrifugal pump: impeller makes a **rotational pressure gradient**."
+       ],
+       [
+        "ACT or anti-Xa **not rising** despite more heparin",
+        "**Low antithrombin**: **bivalirudin or argatroban**, or give antithrombin. DocT keys bivalirudin."
+       ],
+       [
+        "Platelets fall >50% around day 4, white clot",
+        "**HIT**: stop heparin, **bivalirudin**."
+       ],
+       [
+        "Complications",
+        "**Bleeding** commonest; intracranial most lethal. Low fibrinogen + high D-dimer = **DIC**."
+       ],
+       [
+        "VV weaning trial",
+        "Flow unchanged, **sweep off**. Fail = **rate >30 with accessory muscles**; PaCO2 55 with pH 7.31 is acceptable."
+       ],
+       [
+        "Asystole on VV",
+        "**Chest compressions**: VV gives no circulatory support."
+       ]
+      ]
+     },
+     "why": "Heparin has no action of its own; it only speeds antithrombin, which the circuit consumes, so more heparin cannot overcome a low antithrombin level.",
+     "trap": {
+      "text": "Longer tubing lowers flow: length sits in the denominator of Hagen–Poiseuille. Only a wider cannula raises it, by the fourth power of the radius.",
+      "from": "DocT GT7 Q143 · HT picked longer tubing"
+     },
+     "plus": false
+    },
+    {
+     "id": "R1-07",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "ECMO trouble II: VA problems",
+     "count": 8,
+     "anchor": "Femoral VA pumps backwards up the aorta: it loads the LV, competes with the native heart's output and blocks the leg artery.",
+     "q": "For each, name the problem and the fix.\na Who needs VA rather than VV\nb Right hand blue, legs pink\nc Flat arterial trace, aortic valve shut, wet lungs\nd Cold pulseless foot on the cannula side\ne VA weaning trial: not ready if…\nf Massive PE with RV failure\ng ECPR: who is excluded (Tokyo, 4)\nh Cannula sites: VA, VV, long-term dual-lumen",
+     "a": {
+      "rows": [
+       [
+        "Shock **with** lung failure (post-MI + ARDS)",
+        "**VA-ECMO**: flow and oxygen. IABP and Impella add no oxygenation."
+       ],
+       [
+        "Right radial PaO2 low, legs normal, heart recovering, lungs wet",
+        "**Differential hypoxia** (Harlequin): native LV sends poorly oxygenated blood to the arch. **Add a venous return cannula** (jugular/SVC) = **VAV**. Not recirculation; more flow does not fix it."
+       ],
+       [
+        "Flat trace, **aortic valve not opening**, dilated LV with 'smoke'",
+        "**LV distension**: **unload** (IABP, Impella, vent). More ECMO flow → **pulmonary oedema**."
+       ],
+       [
+        "Cool, pale foot, no Doppler pulse",
+        "**Distal (antegrade) perfusion cannula** into the superficial femoral artery. Not more heparin."
+       ],
+       [
+        "Flow turned down to 1–1.5 L/min",
+        "Not ready if **SvO2 <60%**. A small CVP rise or MAP fall is expected; wider pulse pressure is good."
+       ],
+       [
+        "Massive PE, RV failure, shock",
+        "DocT keys **venopulmonary (V-P)**: bypasses the RV. ESC 2019 and practice: **VA** for collapse or arrest."
+       ],
+       [
+        "ECPR exclusions",
+        "**Non-cardiac cause**, **ROSC within 10 min**, core temperature **<30 °C** (not <35), **pregnancy**."
+       ],
+       [
+        "Sites",
+        "VA: **femoral vein → femoral artery**. VV dual-lumen, **(dl)V-V(ca)**: right jugular; **left subclavian** for long-term comfort, never femoral."
+       ]
+      ]
+     },
+     "why": "Differential hypoxia needs a recovering heart: while the LV barely ejects, ECMO blood fills the whole aorta, and the right arm only turns blue once native output returns through lungs that are still flooded.",
+     "trap": {
+      "text": "For 'which circuit most specifically treats the RV failure of massive PE', the key is venopulmonary ECMO, not VA: V-P steps over the RV, VA supports the whole circulation.",
+      "from": "DocT GT7 Q142 · you both picked VA-ECMO"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "DT1334887": "R1-04",
+  "DT1334888": "R1-01",
+  "DT1334889": "R1-03",
+  "DT1334891": "R1-04",
+  "DT1334894": "R1-03",
+  "DT1334895": "R1-04",
+  "DT1334896": "R1-04",
+  "DT1334898": "R1-03",
+  "DT1334899": "R1-04",
+  "DT1334902": "R1-01",
+  "DT1334904": "R1-03",
+  "DT1334905": "R1-04",
+  "DT1334907": "R1-04",
+  "DT1334909": "R1-02",
+  "DT1334911": "R1-01",
+  "DT1334912": "R1-03",
+  "DT1334913": "R1-04",
+  "DT1335260": "R1-03",
+  "TS326433": "R1-03",
+  "TS326440": "R1-01",
+  "TS326490": "R1-03",
+  "TS326493": "R1-02",
+  "TS326500": "R1-02",
+  "TS346968": "R1-01",
+  "TS347047": "R1-03",
+  "LB603607": "R1-02",
+  "TS298231": "R1-01",
+  "TS298235": "R1-02",
+  "DT1335374": "R1-02",
+  "DT1334752": "R1-01",
+  "DT1334938": "R1-01",
+  "DT1334939": "R1-01",
+  "TS300882": "R1-03",
+  "TS305048": "R1-01",
+  "TS310935": "R1-01",
+  "TS322305": "R1-02",
+  "TS408461": "R1-03",
+  "TS408479": "R1-04",
+  "TS408484": "R1-04",
+  "TS408523": "R1-04",
+  "TS411987": "R1-04",
+  "TS334071": "R1-04",
+  "TS334169": "R1-03",
+  "TS384777": "R1-04",
+  "TS384778": "R1-04",
+  "TS384781": "R1-04",
+  "TS384784": "R1-04",
+  "TS384909": "R1-01",
+  "TS384925": "R1-03",
+  "TS385045": "R1-01",
+  "TS425278": "R1-03",
+  "TS424326": "R1-06",
+  "TS424322": "R1-04",
+  "TS436671": "R1-02",
+  "TS436676": "R1-01",
+  "TS436629": "R1-04",
+  "TS436434": "R1-01",
+  "TS454618": "R1-03",
+  "TS454612": "R1-03",
+  "TS454615": "R1-01",
+  "TS454617": "R1-02",
+  "TS454619": "R1-03",
+  "TS454597": "R1-04",
+  "TS461204": "R1-02",
+  "TS470182": "R1-01",
+  "TS470183": "R1-01",
+  "TS470184": "R1-03",
+  "TS445810": "R1-02",
+  "TS445809": "R1-01",
+  "TS445772": "R1-03",
+  "TS270325": "R1-04",
+  "TS270326": "R1-01",
+  "TS270327": "R1-03",
+  "TS270358": "R1-04",
+  "DT1334819": "R1-01",
+  "TS408529": "R1-06",
+  "TS408537": "R1-06",
+  "TS408592": "R1-06",
+  "TS384780": "R1-06",
+  "TS384782": "R1-06",
+  "TS424321": "R1-06",
+  "TS436628": "R1-06",
+  "TS436631": "R1-06",
+  "TS436632": "R1-06",
+  "TS454595": "R1-06",
+  "TS454596": "R1-06",
+  "TS270352": "R1-06",
+  "TS270353": "R1-06",
+  "TS270354": "R1-06",
+  "TS326519": "R1-07",
+  "TS300915": "R1-07",
+  "TS322260": "R1-07",
+  "TS322337": "R1-07",
+  "TS384779": "R1-07",
+  "TS424324": "R1-07",
+  "TS424319": "R1-07",
+  "TS424314": "R1-07",
+  "TS424310": "R1-07",
+  "TS436625": "R1-07",
+  "TS436627": "R1-07",
+  "TS454598": "R1-07",
+  "TS454600": "R1-07",
+  "TS461140": "R1-07",
+  "TS461148": "R1-07",
+  "TS470170": "R1-07",
+  "TS436630": "cut"
+ },
+ "real_coverage": {
+  "2024 M2-Q4": "R1-01",
+  "2025 M2-Q2": "R1-01",
+  "2025 M2-Q28": "R1-01",
+  "2024 M2-Q5": "R1-02",
+  "2025 M10-Q8": "R1-02",
+  "2024 M2-Q13": "R1-03",
+  "2025 M2-Q14": "R1-03",
+  "2025 M2-Q17": "R1-03",
+  "2025 M2-Q25": "R1-03",
+  "2025 M6-Q10": "R1-03",
+  "2025 M2-Q19": "R1-04",
+  "2025 M2-Q20": "R1-04",
+  "2025 M2-Q21": "R1-04",
+  "2025 M2-Q24": "R1-04",
+  "2025 M2-Q22": "R1-06",
+  "2025 M2-Q23": "R1-06"
+ },
+ "cut": [
+  "TS436630: complement C5a is the main neutrophil activator on first contact of blood with the circuit — single ask, pure mechanism, would overload R1-06"
+ ],
+ "notes": "Bank keys overruled or qualified: (1) TS310935 keys VT 8–9 mL/kg in pregnant ARDS (3% right): card R1-01 teaches 6 mL/kg PBW as current practice and names the key. (2) TS408479 (DocT '2025 Recall' paper) prints key C 'improve renal perfusion' but its own explanation supports B (prolonged gas exchange beyond cardiopulmonary bypass): treated as a mis-key; R1-04 teaches B, matching real 2025 M2-Q19. (3) DT1334887/891/899 key ECMO at P/F <100; DT1334905 and TS384781 key <80. R1-04 teaches <80 (EOLIA/ELSO) and names the <100 key; note DT1334887 uses 'hypercapnia with pH <7.25' as a wrong option although EOLIA accepts pH <7.25 with PaCO2 ≥60 for 6 h. (4) DT1334896 keys ECMO over prone for 'refractory despite conventional ventilation'; real 2025 M2-Q25 and TS270327 put prone first. Cards teach prone first; TS270325 (ECMO over prone) is consistent because prone was barred by an uncleared spine and chest wounds, taught in R1-04b. (5) TS436625 keys V-P ECMO for massive PE with RV failure; R1-07 gives the key for the 'most specific' wording and states that ESC 2019/practice use VA for collapse or arrest. (6) TS424321 keys bivalirudin over argatroban for HIT on ECMO: both are valid direct thrombin inhibitors; card gives bivalirudin. TS408529 (heparin resistance) keys bivalirudin with FFP as a distractor; real 2025 M2-Q22 accepts DTI or antithrombin, card says so. (7) TS305048 explanation quotes SaO2 85–90% during permissive hypercapnia; card keeps ARDSNet 88–95%. Permissive hypercapnia pH floor written as 7.20–7.25 (sources differ; ARDSNet acts only below 7.15). (8) TS326440/TS346968 call NIV contraindicated in pregnancy: not taught as a rule; card keeps only 'intubate early at P/F ≤200 with drowsiness'. Coverage choices: TS424326 (cluster R1-04) is mapped to R1-06 because the section task places the VV weaning trial there; TS384778, TS454597, TS436629 (flow vs sweep) stay on R1-04. Section says split cluster R1-05 between R1-06 and R1-07, so nothing is mapped to the foundation R1-05. The R1-02 trap uses a low-cohort question (35%, Naven guessed) and names the distractors without any option split. Real items with no library question (2025 M2-Q28, M10-Q8, M6-Q10, M2-Q17, M2-Q14) are written from the real_neet item text plus standard guidance; the subphenotype line (IL-6/IL-8, shock, acidosis, mortality) is standard teaching (Calfee), not from the old cards. Density: R1-03 carries 20 questions and 5 real items and is at the cap; if the checker wants it lighter, split into 'Prone' (threshold, hours, trial, mechanism, contraindication, complications, no recruitment while prone) and 'Other rungs' (paralysis, recruitment, steroids, fluids, what does not help). R1-06 and R1-07 are also near the cap."
+}

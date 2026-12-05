@@ -1,0 +1,133 @@
+{
+ "verdict": "pass with fixes",
+ "fixes": [
+  {
+   "card": "R4-01",
+   "field": "trap.from",
+   "find": "Known-trap list for this section (pH 6.9, PaCO2 110 item)",
+   "replace": "Real NEET 2025 M2-Q9 · COPD pH ~6.9, high PCO2: invasive ventilation, not NIV",
+   "severity": "error",
+   "source": "/home/claude/hyresp/real_neet.json (2025 M2-Q9)",
+   "reason": "The item is a real NEET 2025 recall (M2-Q9) listed in the deck-level real_neet.json; it was only mapped to another section. The trap should carry the real-exam label."
+  },
+  {
+   "card": "SECTION",
+   "field": "real_coverage",
+   "find": "\"2025 M2-Q10\": \"R4-01b\"",
+   "replace": "\"2025 M2-Q10\": \"R4-01b\", \"2025 M2-Q9\": \"R4-01\"",
+   "severity": "error",
+   "source": "/home/claude/hyresp/real_neet.json (2025 M2-Q9)",
+   "reason": "Real NEET 2025 M2-Q9 is decided by R4-01 part e and its trap, so it must appear in real_coverage (real items are never left unmapped)."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.facts_line",
+   "find": "3 real NEET items",
+   "replace": "4 real NEET items",
+   "severity": "error",
+   "source": "real_neet.json: 2024 M2-Q11, 2024 M2-Q18, 2025 M2-Q10 + 2025 M2-Q9",
+   "reason": "Count rises by one once M2-Q9 is credited to this section. 44 library questions and 5 lost/guessed answers verified against questions.json."
+  },
+  {
+   "card": "SECTION",
+   "field": "notes",
+   "find": "The card's trap source is therefore worded neutrally; please confirm the label.",
+   "replace": "Checker: confirmed real. It is 2025 M2-Q9 in the deck-level real_neet.json (mapped to another section), so the trap source now reads Real NEET 2025 M2-Q9 and real_coverage lists it under R4-01.",
+   "severity": "unclear",
+   "source": "/home/claude/hyresp/real_neet.json",
+   "reason": "Closes the writer's open question."
+  },
+  {
+   "card": "R4-01",
+   "field": "a",
+   "find": "pick the steroid or beta-agonist option.",
+   "replace": "these stay the answers. AECOPD: the steroid option. Asthma: the option holding the **beta-agonist**, not systemic steroid alone.",
+   "severity": "unclear",
+   "source": "DT1334922 (key A), DT1334973 (key D), DT1334974 (key C; option A = systemic corticosteroids alone is wrong); GINA 2025 Box on exacerbations (SABA first)",
+   "reason": "As written, 'pick the steroid or beta-agonist option' fits two options in DT1334974 (A systemic steroids, C beta-agonist + ICS). The keyed and GINA-consistent choice is the one containing the bronchodilator. The writer's handling of the three keys is otherwise right: none is truly wrong given the options offered; GOLD 2025 prefers prednisolone 40 mg x 5 days (oral = IV) and GINA 2025 gives SABA + ipratropium + systemic steroid for severe attacks."
+  },
+  {
+   "card": "R4-01",
+   "field": "a",
+   "find": "**pH < 7.35** with PaCO2 **> 45**",
+   "replace": "**pH ≤ 7.35** with PaCO2 **≥ 45**",
+   "severity": "unclear",
+   "source": "GOLD 2025 (NIV indications: pH ≤ 7.35 and/or PaCO2 ≥ 45 mmHg); ERS/ATS NIV 2017",
+   "reason": "Guideline boundaries are inclusive; a stem with pH exactly 7.35 gets NIV."
+  },
+  {
+   "card": "R4-01",
+   "field": "why",
+   "find": "because it works at once and cuts admissions",
+   "replace": "because it adds bronchodilation within minutes and cuts admissions",
+   "severity": "unclear",
+   "source": "GINA 2025; TS310904 explanation",
+   "reason": "Ipratropium is slower in onset than salbutamol (15-30 min); 'works at once' overstates it. The point is additive early bronchodilation versus hours for steroids."
+  },
+  {
+   "card": "R4-01b",
+   "field": "a",
+   "find": "its own explanation gives inhaled beta-2 agonist.",
+   "replace": "its own explanation gives inhaled beta-2 agonist. GINA 2025 goes further: every pregnant asthmatic keeps an **ICS-containing** inhaler.",
+   "severity": "outdated",
+   "source": "GINA 2025 (no SABA-only treatment in adults; do not stop ICS in pregnancy); TS305086, TS369112",
+   "reason": "Writer is right that key A (oral steroids, 0% cohort) is wrong and that the explanation's FEV1 table decides the DocT stems (B for mild; oral steroid for FEV1 < 60%). But that table is an older obstetric-text scheme: current GINA does not treat any asthma with SABA alone and keeps ICS through pregnancy. If the exam offers both B and D with a 'current guideline' stem, ICS is the modern answer; the card must say so."
+  },
+  {
+   "card": "R4-01b",
+   "field": "why",
+   "find": "ICS adds pneumonia risk unless eosinophils are high.",
+   "replace": "ICS raises pneumonia risk, so it is added only when eosinophils are 300 or more.",
+   "severity": "unclear",
+   "source": "GOLD 2025 initial pharmacotherapy (group E: LABA+LAMA; consider triple if eos ≥ 300)",
+   "reason": "ICS raises pneumonia risk at any eosinophil count; high eosinophils predict benefit, they do not remove the risk."
+  },
+  {
+   "card": "R4-02",
+   "field": "a",
+   "find": "**PaCO2 normal or rising**",
+   "replace": "**PaCO2 rising despite treatment** (a normal PaCO2 alone is a warning, not a tube)",
+   "severity": "error",
+   "source": "DT1334972, DT1334973, DT1334975 (PaCO2 42 keyed as impending failure / treat medically); TS304984 (tube needs exhaustion + altered sensorium + PaO2 58)",
+   "reason": "As written, part a makes a normal PaCO2 an intubation criterion, which contradicts R4-01 part c and the keyed answers of three questions where PaCO2 42 gets drugs, not the tube. Intubation in asthma is a clinical decision: exhaustion, falling consciousness, refractory hypoxaemia, progressive hypercapnia."
+  },
+  {
+   "card": "R4-02",
+   "field": "q",
+   "find": "c Seeing and measuring trapped gas (4)",
+   "replace": "c Seeing and measuring trapped gas (4), and what pressure control hides (2)",
+   "severity": "style",
+   "source": "FACTCHECK rule: every item in a is asked by q",
+   "reason": "The second 'c' line (pressure control hides resistance; oesophageal pressure for compliance once breathing; TS270324) is answered but not asked on the front."
+  },
+  {
+   "card": "R4-03",
+   "field": "a",
+   "find": "**15–30 cm** from the Y (DocT: at least 30 cm)",
+   "replace": "**at least 30 cm** back from the Y (classic rule, DocT key); a **mesh** nebuliser does best about **15 cm** back",
+   "severity": "unclear",
+   "source": "Dhand & Tobin, AJRCCM 1997 (jet nebuliser ≥ 30 cm from the Y); DocT explanation in questions.json; Ari 2010 and Front Med 2022 bench data (mesh best 15 cm from Y in inspiratory limb)",
+   "reason": "'15-30 cm' is a blend no source states and it buries the number the bank keys. The jet nebuliser rule that MCQs use is at least 30 cm from the Y (the tubing acts as a reservoir); 15 cm is the Egan/mesh-nebuliser figure. Give each number its device so either stem is recognised. (CLUSTERS.md '~15 cm' is the mesh figure.)"
+  },
+  {
+   "card": "R4-03",
+   "field": "a",
+   "find": "**finer particles**, more drug deposited",
+   "replace": "**fine particles, little residual drug**, so more is deposited",
+   "severity": "unclear",
+   "source": "Pilbeam 8e p.231 (as cited in TS454614); Dhand, Respir Care 2008",
+   "reason": "Mesh and jet particle sizes overlap; the reason mesh deposits more is its small residual volume. 'Finer' alone is not reliable, though 'produces larger particles' remains the false option."
+  },
+  {
+   "card": "R4-04",
+   "field": "a",
+   "find": "I:E **1:1–1:2**",
+   "replace": "I:E **1:1–1:3**",
+   "severity": "error",
+   "source": "ARDSNet ARMA protocol / NHLBI ARDS Network ventilator card (I:E 1:1 to 1:3; inspiration not longer than expiration)",
+   "reason": "ARDSNet range is 1:1 to 1:3, not 1:2."
+  }
+ ],
+ "ok_cards": [],
+ "notes": "All four overruled/qualified keys checked; the writer is right on each. TS305086: key 'oral steroids' is wrong (0% cohort, contradicts its own explanation); card keeps the explanation's table and now adds the GINA 2025 ICS point. DT1334922: 'high-dose IV corticosteroids' is the best of the four options offered (no oral steroid option); GOLD 2025 is prednisolone 40 mg x 5 days, oral = IV, so the card's wording is correct. DT1334973/DT1334974: keyed option is right because it is the only one with a beta-agonist; GINA 2025 uses systemic steroid for moderate-severe attacks and an oxygen target of 93-95% (the 88-92% in DT1334973's explanation is the COPD target, wrongly applied). TS305007: 'just below intrinsic' is the only non-harmful option, and the writer's qualifier (helps only a triggering patient; nothing for a passive, hypotensive one) is correct and matches the zone-scan trap. TS454613 (volume control) and TS454614 (electrically powered) kept as keyed: agreed. pH 6.9 COPD item: confirmed Real NEET 2025 M2-Q9; label, real_coverage and facts_line fixed. Verified without change: salbutamol 2.5 mg q20 min x3, ipratropium 0.5 mg, prednisolone 40-50 mg, MgSO4 2 g over 20 min, PEF ≤50% / <33%, GOLD grades (FEV1 50% = GOLD 2), GOLD A/B/E with eosinophils ≥ 300, GINA Track 1 steps, carboprost, VEI > 20 mL/kg over 40-60 s apnoea, PaCO2 45-80 with pH > 7.2, VT 6-8, rate 8-12, flow 80-100, I:E 1:3-1:5, plateau < 30, HME contraindications (AARC). Trap sources match your_result: GT7 Q41 both picked 'decrease tidal volume'; GT7 Q49 Naven picked A (pressure control), HT picked D (square waveform); DT1334979 cohort 22%. No invented option splits, no mnemonics; anchors are single mechanism sentences. Counts match lettered parts on all five cards; answer JSON lengths 876-1,133 characters (under cap). Coverage spot-check (32 of 44 questions read against their mapped card: TS326435, TS326460, TS326483, TS326537, TS346953, TS346982, DT1334922-26, DT1334955, TS300829, TS304984, TS305007, TS310904, TS369112, TS384914, TS425284, TS424535, TS436660, TS436636, TS436670, TS454613, TS454614, TS454605, TS461157, TS262454, TS270324, DT1334972-75, DT1334977, DT1334979, TS411961, TS445812): each mapped card decides the keyed or correctly overruled answer once the R4-01 and R4-02 fixes above are applied. TS334191 cut is sound: alveolar ducts are the distal acinus (paraseptal), so the key is doubtful. Not changed but worth knowing: GOLD also gives antibiotics to any AECOPD needing ventilation (NIV or invasive) regardless of sputum; R4-04 ARDS pH floor 7.25 is consistent with R1's stated 7.20-7.25. Split into R4-01 and R4-01b is justified."
+}
