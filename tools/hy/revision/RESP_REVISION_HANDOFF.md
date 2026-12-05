@@ -1,6 +1,48 @@
-# Handoff — Respiratory & Ventilation REVISION deck (4 Dec 2026)
+# Handoff — Respiratory & Ventilation REVISION deck (4 Dec 2026, updated 6 Dec)
 
 You are building a **revision deck** for Naven and HT for respiratory medicine and mechanical ventilation, starting from the evidence analysis. You start with no history, so this file tells you what you need. **Read `tools/hy/infection/HANDOFF.md` first** (same repo). It holds Naven's standing rules (§2), the build principles (§4), and the exact writer → fact-check → replay → render pipeline with prompts (§7). This file only adds what is different for a revision deck. Where the two disagree, this file wins for this deck.
+
+---
+
+## 0. Agreed with Naven on 6 Dec — read this first; where it conflicts with anything below, this section wins
+
+**Timing.** The exam is on **Fri 11 Dec**. Revision runs Sun 6 to Wed 9 Dec, mixed with new reading: shock-sepsis and biostats HY decks come next in the pipeline, and the last sections of neuro and infection are still being walked. **Thursday 10 Dec is a light day**: a quick pass over traps only, nothing new.
+
+**Respiratory + ventilation is the trial.** Naven will judge whether this deck matches what he has in mind before the method goes to any other system. So:
+- Show him the analysis and the cluster list first.
+- Then build **one section**, send its PDF and wait for his reaction before building the rest.
+- Keep the build fast. This is a 1-day job, not a 3-day one.
+
+**System-wise, not cross-system.**
+- One system per revision deck, so he always knows when a system is finished.
+- **Synthesis only where it genuinely exists inside the system**, and only if the questions show it is asked. Examples:
+  - ventilator settings for ARDS vs asthma vs COPD side by side
+  - oxygen/SpO2 targets across conditions
+  - NIV: where it helps vs where it fails
+  - the weaning numbers in one ladder
+  - shunt vs dead space vs hypoventilation
+- Don't force synthesis. If a topic stands alone, its card stands alone.
+- **Cross-system synthesis is parked for the very end, only if time allows.** Do not build it in this deck. The slices discussed for later are recorded here only:
+  - one drug across systems
+  - look-alike numbers (MAP 65 vs 85–90, CPP 60, Pplat 30, ΔP 15)
+  - one sign with different causes (hyperthermias, NAGMA)
+  - escalation ladders side by side
+  - one special patient across systems (pregnancy, transplant, neutropenia)
+  - age (adult vs child vs neonate; elderly)
+  - old answer vs new answer
+
+**What each card revises — three layers, and the questions decide which aspects.**
+1. **Anchor line:** one sentence of the central concept, enough to bring the structure back without re-teaching it. This is the structure line in §2.
+2. **The details that fade:** numbers, cut-offs, criteria, drugs, doses, sequences. This is most of the card, because it is what goes after a month and what the one-liner questions test.
+3. **The traps:** the wrong options they actually picked, the zone-scan borrowed numbers and confidently-wrong items, and old answer vs new answer.
+
+**Left out:** explanation paragraphs, mechanisms already built, and any detail no question has touched. Within a topic, the questions decide which aspect gets a card. For example, ARDS questions probe the Berlin numbers, ventilation targets and when to prone, not the pathology, so that is what the ARDS card holds. Naven should not have to decide what to revise; the evidence decides, and the analysis doc shows him why.
+
+**Pace and size.** Revision cards should run at about **3–4 minutes each** (his HY pace is 7–8). Aim for about 25–35 cards. Anything below the line goes on the per-section cut list, so nothing is left out silently.
+
+**After the deck is done:**
+- Add it to the study timer (`timer/index.html` and `test/timer/index.html`, the `DECKS` object). Give it its own preset and a **Load …** button in Settings, as for HY Infection/HY Neuro, with card-ID prefixes matching the PDF.
+- Log the change in `CHANGELOG.md` as a new T-entry. Loading a different deck files the old session automatically.
 
 ---
 
