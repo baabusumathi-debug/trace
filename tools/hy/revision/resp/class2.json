@@ -1,0 +1,1421 @@
+{
+"TS411214": {
+"in": false
+},
+"TS411217": {
+"in": false
+},
+"TS411657": {
+"in": false
+},
+"TS411694": {
+"in": false
+},
+"TS411784": {
+"in": false
+},
+"TS411787": {
+"in": false
+},
+"TS411788": {
+"in": false
+},
+"TS411798": {
+"in": false
+},
+"TS411801": {
+"in": false
+},
+"TS411803": {
+"in": false
+},
+"TS412012": {
+"in": false
+},
+"TS412013": {
+"in": false
+},
+"TS412025": {
+"in": false
+},
+"TS412030": {
+"in": false
+},
+"TS412040": {
+"in": false
+},
+"TS412045": {
+"in": false
+},
+"TS334081": {
+"in": false
+},
+"TS334089": {
+"in": false
+},
+"TS334108": {
+"in": false
+},
+"TS334110": {
+"in": false
+},
+"TS334117": {
+"in": false
+},
+"TS334124": {
+"in": false
+},
+"TS334130": {
+"in": false
+},
+"TS334132": {
+"in": false
+},
+"TS334159": {
+"in": false
+},
+"TS340593": {
+"in": false
+},
+"TS340599": {
+"in": false
+},
+"TS340629": {
+"in": false
+},
+"TS340631": {
+"in": false
+},
+"TS340633": {
+"in": false
+},
+"TS411663": {
+"in": true,
+"topic": "AIR",
+"concept": "Intubation: GCS ≤8",
+"shape": "next-step"
+},
+"TS411689": {
+"in": true,
+"topic": "AIR",
+"concept": "Trauma airway: intubate with C-spine stabilisation",
+"shape": "next-step"
+},
+"TS411696": {
+"in": true,
+"topic": "AIR",
+"concept": "Ludwig angina: secure airway first",
+"shape": "next-step"
+},
+"TS411697": {
+"in": true,
+"topic": "CAPNO",
+"concept": "ETT confirmation: colorimetric then CXR",
+"shape": "next-step"
+},
+"TS411715": {
+"in": true,
+"topic": "AIR",
+"concept": "Airway maintenance techniques",
+"shape": "except"
+},
+"TS411717": {
+"in": true,
+"topic": "AIR",
+"concept": "Intubation complications",
+"shape": "except"
+},
+"TS411734": {
+"in": true,
+"topic": "AIR",
+"concept": "Airway sequence with C-spine control",
+"shape": "fact"
+},
+"TS411746": {
+"in": true,
+"topic": "AIR",
+"concept": "Cricothyroidotomy: image",
+"shape": "diagnose"
+},
+"TS411756": {
+"in": true,
+"topic": "PLEU",
+"concept": "Tension pneumothorax: needle decompression",
+"shape": "next-step"
+},
+"TS411779": {
+"in": true,
+"topic": "PLEU",
+"concept": "Flail chest: abnormal chest wall mechanics",
+"shape": "mechanism"
+},
+"TS411783": {
+"in": true,
+"topic": "MISC",
+"concept": "Massive haemoptysis: bronchoscopy",
+"shape": "next-step"
+},
+"TS411802": {
+"in": true,
+"topic": "AIR",
+"concept": "CICO: emergency cricothyrotomy",
+"shape": "next-step"
+},
+"TS411805": {
+"in": true,
+"topic": "MECH",
+"concept": "Cstat vs Cdyn: determinants",
+"shape": "compare"
+},
+"TS411945": {
+"in": true,
+"topic": "GAS",
+"concept": "West zone 3: Pa>Pv>PA",
+"shape": "diagnose"
+},
+"TS411946": {
+"in": true,
+"topic": "MECH",
+"concept": "P-V loop beaking: overdistension",
+"shape": "diagnose"
+},
+"TS411947": {
+"in": true,
+"topic": "OXY",
+"concept": "HFNC: PEEP effect",
+"shape": "fact"
+},
+"TS411955": {
+"in": true,
+"topic": "MODE",
+"concept": "IRV: effect on mean airway pressure",
+"shape": "fact"
+},
+"TS411960": {
+"in": true,
+"topic": "OBS",
+"concept": "AECOPD: severe acidosis, intubate",
+"shape": "next-step"
+},
+"TS411961": {
+"in": true,
+"topic": "OBS",
+"concept": "Spirometry: COPD obstructive pattern",
+"shape": "diagnose"
+},
+"TS411962": {
+"in": true,
+"topic": "OXY",
+"concept": "NIV failure: predictors in neutropenia",
+"shape": "fact"
+},
+"TS411963": {
+"in": true,
+"topic": "OXY",
+"concept": "NIV: contraindication in ILD exacerbation",
+"shape": "except"
+},
+"TS411964": {
+"in": true,
+"topic": "WEAN",
+"concept": "Weaning: reduce FiO2 first",
+"shape": "fact"
+},
+"TS411965": {
+"in": true,
+"topic": "ASYN",
+"concept": "Asynchrony: short-course NMB",
+"shape": "next-step"
+},
+"TS411986": {
+"in": true,
+"topic": "MODE",
+"concept": "PCV: decelerating flow, square pressure",
+"shape": "diagnose"
+},
+"TS411987": {
+"in": true,
+"topic": "ECMO",
+"concept": "EOLIA: findings",
+"shape": "trial"
+},
+"TS334066": {
+"in": true,
+"topic": "MISC",
+"concept": "Drowning: rescue breaths first",
+"shape": "next-step"
+},
+"TS334067": {
+"in": true,
+"topic": "GAS",
+"concept": "V/Q: higher at apex",
+"shape": "except"
+},
+"TS334071": {
+"in": true,
+"topic": "ECMO",
+"concept": "ECMO: bridge to lung transplant",
+"shape": "except"
+},
+"TS334088": {
+"in": true,
+"topic": "PLEU",
+"concept": "Secondary pneumothorax: chest drain",
+"shape": "except"
+},
+"TS334099": {
+"in": true,
+"topic": "MISC",
+"concept": "Hepatopulmonary syndrome: diagnosis",
+"shape": "diagnose"
+},
+"TS334111": {
+"in": true,
+"topic": "PE",
+"concept": "PE: Westermark sign",
+"shape": "fact"
+},
+"TS334126": {
+"in": true,
+"topic": "PLEU",
+"concept": "Pleuritic pain: parietal pleura",
+"shape": "fact"
+},
+"TS334128": {
+"in": true,
+"topic": "MISC",
+"concept": "Aspiration pneumonitis: features",
+"shape": "except"
+},
+"TS334137": {
+"in": true,
+"topic": "OBS",
+"concept": "Asthma: step-up ICS/formoterol",
+"shape": "next-step"
+},
+"TS334138": {
+"in": true,
+"topic": "PLEU",
+"concept": "Light's criteria: exudate",
+"shape": "diagnose"
+},
+"TS334145": {
+"in": true,
+"topic": "MECH",
+"concept": "Raised IAP: respiratory effects",
+"shape": "except"
+},
+"TS334169": {
+"in": true,
+"topic": "ARDS",
+"concept": "Early NMB in ARDS: no routine benefit",
+"shape": "except"
+},
+"TS334191": {
+"in": true,
+"topic": "OBS",
+"concept": "Emphysema: centrilobular pathology",
+"shape": "fact"
+},
+"TS334200": {
+"in": true,
+"topic": "MISC",
+"concept": "IPF: restrictive PFT pattern",
+"shape": "fact"
+},
+"TS334201": {
+"in": true,
+"topic": "MISC",
+"concept": "Pulmonary hypertension: exertional dyspnoea",
+"shape": "fact"
+},
+"TS340654": {
+"in": true,
+"topic": "MECH",
+"concept": "Pplat reflects alveolar pressure",
+"shape": "numbers"
+},
+"TS340682": {
+"in": true,
+"topic": "MODE",
+"concept": "IRV: oxygenation strategy in ARDS",
+"shape": "next-step"
+},
+"DT1335551": {
+"in": false
+},
+"DT1335556": {
+"in": false
+},
+"DT1335558": {
+"in": false
+},
+"DT1335559": {
+"in": false
+},
+"DT1335562": {
+"in": false
+},
+"DT1334994": {
+"in": false
+},
+"DT1334995": {
+"in": false
+},
+"DT1334996": {
+"in": false
+},
+"DT1334997": {
+"in": false
+},
+"DT1334998": {
+"in": false
+},
+"DT1335000": {
+"in": false
+},
+"DT1334651": {
+"in": false
+},
+"DT1334653": {
+"in": false
+},
+"DT1334654": {
+"in": false
+},
+"DT1334658": {
+"in": false
+},
+"DT1334662": {
+"in": false
+},
+"DT1334665": {
+"in": false
+},
+"DT1334672": {
+"in": false
+},
+"DT1334673": {
+"in": false
+},
+"DT1334751": {
+"in": false
+},
+"DT1334753": {
+"in": false
+},
+"DT1334755": {
+"in": false
+},
+"DT1334756": {
+"in": false
+},
+"DT1334758": {
+"in": false
+},
+"DT1334761": {
+"in": false
+},
+"DT1334763": {
+"in": false
+},
+"DT1334765": {
+"in": false
+},
+"DT1334769": {
+"in": false
+},
+"DT1334770": {
+"in": false
+},
+"DT1334772": {
+"in": false
+},
+"DT1334773": {
+"in": false
+},
+"DT1334776": {
+"in": false
+},
+"DT1334778": {
+"in": false
+},
+"DT1334779": {
+"in": false
+},
+"DT1334784": {
+"in": false
+},
+"DT1334785": {
+"in": false
+},
+"DT1334791": {
+"in": false
+},
+"DT1334794": {
+"in": false
+},
+"DT1334795": {
+"in": false
+},
+"DT1335294": {
+"in": false
+},
+"DT1335297": {
+"in": false
+},
+"DT1335298": {
+"in": false
+},
+"DT1335302": {
+"in": false
+},
+"DT1335304": {
+"in": false
+},
+"DT1335312": {
+"in": false
+},
+"DT1335314": {
+"in": false
+},
+"TS300837": {
+"in": false
+},
+"DT1334752": {
+"in": true,
+"topic": "LPV",
+"concept": "ARDSNet: Pplat ≤30",
+"shape": "numbers"
+},
+"DT1334930": {
+"in": true,
+"topic": "MODE",
+"concept": "PRVC: set VT, adaptive pressure",
+"shape": "fact"
+},
+"DT1334931": {
+"in": true,
+"topic": "MODE",
+"concept": "NAVA: diaphragm-signal driven support",
+"shape": "fact"
+},
+"DT1334932": {
+"in": true,
+"topic": "ARDS",
+"concept": "HFOV/HFJV: small VT, high rate",
+"shape": "fact"
+},
+"DT1334933": {
+"in": true,
+"topic": "MODE",
+"concept": "PRVC: set VT, adaptive pressure",
+"shape": "diagnose"
+},
+"DT1334934": {
+"in": true,
+"topic": "ARDS",
+"concept": "HFOV/HFJV: small VT, high rate",
+"shape": "fact"
+},
+"DT1334935": {
+"in": true,
+"topic": "MODE",
+"concept": "PRVC: set VT, adaptive pressure",
+"shape": "compare"
+},
+"DT1334936": {
+"in": true,
+"topic": "OXY",
+"concept": "BiPAP: IPAP/EPAP mechanism",
+"shape": "mechanism"
+},
+"DT1334937": {
+"in": true,
+"topic": "OXY",
+"concept": "HFNC: mechanism of benefit",
+"shape": "mechanism"
+},
+"DT1334938": {
+"in": true,
+"topic": "LPV",
+"concept": "ARDSNet: VT 6 mL/kg PBW",
+"shape": "numbers"
+},
+"DT1334939": {
+"in": true,
+"topic": "LPV",
+"concept": "High PEEP in ARDS: alveolar recruitment",
+"shape": "mechanism"
+},
+"DT1334940": {
+"in": true,
+"topic": "MODE",
+"concept": "PCV vs VCV: pressure limiting",
+"shape": "compare"
+},
+"DT1334941": {
+"in": true,
+"topic": "MODE",
+"concept": "PRVC: set VT, adaptive pressure",
+"shape": "fact"
+},
+"DT1334942": {
+"in": true,
+"topic": "MODE",
+"concept": "PRVC: set VT, adaptive pressure",
+"shape": "diagnose"
+},
+"DT1334943": {
+"in": true,
+"topic": "MODE",
+"concept": "APRV: intermittent pressure release",
+"shape": "fact"
+},
+"DT1334944": {
+"in": true,
+"topic": "MODE",
+"concept": "PRVC: set VT, adaptive pressure",
+"shape": "next-step"
+},
+"DT1334945": {
+"in": true,
+"topic": "OXY",
+"concept": "BiPAP: IPAP/EPAP mechanism",
+"shape": "fact"
+},
+"DT1334946": {
+"in": true,
+"topic": "MODE",
+"concept": "PRVC: decelerating flow waveform",
+"shape": "diagnose"
+},
+"DT1334947": {
+"in": true,
+"topic": "ARDS",
+"concept": "HFOV/HFJV: small VT, high rate",
+"shape": "fact"
+},
+"DT1334948": {
+"in": true,
+"topic": "MODE",
+"concept": "PRVC: set VT, adaptive pressure",
+"shape": "diagnose"
+},
+"DT1334949": {
+"in": true,
+"topic": "MECH",
+"concept": "Auto-PEEP: causes",
+"shape": "except"
+},
+"DT1334950": {
+"in": true,
+"topic": "MECH",
+"concept": "Pplat reflects alveolar pressure",
+"shape": "numbers"
+},
+"DT1334951": {
+"in": true,
+"topic": "MECH",
+"concept": "Auto-PEEP: end-expiratory hold",
+"shape": "diagnose"
+},
+"DT1334954": {
+"in": true,
+"topic": "MECH",
+"concept": "Resistive pressure: Paw minus Palv",
+"shape": "fact"
+},
+"DT1334955": {
+"in": true,
+"topic": "MISC",
+"concept": "Humidification: heated humidifier for thick secretions",
+"shape": "next-step"
+},
+"DT1334956": {
+"in": true,
+"topic": "MECH",
+"concept": "PEEP: renal blood flow effects",
+"shape": "mechanism"
+},
+"DT1334957": {
+"in": true,
+"topic": "ASYN",
+"concept": "Ineffective triggering: auto-PEEP in COPD",
+"shape": "next-step"
+},
+"DT1334959": {
+"in": true,
+"topic": "MODE",
+"concept": "PAV+: proportional assist",
+"shape": "fact"
+},
+"DT1334960": {
+"in": true,
+"topic": "WEAN",
+"concept": "Tracheostomy complications: granuloma",
+"shape": "fact"
+},
+"TS300828": {
+"in": true,
+"topic": "GAS",
+"concept": "Acute respiratory acidosis: CO2 raises H+",
+"shape": "mechanism"
+},
+"TS300829": {
+"in": true,
+"topic": "OBS",
+"concept": "Dynamic hyperinflation: measure by apnoea expired volume",
+"shape": "fact"
+},
+"TS300834": {
+"in": true,
+"topic": "WEAN",
+"concept": "Post-SBT: extubate to NIV if high risk",
+"shape": "next-step"
+},
+"TS300836": {
+"in": true,
+"topic": "GAS",
+"concept": "Respiratory failure type III: perioperative",
+"shape": "fact"
+},
+"TS300842": {
+"in": false
+},
+"TS300848": {
+"in": false
+},
+"TS300856": {
+"in": false
+},
+"TS300860": {
+"in": false
+},
+"TS300883": {
+"in": false
+},
+"TS300886": {
+"in": false
+},
+"TS300908": {
+"in": false
+},
+"TS300918": {
+"in": false
+},
+"TS300920": {
+"in": false
+},
+"TS300955": {
+"in": false
+},
+"TS300956": {
+"in": false
+},
+"TS300972": {
+"in": false
+},
+"TS304939": {
+"in": false
+},
+"TS304983": {
+"in": false
+},
+"TS305009": {
+"in": false
+},
+"TS305012": {
+"in": false
+},
+"TS305023": {
+"in": false
+},
+"TS305047": {
+"in": false
+},
+"TS305080": {
+"in": false
+},
+"TS310870": {
+"in": false
+},
+"TS310896": {
+"in": false
+},
+"TS310901": {
+"in": false
+},
+"TS310902": {
+"in": false
+},
+"TS310903": {
+"in": false
+},
+"TS310906": {
+"in": false
+},
+"TS310907": {
+"in": false
+},
+"TS310910": {
+"in": false
+},
+"TS310914": {
+"in": false
+},
+"TS310920": {
+"in": false
+},
+"TS310945": {
+"in": false
+},
+"TS310962": {
+"in": false
+},
+"TS310965": {
+"in": false
+},
+"TS310967": {
+"in": false
+},
+"TS317848": {
+"in": false
+},
+"TS317850": {
+"in": false
+},
+"TS317862": {
+"in": false
+},
+"TS317868": {
+"in": false
+},
+"TS317873": {
+"in": false
+},
+"TS317877": {
+"in": false
+},
+"TS317898": {
+"in": false
+},
+"TS317899": {
+"in": false
+},
+"TS300876": {
+"in": false
+},
+"TS300843": {
+"in": true,
+"topic": "WEAN",
+"concept": "Tracheostomy: pre-procedure neck ultrasound",
+"shape": "next-step"
+},
+"TS300867": {
+"in": true,
+"topic": "OBS",
+"concept": "Maternal asthma: fetal outcome",
+"shape": "fact"
+},
+"TS300870": {
+"in": true,
+"topic": "AIR",
+"concept": "RSI: succinylcholine hyperkalaemia risk",
+"shape": "compare"
+},
+"TS300874": {
+"in": true,
+"topic": "GAS",
+"concept": "Stored blood: low 2,3-DPG",
+"shape": "mechanism"
+},
+"TS300882": {
+"in": true,
+"topic": "ARDS",
+"concept": "Recruitment manoeuvre: PEEP maintains recruitment",
+"shape": "mechanism"
+},
+"TS300889": {
+"in": true,
+"topic": "CAPNO",
+"concept": "Capnogram phase III: alveolar plateau",
+"shape": "fact"
+},
+"TS300900": {
+"in": true,
+"topic": "MISC",
+"concept": "TRALI: diagnosis",
+"shape": "diagnose"
+},
+"TS300915": {
+"in": true,
+"topic": "ECMO",
+"concept": "VA-ECMO Harlequin: upper body hypoxia",
+"shape": "diagnose"
+},
+"TS300942": {
+"in": true,
+"topic": "GAS",
+"concept": "O2 delivery: Hb dominates over PaO2",
+"shape": "mechanism"
+},
+"TS300945": {
+"in": true,
+"topic": "AIR",
+"concept": "Gastric ultrasound: aspiration risk",
+"shape": "diagnose"
+},
+"TS300953": {
+"in": true,
+"topic": "MISC",
+"concept": "Neurogenic pulmonary edema",
+"shape": "fact"
+},
+"TS304947": {
+"in": true,
+"topic": "PE",
+"concept": "Fibrinolysis: absolute contraindications",
+"shape": "fact"
+},
+"TS304952": {
+"in": true,
+"topic": "PE",
+"concept": "Heparin: aPTT monitoring",
+"shape": "fact"
+},
+"TS304962": {
+"in": true,
+"topic": "GAS",
+"concept": "Dissolved O2: low solubility",
+"shape": "mechanism"
+},
+"TS304984": {
+"in": true,
+"topic": "OBS",
+"concept": "Asthma: indications for intubation",
+"shape": "next-step"
+},
+"TS304999": {
+"in": true,
+"topic": "MODE",
+"concept": "NAVA: diaphragm-signal driven support",
+"shape": "fact"
+},
+"TS305007": {
+"in": true,
+"topic": "OBS",
+"concept": "Auto-PEEP: set PEEP below intrinsic",
+"shape": "next-step"
+},
+"TS305026": {
+"in": true,
+"topic": "OBS",
+"concept": "COPD exacerbation: NIV first-line",
+"shape": "next-step"
+},
+"TS305048": {
+"in": true,
+"topic": "LPV",
+"concept": "Permissive hypercapnia: tolerate PaCO2",
+"shape": "next-step"
+},
+"TS305086": {
+"in": true,
+"topic": "OBS",
+"concept": "Asthma in pregnancy: steroid use",
+"shape": "fact"
+},
+"TS310850": {
+"in": true,
+"topic": "PE",
+"concept": "Wells score: calculation",
+"shape": "numbers"
+},
+"TS310858": {
+"in": true,
+"topic": "MISC",
+"concept": "Aspiration: segment involved",
+"shape": "fact"
+},
+"TS310860": {
+"in": true,
+"topic": "MISC",
+"concept": "Acute RV failure: inhaled NO",
+"shape": "next-step"
+},
+"TS310884": {
+"in": true,
+"topic": "GAS",
+"concept": "Neuromuscular failure: VC intubation criteria",
+"shape": "next-step"
+},
+"TS310888": {
+"in": true,
+"topic": "PLEU",
+"concept": "B-lines: alveolar-interstitial syndrome",
+"shape": "diagnose"
+},
+"TS310904": {
+"in": true,
+"topic": "OBS",
+"concept": "Status asthmaticus: ipratropium add-on",
+"shape": "fact"
+},
+"TS310905": {
+"in": true,
+"topic": "MISC",
+"concept": "TRALI: diagnosis",
+"shape": "diagnose"
+},
+"TS310925": {
+"in": true,
+"topic": "WEAN",
+"concept": "SBT failure criteria: RR >35",
+"shape": "fact"
+},
+"TS310926": {
+"in": true,
+"topic": "GAS",
+"concept": "Dissolved O2: low solubility",
+"shape": "mechanism"
+},
+"TS310931": {
+"in": true,
+"topic": "OXY",
+"concept": "NIV: oronasal mask for mouth leak",
+"shape": "next-step"
+},
+"TS310935": {
+"in": true,
+"topic": "LPV",
+"concept": "ARDS in pregnancy: VT target",
+"shape": "numbers"
+},
+"TS310943": {
+"in": true,
+"topic": "OBS",
+"concept": "Aerosol on ventilator: inspiratory-phase actuation",
+"shape": "fact"
+},
+"TS310968": {
+"in": true,
+"topic": "OXY",
+"concept": "NIV failure: intubate",
+"shape": "next-step"
+},
+"TS317841": {
+"in": true,
+"topic": "OXY",
+"concept": "NIV: dexmedetomidine sedation",
+"shape": "fact"
+},
+"TS317846": {
+"in": true,
+"topic": "OXY",
+"concept": "NIV success: early gas exchange improvement",
+"shape": "fact"
+},
+"TS317849": {
+"in": true,
+"topic": "PLEU",
+"concept": "Malignant effusion: mechanism",
+"shape": "mechanism"
+},
+"TS317853": {
+"in": true,
+"topic": "MISC",
+"concept": "Arterial gas embolism: hyperbaric oxygen",
+"shape": "next-step"
+},
+"TS317856": {
+"in": true,
+"topic": "CAPNO",
+"concept": "Capnogram phase III: alveolar plateau",
+"shape": "fact"
+},
+"TS317860": {
+"in": true,
+"topic": "GAS",
+"concept": "Hypoxaemia: V/Q mismatch commonest",
+"shape": "diagnose"
+},
+"TS317867": {
+"in": true,
+"topic": "GAS",
+"concept": "Shunt: refractory to FiO2",
+"shape": "diagnose"
+},
+"TS317880": {
+"in": true,
+"topic": "GAS",
+"concept": "Respiratory failure type 4: shock",
+"shape": "fact"
+},
+"TS317890": {
+"in": true,
+"topic": "GAS",
+"concept": "Acute hypercapnia: pH fall 0.08 per 10 mmHg",
+"shape": "numbers"
+},
+"TS317894": {
+"in": true,
+"topic": "OXY",
+"concept": "NIV: large VT and P-SILI",
+"shape": "mechanism"
+},
+"TS317903": {
+"in": false
+},
+"TS317907": {
+"in": false
+},
+"TS317912": {
+"in": false
+},
+"TS317927": {
+"in": false
+},
+"TS317938": {
+"in": false
+},
+"TS317942": {
+"in": false
+},
+"TS317943": {
+"in": false
+},
+"TS317956": {
+"in": false
+},
+"TS322222": {
+"in": false
+},
+"TS322223": {
+"in": false
+},
+"TS322235": {
+"in": false
+},
+"TS322237": {
+"in": false
+},
+"TS322244": {
+"in": false
+},
+"TS322249": {
+"in": false
+},
+"TS322250": {
+"in": false
+},
+"TS322251": {
+"in": false
+},
+"TS322255": {
+"in": false
+},
+"TS322285": {
+"in": false
+},
+"TS322291": {
+"in": false
+},
+"TS322292": {
+"in": false
+},
+"TS322293": {
+"in": false
+},
+"TS322299": {
+"in": false
+},
+"TS322304": {
+"in": false
+},
+"TS322312": {
+"in": false
+},
+"TS322315": {
+"in": false
+},
+"TS322317": {
+"in": false
+},
+"TS322318": {
+"in": false
+},
+"TS322319": {
+"in": false
+},
+"TS322320": {
+"in": false
+},
+"TS322349": {
+"in": false
+},
+"TS322350": {
+"in": false
+},
+"TS408593": {
+"in": false
+},
+"TS408596": {
+"in": false
+},
+"TS408597": {
+"in": false
+},
+"TS408598": {
+"in": false
+},
+"TS408599": {
+"in": false
+},
+"TS409228": {
+"in": false
+},
+"TS409353": {
+"in": false
+},
+"TS409484": {
+"in": false
+},
+"TS411211": {
+"in": false
+},
+"TS411212": {
+"in": false
+},
+"TS411213": {
+"in": false
+},
+"TS322284": {
+"in": true,
+"topic": "AIR",
+"concept": "Intubation: GCS ≤8",
+"shape": "next-step"
+},
+"TS317922": {
+"in": true,
+"topic": "GAS",
+"concept": "Normal A-a gradient: age/4 + 4",
+"shape": "numbers"
+},
+"TS317923": {
+"in": true,
+"topic": "PE",
+"concept": "PE in pregnancy: immediate heparin",
+"shape": "next-step"
+},
+"TS317926": {
+"in": true,
+"topic": "PLEU",
+"concept": "Lung US: linear probe for pleura",
+"shape": "fact"
+},
+"TS317931": {
+"in": true,
+"topic": "PLEU",
+"concept": "ARDS lung US: irregular pleura, B-lines, consolidation",
+"shape": "diagnose"
+},
+"TS317949": {
+"in": true,
+"topic": "OXY",
+"concept": "Cardiogenic pulmonary edema: NIV plus nitrates",
+"shape": "next-step"
+},
+"TS317957": {
+"in": true,
+"topic": "OXY",
+"concept": "O2-induced hypercapnia: mechanisms",
+"shape": "except"
+},
+"TS317970": {
+"in": true,
+"topic": "PLEU",
+"concept": "Tension pneumothorax: diagnosis",
+"shape": "diagnose"
+},
+"TS317972": {
+"in": true,
+"topic": "MISC",
+"concept": "Negative-pressure pulmonary edema",
+"shape": "diagnose"
+},
+"TS317974": {
+"in": true,
+"topic": "PE",
+"concept": "Massive PE: cause of PEA",
+"shape": "diagnose"
+},
+"TS317975": {
+"in": true,
+"topic": "MISC",
+"concept": "Hepatopulmonary syndrome: intrapulmonary shunt",
+"shape": "mechanism"
+},
+"TS317976": {
+"in": true,
+"topic": "AIR",
+"concept": "BVM ventilation: gastric inflation",
+"shape": "fact"
+},
+"TS322226": {
+"in": true,
+"topic": "OBS",
+"concept": "Asthma: step-up ICS/formoterol",
+"shape": "next-step"
+},
+"TS322232": {
+"in": true,
+"topic": "MECH",
+"concept": "Pplat: reflects respiratory system compliance",
+"shape": "compare"
+},
+"TS322252": {
+"in": true,
+"topic": "MISC",
+"concept": "Idiopathic pneumonia syndrome: criteria",
+"shape": "except"
+},
+"TS322260": {
+"in": true,
+"topic": "ECMO",
+"concept": "ECMO cannulation: VA femoro-femoral",
+"shape": "diagnose"
+},
+"TS322266": {
+"in": true,
+"topic": "WEAN",
+"concept": "SBT stop criteria",
+"shape": "except"
+},
+"TS322280": {
+"in": true,
+"topic": "CAPNO",
+"concept": "Capnogram phase I: inspiratory baseline",
+"shape": "fact"
+},
+"TS322283": {
+"in": true,
+"topic": "WEAN",
+"concept": "Tracheostomy: indications",
+"shape": "except"
+},
+"TS322295": {
+"in": true,
+"topic": "PE",
+"concept": "Acute PE: RV strain presentation",
+"shape": "diagnose"
+},
+"TS322305": {
+"in": true,
+"topic": "ARDS",
+"concept": "ARDS: radiographic appearance",
+"shape": "diagnose"
+},
+"TS322311": {
+"in": true,
+"topic": "GAS",
+"concept": "Type 2 respiratory failure: COPD",
+"shape": "diagnose"
+},
+"TS322322": {
+"in": true,
+"topic": "PLEU",
+"concept": "Pleural effusion: diagnostic work-up",
+"shape": "except"
+},
+"TS322324": {
+"in": true,
+"topic": "MISC",
+"concept": "Hepatopulmonary syndrome: PaO2 severity",
+"shape": "numbers"
+},
+"TS322325": {
+"in": true,
+"topic": "PE",
+"concept": "PE: CTPA diagnosis",
+"shape": "diagnose"
+},
+"TS322337": {
+"in": true,
+"topic": "ECMO",
+"concept": "ECPR: exclusion criteria",
+"shape": "except"
+},
+"TS408216": {
+"in": true,
+"topic": "MODE",
+"concept": "PC: adjust inspiratory pressure to change VT",
+"shape": "fact"
+},
+"TS408461": {
+"in": true,
+"topic": "ARDS",
+"concept": "Prone in ARDS: P/F <150, ≥16 h",
+"shape": "except"
+},
+"TS408466": {
+"in": true,
+"topic": "GAS",
+"concept": "Shunt: refractory to FiO2",
+"shape": "diagnose"
+},
+"TS408479": {
+"in": true,
+"topic": "ECMO",
+"concept": "ECMO: original purpose",
+"shape": "fact"
+},
+"TS408484": {
+"in": true,
+"topic": "ECMO",
+"concept": "VV-ECMO: pre- vs post-membrane saturation",
+"shape": "diagnose"
+},
+"TS408523": {
+"in": true,
+"topic": "ECMO",
+"concept": "ECMO: lung rest advantage",
+"shape": "fact"
+},
+"TS408529": {
+"in": true,
+"topic": "ECMO",
+"concept": "ECMO anticoagulation: bivalirudin alternative",
+"shape": "next-step"
+},
+"TS408537": {
+"in": true,
+"topic": "ECMO",
+"concept": "VV-ECMO recirculation",
+"shape": "diagnose"
+},
+"TS408592": {
+"in": true,
+"topic": "ECMO",
+"concept": "ECMO: DIC bleeding",
+"shape": "diagnose"
+},
+"TS408594": {
+"in": true,
+"topic": "PE",
+"concept": "PE: McConnell sign",
+"shape": "diagnose"
+},
+"TS408595": {
+"in": true,
+"topic": "PE",
+"concept": "PE: echo signs",
+"shape": "except"
+},
+"TS409160": {
+"in": true,
+"topic": "GAS",
+"concept": "COPD exacerbation: ABG pattern",
+"shape": "diagnose"
+}
+}
