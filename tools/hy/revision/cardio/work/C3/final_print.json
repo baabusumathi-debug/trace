@@ -1,0 +1,333 @@
+{
+ "section": {
+  "code": "C3",
+  "title": "Acute coronary syndromes",
+  "short": "ACS",
+  "foundation": "An infarct is muscle that lost its supply, so every card here asks the same three things: is it truly ischaemia, how fast can the artery be opened, and what does the dead muscle then do to the pump. Opening the artery restores contractility; the antithrombotic drugs keep it open, and each one is a trade against bleeding.",
+  "why_here": "The real 2025 paper asked reperfusion twice: lysis when PCI is more than 120 minutes away, and stent thrombosis treated as a STEMI. You two lost most marks on the MI types, MINOCA, P2Y12 timing and stop times before CABG, and Impella in septal rupture.",
+  "inside": [
+   "The five types of MI",
+   "Troponin, NSTEMI, MINOCA and first steps",
+   "Reperfusion: PCI or lysis",
+   "Antiplatelet drugs: start, stop, catch",
+   "Antithrombotic choices in six situations",
+   "Mechanical complications and RV infarct"
+  ],
+  "facts_line": "2 real NEET items · 68 library questions · 23 questions lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Is it an MI?",
+   "cards": [
+    {
+     "id": "C3-01",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "The five types of MI",
+     "count": 6,
+     "anchor": "Types 1 and 2 are the disease (plaque versus supply–demand), type 3 is death before blood is drawn, and types 4 and 5 are procedures, the smaller one first: PCI is 4, CABG is 5.",
+     "q": "For each label, what causes it, what proves it, and what do you do?\na Type 1\nb Type 2\nc Type 3\nd Type 4\ne Type 5\nf Myocardial injury without infarction",
+     "a": {
+      "cols": [
+       "",
+       "Cause",
+       "What proves it",
+       "What to do"
+      ],
+      "same": "Every MI needs a troponin rise or fall above the 99th percentile plus evidence of acute ischaemia (symptoms, new ECG change, new wall-motion loss or thrombus). Type 3 is the only one with no troponin. The fifth definition (August 2026) replaces the numbers with primary (plaque), secondary (supply–demand) and procedure-related MI (within 30 days of PCI or CABG); DocT's keys still use the numbers.",
+      "rows": [
+       [
+        "a Type 1",
+        "A plaque **ruptures or erodes** and a **thrombus** forms",
+        "Thrombus or culprit lesion on angiography",
+        "Antithrombotic drugs and **revascularisation**"
+       ],
+       [
+        "b Type 2",
+        "**Supply–demand mismatch** with no acute thrombus: anaemia, fast AF, hypotension, sepsis, hypoxia, spasm",
+        "Ischaemic symptoms or ECG change plus a clear trigger",
+        "**Correct the trigger** first; no routine urgent angiography"
+       ],
+       [
+        "c Type 3",
+        "**Cardiac death** with ischaemic symptoms and new ECG change or VF",
+        "Death comes **before troponin is drawn or can rise**",
+        "Nothing; it is a label, sometimes confirmed at autopsy"
+       ],
+       [
+        "d Type 4",
+        "**PCI**: 4a is the procedure, 4b is **stent thrombosis**, 4c is restenosis",
+        "4a needs troponin **over 5 times** the limit **plus** new ECG, imaging or angiographic evidence",
+        "4b is treated as a STEMI"
+       ],
+       [
+        "e Type 5",
+        "**CABG**",
+        "Troponin **over 10 times** the limit **plus** new Q waves, graft occlusion or new wall-motion loss",
+        "Look for a blocked graft"
+       ],
+       [
+        "f Injury only",
+        "Troponin is raised but there is **no evidence of ischaemia**",
+        "Example: troponin 6 times the limit after PCI with no symptoms, ECG or echo change",
+        "Call it **myocardial injury**, not MI"
+       ]
+      ]
+     },
+     "why": "Type 3 has no troponin result because the patient dies before blood is taken or before troponin can rise, so the clue in the stem is always death before blood could be taken, not a procedure.",
+     "trap": {
+      "text": "In a septic patient with haemoglobin 6.2, fast AF, hypotension, ST depression, rising troponin and no thrombus on angiography, you both chose myocarditis. The answer is type 2 MI, because the stem lists four supply–demand triggers and shows ischaemia.",
+      "from": "DocT GT7 Q98 · Naven and HT both picked D (myocarditis)"
+     },
+     "plus": false
+    },
+    {
+     "id": "C3-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Troponin, NSTEMI, MINOCA and first steps",
+     "count": 5,
+     "anchor": "The ECG sorts STEMI from the rest, troponin sorts NSTEMI from unstable angina, and a clean angiogram does not cancel the infarct, it only starts the search for its cause.",
+     "q": "A patient has ischaemic chest pain. How do you label it and start care?\na STEMI, NSTEMI and unstable angina told apart\nb The time course of troponin\nc What MINOCA means and the next step\nd Ischaemia from spasm rather than plaque\ne First steps, and what nitrate relief proves",
+     "a": "a **STEMI** has persistent ST elevation in neighbouring leads. Without ST elevation, a **raised troponin makes it NSTEMI** and a normal troponin makes it **unstable angina**. The ECG in NSTEMI may be normal or show ST depression or T-wave inversion.\nb Troponin starts to rise at **3–6 hours**, peaks at **12–24 hours** and stays raised for **7–10 days**.\nc MINOCA is a true MI with **no stenosis of 50% or more** on angiography. It is a **working diagnosis that needs a search for the cause**, usually with cardiac MRI:\n- coronary causes: plaque erosion, spasm, microvascular disease, embolism, dissection\n- look-alikes: myocarditis and Takotsubo\nd **Prinzmetal angina** gives rest or night pain with **transient ST elevation** that nitrates relieve, and angiography shows reversible spasm without fixed stenosis. **Cocaine** causes ischaemia by **coronary vasoconstriction**, even with little plaque.\ne Put the patient on a **monitor**, record an ECG and give **aspirin** first. Give **oxygen only if saturation is below 90%**. Relief with nitroglycerin **does not prove cardiac pain**, because oesophageal spasm also responds.",
+     "why": "A normal-looking angiogram still leaves plaque erosion, spasm, embolism and microvascular disease as coronary causes, so the infarct stands and only its cause is unknown.",
+     "trap": {
+      "text": "With chest pain, dynamic ST change, raised troponin and no stenosis over 40%, you both chose 'myocarditis is the only likely diagnosis'. The answer is that MINOCA needs further work-up for its cause; myocarditis is one of several possibilities.",
+      "from": "DocT GT8 Q22 · Naven and HT both picked D"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Open the artery and keep it open",
+   "cards": [
+    {
+     "id": "C3-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Reperfusion: PCI or lysis",
+     "count": 6,
+     "anchor": "Open the artery by the fastest safe route: PCI if it can happen within two hours, lysis if it cannot, and never lysis where the brain or aorta could bleed.",
+     "q": "A patient has a STEMI. How do you choose and deliver reperfusion?\na PCI or lysis by time\nb What follows lysis\nc Absolute contraindications to lysis (7)\nd Relative contraindications to lysis\ne STEMI with cardiogenic shock\nf Stent thrombosis and cocaine STEMI",
+     "a": "a **Primary PCI** is the choice if it can be done **within 120 minutes** of diagnosis. If the delay is longer, for example a centre 150 km away, **give lysis at once** when symptoms are under 12 hours old. Targets: door-to-balloon within **90 minutes**, and the lytic bolus within **10 minutes** of diagnosis.\nb After lysis the patient is **transferred for angiography within 2–24 hours**. **Rescue PCI** is done at once if the ST segments have not settled by half at 60–90 minutes.\nc Lysis is forbidden with **any previous brain bleed**, a **brain AVM** or tumour, **ischaemic stroke within 3 months**, suspected **aortic dissection**, active bleeding, major head injury within 3 months, or brain or spinal surgery within 2 months.\nd These only raise the risk: blood pressure **above 180/110**, an older ischaemic stroke, **major surgery within 3 weeks**, **active peptic ulcer**, anticoagulant use, pregnancy and prolonged CPR. DocT keys this AHA list; ESC 2023 makes stroke within **6 months** absolute.\ne **Early revascularisation** is the step with the strongest survival benefit in shock. Go for **urgent angiography and PCI of the culprit artery**; drugs and a balloon pump only buy time.\nf **Stent thrombosis is a STEMI**: give dual antiplatelet therapy and **immediate repeat PCI**, not lysis. In **cocaine STEMI, PCI is also preferred**, because lysis carries a higher risk of brain bleeding.",
+     "why": "The absolute list is simply every situation where a bleed would be inside the skull or the aorta, which is why an AVM counts but a peptic ulcer or recent abdominal surgery does not.",
+     "trap": {
+      "text": "A known arteriovenous malformation is an absolute contraindication. The other options in that question, ischaemic stroke 5 months ago, active peptic ulcer and major surgery 2 weeks ago, are all relative on the list DocT uses.",
+      "from": "DocT GT9 Q91 · HT guessed wrong · cohort 43%"
+     },
+     "plus": false
+    },
+    {
+     "id": "C3-04",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Antiplatelet drugs: start, stop, catch",
+     "count": 6,
+     "anchor": "The stop time before surgery follows how long the drug holds the platelet: hours for the intravenous drugs, at least a day and ideally three, five and seven days for ticagrelor, clopidogrel and prasugrel.",
+     "q": "For each antiplatelet drug, when is it used, when is it stopped before CABG, and what is the catch?\na Aspirin\nb Clopidogrel\nc Ticagrelor\nd Prasugrel\ne Cangrelor\nf Eptifibatide and tirofiban",
+     "a": {
+      "cols": [
+       "",
+       "When it is used",
+       "Stop before CABG",
+       "The catch"
+      ],
+      "same": "All of them block platelets, so each buys less stent thrombosis at the price of more bleeding. The tablets act for days and the infusions act for hours.",
+      "rows": [
+       [
+        "a Aspirin",
+        "At once in every ACS",
+        "**Continue** through surgery",
+        "**Irreversible COX-1 block** lasts the platelet's life, 7–10 days"
+       ],
+       [
+        "b Clopidogrel",
+        "When the stronger two are unsuitable, and with lysis",
+        "Urgent: **at least 24 hours**. Planned: **5 days**",
+        "Irreversible. Against tirofiban and abciximab it needs the **longest gap**, so it is stopped first"
+       ],
+       [
+        "c Ticagrelor",
+        "Standard partner to aspirin",
+        "Urgent: **at least 24 hours**. Planned: **3 days**",
+        "Causes **breathlessness** and ventricular pauses; reversible"
+       ],
+       [
+        "d Prasugrel",
+        "Only once anatomy is known and PCI is going ahead",
+        "Planned: **7 days**",
+        "**Contraindicated after any stroke or TIA**"
+       ],
+       [
+        "e Cangrelor",
+        "Intravenous cover during PCI, or a **bridge to surgery** after a recent stent",
+        "Stop **1–6 hours** before",
+        "Half-life **3–6 minutes**; platelets recover within an hour"
+       ],
+       [
+        "f Eptifibatide, tirofiban",
+        "**Bailout** during PCI for a large thrombus",
+        "Stop **2–4 hours** before (abciximab 12 hours)",
+        "**Halve the tirofiban infusion** when creatinine clearance is below 30"
+       ]
+      ]
+     },
+     "why": "Prasugrel is banned after stroke or TIA because its trial showed more fatal brain bleeding in exactly that group; cangrelor is not banned, it is simply an infusion.",
+     "trap": {
+      "text": "Before urgent CABG, eptifibatide is not continued. It is stopped 2–4 hours before surgery, because it is short-acting but still blocks the final step of platelet clumping.",
+      "from": "DocT GT7 Q116 · HT picked 'Continue therapy', Naven left it blank"
+     },
+     "plus": false
+    },
+    {
+     "id": "C3-05",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "Antithrombotic choices in six situations",
+     "count": 6,
+     "anchor": "Give nothing long-acting until you know the patient will not need a surgeon, and when a stent must be protected through surgery or bleeding, use the drug you can switch off.",
+     "q": "What is the right antithrombotic move in each situation?\na NSTEMI going for early angiography\nb Previous stroke or TIA\nc Recent stent and urgent surgery\nd Bleeding in the first month after a stent\ne Creatinine clearance below 30\nf Anticoagulant for NSTEMI before angiography",
+     "a": {
+      "rows": [
+       [
+        "a If NSTEMI is going for early angiography and the anatomy is unknown",
+        "Then give aspirin and an anticoagulant, and **hold the P2Y12 blocker until the anatomy is seen** and PCI is decided. Pre-treatment added bleeding without benefit in the ACCOAST trial."
+       ],
+       [
+        "b If there is any previous stroke or TIA",
+        "Then **never give prasugrel**. Use ticagrelor or clopidogrel instead."
+       ],
+       [
+        "c If a recently stented patient needs urgent surgery",
+        "Then stop the oral P2Y12 blocker, **bridge with a cangrelor infusion**, keep aspirin, and stop cangrelor 1–6 hours before surgery."
+       ],
+       [
+        "d If bleeding occurs within 30 days of a stent",
+        "Then DocT's answer is to **continue dual antiplatelet therapy** and control the bleed with endoscopy and a proton pump inhibitor. Stent thrombosis risk is highest in this month. Guidance allows dropping to one agent briefly only when the bleed is life-threatening, and never stopping both."
+       ],
+       [
+        "e If creatinine clearance is 15–30",
+        "Then give **enoxaparin 1 mg/kg once daily** instead of twice daily. Below 15, avoid it and use unfractionated heparin."
+       ],
+       [
+        "f If NSTEMI is waiting for angiography within 24 hours",
+        "Then DocT's answer is **fondaparinux 2.5 mg once daily**, because it halves major bleeding (OASIS-5); a heparin bolus is added at PCI to prevent catheter clot. ESC 2023 uses **unfractionated heparin** when angiography is within 24 hours and keeps fondaparinux for later or no angiography."
+       ]
+      ]
+     },
+     "why": "A loaded oral P2Y12 blocker cannot be taken back for days, so if the angiogram shows left main disease the patient either bleeds at CABG or waits for it.",
+     "trap": {
+      "text": "For a high-risk NSTEMI with unknown anatomy and CABG still possible, you both gave prasugrel pre-treatment immediately. The answer is to defer the P2Y12 blocker until PCI. Separately, with creatinine clearance 24, enoxaparin is not contraindicated; it is given once daily.",
+      "from": "DocT GT7 Q104 · Naven and HT both picked A (prasugrel pre-treatment) · DocT GT7 Q109 · Naven picked C (contraindicated)"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "When the muscle fails",
+   "cards": [
+    {
+     "id": "C3-06",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Mechanical complications and RV infarct",
+     "count": 5,
+     "anchor": "Dead muscle tears in the first week at one of three places, valve, septum or wall, each needs a surgeon, and the bridge must lower afterload without pushing more blood the wrong way.",
+     "q": "A patient crashes in the first week after an MI. For each cause, how does it show and what is done?\na Papillary muscle rupture\nb Ventricular septal rupture\nc Free wall rupture\nd Right ventricular infarct\ne Drugs that improve survival after MI with a low ejection fraction",
+     "a": "a The **posteromedial** muscle tears after an **inferior MI**, because it has a **single blood supply** from the posterior descending artery. It causes flash pulmonary oedema from acute mitral regurgitation. An **intra-aortic balloon pump** is the bridge and **urgent mitral surgery** is the treatment.\nb Septal rupture gives a new harsh murmur, shock and a left-to-right shunt. The bridge is a **balloon pump**; **Impella is contraindicated**. Surgical repair is the treatment.\nc Free wall rupture gives sudden **tamponade or pulseless electrical activity**, from the first day to the end of the first week. In a stable patient with an effusion containing clot, **do not drain it**; call the surgeon urgently.\nd Suspect it when an **inferior MI drops its pressure after nitrates**, with a high venous pressure and clear lungs. The right ventricle depends on preload, so **give fluid and avoid nitrates** and diuretics. DocT labels this cardiogenic shock.\ne With an ejection fraction **below 40%**, three drugs lower mortality:\n- an **ACE inhibitor**, which limits remodelling\n- a **beta-blocker**\n- **eplerenone**, added when there is heart failure or diabetes",
+     "why": "The anterolateral papillary muscle is fed by two arteries, so it survives; the posteromedial one has a single supply and dies with the inferior wall.",
+     "trap": {
+      "text": "For post-MI septal rupture with shock, the contraindicated device is Impella, not the balloon pump. DocT's reasoning is that Impella can worsen the shunt and cause hypoxaemia, while the balloon pump lowers afterload and shunt flow and is the classic bridge.",
+      "from": "DocT All India Mock 3 (2026) Q146 · Naven picked A (intra-aortic balloon pump), HT guessed wrong · cohort 51%"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS480501": "C3-01",
+  "TS480500": "C3-01",
+  "TS300917": "C3-01",
+  "TS461051": "C3-01",
+  "TS470171": "C3-01",
+  "TS326453": "C3-02",
+  "TS326510": "C3-02",
+  "TS326527": "C3-02",
+  "C041": "C3-02",
+  "C042": "C3-02",
+  "DT1334872": "C3-02",
+  "DT1334880": "C3-02",
+  "DT1334823": "C3-02",
+  "TS470172": "C3-02",
+  "TS262540": "C3-02",
+  "DT1334837": "C3-02",
+  "TS298342": "cut",
+  "TS317967": "cut",
+  "TS369213": "cut",
+  "TS334184": "cut",
+  "TS470175": "cut",
+  "TS480503": "cut",
+  "TS326394": "C3-03",
+  "TS326415": "C3-03",
+  "DT1334826": "C3-03",
+  "TS322293": "C3-03",
+  "TS408596": "C3-03",
+  "TS408598": "C3-03",
+  "TS436605": "C3-03",
+  "TS436601": "C3-03",
+  "TS436228": "C3-03",
+  "TS454584": "C3-03",
+  "TS454503": "C3-03",
+  "TS262445": "C3-03",
+  "TS270339": "C3-03",
+  "DT1334833": "C3-03",
+  "DT1334834": "C3-03",
+  "TS326504": "C3-04",
+  "TS347009": "C3-04",
+  "TS480502": "C3-04",
+  "TS436606": "C3-04",
+  "TS436607": "C3-04",
+  "TS454585": "C3-04",
+  "TS454586": "C3-04",
+  "TS470174": "C3-04",
+  "TS270336": "C3-04",
+  "TS326458": "C3-05",
+  "TS347073": "C3-05",
+  "TS426058": "C3-05",
+  "TS426057": "C3-05",
+  "TS461058": "C3-05",
+  "TS461061": "C3-05",
+  "TS461063": "C3-05",
+  "TS326436": "C3-06",
+  "C044": "C3-06",
+  "C045": "C3-06",
+  "C046": "C3-06",
+  "C047": "C3-06",
+  "TS298362": "C3-06",
+  "DT1334859": "C3-06",
+  "TS322246": "C3-06",
+  "TS436609": "C3-06",
+  "TS461089": "C3-06",
+  "TS470176": "C3-06",
+  "TS270337": "C3-06",
+  "TS270346": "C3-06",
+  "DT1334810": "C3-06",
+  "DT1334814": "C3-06"
+ },
+ "real_coverage": {
+  "2025 M3-Q14": "C3-03",
+  "2025 M3-Q16": "C3-03"
+ },
+ "cut": [
+  "TS298342: Cardiac myosin-binding protein C (cMyC) rises earlier than troponin and can speed early rule-in or rule-out of MI.",
+  "TS317967: After blunt chest trauma, a normal ECG and a normal troponin at 8 hours rule out significant cardiac injury, so a stable patient can be discharged.",
+  "TS369213: In DKA, shock that persists after fluids with a high CVP and ST changes means a myocardial infarction until proven otherwise.",
+  "TS334184: CABG is better than PCI in left main disease, three-vessel disease and diabetes with multivessel disease.",
+  "TS470175: Drug-eluting stents cut restenosis compared with bare-metal stents, which re-narrow in 20–30% of lesions.",
+  "TS480503: Dressler syndrome is immune-mediated pericarditis with fever and joint pain 2–3 weeks after MI; it is a delayed immune reaction, not infection."
+ ],
+ "notes": "SPLITS: C3-01 split into C3-01a (five MI types, compare) and C3-01b (troponin, NSTEMI, MINOCA, first steps, qa); C3-03 split into C3-03a (drug table, compare) and C3-03b (six situations, ifthen). Both clusters carry 17-19 questions and most of the section's losses and would not fit one card in plain sentences. Section is therefore 6 cards, not 4. KEYS: none overruled. Flagged differences, all handled without contradicting the key: (1) Lysis and prior ischaemic stroke: DocT keys on the AHA list (absolute within 3 months; TS326394 treats a stroke 5 months ago as relative). ESC 2023 says 6 months. The card prints 3 months to match the keys; this is the one place where following ESC would change an answer. (2) Lysis timing: DocT explanation says door-to-needle 30 minutes (AHA); ESC 2023 says bolus within 10 minutes of diagnosis. Card says 'at once' and prints neither number. (3) Stop times before CABG: DocT keys (TS436606, TS454585) use the ACC/AHA urgent-CABG figure of at least 24 hours for clopidogrel and ticagrelor; ESC planned-surgery figures are 3, 5 and 7 days for ticagrelor, clopidogrel, prasugrel. Card prints both, labelled urgent and planned. (4) C046 Impella in post-MI septal rupture: key kept as contraindicated (manufacturer labelling and DocT); some centres do use Impella or VA-ECMO as a bridge, not printed. (5) Papillary muscle rupture: TS322246 and TS270346 key IABP, TS298362 keys urgent surgery; card states IABP is the bridge and surgery the treatment so all three are answerable. (6) DT1334810 keys 'cardiogenic shock' (RV infarct unmasked by nitrates) over 'medication-related adverse reaction'; card says so. (7) TS326458 GI bleed 20 days after stent: key 'continue DAPT' kept and worded as DocT's answer; real practice may briefly hold one agent in life-threatening bleeding. (8) Oxygen below 90% matches ESC 2023. TRAPS: each card has one trap object; C3-03b carries two sourced losses in one object (GT7 Q104 and GT7 Q109) because both sit on that card. For GT9 Q91 and AIM3 Q146 (HT) the picked option is not in your_result, so none is named. Naven's GT8 Q21 (type 3) and AIM2 Q77 (type 5 keyed, picked type 3) are handled in the C3-01a anchor and why rather than the trap field; AIM2 Q76 (prasugrel, picked cangrelor) in the C3-03a why; GT7 Q107/GT9 Q146 cangrelor bridge in C3-03b row c; GT8 Q26 ACE inhibitor in C3-04 part e; AIM3 Q147 posteromedial muscle in C3-04 part a and why. Post-ROSC angiography is left to C1-04, ECG territories to C2-05, device physiology to C4-04. Old cards.json was not used as a frame; numbers are from the DocT explanations and UDMI 4 / ESC 2023 / ACC-AHA."
+}

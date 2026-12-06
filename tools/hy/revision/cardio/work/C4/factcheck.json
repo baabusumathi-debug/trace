@@ -1,0 +1,163 @@
+{
+ "verdict": "pass with fixes: 2 errors, 7 unclear, 8 style; no outdated guidance; all keys overruled by the writer are upheld",
+ "fixes": [
+  {
+   "card": "C4-01a",
+   "field": "a",
+   "find": "- Dry and cold: careful fluid, then inotrope",
+   "replace": "- Dry and cold: careful fluid, then inotrope\n- Dry and warm: compensated, so only adjust the oral drugs",
+   "severity": "error",
+   "source": "ESC 2021 HF guideline, clinical profiles of acute HF (warm-dry, warm-wet, cold-dry, cold-wet)",
+   "reason": "The front asks for four profiles and the back answered three; the dry and warm profile was missing."
+  },
+  {
+   "card": "C4-01a",
+   "field": "a",
+   "find": "**Labetalol** and other beta-blockers are avoided because they lower output. Hydralazine is unpredictable and morphine is not routine. Nitroglycerin, not nitroprusside, is the first choice to lower preload.",
+   "replace": "**Labetalol** and other beta-blockers lower output. Hydralazine is unpredictable and morphine is not routine. Nitroglycerin is chosen ahead of nitroprusside.",
+   "severity": "style",
+   "source": "TS310951, TS326417, DT1334871",
+   "reason": "Trim: back is 1,445 characters and gains a line from the profile fix; every tested drug (labetalol, hydralazine, morphine, nitroprusside) is kept."
+  },
+  {
+   "card": "C4-01a",
+   "field": "a",
+   "find": "DocT keeps this answer even at **95/60** when perfusion is kept.",
+   "replace": "This holds even at **95/60** if perfusion is kept.",
+   "severity": "style",
+   "source": "DT1334846",
+   "reason": "Trim; same content."
+  },
+  {
+   "card": "C4-01b",
+   "field": "a",
+   "find": "This is weaning-induced pulmonary oedema, with a rising heart rate, rising pressure and new crackles. Treat with a diuretic or nitrate and extubate to mask ventilation.",
+   "replace": "This is weaning-induced pulmonary oedema: heart rate and pressure rise and new crackles appear. Treat with a diuretic or nitrate.",
+   "severity": "style",
+   "source": "TS425277, TS436701, TS270308",
+   "reason": "Trim: back is 1,420 characters; no question tests extubation to mask ventilation, and the front does not ask treatment."
+  },
+  {
+   "card": "C4-02",
+   "field": "a",
+   "find": "It is new heart failure from **late pregnancy to about 5 or 6 months after delivery**.",
+   "replace": "It is new heart failure from **late pregnancy to 6 months after delivery** in DocT's source (5 months in the classic definition).",
+   "severity": "unclear",
+   "source": "A019 explanation (Oh's 9th ed: late third trimester to 6 months postpartum, EF <45%); NHLBI classic definition last month to 5 months; ESC 2018/2021 'towards the end of pregnancy or in the months following delivery'",
+   "reason": "'About 5 or 6 months' leaves the reader unsure which number to pick in an MCQ; name the bank's number and the classic one."
+  },
+  {
+   "card": "C4-02",
+   "field": "a",
+   "find": "Influenza, diphtheria, Q fever and Chagas disease also cause it.",
+   "replace": "Influenza, diphtheria and Q fever also cause it.",
+   "severity": "style",
+   "source": "TS322214, TS326391",
+   "reason": "Trim: back is 1,586 characters; Chagas disease is not asked by any question in the cluster."
+  },
+  {
+   "card": "C4-02",
+   "field": "a",
+   "find": "5-fluorouracil is different again: it causes **coronary vasospasm**.",
+   "replace": "5-fluorouracil causes **coronary vasospasm** instead.",
+   "severity": "style",
+   "source": "TS480429",
+   "reason": "Trim; same fact."
+  },
+  {
+   "card": "C4-02",
+   "field": "a",
+   "find": "**Giant cells** on biopsy with ventricular arrhythmias need **immunosuppression** and early mechanical support or transplant.",
+   "replace": "**Giant cells** on biopsy need **immunosuppression** and early mechanical support.",
+   "severity": "style",
+   "source": "TS426074",
+   "reason": "Trim; the keyed answer (immunosuppression plus early mechanical support) is kept."
+  },
+  {
+   "card": "C4-02",
+   "field": "trap.text",
+   "find": "DocT states that a low ejection fraction, not the extent of enhancement, predicts outcome.",
+   "replace": "DocT states that a low ejection fraction, not the extent of enhancement, predicts outcome. Published studies do link late enhancement to events, so choose that option only when the 7-day option is absent.",
+   "severity": "unclear",
+   "source": "TS326489 explanation; Grani et al JACC 2017 and ITAMY registry (LGE presence and pattern predict adverse events in myocarditis)",
+   "reason": "The bank's statement about late enhancement is contested by current literature; the reader needs to know when the 'wrong' option could be right in the real paper."
+  },
+  {
+   "card": "C4-03b",
+   "field": "a",
+   "find": "All of these can cause arrhythmia.",
+   "replace": "All except omecamtiv can cause arrhythmia.",
+   "severity": "unclear",
+   "source": "GALACTIC-HF 2020 (no excess ventricular arrhythmia with omecamtiv mecarbil); SOAP II 2010",
+   "reason": "Row g sits under this shared line, and omecamtiv mecarbil does not raise calcium or cause arrhythmia, which is the point of its row."
+  },
+  {
+   "card": "C4-04a",
+   "field": "a",
+   "find": "**Severe aortic stenosis, mechanical aortic valve**, left ventricular thrombus",
+   "replace": "**Severe aortic stenosis, mechanical aortic valve**, aortic regurgitation, left ventricular thrombus",
+   "severity": "unclear",
+   "source": "Impella instructions for use and SCAI/EAPCI consensus: mechanical aortic valve, LV thrombus, moderate to severe aortic regurgitation, severe aortic stenosis; septal rupture per DocT All India Mock 3 Q146",
+   "reason": "Aortic regurgitation is a standard Impella contraindication and a likely option alongside the IABP question; the cell listed every other one."
+  },
+  {
+   "card": "C4-04c",
+   "field": "a",
+   "find": "**Thrombus inside the heart** comes first, then pulmonary oedema and haemorrhage. **Unload the left ventricle**; do not raise the flow.",
+   "replace": "**Thrombus inside the heart** is the first complication. Raising the flow is the most dangerous move, because it worsens **pulmonary oedema and haemorrhage**. **Unload the left ventricle** instead.",
+   "severity": "unclear",
+   "source": "TS480516 (key B intracardiac thrombus, 'occurs first'); TS424314 (key A worsening pulmonary oedema and alveolar haemorrhage, 'most dangerous consequence of increasing ECMO flow'); TS461140",
+   "reason": "Two bank questions share the same picture and the same option but have opposite keys; the card must tie each answer to its stem wording."
+  },
+  {
+   "card": "C4-04c",
+   "field": "trap.text",
+   "find": "the complication that comes first is intracardiac thrombus, not pulmonary haemorrhage.",
+   "replace": "the complication that comes first is intracardiac thrombus, not pulmonary haemorrhage. When the stem asks the danger of raising the flow, the answer is worsening pulmonary oedema and haemorrhage.",
+   "severity": "unclear",
+   "source": "TS480516 vs TS424314 (DocT GT9 Q81)",
+   "reason": "As written the trap would push the reader away from the keyed answer of TS424314."
+  },
+  {
+   "card": "C4-04c",
+   "field": "a",
+   "find": " It is not recirculation. Monitor the **right arm**.",
+   "replace": " Monitor the **right arm**.",
+   "severity": "style",
+   "source": "TS470170, TS384779",
+   "reason": "Trim: the structured back is 1,559 characters and the trap already says recirculation is the wrong answer."
+  },
+  {
+   "card": "C4-04c",
+   "field": "q",
+   "find": "g Signs that the heart is ready to come off",
+   "replace": "g Signs the heart can come off",
+   "severity": "style",
+   "source": "BRIEF.md (front under about 350 characters)",
+   "reason": "Front is 354 characters."
+  },
+  {
+   "card": "C4-05",
+   "field": "a",
+   "find": "**Diltiazem** has intermediate vasodilation and the least cardiac depression, and interacts less with beta-blockers.",
+   "replace": "**Diltiazem** sits between them: intermediate vasodilation and, in DocT's source, minimal cardiac depression, with less beta-blocker interaction than verapamil.",
+   "severity": "error",
+   "source": "TS469595 explanation (Oh's Intensive Care Medicine 9th ed p826: diltiazem profile similar to verapamil, vasodilation intermediate between nifedipine and verapamil, cardiodepression minimal, less potentiation of beta-blockers than verapamil); standard pharmacology: negative inotropy verapamil > diltiazem > nifedipine",
+   "reason": "'The least cardiac depression' of the three is not true as a ranking (dihydropyridines depress the heart least); the keyed description is 'minimal cardiac depression with intermediate vasodilation', and the beta-blocker comparison is with verapamil."
+  },
+  {
+   "card": "C4-05",
+   "field": "trap.text",
+   "find": "For the calcium channel blocker with least cardiac depression, the key is diltiazem, not verapamil.",
+   "replace": "For the calcium channel blocker with minimal cardiac depression and intermediate vasodilation, the key is diltiazem, not verapamil.",
+   "severity": "unclear",
+   "source": "TS469595 stem",
+   "reason": "Match the stem wording; diltiazem is not the least cardiodepressant calcium channel blocker in general. Trap stays neutral on who picked what, because your_result is internally inconsistent."
+  }
+ ],
+ "ok_cards": [
+  "C4-03a",
+  "C4-04b"
+ ],
+ "notes": "Checked every card field against questions.json, real_neet.json, cards.json and current guidance. KEYS: (1) TS326518 printed key A (nitroglycerin) is a misprint; stem and DocT's own explanation describe nitroprusside cyanide toxicity; writer is right to teach nitroprusside. (2) Dopamine keys DT1334853/DT1334860: writer's handling (DocT's answer when no dobutamine is offered; noradrenaline has fewer arrhythmias, SOAP II) is right. (3) Dobutamine vs noradrenaline split in C4-03a part d is consistent with TS326419 and DT1334845/58/63. (4) ACE inhibitor over beta-blocker (DT1334861) and HFpEF diuretics plus SGLT2 inhibitor (ESC 2023 focused update) correctly qualified. (5) TS454581 Impella CP for AF: correctly taught as DocT's key; VA-ECMO also needs no synchrony. (6) TS424310: DocT rejects raising pump flow for Harlequin; in practice raising flow or ventilator oxygen is sometimes tried first, but VAV conversion is the keyed and definitive answer, so the card line stands. VERIFIED CORRECT: cardiogenic shock definition (SBP <90 for 30 min, CI <2.2, PCWP >15) and SCAI A to E wording (matches old card CS-08); inotrope table receptors and effects (no doses are printed anywhere in the table, so none to check; old card RVF-41 has levosimendan 0.1 to 0.2 mcg/kg/min if a dose is wanted); milrinone PDE3, renal accumulation, hypotension; levosimendan troponin C sensitiser, K-ATP opener, effect lasting days; both work under beta-blockade (ESC 2021 names levosimendan or a PDE3 inhibitor; the card does not rank them and the real 2024 item has no recorded answer); device flows (IABP about 0.5, Impella 2.5 to 5, VA-ECMO 4 to 6 L/min); IABP timing (inflate at dicrotic notch, deflate just before systole, early inflation raises LV work), tip 2 to 3 cm below left subclavian, femoral artery >4 mm, 7 to 8 Fr; TandemHeart route and contraindications; Harlequin, VAV fix, distal perfusion cannula into superficial femoral artery, low-preload flow fall, weaning (better ejection; SvO2 <60% not ready; DocT explanation also gives LVEF above 20 to 25% at low flow, not added to keep the row short); beta-1 Gs-cAMP-PKA with ryanodine receptor for contraction and phospholamban for relaxation; alpha-1 Gq-PLC-IP3; baroreflex; isoprenaline limited by ischaemia; BNP list (hypothyroidism does not raise it, obesity lowers it); Takotsubo incl. outflow obstruction in about one in five; peripartum EF <45% and bromocriptine (ESC class IIb, given with at least prophylactic anticoagulation, on top of standard HF treatment); type I anthracycline irreversible and dose-dependent vs type II trastuzumab reversible; 5-FU vasospasm; septic cardiomyopathy 7 to 10 days. REAL NEET: the only real-exam claims are in section.why_here and all seven topics named there are in real_neet.json; all 8 real items are mapped in real_coverage and the mapped cards decide them. TRAPS: every `from` checked against source, cohort_pct and your_result; all match. C4-04a cites All India Mock 3 Q146, which is not in this folder's questions.json (taken from SECTION.md; allowed as a listed trap). C4-05 trap is neutral on TS469595 as instructed. COUNTS: count equals lettered parts on every card; after the C4-01a fix every front part is answered. Anchors are single logic sentences; no mnemonics, no arrows. facts_line verified (119 questions, 28 lost or guessed, 8 real). COVERAGE spot-check (30 questions, all clusters) decided by mapped card: TS326428, TS298355, DT1334864, DT1334865, TS436701, TS322353, TS454599, TS436628, TS480495, TS436501, TS298336, TS300954, DT1334850, TS480429, TS426046, DT1335289, TS408593, TS326391, TS326519, A050, TS470170, TS424319, TS461148, DT1334855, DT1334848, DT1334862, TS310951, TS310968, TS454575, TS262580. TS424314 was not decided by the card as written (fixed above). DT1334811 and TS340737/TS369125 are image questions that the card can only support, not decide. LENGTH: after trims C4-02 is still about 1,550 characters (C4-01a 1,440, C4-01b 1,380, C4-05 1,500); if it must come under 1,300, split it into C4-02a (Takotsubo, peripartum, chemotherapy) and C4-02b (myocarditis, fulminant and giant cell, septic and alcoholic) rather than cut tested facts. C4-03b, C4-04a and C4-04c lengths are JSON table lengths; cell text is readable. C4-04b says the balloon is not left in beyond about 2 weeks; DocT's explanation says 1 week while its option says 2 weeks, so the card wording is acceptable."
+}

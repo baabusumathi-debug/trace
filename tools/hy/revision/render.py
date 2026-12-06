@@ -57,13 +57,21 @@ SHADES = {
     'R4': ('#24527A', '#5A8DB8', '#E5EDF5'),   # obstructive: slate
     'R5': ('#0D4F6E', '#3B8BB0', '#DFEDF4'),   # gas exchange & PE: deep sky
     'R6': ('#2F5D80', '#6A97BD', '#E7EEF5'),   # airway & pleura: denim
+    # revision cardiac = shades of red, alternating crimson/brick/rose; section number and name always printed.
+    'C0': ('#7A1420', '#C0444F', '#F7E3E4'),   # cover: deep crimson
+    'C1': ('#8E1B2A', '#D0505E', '#F9E4E6'),   # arrest and after: crimson
+    'C2': ('#A33A1F', '#DA7254', '#FBE9E3'),   # rhythm: brick
+    'C3': ('#9C1F3F', '#D65A78', '#F9E3EA'),   # ACS: raspberry
+    'C4': ('#8A2A1B', '#C9634F', '#F8E6E1'),   # pump failure: rust
+    'C5': ('#7E2235', '#C25A6C', '#F6E3E7'),   # measuring: wine
+    'C6': ('#B0302E', '#E0706B', '#FCE7E5'),   # pericardium aorta valves: scarlet
 }
 def shade(code):
     c = str(code)
     return [HexColor(x) for x in SHADES.get(c, SHADES.get(c[0] + '1', SHADES['N1']))]
 
-SUBJ = {'N': 'neuro', 'I': 'infection', 'R': 'resp & MV'}
-KIND = {'N': 'high yield', 'I': 'high yield', 'R': 'revision'}
+SUBJ = {'N': 'neuro', 'I': 'infection', 'R': 'resp & MV', 'C': 'cardiac'}
+KIND = {'N': 'high yield', 'I': 'high yield', 'R': 'revision', 'C': 'revision'}
 
 def md(s):
     s = html.escape(str(s), quote=False)
@@ -123,6 +131,7 @@ class Box(Flowable):
             fh = self.fp.wrap(iw, 1000)[1]; self.fp.drawOn(c, x0, self.pad - 1)
 
 def lettered(lines, size, ink=INK):
+    if isinstance(lines, str): lines = [l for l in lines.split('\n') if l.strip()]
     out = []
     for ln in lines:
         m = re.match(r'^\s*([a-h])[\.\)]?\s+(.*)$', ln)
@@ -238,7 +247,7 @@ def q_page(c, card, sec, i, tot, deckname):
     c.setFillColor(T); c.setFont('PopB', 92); c.drawString(M - 4, H - 190, 'Q')
     flows = [P(card['title'], 17, 'Pop', INK, 1.3, space=10)]
     if card.get('anchor'):
-        flows.append(Box('the anchor', [P(card['anchor'], 10.6, 'DV', INK, 1.4)], T, INK, pad=9))
+        flows.append(Box('the way to hold it' if str(sec['code'])[0] == 'C' else 'the anchor', [P(card['anchor'], 10.6, 'DV', INK, 1.4)], T, INK, pad=9))
         flows.append(Spacer(1, 10))
     qlines = [l for l in str(card.get('q') or '').split('\n') if l.strip()]
     for ln in qlines:
@@ -253,32 +262,59 @@ def q_page(c, card, sec, i, tot, deckname):
     footer(c, deckname, i, tot, 'swipe for answer')
     c.showPage()
 
-def a_page(c, card, sec, i, tot, deckname):
-    S, Mid, T = shade(sec['code'])
-    frame(c, sec, card['id'], sec['title'])
-    chips(c, H - 74, [('answer', S, white)] + ([(card.get('verb', ''), T, INK)] if card.get('verb') else []))
-    hook_h = 62
-    top = H - 84; bottom = 34 + hook_h + 10
-    best = None
-    for size in [11.2, 10.6, 10, 9.4, 8.8, 8.2, 7.6]:
-        flows = [P(card['title'], 13.5, 'PopB', INK, 1.25, space=8)] + answer_flows(card, sec, size)
-        if card.get('why'):
-            flows += [Spacer(1, 8), Box('why it works', [P(card['why'], size - 0.4, 'DV', WHY_INK)], WHY_BG, WHY_INK)]
-        tr = card.get('trap')
-        if tr and tr.get('text'):
-            flows += [Spacer(1, 8), Box('⚠ exam trap', [P(tr['text'], size - 0.4, 'DV', TRAP_INK)], TRAP_BG, TRAP_INK, bar=TRAP_BAR, foot=tr.get('from'))]
-        tot_h = sum(f.wrap(W - 2 * M, 10000)[1] for f in flows)
-        best = flows
-        if tot_h <= top - bottom: break
-    kif = KeepInFrame(W - 2 * M, top - bottom, best, mode='shrink')
-    w, h = kif.wrapOn(c, W - 2 * M, top - bottom)
-    kif.drawOn(c, M, top - h)
-    # OT hook
+def _extras(card, size):
+    fl = []
+    if card.get('why'):
+        fl += [Spacer(1, 8), Box('why it works', [P(card['why'], size - 0.4, 'DV', WHY_INK)], WHY_BG, WHY_INK)]
+    tr = card.get('trap')
+    if tr and tr.get('text'):
+        fl += [Spacer(1, 8), Box('\u26a0 exam trap', [P(tr['text'], size - 0.4, 'DV', TRAP_INK)], TRAP_BG, TRAP_INK, bar=TRAP_BAR, foot=tr.get('from'))]
+    return fl
+
+def _hook(c, hook_h):
     c.setStrokeColor(HOOK); c.setDash(3, 2); c.setLineWidth(0.8)
     c.roundRect(M, 34, W - 2 * M, hook_h, 8, fill=0, stroke=1); c.setDash()
-    c.setFillColor(HOOK); c.setFont('PopM', 6.4); c.drawString(M + 10, 34 + hook_h - 14, spaced('ot hook') + '   ·   write your own')
-    footer(c, deckname, i, tot, '')
-    c.showPage()
+    c.setFillColor(HOOK); c.setFont('PopM', 6.4); c.drawString(M + 10, 34 + hook_h - 14, spaced('ot hook') + '   \u00b7   write your own')
+
+def _place(c, flows, top, bottom):
+    kif = KeepInFrame(W - 2 * M, top - bottom, flows, mode='shrink')
+    w, h = kif.wrapOn(c, W - 2 * M, top - bottom)
+    kif.drawOn(c, M, top - h)
+
+def _h(flows):
+    return sum(f.wrap(W - 2 * M, 10000)[1] for f in flows)
+
+MIN_ONE_PAGE = 8.8   # below this the answer runs onto a second page instead of shrinking
+
+def a_page(c, card, sec, i, tot, deckname):
+    S, Mid, T = shade(sec['code'])
+    hook_h = 62
+    top = H - 84; bottom = 34 + hook_h + 10
+    sizes = [11.2, 10.6, 10, 9.4, 8.8, 8.2, 7.6]
+    two = str(sec['code'])[0] == 'C'
+    best = None
+    for size in sizes:
+        flows = [P(card['title'], 13.5, 'PopB', INK, 1.25, space=8)] + answer_flows(card, sec, size) + _extras(card, size)
+        best = flows
+        if _h(flows) <= top - bottom: break
+        if two and size <= MIN_ONE_PAGE: best = None; break
+    if best is not None:
+        frame(c, sec, card['id'], sec['title'])
+        chips(c, H - 74, [('answer', S, white)] + ([(card.get('verb', ''), T, INK)] if card.get('verb') else []))
+        _place(c, best, top, bottom); _hook(c, hook_h); footer(c, deckname, i, tot, ''); c.showPage()
+        return
+    # two pages: the answer alone (no hook), then why + trap + hook
+    for size in sizes:
+        flows = [P(card['title'], 13.5, 'PopB', INK, 1.25, space=8)] + answer_flows(card, sec, size)
+        if _h(flows) <= H - 84 - 44: break
+    frame(c, sec, card['id'], sec['title'])
+    chips(c, H - 74, [('answer \u00b7 1 of 2', S, white)] + ([(card.get('verb', ''), T, INK)] if card.get('verb') else []))
+    _place(c, flows, H - 84, 44); footer(c, deckname, i, tot, 'swipe for the rest'); c.showPage()
+    frame(c, sec, card['id'], sec['title'])
+    chips(c, H - 74, [('answer \u00b7 2 of 2', S, white)])
+    size = max(size, 10)
+    ex = [P(card['title'], 13.5, 'PopB', INK, 1.25, space=0)] + _extras(card, size)
+    _place(c, ex, H - 84, bottom); _hook(c, hook_h); footer(c, deckname, i, tot, ''); c.showPage()
 
 def divider(c, sec):
     S, Mid, T = shade(sec['code'])
@@ -287,7 +323,9 @@ def divider(c, sec):
     c.setFillColor(T); c.circle(-30, 60, 120, fill=1, stroke=0)
     c.setFillColor(INK); c.setFont('PopB', 8.5); c.drawString(M, H - 110, spaced('section ' + sec['code'][1:]) + '   ·   ' + spaced(SUBJ.get(sec['code'][0], 'neuro') + ' ' + KIND.get(sec['code'][0], 'high yield')))
     flows = [P(sec['title'], 28, 'PopB', INK, 1.12, space=12), P(sec.get('facts_line', ''), 9.2, 'PopM', INK, 1.35, space=12),
-             P(sec.get('why_here', ''), 10.6, 'Pop', INK, 1.45, space=16)]
+             P(sec.get('why_here', ''), 10.6, 'Pop', INK, 1.45, space=12)]
+    if sec.get('foundation'):
+        flows += [Box('the foundation', [P(sec['foundation'], 10.2, 'DV', INK, 1.42)], T, INK, pad=9), Spacer(1, 12)]
     for k, b in enumerate(sec.get('inside', []), 1):
         flows.append(R(f'<font name="PopB">{k}</font>&nbsp;&nbsp;&nbsp;{md(b)}', 10.4, 'Pop', INK, 1.35, space=5))
     kif = KeepInFrame(W - 2 * M, H - 170, flows, mode='shrink'); w, h = kif.wrapOn(c, W - 2 * M, H - 230)
@@ -299,7 +337,7 @@ def cover(c, deck):
     S, Mid, T = shade(deck.get('cover_code', 'N0'))
     c.setFillColor(S); c.rect(0, 0, W, H, fill=1, stroke=0)
     c.setFillColor(Mid); c.circle(W - 10, H - 160, 120, fill=1, stroke=0)
-    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced(('revision  ·  ' if str(deck.get('cover_code', 'N0'))[0] == 'R' else 'hy rapid-fire  ·  ') + SUBJ.get(str(deck.get('cover_code', 'N0'))[0], 'neuro')))
+    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced(('revision  ·  ' if str(deck.get('cover_code', 'N0'))[0] in 'RC' else 'hy rapid-fire  ·  ') + SUBJ.get(str(deck.get('cover_code', 'N0'))[0], 'neuro')))
     flows = [P(deck['title'], 26, 'PopB', white, 1.15, space=10), P(deck.get('lead', ''), 10.2, 'Pop', white, 1.45, space=16)]
     for k, s in enumerate(deck.get('sections', []), 1):
         flows.append(R(f'<font name="PopB">{k}</font>&nbsp;&nbsp;&nbsp;<b>{md(s[0])}</b><br/><font size="8">{md(s[1])}</font>', 10.6, 'Pop', white, 1.3, space=8))
@@ -325,7 +363,40 @@ def main(src, out):
         for i, cd in enumerate(cards, 1):
             q_page(c, cd, S, i, n, short)
             a_page(c, cd, S, i, n, short)
+    if d.get('cut'):
+        cut_pages(c, d['deck'], d['cut'])
     c.save()
+
+def cut_pages(c, deck, groups):
+    """groups = [[section code, section title, [lines]]]: one readable line each, with its answer."""
+    S, Mid, T = shade(deck.get('cover_code', 'N0'))
+    items = []
+    for code, title, lines in groups:
+        if not lines: continue
+        items.append(('h', f'Section {code[1:]} · {title}', code))
+        items += [('l', x, code) for x in lines]
+    page = 0; k = 0
+    while k < len(items):
+        page += 1
+        c.setFillColor(PAPER); c.rect(0, 0, W, H, fill=1, stroke=0)
+        c.setFillColor(S); c.rect(0, H - 14, W, 14, fill=1, stroke=0)
+        c.setFillColor(INK); c.setFont('PopB', 8.5); c.drawString(M, H - 44, spaced('cut list') + '   ·   ' + spaced('read once'))
+        y = H - 62
+        if page == 1:
+            intro = P('Single-ask facts that did not earn a card. One line each, with its answer: read them once, the night before.', 9.4, 'Pop', SUB, 1.4)
+            w, h = intro.wrap(W - 2 * M, 200); intro.drawOn(c, M, y - h); y -= h + 10
+        while k < len(items):
+            kind, txt, code = items[k]
+            if kind == 'h':
+                Sx, Mx, Tx = shade(code)
+                f = R(f'<font name="PopB" color="#{Sx.hexval()[2:]}">{md(txt)}</font>', 10.2, 'Pop', INK, 1.3)
+            else:
+                f = P('•  ' + txt, 9.2, 'DV', INK, 1.38)
+            w, h = f.wrap(W - 2 * M, 400)
+            if y - h < 44 or (kind == 'h' and y - h < 110): break
+            f.drawOn(c, M, y - h); y -= h + (7 if kind == 'h' else 5); k += 1
+        c.setFillColor(SUB); c.setFont('Pop', 6.8); c.drawString(M, 22, deck.get('short', '') + ' · Cut list'); c.drawRightString(W - M, 22, f'page {page}')
+        c.showPage()
 
 if __name__ == '__main__':
     main(sys.argv[1], sys.argv[2])

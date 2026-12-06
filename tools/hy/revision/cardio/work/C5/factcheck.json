@@ -1,0 +1,92 @@
+{
+ "verdict": "pass with fixes: 9 fixes (2 error, 0 outdated, 6 unclear, 1 style). No wrong clinical number, threshold or formula found; the one content error is the x-descent wording in the C5-03 anchor.",
+ "fixes": [
+  {
+   "card": "C5-03",
+   "field": "anchor",
+   "find": "x is the atrium emptying downwards in systole",
+   "replace": "x is the atrium relaxing and being pulled downwards in systole",
+   "severity": "error",
+   "source": "Standard CVP waveform physiology (Miller; old Marrow card LINE-10: x = atrial relaxation, descent of the base)",
+   "reason": "The atrium fills, not empties, during ventricular systole. The x descent is atrial relaxation plus the tricuspid annulus being pulled down; \"emptying\" would teach the wrong phase and contradicts part a of the same card."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.facts_line",
+   "find": "4 answers lost and 4 guessed",
+   "replace": "5 answers lost and 5 guessed",
+   "severity": "error",
+   "source": "questions.json your_result; SECTION.md",
+   "reason": "Recorded results: 4 wrong in the library (TS326475, TS480484, TS480481, TS469586) plus HT's All India Mock 3 Q76 loss that the C5-05 trap itself cites = 5 lost. Guessed-but-right = 5 (TS480482 Naven, TS298245 HT, TS436664 Naven, TS454570 HT, TS469586 HT)."
+  },
+  {
+   "card": "C5-02",
+   "field": "a",
+   "find": "A stiff left ventricle does the same.",
+   "replace": "A stiff left ventricle does the same. DocT's recall key says left atrial myxoma; that is reversed, because a myxoma blocks mitral inflow as mitral stenosis does.",
+   "severity": "unclear",
+   "source": "BRIEF.md (\"DocT's answer is X; current guidance is Y\"); real_neet.json 2025 M3-Q7; LITFL PAWP page; Miller",
+   "reason": "The overrule of TS412010 is correct, but the brief requires a differing DocT key to be named on the card. They have met this key in the DocT recall paper, so the card must say plainly that it is wrong. Pushes the back to about 1,360 characters, acceptable."
+  },
+  {
+   "card": "C5-05",
+   "field": "a",
+   "find": "A dilated one with little collapse means **high right atrial pressure**.",
+   "replace": "A dilated one with little collapse means **high right atrial pressure**. In a ventilated patient the cut-off is lower: variation above about **18–20%** means low right atrial pressure and fluid responsiveness.",
+   "severity": "unclear",
+   "source": "questions.json TS340724 (key: 17 mm, >20% variation, ventilated = low RAP); Barbier 2004 distensibility >18%; old Marrow cards FR-11, FR-17",
+   "reason": "Coverage maps TS340724 (cohort 54%) to this card, but \">50% collapse\" alone would not decide it: 20% is below 50%. The notes claim a \"variation means low pressure\" line that is not on the card."
+  },
+  {
+   "card": "C5-04a",
+   "field": "trap.text",
+   "find": "Tricuspid regurgitation underestimates thermodilution cardiac output in a consistent direction. A variable effect is the wrong choice; that describes changes across the breathing cycle.",
+   "replace": "Tricuspid regurgitation underestimates thermodilution cardiac output; this is the answer in Oh's and in DocT. Studies report errors in both directions, but choose underestimate in an MCQ. DocT keeps the label \"variable\" for changes across the breathing cycle.",
+   "severity": "unclear",
+   "source": "questions.json TS480484 (Oh's 9e p.727); old Marrow card CO-05; published TR-thermodilution studies are conflicting (underestimation in most, overestimation or no effect in some)",
+   "reason": "\"In a consistent direction\" overstates the evidence. The key is kept (see notes) but the card should say it is the textbook answer, so the nuance they half-remember does not pull them back to \"variable\"."
+  },
+  {
+   "card": "C5-04a",
+   "field": "a",
+   "find": "Echocardiography and bioimpedance are non-invasive.",
+   "replace": "Echocardiography and bioimpedance are non-invasive. DocT lists them with the minimally invasive group, so never pick them as the invasive option.",
+   "severity": "unclear",
+   "source": "questions.json TS445756 explanation (lists bioimpedance and TEE as minimally invasive); real_neet.json 2024 M3-Q3; old Marrow card CO-02",
+   "reason": "A real item sits on this list. The card's three-tier split is the better classification, but the bank the exam recall came from lumps bioimpedance and TEE with minimally invasive; one sentence stops a wrong elimination."
+  },
+  {
+   "card": "C5-04b",
+   "field": "a",
+   "find": "because flow is low, and it is",
+   "replace": "because oxygen delivery is too low for demand, and it is",
+   "severity": "unclear",
+   "source": "Old Marrow card PERF-07; standard physiology",
+   "reason": "Low SvO2 follows low delivery from any cause (low output, anaemia, hypoxaemia) or high consumption, not low flow alone. Still decides TS454570 and TS454571."
+  },
+  {
+   "card": "C5-01",
+   "field": "a",
+   "find": "about 850",
+   "replace": "about 850 dyn·s/cm⁵",
+   "severity": "unclear",
+   "source": "questions.json TS425981 (SVR 850 dynes-sec/cm^5)",
+   "reason": "A bare number with no unit."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.why_here",
+   "find": "PEEP and CVP, and long tubing.",
+   "replace": "PEEP and CVP, long tubing, and TEE for a prosthetic valve.",
+   "severity": "style",
+   "source": "SECTION.md (AIM3 Q76, HT)",
+   "reason": "The fifth recorded loss in this section is HT's and is carded as the C5-05 trap; the divider should list it with the other four."
+  }
+ ],
+ "ok_cards": [
+  "C5-01 (unit only)",
+  "C5-02 (facts correct; DocT key sentence added)",
+  "C5-04b (wording only)"
+ ],
+ "notes": "OVERRULE OF TS412010 UPHELD. DocT keys left atrial myxoma for PCWP < LVEDP; its own explanation ('obstruction between LA and LV') describes a wedge that reads HIGHER than LVEDP. Standard references (Miller, LITFL PAWP page, Deranged Physiology) put mitral stenosis, atrial myxoma, pulmonary venous obstruction, mitral regurgitation and PEEP/non-zone-3 under wedge > LVEDP, and aortic regurgitation (premature mitral closure) and a stiff left ventricle under wedge < LVEDP. real_neet.json 2025 M3-Q7 also records aortic regurgitation. Answer B, not A. Per the brief the card must name the DocT key, so a sentence is added to C5-02 d. TR THERMODILUTION KEY (TS480484) KEPT. 'Underestimate' is the answer in Oh's 9e (DocT's cited page), Marino and the old Marrow card CO-05, and the mechanism (recirculated cold, long flat curve, larger area) is sound. The clinical literature is genuinely mixed: most studies find underestimation with severe TR, some find no effect, and at least one pulmonary hypertension series found overestimation; Miller calls the effect unpredictable. So Naven's 'variable' was defensible science but is not the exam answer. Card keeps underestimate; trap text reworded so it no longer claims a 'consistent direction'. OTHER KEYS CHECKED AND AGREED: PEEP 10 raises CVP about 3 cmH2O (Oh's); long tubing lowers natural frequency; SvO2 65-75% with ScvO2 2-3% lower in health and about 5% higher in shock; CO2 gap 2-6, abnormal above 6; DO2 sum checks (CaO2 11.67 mL/dL x 25 dL/min = 292, keyed 290); RVSP 4 x 3.5^2 + 10 = 59; hypovolaemic CVP <5 / PCWP <8 and cardiogenic CVP >15 / PCWP >18 / CI <2.2 as DocT; pregnancy CO +30-50%, SVR -20-30%; PA catheter trace values; tamponade x prominent / y absent; dorsalis pedis systolic higher, diastolic lower, mean the same; EPSS above about 7 mm; Bernoulli 4v2; cut-list lines all correct. No guideline-year or trial claims in this section. FORMAT: count equals lettered parts on all six cards; every part answered and nothing unasked; no arrows, no mnemonics; anchors are single logic sentences (C5-03's joins two ideas with 'and', accepted); fronts 242-345 characters. With the fixes C5-02 and C5-05 backs run to about 1,360 and 1,350 characters, just over the ~1,300 aim. TRAPS: C5-02, C5-03 (both losses) and C5-04a 'from' lines match source, question number and the option picked in your_result (GT7 Q8 option D = thrombus on catheter tip; GT8 Q87 option A = increased natural resonance frequency). The C5-05 trap (All India Mock 3 Q76, HT missed) rests on SECTION.md only; that question is not in questions.json, so it could not be verified here, and no option is invented. REAL NEET: no card text claims 'real NEET'; section.why_here lists only items present in real_neet.json. real_neet.json and clusters.json hold 12 items, all 12 covered; SECTION.md says 13 and its own list also comes to 12, so the 13th could not be identified from this folder - the main session should check the master list. COVERAGE: all 57 questions mapped (53 card, 4 cut, 0 out of scope). Spot-checked 22: TS412009, TS425981, DT1334808, DT1334809, TS326502, TS445769, TS480482, TS412010, TS436664, TS480481, TS469586, TS298232, TS317912, TS298303, TS270329, TS412013, TS384939, TS436499, DT1334704, TS436624, TS340703, TS340724. All decided by the mapped card except TS340724 (fixed above). DT1334809 (chronic RV failure from pulmonary hypertension vs massive embolism vs tamponade, all with high CVP) is decided by the stem's chronic congestion picture more than by the C5-01 row; acceptable. MINOR, NOT CHANGED: C5-05 b gives EPSS above about 7 mm while the old Marrow card ECHO-39 prints normal as below 10 mm; 7 mm is the usual cut-off for a reduced ejection fraction. C5-02 e says a giant v wave means acute mitral regurgitation; an acute ventricular septal defect can do it too, not asked."
+}

@@ -1,0 +1,463 @@
+{
+ "section": {
+  "code": "C4",
+  "title": "Pump failure",
+  "short": "Pump failure",
+  "foundation": "A failing pump shows itself in two ways: blood backs up behind it (congestion, a preload problem) and too little comes out in front (low output, a contractility problem). Treatment follows from that: take preload off with diuretics, nitrates and positive pressure, take afterload off with vasodilators or a device, and add contractility only when the tissues are starved. Every inotrope and every machine in this section is judged by what it does to preload, afterload, contractility and rate.",
+  "why_here": "The real paper asks SCAPE treatment, what raises BNP, milrinone's mechanism, the drug for shock on a beta-blocker, Takotsubo, chemotherapy cardiotoxicity types and angiopoietin-2. You two lost marks on the beta-blocked patient, the signalling chains, choosing a device, and VA-ECMO complications.",
+  "inside": [
+   "Acute heart failure: first treatment",
+   "Pulmonary oedema: mechanism, PEEP and BNP",
+   "Cardiomyopathies and myocarditis",
+   "Cardiogenic shock: definition, stages, first steps",
+   "Inotropes side by side",
+   "IABP, Impella and VA-ECMO compared",
+   "The balloon pump in detail, and other pumps",
+   "VA-ECMO: problems and weaning",
+   "Receptor pharmacology: the signalling chains"
+  ],
+  "facts_line": "8 real NEET items · 119 library questions · 28 questions with an answer lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Congestion and the flooded lung",
+   "cards": [
+    {
+     "id": "C4-01a",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Acute heart failure: first treatment",
+     "count": 7,
+     "anchor": "Congestion is a preload problem and gets a loop diuretic; a pressure crisis is an afterload problem and gets a nitrate with mask ventilation; only a cold patient needs an inotrope.",
+     "q": "How is acute heart failure recognised, sorted and treated first?\na The bedside and ECG picture\nb The four profiles and what each needs\nc First drug for congestion with kept pressure\nd SCAPE and its two-part treatment\ne Drugs to avoid in the hypertensive patient\nf When the mask gives way to the tube\ng Drugs that prolong life afterwards",
+     "a": "a Orthopnoea, basal crackles, a third heart sound and raised venous pressure point to heart failure. An ejection fraction of **40% or less** is HFrEF, and **left bundle branch block with a wide QRS** goes with it.\nb Wet means congested and cold means poorly perfused.\n- Wet and warm: **diuretic**, with a vasodilator if pressure is high\n- Wet and cold: **inotrope or vasopressor** first, then diuretic\n- Dry and cold: careful fluid, then inotrope\n- Dry and warm: compensated, so only adjust the oral drugs\nc **Intravenous furosemide** comes first, in HFrEF and in HFpEF alike. This holds even at **95/60** if perfusion is kept.\nd SCAPE is sympathetic crashing acute pulmonary oedema: sudden pink frothy sputum with very high pressure. Give **high-dose intravenous nitroglycerin plus non-invasive ventilation**. Furosemide is added second, because fluid has shifted rather than been gained.\ne **Labetalol** and other beta-blockers lower output. Hydralazine is unpredictable and morphine is not routine. Nitroglycerin is chosen ahead of nitroprusside.\nf **Intubate** when the patient tires, grows drowsy or stays acidotic and hypoxic on the mask.\ng In HFrEF the life-prolonging drugs are an **ACE inhibitor or sacubitril-valsartan**, a **beta-blocker**, a mineralocorticoid antagonist and an SGLT2 inhibitor. Diuretics, digoxin and nitrates only relieve symptoms. DocT's answer for HFpEF is diuretics; current guidance adds an SGLT2 inhibitor.",
+     "why": "In SCAPE the lungs flood because afterload suddenly rises and blood shifts centrally, so a vasodilator works within minutes while a diuretic takes much longer.",
+     "trap": {
+      "text": "Starting a loop diuretic and waiting is the wrong choice when the pressure is very high and the sputum is pink and frothy. The answer is nitroglycerin with non-invasive ventilation. When asked which single drug reduces mortality in HFrEF and both are offered, DocT keys the ACE inhibitor over the beta-blocker.",
+      "from": "DocT NEET-SS GT 5 (nitrates plus NIPPV) · cohort 65%; DocT Heart Failure module (ACE inhibitor) · cohort 30%"
+     },
+     "plus": false
+    },
+    {
+     "id": "C4-01b",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Pulmonary oedema: mechanism, PEEP and BNP",
+     "count": 7,
+     "anchor": "Cardiogenic oedema is a pressure problem, so positive airway pressure helps by lowering both preload and afterload, and taking that pressure away at weaning does exactly the reverse.",
+     "q": "Why do the lungs flood in left heart failure, and what do pressure and markers show?\na The force that pushes fluid out\nb X-ray and ultrasound signs, against ARDS\nc What PEEP does to the failing ventricle\nd Why a breathing trial can flood the lungs\ne What raises BNP besides heart failure\nf The newer prognostic marker\ng Why sodium falls",
+     "a": "a **Raised hydrostatic pressure** in the lung capillaries pushes a protein-poor fluid out. The wedge pressure is high, usually above **18 mmHg** (normal **6 to 12**). The capillary wall is intact.\nb The X-ray shows **perihilar fluffy shadows, a large heart, Kerley B lines** and upper-lobe diversion. ARDS has a **normal heart size** and a non-cardiac insult. Ultrasound shows **B-lines**: vertical bright lines from the pleura that move with sliding and erase A-lines.\nc PEEP raises pressure inside the chest. Venous return falls, so **preload falls**. The pressure across the ventricular wall in systole falls, so **afterload falls** too. Stroke volume can rise.\nd Removing positive pressure does the reverse: **preload and afterload both rise**. This is weaning-induced pulmonary oedema: heart rate and pressure rise and new crackles appear. Treat with a diuretic or nitrate.\ne BNP rises with wall stretch or poor clearance:\n- **Pulmonary embolism** and pulmonary hypertension\n- **Renal failure**\n- **Atrial fibrillation**\n- Sepsis, acute coronary syndrome, old age, hyperthyroidism\nBNP is falsely low in **obesity**. **Hypothyroidism** does not raise it.\nf **Angiopoietin-2**, a marker of endothelial injury and leak, predicts a worse outcome in heart failure.\ng Low effective arterial volume unloads the **baroreceptors**, which release **vasopressin**, and water is retained.",
+     "why": "Afterload is the pressure across the ventricular wall, which is the pressure inside minus the pressure around the heart, so raising the pressure around the heart lowers it.",
+     "trap": {
+      "text": "PEEP does not increase left ventricular afterload; it reduces preload and afterload. At weaning both rise; the option 'preload up, afterload down' is wrong. On the X-ray question, a large heart with perihilar shadows is cardiogenic oedema, not ARDS.",
+      "from": "DocT GT7 Q43 · HT picked increased LV afterload; DocT GT8 Q38 · Naven picked ARDS; DocT Group GT 2 weaning question · cohort 29%"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Why the pump failed",
+   "cards": [
+    {
+     "id": "C4-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Cardiomyopathies and myocarditis",
+     "count": 6,
+     "anchor": "Each cardiomyopathy is named by its trigger (stress, pregnancy, virus, drug, sepsis, alcohol), and most recover if the patient is carried through, except anthracycline damage and giant cell myocarditis.",
+     "q": "How do you recognise and manage each acute cardiomyopathy?\na Takotsubo: picture and the outflow trap\nb Peripartum cardiomyopathy: window, threshold, specific drug\nc Myocarditis: causes and what MRI can and cannot do\nd Fulminant and giant cell myocarditis\ne Chemotherapy cardiotoxicity: type I against type II\nf Septic and alcoholic cardiomyopathy",
+     "a": "a Takotsubo follows emotional or physical stress, or cocaine. There is chest pain, **ST elevation** and raised troponin, but **no blocked coronary artery** and the **apex balloons**. It recovers in weeks. About one in five develop **outflow obstruction**: then give fluid, a beta-blocker or phenylephrine, and **avoid inotropes**. The same rule applies in hypertrophic obstructive cardiomyopathy.\nb It is new heart failure from **late pregnancy to 6 months after delivery** in DocT's source (5 months in the classic definition). The ejection fraction is **below 45%** and no other cause is found. **Bromocriptine** with anticoagulation is the specific treatment.\nc **Coxsackie B** is the commonest virus. Influenza, diphtheria and Q fever also cause it. MRI is most sensitive **after 7 days**. It cannot name the virus and does not replace biopsy.\nd When inotropes fail in fulminant myocarditis, start **VA-ECMO** as a bridge to recovery. **Giant cells** on biopsy need **immunosuppression** and early mechanical support.\ne **Type I is anthracycline**: it depends on cumulative dose, kills myocytes and is **irreversible**. **Type II is trastuzumab**: it is not dose-related, leaves the cell structure intact and is **reversible**, so the drug can be restarted. 5-fluorouracil causes **coronary vasospasm** instead.\nf Septic cardiomyopathy depresses both ventricles through **nitric oxide**, cytokines and mitochondrial failure, with open coronaries, and reverses in **7 to 10 days**. Chronic alcohol causes a dilated cardiomyopathy and cardiogenic shock.",
+     "why": "Anthracyclines destroy myocytes, which cannot be replaced, while trastuzumab only switches off a survival signal, which returns when the drug stops.",
+     "trap": {
+      "text": "On the myocarditis MRI question, 'extent of late enhancement predicts major events' is not DocT's answer. The answer is that MRI is most sensitive after 7 days; DocT states that a low ejection fraction, not the extent of enhancement, predicts outcome. Published studies do link late enhancement to events, so choose that option only when the 7-day option is absent.",
+      "from": "DocT All India Mock 1 (2025), cardiac MRI in myocarditis · cohort 22%"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Drugs for the failing pump",
+   "cards": [
+    {
+     "id": "C4-03a",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Cardiogenic shock: definition, stages, first steps",
+     "count": 6,
+     "anchor": "Shock from the pump means low output with full filling pressures and starved tissues, so hold the pressure with noradrenaline, add contractility with dobutamine, and step back when the drug itself causes harm.",
+     "q": "How is cardiogenic shock defined, staged and first treated?\na The haemodynamic definition\nb What separates shock from heart failure alone\nc The SCAI stages (5)\nd The first vasopressor and the first inotrope\ne What to do when the inotrope causes tachycardia or hypotension\nf What sets myocardial oxygen demand",
+     "a": "a Systolic pressure stays **below 90 mmHg for 30 minutes** or needs drugs to hold it. The cardiac index is **below 2.2 L/min/m²** and the wedge pressure is **above 15 mmHg**. The high wedge pressure shows the cause is the heart and not an empty circulation.\nb **Raised lactate**, meaning poor tissue perfusion, separates shock from heart failure. A high wedge pressure, low cardiac index and high resistance occur in both.\nc The stages run from risk to collapse.\n- **A**, at risk\n- **B**, beginning: low pressure or fast rate without hypoperfusion\n- **C**, classic: hypoperfusion needing drugs or a device\n- **D**, deteriorating: failing those measures\n- **E**, extremis\nd **Noradrenaline** is the first vasopressor because it causes fewer arrhythmias than dopamine. **Dobutamine** is the inotrope added when output stays low. DocT also answers dobutamine first in decompensated HFrEF with a pressure near **85** when an inotrope is asked for.\ne A heart rate near **130** on dobutamine is a toxic beta effect, so **reduce the dose**. If pressure falls on dobutamine, **add noradrenaline**; do not raise the dose or switch to milrinone.\nf **Heart rate, contractility and wall tension** set demand. Haemoglobin affects supply, not demand. High systemic resistance in shock raises afterload and so worsens the injury.",
+     "why": "Dobutamine and milrinone dilate vessels as well as strengthen the beat, so the pressure can fall when the heart cannot raise its output enough.",
+     "trap": {
+      "text": "When the heart rate climbs to 130 on dobutamine, adding noradrenaline or starting milrinone is not DocT's answer; reducing the dobutamine dose is. When the pressure falls on dobutamine without that tachycardia, the answer is to add noradrenaline.",
+      "from": "DocT Heart Failure module, dobutamine tachycardia · cohort 33%"
+     },
+     "plus": false
+    },
+    {
+     "id": "C4-03b",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Inotropes side by side",
+     "count": 7,
+     "anchor": "Dobutamine, dopamine and adrenaline need a free beta receptor, while milrinone and levosimendan act beyond it, so they still work in a patient taking a beta-blocker.",
+     "q": "For each drug: how it works, what it does to contractility, vessels and rate, and when it is chosen or avoided.\na Noradrenaline\nb Dobutamine\nc Milrinone\nd Levosimendan\ne Dopamine\nf Adrenaline\ng Omecamtiv mecarbil",
+     "a": {
+      "cols": [
+       "",
+       "How it works",
+       "Effect on heart and vessels",
+       "When to choose or avoid"
+      ],
+      "same": "All except omecamtiv can cause arrhythmia. Dobutamine, milrinone and levosimendan also lower blood pressure, so noradrenaline is often run alongside them.",
+      "rows": [
+       [
+        "a Noradrenaline",
+        "Stimulates **alpha-1**, with some beta-1",
+        "Raises resistance and pressure; little change in rate",
+        "**First vasopressor** in cardiogenic shock"
+       ],
+       [
+        "b Dobutamine",
+        "Stimulates **beta-1**, with some beta-2",
+        "Raises contractility and rate; mild vasodilation",
+        "**First inotrope** for low output; weak if beta-blocked"
+       ],
+       [
+        "c Milrinone",
+        "Inhibits **phosphodiesterase 3**, so **cAMP** rises without any receptor",
+        "Raises contractility, speeds relaxation, dilates arteries, veins and lung vessels",
+        "**Beta-blocked** patient, right heart failure; causes hypotension; builds up in renal failure"
+       ],
+       [
+        "d Levosimendan",
+        "**Sensitises troponin C to calcium**; opens potassium channels in vessels",
+        "Raises contractility without extra calcium; vasodilates",
+        "**Beta-blocked** low output; causes hypotension; effect lasts days"
+       ],
+       [
+        "e Dopamine",
+        "Dopamine receptors, then beta-1, then alpha-1 as the dose rises",
+        "Raises contractility, rate and then resistance",
+        "More arrhythmia than noradrenaline; DocT's answer when no dobutamine is offered"
+       ],
+       [
+        "f Adrenaline",
+        "Stimulates beta-1 and beta-2, alpha-1 at higher dose",
+        "Raises contractility, rate and **lactate**",
+        "Avoid in cardiogenic shock; still needs a free beta receptor"
+       ],
+       [
+        "g Omecamtiv mecarbil",
+        "Activates **cardiac myosin**",
+        "Improves systolic function with **no rise in calcium or oxygen demand**",
+        "Oral drug studied in chronic HFrEF, not a shock drug"
+       ]
+      ]
+     },
+     "why": "A beta-blocker occupies the receptor at the start of the chain, so only a drug that acts further down, at phosphodiesterase or at troponin, can still raise contractility.",
+     "trap": {
+      "text": "For low output in a patient on a beta-blocker, adrenaline is the wrong choice because it needs the same blocked receptor. Choose levosimendan or milrinone, whichever is offered.",
+      "from": "DocT GT7 Q87 and GT8 Q82 · Naven picked B (epinephrine) both times; key levosimendan"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Machines for the failing pump",
+   "cards": [
+    {
+     "id": "C4-04a",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "IABP, Impella and VA-ECMO compared",
+     "count": 7,
+     "anchor": "The balloon only helps the heart's own beat, the Impella takes over the left ventricle's work, and VA-ECMO replaces heart and lungs but pushes back against the left ventricle.",
+     "q": "Compare the three support devices.\na How each moves blood\nb Effect on left ventricular afterload and work\nc How much flow each adds\nd Whether it needs a regular rhythm\ne Where each must not be used\nf The signature complication\ng When each is chosen",
+     "a": {
+      "cols": [
+       "",
+       "IABP",
+       "Impella",
+       "VA-ECMO"
+      ],
+      "same": "All three are temporary, go in through a large artery, need anticoagulation and can cause bleeding and limb ischaemia.",
+      "rows": [
+       [
+        "a How it moves blood",
+        "Helium balloon in the descending aorta inflates in diastole",
+        "Microaxial pump across the aortic valve, working as an **Archimedes screw**",
+        "**Centrifugal pump** spins to make a pressure gradient; right atrium to femoral artery through an oxygenator"
+       ],
+       [
+        "b Left ventricle",
+        "Lowers afterload; raises coronary pressure",
+        "**Unloads** it: smaller cavity, lower filling pressure, less work and oxygen demand",
+        "**Raises afterload**; the ventricle can distend"
+       ],
+       [
+        "c Flow added",
+        "About **0.5 L/min**",
+        "About **2.5 to 5 L/min** by model",
+        "**4 to 6 L/min**"
+       ],
+       [
+        "d Regular rhythm",
+        "**Needed** for timing",
+        "**Not needed**",
+        "Not needed; works in arrest"
+       ],
+       [
+        "e Must not use",
+        "**Significant aortic regurgitation**, dissection",
+        "**Severe aortic stenosis, mechanical aortic valve**, aortic regurgitation, left ventricular thrombus, **septal rupture**",
+        "Severe aortic regurgitation, dissection"
+       ],
+       [
+        "f Signature complication",
+        "Limb ischaemia, balloon rupture",
+        "**Haemolysis**",
+        "Left ventricular distension, differential hypoxaemia, limb ischaemia"
+       ],
+       [
+        "g Choose when",
+        "Mechanical complication of infarction, as a bridge",
+        "Left ventricular failure, also in **fast atrial fibrillation**",
+        "Shock **with lung failure**, both ventricles failing, arrest, fulminant myocarditis"
+       ]
+      ]
+     },
+     "why": "A balloon inflating in diastole pushes blood back through a leaking aortic valve, and an Impella sits across the valve, so each device is barred by disease at its own working site.",
+     "trap": {
+      "text": "In shock with fast, irregular atrial fibrillation the balloon cannot time itself, and DocT's key is Impella CP, not VA-ECMO. Do not choose an Impella when the ventricular septum has ruptured.",
+      "from": "DocT GT7 Q95 · Naven picked D (VA-ECMO); DocT All India Mock 3 Q146 · both missed Impella contraindicated in septal rupture"
+     },
+     "plus": false
+    },
+    {
+     "id": "C4-04b",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The balloon pump in detail, and other pumps",
+     "count": 6,
+     "anchor": "The balloon works opposite to the heart, filling when the aortic valve shuts and emptying just before it opens, so any timing error that leaves it full during ejection adds work.",
+     "q": "What must you know to run a balloon pump, and what do the less common pumps do?\na When the balloon inflates and deflates, and what each does\nb The harm from early inflation\nc Where the tip sits and the artery it needs\nd Blood in the balloon tubing\ne TandemHeart: route and contraindications\nf The percutaneous right ventricular assist device",
+     "a": "a It **inflates at the dicrotic notch**, when the aortic valve closes, which raises diastolic pressure and **coronary perfusion**. It **deflates just before systole**, which **lowers left ventricular afterload** and raises stroke volume.\nb Inflation before the valve closes makes the ventricle eject against the balloon. **Left ventricular workload rises** and stroke volume falls.\nc The tip lies **2 to 3 cm below the left subclavian artery**, with the balloon above the renal arteries. The femoral artery must be wider than **4 mm**. The sheath is about 7 to 8 French, not 13 to 14. The pump needs a stable rhythm and is not left in beyond about 2 weeks.\nd Blood in the tubing means the **balloon has ruptured**. **Remove the pump** at once; no test is needed first.\ne TandemHeart is a centrifugal pump outside the body. Its inflow cannula passes from the **femoral vein across the atrial septum into the left atrium**, and blood returns to the femoral artery. It is contraindicated in **peripheral vascular disease, ventricular septal defect and right ventricular failure**. Left ventricular failure is its indication.\nf It drains the **right atrium** and returns blood to the **pulmonary artery**. This gives **direct right ventricular support**; it does not unload the left ventricle or add oxygen.",
+     "why": "Helium fills the balloon, so a rupture lets gas into the aorta and lets blood clot inside the balloon, which can trap it in the artery.",
+     "trap": {
+      "text": "When blood appears in the balloon pump tubing, a chest X-ray, an echocardiogram or repeat angiography only delays care. The answer is to remove the pump.",
+      "from": "DocT Group GT 1, blood in the IABP catheter · cohort 32%"
+     },
+     "plus": false
+    },
+    {
+     "id": "C4-04c",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "VA-ECMO: problems and weaning",
+     "count": 7,
+     "anchor": "Femoral VA-ECMO sends blood up the aorta against the heart, so trouble comes from where the two streams meet, from the left ventricle that cannot empty, and from the leg below the cannula.",
+     "q": "On femoral VA-ECMO, what does each finding mean and what do you do?\na Right hand desaturated, foot well saturated\nb The fix for that\nc Flat arterial trace with a closed aortic valve\nd Cold, pulseless foot on the cannula side\ne Flow falling with a more negative inlet pressure\nf End-tidal carbon dioxide falling\ng Signs the heart can come off",
+     "a": {
+      "rows": [
+       [
+        "a If the right hand is desaturated while the foot is well saturated",
+        "Then it is **differential hypoxaemia** (Harlequin or north-south syndrome). The recovering left ventricle ejects blood that sick lungs have not oxygenated, and it reaches the **coronary and head vessels** first. Monitor the **right arm**."
+       ],
+       [
+        "b If you must fix it",
+        "Then **add a return cannula to a neck vein**, making veno-arterial-venous ECMO, so the native heart receives oxygenated blood. Raising pump flow or oxygenator oxygen does not help."
+       ],
+       [
+        "c If the arterial trace goes flat and the aortic valve stays closed",
+        "Then the left ventricle is distending against ECMO afterload. **Thrombus inside the heart** is the first complication. Raising the flow is the most dangerous move, because it worsens **pulmonary oedema and haemorrhage**. **Unload the left ventricle** instead."
+       ],
+       [
+        "d If the foot on the cannula side is cold and pulseless",
+        "Then place a **distal perfusion cannula** pointing down the **superficial femoral artery** at once. More heparin or leg elevation is wrong."
+       ],
+       [
+        "e If flow falls at an unchanged pump speed and the inlet pressure is more negative",
+        "Then **preload is low**: bleeding, low volume or a displaced drainage cannula."
+       ],
+       [
+        "f If end-tidal carbon dioxide falls at fixed ventilator and sweep settings",
+        "Then **less blood is passing from the right ventricle** through the lungs."
+       ],
+       [
+        "g If you turn the flow down to test weaning",
+        "Then **better ventricular ejection** on echo predicts success. A mixed venous saturation falling **below 60%** means the heart is not ready."
+       ]
+      ]
+     },
+     "why": "A closed aortic valve means the blood in the left ventricle stands still, and still blood clots even with heparin running.",
+     "trap": {
+      "text": "With a closed aortic valve on VA-ECMO, the complication that comes first is intracardiac thrombus, not pulmonary haemorrhage. When the stem asks the danger of raising the flow, the answer is worsening pulmonary oedema and haemorrhage. Low oxygen in the right arm with a normal foot is poorly oxygenated native blood, not recirculation, which belongs to VV-ECMO.",
+      "from": "DocT All India Mock 2 (2026) Q62 · Naven picked pulmonary haemorrhage; DocT GT8 Q30 · HT picked recirculation; DocT GT9 Q80 and Q84 · HT lost both"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Inside the cell",
+   "cards": [
+    {
+     "id": "C4-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Receptor pharmacology: the signalling chains",
+     "count": 6,
+     "anchor": "Beta receptors work through Gs and cAMP, alpha-1 works through Gq and phospholipase C, and each drug's side effect follows from which of these two chains it drives.",
+     "q": "How do the cardiovascular receptors and drugs work inside the cell?\na The beta-1 chain, and which step gives contraction and which relaxation\nb The alpha-1 chain\nc Why heart rate falls on noradrenaline\nd Isoprenaline: receptors and what limits it\ne Nitroglycerin against nitroprusside\nf The calcium channel blockers ranked, and cocaine chest pain",
+     "a": "a Beta-1 couples to **Gs**, which activates adenylate cyclase, raises **cAMP** and activates **protein kinase A**. Protein kinase A phosphorylates the **ryanodine receptor** and calcium channel, which releases more calcium for **contraction**. It also phosphorylates **phospholamban**, which frees the calcium pump and speeds **relaxation** (lusitropy).\nb Alpha-1 couples to **Gq**, which activates **phospholipase C**. This makes **inositol triphosphate** and diacylglycerol. Inositol triphosphate releases calcium from the sarcoplasmic reticulum, and the vessel constricts.\nc The rise in pressure triggers the **baroreflex**, and vagal tone slows the heart despite beta-1 stimulation.\nd Isoprenaline stimulates beta-1 and beta-2 with no alpha effect. Rate and contractility rise while diastolic pressure falls, so **myocardial ischaemia** limits its use.\ne Nitroglycerin dilates veins more than arteries and loses effect with tolerance. Nitroprusside dilates both and causes **cyanide toxicity**: confusion, tachycardia, acidosis and an almond smell.\nf **Verapamil** depresses the heart most. **Nifedipine** dilates vessels most. **Diltiazem** sits between them: intermediate vasodilation and, in DocT's source, minimal cardiac depression, with less beta-blocker interaction than verapamil. In cocaine chest pain give a benzodiazepine, aspirin and nitroglycerin, and add **diltiazem** if ischaemia persists. **Avoid beta-blockers, including labetalol**, because they leave alpha constriction unopposed.",
+     "why": "Phospholamban is a brake on the pump that returns calcium to its store, so phosphorylating it removes the brake and the muscle relaxes faster.",
+     "trap": {
+      "text": "Faster relaxation after a beta-1 agonist is phospholamban phosphorylation, and stronger contraction is ryanodine receptor phosphorylation; neither is a myosin step. Noradrenaline raises resistance through phospholipase C, not cAMP. For the calcium channel blocker with minimal cardiac depression and intermediate vasodilation, the key is diltiazem, not verapamil.",
+      "from": "DocT GT7 Q83, Q84, Q85 · Naven picked C, C and A (HT also lost Q84); DocT GT8 Q90 · both lost it"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS326404": "C4-01a",
+  "TS326417": "C4-01a",
+  "DT1334844": "C4-01a",
+  "DT1334846": "C4-01a",
+  "DT1334851": "C4-01a",
+  "DT1334856": "C4-01a",
+  "DT1334857": "C4-01a",
+  "DT1334861": "C4-01a",
+  "DT1334862": "C4-01a",
+  "DT1334864": "C4-01a",
+  "DT1334865": "C4-01a",
+  "DT1334866": "C4-01a",
+  "DT1334867": "C4-01a",
+  "DT1334868": "C4-01a",
+  "DT1334869": "C4-01a",
+  "DT1334870": "C4-01a",
+  "DT1334871": "C4-01a",
+  "TS310951": "C4-01a",
+  "TS310968": "C4-01a",
+  "TS317949": "C4-01a",
+  "TS317951": "C4-01a",
+  "TS412041": "C4-01a",
+  "TS445762": "C4-01a",
+  "TS326464": "C4-01b",
+  "TS300934": "C4-01b",
+  "TS408593": "C4-01b",
+  "TS340737": "C4-01b",
+  "TS369125": "C4-01b",
+  "TS425277": "C4-01b",
+  "TS424533": "C4-01b",
+  "TS436674": "C4-01b",
+  "TS436701": "C4-01b",
+  "TS454607": "C4-01b",
+  "TS270308": "C4-01b",
+  "DT1335289": "C4-01b",
+  "TS300957": "cut",
+  "A047": "cut",
+  "TS326391": "C4-02",
+  "TS326489": "C4-02",
+  "TS326533": "C4-02",
+  "A019": "C4-02",
+  "TS480504": "C4-02",
+  "TS480429": "C4-02",
+  "TS480393": "C4-02",
+  "TS322214": "C4-02",
+  "TS426075": "C4-02",
+  "TS426074": "C4-02",
+  "TS426046": "C4-02",
+  "TS445767": "C4-02",
+  "TS326390": "C4-03a",
+  "TS326405": "C4-03a",
+  "TS326419": "C4-03a",
+  "TS326514": "C4-03a",
+  "TS346996": "C4-03a",
+  "DT1334845": "C4-03a",
+  "DT1334847": "C4-03a",
+  "DT1334848": "C4-03a",
+  "DT1334849": "C4-03a",
+  "DT1334854": "C4-03a",
+  "DT1334855": "C4-03a",
+  "DT1334858": "C4-03a",
+  "DT1334863": "C4-03a",
+  "TS322244": "C4-03a",
+  "TS436501": "C4-03a",
+  "TS454580": "C4-03a",
+  "DT1334811": "C4-03a",
+  "TS298336": "C4-03b",
+  "DT1334850": "C4-03b",
+  "DT1334853": "C4-03b",
+  "DT1334860": "C4-03b",
+  "TS300954": "C4-03b",
+  "TS436506": "C4-03b",
+  "TS436505": "C4-03b",
+  "TS326428": "C4-04a",
+  "TS326484": "C4-04a",
+  "TS326519": "C4-04a",
+  "TS346986": "C4-04a",
+  "A050": "C4-04a",
+  "TS480494": "C4-04a",
+  "TS480493": "C4-04a",
+  "A049": "C4-04a",
+  "TS454596": "C4-04a",
+  "TS454581": "C4-04a",
+  "TS480497": "C4-04b",
+  "TS480492": "C4-04b",
+  "TS298355": "C4-04b",
+  "TS322353": "C4-04b",
+  "TS436602": "C4-04b",
+  "TS454599": "C4-04b",
+  "TS470196": "C4-04b",
+  "TS262447": "C4-04b",
+  "TS480498": "C4-04c",
+  "TS480496": "C4-04c",
+  "TS480495": "C4-04c",
+  "TS480517": "C4-04c",
+  "TS480516": "C4-04c",
+  "TS300915": "C4-04c",
+  "TS384779": "C4-04c",
+  "TS424324": "C4-04c",
+  "TS424319": "C4-04c",
+  "TS424314": "C4-04c",
+  "TS424310": "C4-04c",
+  "TS436628": "C4-04c",
+  "TS454600": "C4-04c",
+  "TS461140": "C4-04c",
+  "TS461148": "C4-04c",
+  "TS470170": "C4-04c",
+  "TS326518": "C4-05",
+  "TS480395": "C4-05",
+  "DT1335437": "C4-05",
+  "TS436504": "C4-05",
+  "TS436503": "C4-05",
+  "TS436502": "C4-05",
+  "TS454575": "C4-05",
+  "TS454576": "C4-05",
+  "TS454579": "C4-05",
+  "TS469595": "C4-05",
+  "TS262580": "C4-05",
+  "DT1335448": "C4-05"
+ },
+ "real_coverage": {
+  "2024 M3-Q5": "C4-03b",
+  "2024 M3-Q6": "C4-03b",
+  "2024 M3-Q8": "C4-02",
+  "2024 M3-Q13": "C4-01a",
+  "2024 M10-Q2": "C4-01b",
+  "2025 M3-Q17": "C4-01a",
+  "2025 M3-Q18": "C4-01b",
+  "2025 M9-Q6": "C4-02"
+ },
+ "cut": [
+  "TS300957: Pregnant women in NYHA class III or IV are about 10% of cardiac patients in pregnancy but account for about 85% of maternal cardiac deaths.",
+  "A047: The dry cough of ACE inhibitors comes from bradykinin, which builds up because the enzyme no longer breaks it down."
+ ],
+ "notes": "SPLITS: C4-01 into C4-01a (recognition and first treatment) and C4-01b (mechanism, PEEP, weaning oedema, BNP, markers); C4-03 into C4-03a (definition, SCAI, first steps, qa) and C4-03b (inotrope comparison, compare); C4-04 into C4-04a (three-device comparison), C4-04b (balloon pump detail, TandemHeart, RVAD) and C4-04c (VA-ECMO problems and weaning, ifthen). Nine cards in place of five, because 36, 24 and 34 questions would not fit in plain sentences. KEYS OVERRULED OR QUALIFIED: (1) TS326518 (All India Mock 1): printed key is A nitroglycerin, but the stem (almond breath, confusion, tachycardia) and DocT's own explanation describe cyanide toxicity from sodium nitroprusside; the card teaches nitroprusside. The 'tachyphylaxis' concept label on that question is wrong. (2) DT1334853 and DT1334860: DocT keys dopamine as the inotrope for hypotensive acute HF (cohort 38% and 42%); neither option list contains dobutamine. Current guidance (ESC 2021, SOAP II subgroup) prefers noradrenaline with dobutamine; the dopamine row says DocT's answer is dopamine when dobutamine is not offered. (3) DT1334858, DT1334845, DT1334863: DocT keys dobutamine ahead of noradrenaline in decompensated HFrEF at about 85 systolic, while TS326419 keys noradrenaline as first vasopressor in post-MI shock. Card C4-03a states both as 'vasopressor asked: noradrenaline; inotrope asked: dobutamine'. (4) DT1334861: DocT keys ACE inhibitor over beta-blocker for mortality (cohort 30%); both reduce mortality, and current guidance lists four drug classes. Stated in C4-01a part g and trap. (5) HFpEF (DT1334851, DT1334857): DocT says diuretics also 'improve prognosis'; they relieve symptoms only, and ESC 2023 adds SGLT2 inhibitors. (6) TS412041 (DocT '2025 Recall', not real NEET): key nitroglycerin plus furosemide; the real 2025 item is nitroglycerin plus NIV. Card gives NTG plus NIV first and furosemide second, which answers both. (7) TS454581: DocT keys Impella CP for a device that does not need synchrony; VA-ECMO also does not need it, so the key is taught as DocT's answer. (8) TS326489: DocT says extent of late gadolinium enhancement does not predict events; some literature disagrees. Taught as DocT's answer. (9) Peripartum window: DocT says to 6 months after delivery, the classic definition says 5 months; card says 'about 5 or 6 months'. (10) TS426046: Wernicke picture with shock keyed as alcoholic cardiomyopathy; thiamine-deficient (beriberi) heart disease is the closer mechanism, but the DocT key is kept. CHECKER FLAGS: (a) Real 2024 M3-Q6 'shock on a beta-blocker: drug of choice' has no recorded answer in the folder. The card teaches 'levosimendan or milrinone, whichever is offered', consistent with the section task (milrinone works when beta-blocked) and DocT GT7 Q87 (levosimendan). If both appear together the card does not rank them; ESC 2021 names levosimendan first. Beta-blocker overdose (high-dose insulin, glucagon) is a different question and is not on this card. (b) Real 2025 M9-Q6 chemotherapy type I vs II and real 2024 M10-Q2 angiopoietin-2 have no library question; content is written from general knowledge, not from DocT. (c) TS469595 your_result says both 'picked Diltiazem' and were marked wrong although the key is C diltiazem; SECTION.md says both picked verapamil. The trap says 'both lost it' and names verapamil only as the wrong drug, without asserting the option split. (d) AIM3 Q146 (Impella contraindicated in septal rupture) is not in this folder's questions; cited from SECTION.md. (e) HOCM and outflow obstruction have no library question here; one sentence in C4-02 part a carries the rule. Digoxin, vasopressin V1 and D1 signalling from the deck plan have no question and were left out of C4-05 to keep it readable. (f) VA-ECMO content on C4-04c is limited to what the cardiac questions ask; the respiratory deck R1-08 holds the rest. (g) Several `a` fields run past 1,300 characters (see lengths in the reply); all are plain sentences."
+}

@@ -1,0 +1,315 @@
+{
+ "section": {
+  "code": "C2",
+  "title": "Rhythm",
+  "short": "Rhythm",
+  "foundation": "Rhythm is the fourth leg of the backbone: a heart that beats too fast cannot fill and one that beats too slowly cannot deliver. Every rhythm question is answered by the same checks: is the patient unstable, is the QRS narrow or wide, is it regular, and is the fault above or below the AV node. Unstable fast rhythms get electricity, unstable slow rhythms get atropine and then pacing, and drugs that block the AV node are safe only when the AV node is the sole road to the ventricle.",
+  "why_here": "The real paper asks torsades and magnesium, stable monomorphic VT, sotalol and the QT, Mobitz I, pacing capture, dopamine after failed pacing and the Osborn wave. You two lost marks on polymorphic VT with a pulse, adenosine unmasking flutter, verapamil in WPW with AF, bidirectional VT, Brugada after arrest and SA exit block.",
+  "inside": [
+   "Tachycardia with a pulse: the decision",
+   "AF and flutter: rate, rhythm, clots",
+   "WPW and pre-excited AF",
+   "VT and torsades: what to give",
+   "Special VTs, mechanisms and the ICD",
+   "Unstable bradycardia: the ladder",
+   "Where the block is: AV node, sinus node",
+   "Reading the ECG: infarct, mimics, chemistry"
+  ],
+  "facts_line": "9 real NEET items · 95 library questions · 13 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Fast rhythms",
+   "cards": [
+    {
+     "id": "C2-01",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "Tachycardia with a pulse: the decision",
+     "count": 6,
+     "anchor": "Ask three things in order: is the patient unstable, is the QRS narrow or wide, and is the rhythm regular or irregular; instability means electricity, and a QRS too changeable to lock on to means an unsynchronised shock.",
+     "q": "Tachycardia with a pulse: what do you do in each box?\na Unstable, any rhythm\nb The cardioversion energies\nc Stable, narrow and regular\nd Stable, narrow and irregular\ne Stable, wide and regular\nf Stable, wide and irregular",
+     "a": {
+      "rows": [
+       [
+        "a If the patient is unstable (hypotension, altered mentation, ischaemic chest pain or acute heart failure)",
+        "Then give **synchronised cardioversion** now. Sedate **whenever feasible**, but do not wait for intubation, lines or drugs. The same applies when SVT returns with instability after adenosine."
+       ],
+       [
+        "b If you must name the energy",
+        "Then use **100 J** for narrow regular tachycardia and for monomorphic VT. Use **at least 200 J** for AF and **200 J** for flutter (2025 AHA; the older range for AF is **120–200 J**). Polymorphic VT gets an **unsynchronised** shock."
+       ],
+       [
+        "c If stable, narrow and regular",
+        "Then start with **vagal manoeuvres** (Valsalva; no carotid massage if there is a **carotid bruit**). Next give **adenosine 6 mg**, then **12 mg**. The usual cause is **AVNRT**, re-entry within the AV node, with inverted P waves hidden in or just after the QRS."
+       ],
+       [
+        "d If stable, narrow and irregular",
+        "Then it is **AF**. Control the rate with a **beta-blocker or diltiazem**. Adenosine has no role."
+       ],
+       [
+        "e If stable, wide and regular",
+        "Then treat it as **VT** until proven otherwise. Give an antiarrhythmic infusion, **amiodarone or procainamide**. Never give verapamil."
+       ],
+       [
+        "f If stable, wide and irregular",
+        "Then think of **pre-excited AF** (give no AV nodal blocker) or **polymorphic VT** (magnesium if the QT is long)."
+       ]
+      ]
+     },
+     "why": "Synchronising places the shock on the R wave so it cannot land on the T wave and start VF; polymorphic VT has no steady R wave to lock on to.",
+     "trap": {
+      "text": "Adenosine was considered for AF. Adenosine is only for regular re-entrant SVT. Stable AF gets rate control, and unstable AF gets synchronised cardioversion at 120–200 J biphasic (at least 200 J in the 2025 update).",
+      "from": "Zone scan 13 Nov · adenosine considered for AF"
+     },
+     "plus": false
+    },
+    {
+     "id": "C2-02a",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "AF and flutter: rate, rhythm, clots",
+     "count": 5,
+     "anchor": "In stable AF you slow the AV node, and the ventricle chooses the drug: a weak or septic heart gets a beta-blocker or digoxin, never verapamil or diltiazem.",
+     "q": "Stable AF and atrial flutter: how do you recognise and treat them?\na ECG of AF and of flutter\nb What adenosine does to flutter\nc Rate control drug by patient (5)\nd Drug that best converts flutter\ne Anticoagulation around cardioversion",
+     "a": "a AF is **irregularly irregular** with **no P waves**. Flutter is regular with **sawtooth** waves near **300/min**, so 2:1 block gives a ventricular rate near **150/min**.\nb Adenosine does not stop flutter. It blocks the AV node briefly, the ventricles slow, and the **sawtooth waves appear**; then the fast rate returns.\nc Rate control comes first in stable AF, and the drug depends on the patient:\n- Normal heart: **diltiazem** or a beta-blocker\n- Low ejection fraction: **beta-blocker**, then digoxin or amiodarone; **never verapamil or diltiazem**\n- Sepsis on noradrenaline, still stable: **intravenous beta-blocker**\n- Labile blood pressure: **esmolol**, which acts in **2–3 minutes** and wears off fast\n- Thyroid storm with severe heart failure: **digoxin plus a cautious beta-blocker**\nd **Ibutilide** converts flutter best, in about **60%**. It lengthens the QT, so watch for torsades.\ne If AF has lasted more than **48 hours** or an unknown time (ESC 2024 lowers this to **24 hours**), give **3 weeks** of anticoagulation or do a transoesophageal echo first. Continue for **4 weeks** after cardioversion, because the stunned atrium can still form clot. An unstable patient is shocked without waiting.",
+     "why": "Verapamil and diltiazem weaken contraction and dilate vessels, so a failing or septic ventricle loses its blood pressure when they are given.",
+     "trap": {
+      "text": "The rhythm slowed with adenosine and then came back, which tempts the answer AVNRT or AVRT. Re-entrant SVT stops with adenosine. Flutter only slows and shows its sawtooth waves, so the answer is atrial flutter with 2:1 conduction.",
+      "from": "DocT GT9 Q87 · HT wrong (guessed)"
+     },
+     "plus": false
+    },
+    {
+     "id": "C2-02b",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "WPW and pre-excited AF",
+     "count": 4,
+     "anchor": "The accessory pathway has no brake, so a drug that blocks the AV node sends every AF impulse down the pathway and the ventricle can fibrillate.",
+     "q": "Wolff–Parkinson–White (WPW): how do you spot it and treat AF safely?\na ECG in sinus rhythm, and the cause\nb What AF looks like with WPW\nc Drugs to avoid in pre-excited AF\nd What to give instead",
+     "a": "a In sinus rhythm there is a **short PR** (under **120 ms**), a slurred upstroke called the **delta wave**, and a wide QRS. The cause is an **accessory AV pathway** (bundle of Kent) that bypasses the AV node.\nb AF with WPW is an **irregular broad-complex** tachycardia. The QRS shape changes from beat to beat and the rate can reach **250–300/min**. Monomorphic VT is regular, so this picture is not VT.\nc Avoid every AV nodal blocker: **verapamil, diltiazem, digoxin, beta-blockers and adenosine**. Verapamil is the classic exam answer. DocT's answer allows amiodarone; current guidance (ESC 2019, AHA 2025) says to avoid intravenous amiodarone as well.\nd If the patient is unstable, give **synchronised cardioversion**. If stable, give **procainamide or ibutilide**, which slow the pathway itself. Catheter ablation of the pathway is the cure.",
+     "why": "The AV node normally limits how many atrial impulses reach the ventricle; with the node blocked, the pathway carries AF at up to 300 a minute, which can turn into VF.",
+     "trap": {
+      "text": "Adenosine and esmolol also act on the AV node, so three options look wrong. When the question allows one answer, the contraindicated drug is verapamil (digoxin is its partner).",
+      "from": "DocT All India Mock 1 (2025), repeated as GT9 Q98 · HT wrong (guessed) · cohort 45%"
+     },
+     "plus": false
+    },
+    {
+     "id": "C2-03a",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "VT and torsades: what to give",
+     "count": 5,
+     "anchor": "Sort ventricular tachycardia by shape: one shape and stable gets a drug, a changing shape with a long QT gets magnesium, and a changing shape that will not wait gets an unsynchronised shock.",
+     "q": "Ventricular tachycardia: what do you give for each kind?\na Stable monomorphic VT\nb Polymorphic VT with a pulse\nc Torsades, first treatment\nd Torsades that returns after treatment\ne Drugs and poisons that lengthen the QT",
+     "a": "a A regular wide-complex tachycardia with no P waves in a patient with heart disease is **VT**. If stable, give **intravenous amiodarone or procainamide**; amiodarone suits heart failure. Adenosine and verapamil are wrong. If unstable, cardiovert with **100 J**, synchronised.\nb Sustained polymorphic VT is treated like VF, even with a pulse: give an **unsynchronised shock**. The machine cannot lock on to a QRS that keeps changing.\nc Torsades is polymorphic VT with a **long QT**. If the patient is stable, give **magnesium sulphate 2 g** intravenously, even when serum magnesium is normal. It is the one arrest rhythm where magnesium is indicated. If unstable or pulseless, **defibrillate**.\nd If torsades returns and the patient is still stable, **give more magnesium** and start an infusion. Next, raise the heart rate with **overdrive pacing or isoprenaline**, which shortens the QT. Correct potassium and stop the causing drug. Do not give amiodarone or sotalol.\ne These lengthen the QT, mostly by blocking the potassium current:\n- **Sotalol** and other class III drugs, including amiodarone\n- Methadone, haloperidol and other antipsychotics\n- Macrolides, fluoroquinolones and azole antifungals\n- Arsenic and chloral hydrate\nTypical and atypical antipsychotics carry the **same** arrhythmia risk.",
+     "why": "Magnesium suppresses the early afterdepolarisations that trigger torsades and does not lengthen the QT further, which is why it works at a normal magnesium level.",
+     "trap": {
+      "text": "Synchronised cardioversion at 100 J belongs to monomorphic VT with a pulse. Polymorphic VT with a pulse needs an immediate unsynchronised shock. Magnesium comes first only when the stem shows a stable patient with a long QT.",
+      "from": "DocT GT9 Q46 · HT wrong (guessed)"
+     },
+     "plus": false
+    },
+    {
+     "id": "C2-03b",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Special VTs, mechanisms and the ICD",
+     "count": 6,
+     "anchor": "Each special VT is named by its fault: calcium overload gives bidirectional VT, a sodium channel fault gives Brugada or a wide QRS, and a survivor of arrest with no reversible cause gets an ICD.",
+     "q": "Special ventricular arrhythmias: what causes them and what protects the patient?\na Bidirectional VT: the two causes\nb Treatment of the inherited cause\nc Brugada: ECG and treatment\nd Arrest survivor with a weak ventricle\ne Mechanism of VT by setting (3)\nf Sodium channel blockers on the ECG",
+     "a": "a Bidirectional VT is a wide tachycardia whose axis alternates beat by beat. It points to **digoxin toxicity**; look for nausea, confusion and renal impairment. The inherited look-alike is **catecholaminergic polymorphic VT** (CPVT): exercise syncope in a young person with a **ryanodine receptor** mutation.\nb CPVT is treated with **beta-blockers**; they are not contraindicated. The ICD is debated, because a shock releases adrenaline and can restart the VT.\nc Brugada shows **coved ST elevation in V1–V3** in a structurally normal heart, with arrest at rest or in sleep. A survivor of arrest needs an **ICD** (implantable cardioverter-defibrillator). Quinidine and ablation are only add-ons.\nd A survivor of cardiac arrest with no reversible cause is referred for an **ICD** whatever the ejection fraction (the stem gives **30%**). Amiodarone is inferior.\ne The mechanism follows the setting:\n- VT **24–72 hours** after MI: **abnormal automaticity** in ischaemic cells (scar re-entry comes weeks later)\n- Torsades with a long QT: **early** afterdepolarisations\n- Digoxin toxicity: **delayed** afterdepolarisations\nf Flecainide and tricyclic antidepressants block sodium channels and **widen the QRS**. In tricyclic overdose the **QRS duration** predicts seizures and arrhythmias better than the dose or the drug level.",
+     "why": "Digoxin and the ryanodine receptor fault both overload the cell with calcium, so both cause delayed afterdepolarisations and the same bidirectional VT.",
+     "trap": {
+      "text": "Quinidine, a procainamide challenge and ablation all sound specific to Brugada. After an arrest only the ICD lowers the risk of sudden death; procainamide is a test that unmasks the ECG pattern, not a treatment.",
+      "from": "DocT GT7 Q130 · Naven left it blank (HT also blank on GT7 Q100, bidirectional VT from digoxin)"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Slow rhythms",
+   "cards": [
+    {
+     "id": "C2-04a",
+     "type": "ladder",
+     "verb": "RECALL ALL",
+     "title": "Unstable bradycardia: the ladder",
+     "count": 5,
+     "anchor": "Atropine only speeds the sinus node and the AV node, so when the block lies below the node or atropine fails you go to pacing or to a beta-agonist infusion.",
+     "q": "Bradycardia with hypotension or confusion: what is the order of treatment?\na First drug and its dose\nb When that drug is unlikely to work\nc Pacing, and proof that it captures\nd Infusions when pacing fails or is not ready\ne The lasting answer, and the child",
+     "a": {
+      "steps": [
+       "a Give **atropine 1 mg** intravenously every **3–5 minutes**, to a maximum of **3 mg**. It is first even in complete heart block, as a bridge to pacing. DocT's notes still give 0.5 mg; the AHA dose since 2020 is 1 mg.",
+       "b Atropine rarely works in **Mobitz II or complete block with a wide QRS**, or in a transplanted heart. In these, start **transcutaneous pacing** instead of repeating atropine.",
+       "c Transcutaneous pacing is the fastest to set up. **Electrical capture** is a wide QRS with a T wave after every spike. **Mechanical capture** is a pulse with each paced beat, felt at the femoral artery or seen on the arterial or oximeter trace.",
+       "d If pacing fails or is not ready, start **dopamine 5–20 micrograms/kg/min** or **adrenaline 2–10 micrograms/min**. When both are offered, **dopamine** is the keyed answer, twice in the real 2025 paper. More atropine, noradrenaline, dobutamine and isoprenaline are wrong.",
+       "e Next comes **transvenous pacing**, then a permanent pacemaker if the block persists. In a child, oxygenate and ventilate first, then give adrenaline; **atropine** is the specific drug for high vagal tone or primary AV block, including complete block."
+      ]
+     },
+     "why": "Dopamine and adrenaline drive the ventricle through beta receptors, so they still work below the AV node, where atropine has nothing to act on.",
+     "trap": {
+      "text": "For heart rate 42 after a stent, the real 2025 paper is recalled with dopamine as the answer, while DocT's copy of it keys atropine. Decide by the stem and the options. If atropine has already been given or has failed, or atropine is not among the options, answer dopamine. Choose atropine only when it is offered and has not yet been given. Noradrenaline and dobutamine are wrong in both versions.",
+      "from": "NEET-SS 2025 M1-Q11 and M1-Q7 · DocT 2025 Recall keys atropine · DocT TS270302 (dopamine after 3 mg atropine) cohort 35%"
+     },
+     "plus": false
+    },
+    {
+     "id": "C2-04b",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Where the block is: AV node, sinus node",
+     "count": 5,
+     "anchor": "A block in the AV node warns before it drops a beat (the PR stretches), keeps a narrow QRS and answers to atropine; a block below the node drops without warning, has a wide QRS and needs pacing.",
+     "q": "Heart block: how do you name it and find its level?\na First-degree block and Mobitz I\nb Mobitz II and complete block\nc 2:1 block: how to tell the level\nd AV block in acute MI, inferior versus anterior\ne Sinus node disease and SA exit block",
+     "a": "a First-degree block is a PR above **200 ms** with every P wave conducted. **Mobitz I** (Wenckebach) shows the PR **lengthening until one beat drops**, in repeating groups. It lies in the AV node and is usually benign.\nb **Mobitz II** has a **constant PR** with sudden dropped beats. It lies in the His–Purkinje system, can jump to complete block, and needs pacing. Complete block shows **no relation** between the P waves and the QRS complexes.\nc In 2:1 block the PR cannot be compared from beat to beat. A **narrow QRS**, above all in a young person asleep, places the block in the **AV node**. A wide QRS suggests block below the node.\nd AV block appears briefly in **10–25%** of acute MIs. In **inferior** MI it lies in the AV node, has a narrow escape rhythm and usually recovers. In **anterior** MI it lies below the node, has a wide unstable escape rhythm and needs pacing.\ne Sinus bradycardia with pauses in an elderly patient on no drugs means **sinus node fibrosis** (sick sinus syndrome). In **SA exit block Mobitz II** the PP interval is constant and the pause equals exactly **two PP intervals**. In sinus arrest the pause bears no relation to the PP interval.",
+     "why": "In exit block the sinus node keeps firing on time but one impulse fails to leave it, so the next P wave arrives exactly on schedule.",
+     "trap": {
+      "text": "A pause on the ECG tempts the answer sinus arrest. Measure it first: a pause of exactly two PP intervals with a constant PP before it is SA exit block Mobitz II.",
+      "from": "DocT All India Mock 1 (2025), repeated as GT9 Q94 · HT left it blank"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "The ECG",
+   "cards": [
+    {
+     "id": "C2-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Reading the ECG: infarct, mimics, chemistry",
+     "count": 6,
+     "anchor": "Read each change as a place or a chemical: ST elevation maps to an artery, rising potassium widens the trace in a fixed order, and a J wave means cold or high calcium.",
+     "q": "ECG patterns: what does each one mean?\na Infarct territory by leads, and the old infarct\nb The bundle branch block treated as STEMI\nc Benign patterns in a well young adult\nd Rising potassium: order of changes, first drug\ne The Osborn wave and the cold ECG\nf Subarachnoid haemorrhage and myxoedema",
+     "a": "a ST elevation in **II, III and aVF** is an inferior infarct, usually the right coronary artery, with reciprocal depression in aVL. **V1–V4** is anterior, the left anterior descending artery. Pathological **Q waves** without ST elevation mean an **old** infarct.\nb A new **left bundle branch block** with ischaemic pain and shock is a **STEMI equivalent**. Reperfuse now and do not wait for troponin.\nc **Early repolarisation** is J-point elevation with **concave** ST elevation in V2–V5 and **no reciprocal depression**. A long PR alone in a well young adult is also benign: **discharge**.\nd Potassium changes come in order: **peaked T waves**, then flat P waves, then a **wide QRS**, then a **sine wave**, which ends in **asystole**. Give **calcium** first. Expect it in renal failure and after electrical injury.\ne The **Osborn (J) wave** is a hump at the end of the QRS in **hypothermia**. Cold also slows the heart and lengthens the PR and the **QT**; it never shortens the QT. An Osborn wave at normal temperature suggests severe **hypercalcaemia**.\nf After subarachnoid haemorrhage, DocT's answer is **peaked T waves**; the classic finding is deep inverted T waves with a long QT. Myxoedema coma gives bradycardia, **low voltage and T-wave inversion**.",
+     "why": "Calcium does not lower potassium; it steadies the heart cell membrane within minutes, which buys time for insulin and dialysis to remove the potassium.",
+     "trap": {
+      "text": "An Osborn wave tempts the answer cold exposure. Check the temperature in the stem: at 36.9 °C the cause is severe hypercalcaemia, in that case from sarcoidosis.",
+      "from": "DocT question TS270384 · cohort 61% · same wave as real NEET-SS 2024 M10-Q3"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS326438": "C2-01",
+  "TS326466": "C2-01",
+  "TS326528": "C2-01",
+  "TS326529": "C2-01",
+  "DT1334874": "C2-01",
+  "DT1334884": "C2-01",
+  "DT1334885": "C2-01",
+  "DT1334886": "C2-01",
+  "TS298276": "C2-01",
+  "TS310970": "C2-01",
+  "TS317859": "C2-01",
+  "TS412039": "C2-01",
+  "TS384788": "C2-01",
+  "TS384792": "C2-01",
+  "TS426059": "C2-01",
+  "TS424036": "C2-01",
+  "TS270301": "C2-01",
+  "DT1335409": "C2-01",
+  "TS326399": "C2-02a",
+  "TS326423": "C2-02b",
+  "TS326511": "C2-02b",
+  "DT1334873": "C2-02a",
+  "DT1334881": "C2-02a",
+  "DT1334882": "C2-02b",
+  "DT1334852": "C2-02a",
+  "TS300912": "C2-02a",
+  "TS310861": "C2-02b",
+  "TS310883": "C2-02b",
+  "TS310899": "C2-02a",
+  "TS317917": "C2-02a",
+  "TS334112": "cut",
+  "TS334134": "C2-02a",
+  "TS369159": "C2-02a",
+  "TS426062": "C2-02a",
+  "TS436610": "C2-02b",
+  "TS436611": "C2-02a",
+  "TS454588": "C2-02a",
+  "TS454589": "C2-02a",
+  "TS326396": "C2-03a",
+  "TS326424": "C2-03b",
+  "TS347043": "C2-03b",
+  "C014": "C2-03b",
+  "C017": "C2-03a",
+  "TS480385": "C2-03a",
+  "DT1334876": "C2-03a",
+  "DT1334877": "cut",
+  "DT1334878": "C2-03a",
+  "LB603602": "C2-03a",
+  "TS300844": "C2-03b",
+  "TS310964": "C2-03b",
+  "TS317924": "C2-03a",
+  "TS412014": "C2-03a",
+  "TS334072": "C2-03b",
+  "TS340689": "C2-03a",
+  "TS426072": "C2-03a",
+  "TS424038": "C2-03a",
+  "TS436621": "C2-03b",
+  "TS461054": "C2-03b",
+  "TS445807": "C2-03a",
+  "TS262575": "C2-03a",
+  "TS262578": "C2-03b",
+  "TS262579": "C2-03a",
+  "TS270386": "C2-03a",
+  "DT1335465": "C2-03a",
+  "TS326426": "C2-04b",
+  "TS326455": "C2-04b",
+  "DT1334875": "cut",
+  "DT1334879": "C2-04b",
+  "TS310863": "C2-04a",
+  "TS310960": "C2-04b",
+  "TS317868": "C2-04a",
+  "TS322208": "cut",
+  "TS322346": "C2-04b",
+  "TS411804": "C2-04a",
+  "TS412042": "C2-04b",
+  "TS412047": "C2-04a",
+  "TS334168": "C2-04b",
+  "TS384791": "C2-04a",
+  "TS426073": "C2-04b",
+  "TS469569": "C2-04a",
+  "TS270302": "C2-04a",
+  "TS346963": "C2-05",
+  "TS480584": "C2-05",
+  "DT1334883": "C2-05",
+  "DT1334822": "C2-05",
+  "DT1335534": "C2-05",
+  "DT1335538": "C2-05",
+  "TS310930": "C2-05",
+  "TS322268": "C2-05",
+  "TS436608": "C2-05",
+  "TS270384": "C2-05",
+  "DT1335148": "C2-05",
+  "DT1334836": "C2-05",
+  "DT1334838": "C2-05",
+  "DT1335201": "C2-05"
+ },
+ "real_coverage": {
+  "2024 M1-Q5": "C2-03a",
+  "2024 M3-Q7": "C2-03a",
+  "2024 M10-Q3": "C2-05",
+  "2025 M1-Q7": "C2-04a",
+  "2025 M1-Q11": "C2-04a",
+  "2025 M3-Q8": "C2-03a",
+  "2025 M3-Q9": "C2-04b",
+  "2025 M3-Q10": "C2-04a",
+  "2025 M3-Q11": "C2-03a"
+ },
+ "cut": [
+  "TS334112: Functional re-entry, with no fixed anatomical circuit, maintains AF and VF; flutter, AVNRT and scar VT use an anatomical circuit.",
+  "DT1334877: Wide, early ectopic beats that arise in the ventricle are ventricular premature beats.",
+  "TS322208: A unipolar pacing lead has one tip electrode; a bipolar lead adds a ring electrode about 10 mm behind the tip, and unipolar leads are not better.",
+  "DT1334875: A slow regular rhythm of 40 a minute with a normal P wave before every normal QRS is sinus bradycardia."
+ ],
+ "notes": "Splits: the planned five cards became eight because three clusters could not fit in plain sentences. C2-02 is split into C2-02a (AF and flutter) and C2-02b (WPW and pre-excited AF); C2-03 into C2-03a (VT and torsades treatment, holds all four real items) and C2-03b (special VTs, mechanisms, ICD); C2-04 into C2-04a (bradycardia ladder, type ladder) and C2-04b (level of block). Keys overruled or qualified: (1) TS426073 (anterior MI with Mobitz II): the stored key is C (Mobitz I, benign, atropine) but DocT's own explanation argues for B (infranodal block, pacing); the card teaches B. (2) TS412047 (DocT 2025 Recall, heart rate 42 after stenting) keys atropine, whereas the real-item list records NEET-SS 2025 M1-Q11 as dopamine; the two cannot be reconciled from the inputs, so C2-04a teaches the order (atropine first, dopamine once atropine or pacing has failed) and the trap states both keys. The checker may want to confirm the real stem. (3) Atropine dose: DocT explanations give 0.5 mg; the card gives 1 mg every 3–5 minutes to 3 mg (AHA 2020 onwards). (4) Cardioversion energy for AF: DocT keys vary by paper (100 J in DT1334886 and TS412039's explanation, 120–200 J in TS426059, '> 200 J' in TS424036); the card gives 200 J for AF and flutter per the 2025 AHA update, with 120–200 J named as the older range, and 100 J for narrow regular tachycardia and monomorphic VT. (5) Pre-excited AF: DocT's explanation allows amiodarone; the card adds that ESC 2019 advises against intravenous amiodarone. (6) TS310930 (ECG after subarachnoid haemorrhage): DocT keys peaked T waves; the card gives that key and names deep inverted T waves with a long QT as the classic finding. (7) TS270386: DocT's explanation gives synchronised cardioversion for unstable torsades with a pulse; the card follows AHA and real NEET 2025 M3-Q8 (defibrillate). (8) TS334112: the key reads '2,5' although only four statements are listed; cut with the intended teaching point (AF and VF are functional re-entry). Traps: wrong options actually picked are not recorded in your_result for this section (only wrong, blank or guessed), so trap texts name the tempting reading without claiming which option was chosen. The C2-04a trap is a real-paper versus DocT key conflict, not a picked option. cohort_pct 0 was read as no cohort data. Old cards CAR-01 to CAR-10 and ACLS-25 to ACLS-27 were used only to confirm doses and energies."
+}

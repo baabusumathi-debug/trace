@@ -1,0 +1,91 @@
+{
+ "verdict": "pass with fixes",
+ "fixes": [
+  {
+   "card": "C3-03b",
+   "field": "a",
+   "find": "Then **fondaparinux 2.5 mg once daily** is preferred because it halves major bleeding (OASIS-5). Add a heparin bolus at PCI to prevent catheter clot.",
+   "replace": "Then DocT's answer is **fondaparinux 2.5 mg once daily**, because it halves major bleeding (OASIS-5); a heparin bolus is added at PCI to prevent catheter clot. ESC 2023 uses **unfractionated heparin** when angiography is within 24 hours and keeps fondaparinux for later or no angiography.",
+   "severity": "outdated",
+   "source": "ESC 2023 ACS antithrombotic recommendations; cards.json CVS10C MI-50 (UFH class I if angiography <24 h, fondaparinux class I if >24 h); questions.json TS426057",
+   "reason": "The row states as fact, for angiography within 24 hours, the one setting where ESC 2023 prefers UFH over fondaparinux. DocT's key (from Vincent) stays answerable, but the brief requires the difference to be named."
+  },
+  {
+   "card": "C3-02",
+   "field": "a",
+   "find": "is the one step that improves survival in shock",
+   "replace": "is the step with the strongest survival benefit in shock",
+   "severity": "outdated",
+   "source": "DANGER-SHOCK 2024 (Impella CP lowered 180-day death in STEMI shock; cards.json CVS10D MI-63); questions.json TS436601 asks 'strongest impact'",
+   "reason": "Revascularisation is no longer the only intervention with a survival benefit; 'strongest' matches the key and stays true."
+  },
+  {
+   "card": "C3-02",
+   "field": "a",
+   "find": "**give lysis at once** when symptoms are under 12 hours old.",
+   "replace": "**give lysis at once** when symptoms are under 12 hours old. Targets: door-to-balloon within **90 minutes**, and the lytic bolus within **10 minutes** of diagnosis (DocT quotes the older door-to-needle **30 minutes**).",
+   "severity": "unclear",
+   "source": "ESC 2023 time targets (cards.json CVS10C MI-40: diagnosis to wire 60 min at PCI centre, 90 min if transferred, bolus 10 min); AHA door-to-balloon 90 / door-to-needle 30; questions.json TS454584, TS326415, DT1334833",
+   "reason": "The writer left out every time target except 120 minutes. TS454584 turns on door-to-balloon under 90 minutes and TS326415's explanation uses 30 minutes; these are classic one-number MCQs."
+  },
+  {
+   "card": "C3-02",
+   "field": "a",
+   "find": "anticoagulant use, pregnancy and prolonged CPR.",
+   "replace": "anticoagulant use, pregnancy and prolonged CPR. This is the AHA list that DocT keys on; ESC 2023 makes ischaemic stroke within **6 months** and major surgery within a month absolute.",
+   "severity": "unclear",
+   "source": "ACC/AHA STEMI list (stroke 3 months absolute, surgery <3 weeks relative) vs ESC 2017/2023 list (cards.json CVS10C MI-53); questions.json TS326394, TS436605, DT1334826",
+   "reason": "The 3-month figure is right for the DocT keys and is kept, but the brief requires a guideline difference to be named on the card; the writer only put it in notes and missed that ESC also makes recent major surgery absolute."
+  },
+  {
+   "card": "C3-03a",
+   "field": "a",
+   "find": "Irreversible; among usual choices it needs the **longest gap**, so it is stopped first",
+   "replace": "Irreversible. Against tirofiban and abciximab it needs the **longest gap**, so it is stopped first",
+   "severity": "error",
+   "source": "Same table: prasugrel 7 days; questions.json TS436606 (options aspirin, tirofiban, clopidogrel, abciximab)",
+   "reason": "'Longest gap among usual choices' contradicts the prasugrel row and the anchor (7 days). The key is only true against the options in that question."
+  },
+  {
+   "card": "C3-03b",
+   "field": "a",
+   "find": "Stent thrombosis risk is highest in this month.",
+   "replace": "Stent thrombosis risk is highest in this month. Guidance allows dropping to one agent briefly only when the bleed is life-threatening, and never stopping both.",
+   "severity": "unclear",
+   "source": "ESC 2017 DAPT focused update, bleeding-on-DAPT algorithm; questions.json TS326458 (cohort 15%)",
+   "reason": "Row is worded as 'DocT's answer' without saying what current guidance is, which the brief requires."
+  },
+  {
+   "card": "C3-01a",
+   "field": "a",
+   "find": "Type 3 is the only one with no troponin.",
+   "replace": "Type 3 is the only one with no troponin. The fifth definition (August 2026) replaces the numbers with primary (plaque), secondary (supply–demand) and procedure-related MI (within 30 days of PCI or CABG); DocT's keys still use the numbers.",
+   "severity": "outdated",
+   "source": "Fifth Universal Definition of MI, ESC/ACC/AHA/WHF, August 2026 (ESC press release; cards.json CVS10A MI-10, CVS10E MI-70)",
+   "reason": "UDMI 4 (2018) is no longer the current definition. All five DocT questions key on the numbered types, so the table stays, but the card should say which definition it uses."
+  },
+  {
+   "card": "C3-01a",
+   "field": "why",
+   "find": "because the patient dies within minutes",
+   "replace": "because the patient dies before blood is taken or before troponin can rise",
+   "severity": "unclear",
+   "source": "UDMI 4 type 3; cards.json CVS10A MI-08",
+   "reason": "The definition is death before biomarkers are available or raised, not death 'within minutes'."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.facts_line",
+   "find": "23 answers lost or guessed",
+   "replace": "23 questions lost or guessed",
+   "severity": "style",
+   "source": "questions.json your_result",
+   "reason": "your_result shows 23 questions with a loss, blank or guess; counted as answers (Naven and HT separately) it is 31 (20 wrong or blank, 11 guessed right)."
+  }
+ ],
+ "ok_cards": [
+  "C3-01b",
+  "C3-04"
+ ],
+ "notes": "Checked every number against cards.json (CVS10A-E), questions.json and current guidance. NO DocT KEY NEEDS OVERRULING. Verified correct as printed: UDMI 4 types and thresholds (4a >5x, 5 >10x, both plus new ischaemic evidence; 4b stent thrombosis, 4c restenosis); MINOCA (true MI, no stenosis of 50% or more, working diagnosis, cardiac MRI, myocarditis and Takotsubo as look-alikes); oxygen below 90%; PCI within 120 min of diagnosis, lysis under 12 h of symptoms, angiography 2-24 h after lysis, rescue PCI for under 50% ST resolution at 60-90 min; the seven absolute contraindications (AHA list, AVM and tumour merged); stop times (clopidogrel and ticagrelor at least 24 h urgent; ticagrelor 3, clopidogrel 5, prasugrel 7 days planned; cangrelor 1-6 h; eptifibatide and tirofiban 2-4 h; abciximab 12 h); prasugrel and stroke/TIA; tirofiban halved below CrCl 30; enoxaparin once daily at CrCl 15-30; ACCOAST; OASIS-5; posteromedial papillary muscle with single posterior descending supply; IABP bridge; Impella contraindicated in post-MI septal rupture (also on the manufacturer's label); contained free-wall rupture not drained; RV infarct fluid and no nitrates; ACE inhibitor, beta-blocker, eplerenone (EPHESUS: EF 40% or less with heart failure or diabetes). TRAPS: all six `from` lines match your_result exactly (GT7 Q98 both D; GT8 Q22 both D; GT9 Q91 HT guessed wrong, cohort 43; GT7 Q116 HT 'Continue therapy', Naven blank; GT7 Q104 both A and GT7 Q109 Naven C; AIM3 Q146 Naven A, HT guessed wrong, cohort 51). No invented option splits. REAL NEET: both 2025 items are in real_neet.json and sit on C3-02. COUNTS: count equals lettered parts on all six cards; every part answered; fronts under 350 characters; anchors are logic sentences, no mnemonics. COVERAGE: 68 of 68 questions mapped (62 card, 6 cut); spot-checked 21 (TS461051, TS470171, TS480501, TS300917, TS470172, DT1334823, TS326510, TS326394, TS436605, DT1334826, TS454584, TS270339, TS408596, TS436606, TS454585, TS454586, TS461063, TS426057, C046, TS322246, DT1334859): each card decides the key. NOT CHANGED BUT WORTH KNOWING: (1) cards.json and the draft use different lysis lists: old cards print ESC (stroke 6 months, surgery 1 month absolute), the draft prints AHA (3 months) because TS326394 and TS436605 only work on AHA. Under ESC, GT9 Q91 would have three absolute options. (2) Troponin 3-6 h, 12-24 h, 7-10 days is DocT's key (DT1334823); cards.json MI-30 gives troponin T 14 days and I 10 days. (3) Ticagrelor planned stop is 3 days (ESC 2023, ACC/AHA 2021/2025); DocT's GT7 Q107 explanation says about 5 days (older). (4) cards.json MI-14 says UDMI 2026 redefines MINOCA as myocardial INJURY with non-obstructive coronaries; I could confirm from the ESC release only the three new categories and the 30-day procedural window, so the MINOCA line is left on the 2018 wording, which the GT8 Q22 key uses. (5) C3-02 back grows from about 1,280 to about 1,540 characters with the two added sentences; if it must stay near 1,300, drop the ESC sentence in part d before the time targets in part a. (6) C3-01a back was already about 1,470 characters as a table."
+}

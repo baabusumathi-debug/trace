@@ -1,0 +1,313 @@
+{
+ "section": {
+  "code": "C1",
+  "title": "Arrest and after",
+  "short": "Arrest and after",
+  "foundation": "In arrest the output is zero, so CPR is a circulation made by hand: recoil gives the preload, the push gives the stroke, and the coronary arteries fill only as the chest recoils. During the arrest you protect that flow and fix the rhythm or the cause. After ROSC the heart and brain are stunned, so you hold every number in the middle and judge the brain late.",
+  "why_here": "The real paper asks plain numbers and first actions: compression depth, breaths with a tube, the choking adult, uterine displacement, angiography after ROSC.\nYou two lost marks on the first action when there is no pulse, on true PEA, and on the N20 and myoclonus signs of a poor outcome.",
+  "inside": [
+   "BLS sequence and CPR numbers",
+   "CPR quality signals and stopping rules",
+   "Shockable and non-shockable arrest: the sequence",
+   "PEA, reversible causes, ECPR and LVAD",
+   "Arrest in pregnancy",
+   "Arrest from cold, water, electricity and toxins",
+   "After ROSC: the first-hours bundle",
+   "Temperature control after arrest",
+   "Neuroprognostication after arrest"
+  ],
+  "facts_line": "8 real NEET items · 81 library questions · 10 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "During the arrest",
+   "cards": [
+    {
+     "id": "C1-01a",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "BLS sequence and CPR numbers",
+     "count": 6,
+     "anchor": "The opening steps run in a fixed order, and after them one question decides everything: a definite pulse within ten seconds means breaths only, and no pulse means compressions.",
+     "q": "What does basic life support ask you to do, and with what numbers?\na The opening steps up to the pulse check\nb What the pulse check decides\nc Adult compression numbers\nd Child compression numbers\ne Breaths with a mask and with an advanced airway\nf Choking: the adult, late pregnancy, once unresponsive",
+     "a": "a Make the scene safe, then **check responsiveness**, then call for help and a defibrillator. Breathing and pulse are checked together for **no more than 10 seconds**.\nb No definite pulse means arrest, so you **start CPR with compressions**, at **30:2**. Gasping is not breathing. A definite pulse without normal breathing needs **rescue breaths only**, **1 every 6 seconds**, with a pulse recheck every **2 minutes**.\nc Adult compressions are **5–6 cm** deep at **100–120 per minute**, with full recoil. Pauses stay under **10 seconds**.\nd A child gets the same rate, to **one third of the chest depth**. That is about **5 cm (2 inches)** in a child and **4 cm** in an infant.\ne With a bag and mask the ratio stays **30:2**, and the main limitation is **gastric inflation**. With an advanced airway you give **1 breath every 6 seconds (10 per minute)** without pausing compressions. Each breath only lifts the chest, because **over-inflation** cuts venous return and brain flow.\nf A choking adult who cannot speak or cough gets **5 back blows, then 5 abdominal thrusts**, repeated. In late pregnancy these become **chest thrusts**. Once the person is unresponsive you **start CPR with compressions**.",
+     "why": "Every breath raises chest pressure and holds back venous return, so fewer and smaller breaths leave more flow for the heart and brain.",
+     "trap": {
+      "text": "With no definite pulse in 10 seconds, rescue breaths are the wrong first action. You start CPR with compressions. Breaths alone are only for the patient who has a definite pulse.",
+      "from": "DocT GT7 Q12 · Naven picked \"Begin rescue breaths\""
+     },
+     "plus": false
+    },
+    {
+     "id": "C1-01b",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "CPR quality signals and stopping rules",
+     "count": 6,
+     "anchor": "The heart muscle is fed only while the chest recoils, so every quality signal in CPR (diastolic pressure, end-tidal CO2) is a stand-in for coronary flow.",
+     "q": "How do you know CPR is working, and when may a crew stop?\na The pressure that predicts ROSC\nb The two bedside targets during CPR\nc What a low or falling end-tidal CO2 means in CPR\nd Causes of a falling end-tidal CO2, and one that is not\ne Which stopping rule fits which ambulance service\nf The universal rule (3) and where no rule applies",
+     "a": "a **Coronary perfusion pressure** best predicts return of spontaneous circulation (ROSC). It is aortic **diastolic** pressure minus right atrial pressure, measured as the chest recoils. It needs to be above **15–20 mmHg**.\nb Aim for an end-tidal CO2 of at least **10 mmHg**, ideally **20 mmHg** or more. The 2020 algorithm also asked for an arterial diastolic pressure above **20 mmHg**; the 2025 text sets no adult number.\nc In CPR a low or falling end-tidal CO2 means too little blood flow, so you **reassess and improve CPR quality**: depth, rate, recoil and pauses. You do not hyperventilate, give bicarbonate or stop on that number alone. A sudden sustained rise suggests ROSC.\nd End-tidal CO2 falls with **low cardiac output**, **haemorrhagic shock**, **pulmonary embolism** and a **leaking tube**. **Airway obstruction** is the exception: it raises CO2 and gives a shark-fin trace.\ne A basic-only service uses the BLS rule and an advanced-only service uses the ALS rule. A **tiered system with both** uses the **universal rule**.\nf The universal rule needs all three:\n- arrest not witnessed by the crew\n- no shock delivered\n- no ROSC\nNo rule applies to **trauma, overdose or in-hospital arrest**.",
+     "why": "The coronary arteries fill only in diastole, so systolic and peak pressures during compressions say nothing about whether the heart muscle is being fed.",
+     "trap": {
+      "text": "Systolic or peak pressure during compressions looks like the natural answer for what predicts ROSC. The right answer is coronary perfusion pressure, which is a diastolic pressure.",
+      "from": "DocT GT4 and GT5 · cohort 58% and 53% (option split not recorded)"
+     },
+     "plus": false
+    },
+    {
+     "id": "C1-02a",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Shockable and non-shockable arrest: the sequence",
+     "count": 7,
+     "anchor": "In a shockable rhythm the shock is the treatment and the drugs queue behind it, adrenaline after the second shock and the antiarrhythmic after the third; in a non-shockable rhythm nothing is ahead of adrenaline.",
+     "q": "How do the two limbs of the arrest algorithm run?\na The rhythms in each limb\nb Shock energy and what follows every shock\nc When the two drugs enter the shockable limb\nd The antiarrhythmic choices and doses\ne The non-shockable limb\nf Adrenaline dose, strength and volume\ng Things that do not help (3)",
+     "a": "a The shockable rhythms are **ventricular fibrillation (VF)** and **pulseless ventricular tachycardia**. The non-shockable ones are **asystole** and **pulseless electrical activity**. VF can never perfuse.\nb A biphasic shock is **120–200 J**, or the maximum if the maker's dose is unknown; monophasic is **360 J**. After every shock you go **straight back to CPR for 2 minutes**, with no pulse check first.\nc **Adrenaline** goes in after the **second** shock, then every **3–5 minutes**. The antiarrhythmic goes in after the **third** shock.\nd Give **amiodarone 300 mg**, then **150 mg**, or **lidocaine 1–1.5 mg/kg**. Either is acceptable, because survival to discharge was the same.\ne Asystole and pulseless electrical activity get CPR and **adrenaline as soon as feasible**, then a search for the cause. No shock is given.\nf The dose is **1 mg**, which is **10 mL of 1 in 10,000**. One in 1,000 is ten times stronger.\ng These do not help:\n- **vasopressin**, which adds nothing to adrenaline\n- routine **pacing** in established arrest\n- a long **peri-shock pause**: the longer the pause, the lower the survival",
+     "why": "Even after a successful shock the stunned heart needs about two minutes of compressions to make a pulse, so an early check costs flow.",
+     "trap": {
+      "text": "Checking the pulse straight after the first shock is wrong: you resume CPR for 2 minutes. The two timings that went missing were adrenaline after the second shock and amiodarone 300 mg after the third.",
+      "from": "Zone scan 13 Nov · pulse check after the first VF shock; adrenaline and amiodarone timings missing"
+     },
+     "plus": false
+    },
+    {
+     "id": "C1-02b",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "PEA, reversible causes, ECPR and LVAD",
+     "count": 5,
+     "anchor": "When there is a rhythm but no pulse, the echo sorts it: a heart that still moves is a failing pump with a cause to fix, and a heart that is still is true pulseless electrical activity.",
+     "q": "What do you look for when the rhythm is organised but there is no pulse?\na True versus pseudo pulseless electrical activity\nb The rule for ultrasound during CPR\nc The reversible causes (10)\nd Who does well with extracorporeal CPR\ne The unresponsive patient with a ventricular assist device",
+     "a": "a Both have an organised rhythm and no pulse. In **true PEA** the echo shows **no cardiac motion**. In **pseudo-PEA** the heart still moves, but too weakly to give a pulse.\nb Ultrasound **may** be used by a skilled operator to find a reversible cause, but only if it **does not interrupt CPR**. It does not decide when to stop.\nc Five start with H and five with T:\n- hypovolaemia, hypoxia, hydrogen ion (acidosis), high or low potassium, hypothermia\n- tension pneumothorax, tamponade, toxins, pulmonary thrombosis, coronary thrombosis\nThrombocytopenia is not on the list.\nd Extracorporeal CPR (ECPR) is veno-arterial ECMO started during the arrest. Survival is higher with an **initial shockable rhythm**, a **witnessed** arrest, **bystander CPR**, **younger age** and a **short low-flow time**.\ne A left ventricular assist device (LVAD) patient may never have a pulse, so you judge perfusion instead. Mottled skin, slow capillary refill, a mean pressure below **50 mmHg** or an end-tidal CO2 below **20 mmHg** mean you **start chest compressions**.",
+     "why": "Pseudo-PEA is profound shock rather than a dead heart, so finding motion on echo tells you a treatable cause is still worth chasing.",
+     "trap": {
+      "text": "An organised narrow rhythm at 90 per minute with no pulse and no cardiac motion on ultrasound is true PEA. It is pseudo-PEA only when the heart is seen to move.",
+      "from": "DocT GT9 Q51 · HT lost this (guessed)"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Arrest in special situations",
+   "cards": [
+    {
+     "id": "C1-03a",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Arrest in pregnancy",
+     "count": 7,
+     "anchor": "The uterus lies on the vena cava, so every change is about the uterus (push it left, put lines above it, empty it by five minutes) and everything else is standard adult life support.",
+     "q": "What changes, and what does not, when a pregnant woman arrests?\na How to relieve the uterus during CPR\nb Lines and airway\nc What stays standard\nd Delivery during the arrest: timing and origin of the rule\ne The commonest cause, and the electrolyte least likely\nf Magnesium in the arrested mother\ng What each echo finding makes you do (2)",
+     "a": "a Give **continuous manual left uterine displacement** with the mother flat on her back. It needs a **second rescuer** and applies from about **20 weeks**.\nb Venous access goes **above the diaphragm**. The airway of choice is an early **endotracheal tube**, because of aspiration risk and airway oedema.\nc Compressions, **shock energies** and drug doses are unchanged. **Adrenaline 1 mg every 3–5 minutes** is the first vasopressor.\nd If there is no ROSC by **4 minutes**, delivery starts, so that the baby is out by **5 minutes**. This is the **4-minute rule of Katz**. The 2025 name is **resuscitative delivery**.\ne **Obstetric haemorrhage** is the commonest reversible cause. **Hypernatraemia** is the electrolyte least likely to cause arrest.\nf Bradycardia going on to arrest on a magnesium infusion means **hypermagnesaemia**, so you **stop magnesium and give calcium**. DocT's answer for arrest caused by eclampsia is **magnesium sulfate**, with amiodarone if the rhythm is shockable.\ng **Focused echo** is the imaging to use. A distended right ventricle with septal bowing means massive embolism and **thrombolysis**. Pericardial fluid means **pericardiocentesis**.",
+     "why": "Delivery is done for the mother: emptying the uterus frees the vena cava and aorta, and that is what lets the compressions work.",
+     "trap": {
+      "text": "Phenylephrine is the familiar obstetric vasopressor, but it is not the arrest drug. In maternal arrest the first vasopressor is adrenaline at the standard adult dose.",
+      "from": "DocT Cardiac Arrest and Resuscitation in Pregnancy · cohort 54% (option split not recorded)"
+     },
+     "plus": false
+    },
+    {
+     "id": "C1-03b",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "Arrest from cold, water, electricity and toxins",
+     "count": 7,
+     "anchor": "The cause sets the first move: a cold heart is left unprovoked and rewarmed, a drowned one needs oxygen first, and an electrified one needs the monitor or the defibrillator.",
+     "q": "What changes when the environment or a drug caused the arrest?\na Arrest with a very low core temperature\nb Handling and lines in severe hypothermia\nc Arrest from drowning\nd A cold, pulseless drowned patient\ne Lightning with many casualties\nf High-voltage electrical injury\ng Local anaesthetic toxicity, and trauma",
+     "a": {
+      "rows": [
+       [
+        "a If the core temperature is below **30 °C** in arrest",
+        "Then continue CPR and rewarm. **Antiarrhythmic drugs are withheld** until it is above 30 °C. European guidance also withholds adrenaline and stops at **three shocks** until then; American guidance allows standard drugs."
+       ],
+       [
+        "b If a severely cold patient is moved or lined",
+        "Then expect VF. A **central line guidewire** carries the highest risk, so handling is gentle."
+       ],
+       [
+        "c If the arrest is from drowning",
+        "Then the problem is hypoxia, so CPR **starts with rescue breaths**. Abdominal thrusts are not used."
+       ],
+       [
+        "d If a drowned patient is cold and pulseless",
+        "Then **start CPR and continue until rewarmed**. Death is not declared while the patient is cold."
+       ],
+       [
+        "e If lightning strikes a group",
+        "Then use **reverse triage**: treat those in apparent arrest first. The rhythm is usually **asystole**, and it is often temporary."
+       ],
+       [
+        "f If the injury is from high-voltage current",
+        "Then the usual fatal rhythm with alternating current is **VF**, treated by **immediate defibrillation**. In a conscious survivor the first concern is **cardiac arrhythmia**."
+       ],
+       [
+        "g If the cause is local anaesthetic or trauma",
+        "Then give **20% lipid emulsion** for local anaesthetic toxicity. In trauma, treat bleeding, tension pneumothorax and tamponade first."
+       ]
+      ]
+     },
+     "why": "A cold heart ignores drugs and a cold body clears them slowly, so doses given below 30 °C do nothing, then accumulate on rewarming.",
+     "trap": {
+      "text": "After lightning it is tempting to say VF is the usual rhythm or that long asystole means a poor outlook. Asystole is the usual rhythm and may be temporary, so the apparently dead are treated first.",
+      "from": "DocT Hyperthermia and Electrical Injuries · cohort 37% (option split not recorded)"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "After ROSC",
+   "cards": [
+    {
+     "id": "C1-04a",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "After ROSC: the first-hours bundle",
+     "count": 7,
+     "anchor": "After ROSC the heart and brain are both stunned, so you hold every number in the middle (oxygen, CO2, pressure, glucose) and open the artery that caused the arrest.",
+     "q": "What do you set and do in the first hours after circulation returns?\na Oxygen and carbon dioxide targets\nb The blood pressure target\nc Who goes for emergency coronary angiography\nd What must not delay the angiogram\ne Glucose range and the seizure check\nf Treating seizures and myoclonus\ng Things to avoid (3)",
+     "a": "a Aim for a saturation of **90–98%** (PaO2 **60–105 mmHg**) and a PaCO2 of **35–45 mmHg**. The 2020 saturation range was 92–98%; European guidance uses 94–98%.\nb Keep the mean arterial pressure at **65 mmHg or more**. DocT's answer in one question is a mean above **80 mmHg** during cooling; current guidance found no benefit from higher targets.\nc **ST elevation** on the post-ROSC ECG means **emergency angiography with PCI**. Without ST elevation it is still reasonable when a cardiac cause is likely and the patient is in shock or electrically unstable.\nd **Coma**, cooling and an unknown neurological outlook do not delay it. Thrombolysis is used only when PCI is not available.\ne Keep glucose between **70 and 180 mg/dL**. Anyone **not following commands** gets an **EEG** to look for seizures.\nf Seizures are treated with **levetiracetam or valproate**, and prophylaxis is not given. If a malignant EEG pattern persists after **1–2 hours**, you **add a second drug**. Myoclonus with no EEG correlate is not suppressed.\ng Avoid:\n- fever\n- hypoxia\n- hyperventilation",
+     "why": "Most shockable arrests come from an acutely blocked coronary artery, so opening it treats the cause and prevents the next arrest.",
+     "trap": {
+      "text": "DocT keyed \"increase MAP above 80 mmHg\" for a comatose patient with a mean of 65 during cooling. In a \"which is not a component\" question, MAP of 65 or more is a true component, which is also current guidance.",
+      "from": "DocT GT8 (MAP target) · cohort 24%; DocT Grand Test 2 (components of post-arrest care)"
+     },
+     "plus": false
+    },
+    {
+     "id": "C1-04b",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Temperature control after arrest",
+     "count": 7,
+     "anchor": "The modern aim is no fever for a day and a half in anyone who stays comatose; the rest is how to keep a cooled patient steady: stop shivering in steps, rewarm slowly, expect drugs to linger.",
+     "q": "How is temperature managed in a comatose survivor?\na Who gets it, the range and the minimum duration\nb The older answers DocT still keys\nc Hypothermia grades by temperature (4)\nd The shivering ladder (3)\ne Why rewarming is slow\nf What cooling does to sedative drugs\ng How cooling protects the brain",
+     "a": "a Anyone who does **not follow commands** after ROSC gets temperature control at **32–37.5 °C** for **at least 36 hours**. European guidance instead prevents fever, at **37.5 °C or below**, for up to **72 hours**.\nb DocT's answer for out-of-hospital VF arrest is **32–34 °C**; the 2020 range was **32–36 °C for at least 24 hours**. A goal of 32–35 °C is the wrong option. DocT also teaches that each hour of delay raises mortality by about **20%**.\nc DocT grades hypothermia as:\n- mild **35–32 °C**\n- moderate **32–28 °C**\n- severe **28–24 °C**\n- profound below **24 °C**\nSo **30 °C is moderate**.\nd Shivering is treated in steps:\n- first **skin counter-warming** and a **magnesium** infusion\n- then **dexmedetomidine**, which sedates only lightly; shivering despite warming is the cue to pick it over magnesium alone\n- last **neuromuscular blockade with continuous EEG**, because paralysis hides seizures\ne **Rapid rewarming** suddenly raises the brain's oxygen demand above its supply and causes secondary injury.\nf Cooling slows the **CYP450** enzymes, so **midazolam** is cleared slowly and sedation is prolonged.\ng It works in several ways together: less reperfusion injury, less excitatory transmitter release and a steadier blood–brain barrier.",
+     "why": "Shivering is stopped because it raises oxygen use and makes heat, which works against both the cooling and the injured brain.",
+     "trap": {
+      "text": "For the first step against shivering, paralysis or an opioid looks quicker. The first step is skin counter-warming with magnesium, because it leaves the neurological examination and the blood pressure alone.",
+      "from": "DocT Hypothermia and Drowning · cohort 32% (option split not recorded)"
+     },
+     "plus": false
+    },
+    {
+     "id": "C1-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Neuroprognostication after arrest",
+     "count": 7,
+     "anchor": "No single test condemns a patient: you wait three days for cooling and sedation to clear, then need two signs that agree, and each sign counts only in its complete form (absent, bilateral, status).",
+     "q": "How do you predict a poor neurological outcome after arrest?\na When to judge, and how many signs are needed\nb The bedside reflexes that count\nc The evoked potential finding that counts\nd Myoclonus and EEG\ne Neuron-specific enolase and what confounds it\nf MRI and CT: timing and findings\ng What does not decide on its own (3)",
+     "a": "a Wait **at least 72 hours** from ROSC or from normal temperature, with sedation cleared. If the patient is still comatose, **at least two** poor signs must agree.\nb **Absent pupillary and corneal reflexes** at **72 hours or later** count. Absent corneal reflexes alone do not rule out recovery.\nc **Bilateral absence of the N20 wave** on somatosensory evoked potentials counts when recorded **24 hours or more** after ROSC (American guidance says 48 hours). A delayed, small or one-sided N20 does not count.\nd **Myoclonic status epilepticus**, continuous generalised jerking early after the arrest, is a poor sign. DocT says the first day; European guidance says within **72 hours**. A highly malignant EEG after **24 hours** also counts.\ne Neuron-specific enolase above **60 µg/L** at **48–72 hours** counts, and rising values count more. The old cut-off of **33** came from before cooling, which lowers its release.\nf MRI is done on **days 3–7** (guidelines say days 2–7) and most often shows restricted diffusion in the **cortex**, then the basal ganglia. CT shows diffuse swelling with loss of grey–white difference.\ng These do not decide alone:\n- an examination on day 2 during cooling\n- absent corneal reflexes\n- EEG as a single test",
+     "why": "The N20 is the sensory signal arriving at the cortex, so only complete loss on both sides shows the cortex is not receiving it.",
+     "trap": {
+      "text": "Prolonged N20 latency is not the criterion; the criterion is bilateral absence of the N20. Continuous generalised jerking in the first day is myoclonic status epilepticus and is a poor sign, not shivering.",
+      "from": "DocT All India Mock 3 Q55 · Naven picked prolonged N20 latency; Q58 · HT lost myoclonic status epilepticus"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS347064": "C1-01a",
+  "TS310889": "C1-01b",
+  "TS317874": "C1-01b",
+  "TS317976": "C1-01a",
+  "TS384789": "C1-01b",
+  "TS384899": "C1-01b",
+  "TS384900": "C1-01a",
+  "TS384929": "C1-01b",
+  "TS424037": "C1-01b",
+  "TS436707": "C1-01a",
+  "TS436708": "C1-01a",
+  "TS436710": "C1-01b",
+  "TS445777": "C1-01a",
+  "DT1335408": "C1-01a",
+  "TS347020": "C1-02b",
+  "TS480499": "C1-02b",
+  "DT1335367": "C1-02a",
+  "TS298367": "C1-02a",
+  "TS310966": "C1-02a",
+  "TS322309": "C1-02a",
+  "TS322337": "cut",
+  "TS334113": "C1-02a",
+  "TS426066": "C1-02a",
+  "TS424043": "C1-02a",
+  "TS424042": "C1-02a",
+  "TS424041": "C1-02b",
+  "TS424039": "C1-02a",
+  "TS436709": "C1-02a",
+  "TS469564": "C1-02b",
+  "DT1335349": "C1-03a",
+  "DT1335350": "C1-03a",
+  "DT1335351": "C1-03a",
+  "DT1335352": "C1-03a",
+  "DT1335353": "C1-03a",
+  "DT1335354": "C1-03a",
+  "DT1335355": "C1-03a",
+  "DT1335356": "C1-02b",
+  "DT1335357": "C1-03a",
+  "DT1335358": "cut",
+  "DT1335359": "C1-03a",
+  "DT1335360": "C1-03a",
+  "DT1335361": "C1-03a",
+  "DT1335362": "C1-03a",
+  "DT1335363": "C1-03a",
+  "DT1335364": "C1-03a",
+  "DT1335365": "C1-03a",
+  "DT1335502": "C1-03b",
+  "DT1335507": "C1-03b",
+  "DT1335525": "C1-03b",
+  "DT1335541": "C1-03b",
+  "DT1335552": "C1-03b",
+  "DT1335557": "C1-03b",
+  "TS310854": "C1-03b",
+  "TS411803": "C1-03a",
+  "TS384902": "C1-03a",
+  "DT1335565": "cut",
+  "TS326422": "C1-04b",
+  "TS347039": "C1-04a",
+  "TS347086": "C1-04a",
+  "DT1335770": "cut",
+  "TS298330": "C1-04b",
+  "DT1335548": "C1-04b",
+  "DT1335549": "C1-04b",
+  "DT1335550": "C1-04b",
+  "DT1335551": "C1-04b",
+  "DT1335554": "C1-04b",
+  "DT1335558": "C1-04b",
+  "TS310870": "C1-04a",
+  "TS317956": "C1-04b",
+  "TS408597": "C1-04a",
+  "TS340731": "C1-04a",
+  "TS384903": "C1-04b",
+  "TS384984": "C1-04b",
+  "TS262550": "C1-04b",
+  "TS270340": "C1-04a",
+  "Q001": "C1-05",
+  "B005": "C1-05",
+  "B008": "C1-05",
+  "TS317865": "C1-05",
+  "TS322240": "C1-05",
+  "TS270292": "C1-05"
+ },
+ "real_coverage": {
+  "2024 M1-Q8": "C1-01a",
+  "2025 M1-Q1": "C1-01a",
+  "2025 M1-Q2": "C1-01a",
+  "2025 M1-Q3": "C1-01a",
+  "2025 M1-Q10": "C1-01a",
+  "2025 M3-Q20": "C1-01b",
+  "2025 M1-Q6": "C1-03a",
+  "2025 M3-Q15": "C1-04a"
+ },
+ "cut": [
+  "TS322337: The Nihon University (Tokyo) ECPR exclusions are a presumed non-cardiac cause, ROSC within 10 minutes of arrival, core temperature below 30 °C (not 35 °C) and pregnancy.",
+  "DT1335358: DocT's answer for the named trial of maternal arrest and perimortem caesarean is the HELP trial; this could not be confirmed outside DocT, so hold it only as DocT's key.",
+  "DT1335565: Carbon monoxide causes ventricular arrhythmias through myocardial hypoxia, most of all in a patient with coronary disease.",
+  "DT1335770: Post-arrest illness categories: 1 is awake, 2 is coma with brainstem reflexes, 3 is coma with reflexes plus severe cardiopulmonary failure, 4 is coma without brainstem reflexes."
+ ],
+ "notes": "SPLITS: the section task lists five cards, but four clusters could not fit in plain sentences, so they are split: C1-01 into C1-01a/C1-01b, C1-02 into C1-02a/C1-02b, C1-03 into C1-03a/C1-03b, C1-04 into C1-04a/C1-04b; C1-05 is one card (9 cards). C1-03b is type ifthen; all others are qa. KEYS OVERRULED OR FLAGGED: (1) TS340731 (GT8, cohort 24%) keys 'increase MAP above 80 mmHg'; AHA 2025 post-arrest target is MAP 65 or more, and DocT's own TS384984 treats MAP 65 or more as a true component. Card C1-04a gives 65 as the answer and names the DocT key. (2) DT1335548 keys 32–34 °C (2010 target); current AHA 2025 is 32–37.5 °C for at least 36 hours (DocT's own TS384903/TS384984 agree). Card C1-04b names both. (3) DT1335554 keys 'each hour of delay in cooling raises mortality about 20%'; this is not in current guidance and is printed as DocT teaching only. (4) DT1335358 'HELP trial' (cohort 14%) could not be confirmed as a real trial; put on the cut list as DocT's key only. (5) DT1335361/DT1335365 key magnesium sulfate (with amiodarone) for eclampsia-related arrest, while the AHA maternal algorithm (and DocT TS384902) says stop magnesium and give calcium in a woman already on it; C1-03a part f states both and labels the first as DocT's answer. (6) DT1335552 keys withholding antiarrhythmics below 30 °C, which matches ERC; AHA allows standard drugs alongside rewarming. Card follows the key and attributes the three-shock limit to European guidance. (7) TS298330/TS317956 use DocT's four-grade scale (mild 35–32, moderate 32–28, severe 28–24, profound below 24); the usual accidental-hypothermia scale is mild 32–35, moderate 28–32, severe below 28. Both make 30 °C moderate; the card prints DocT's scale and says so. (8) TS445777 keys '1 breath every 5–6 seconds'; card gives the current 1 every 6 seconds (10 per minute), which is also the real NEET answer. TS322309/TS334113 stems say adrenaline 'every 3 minutes'; card gives every 3–5 minutes. (9) B008 says myoclonus on the first day; ERC 2021 says status myoclonus within 72 hours; C1-05 part d states both. TS322240 keys MRI on days 3–7 (ERC says 2–7 days); card uses the key. (10) TS426066 explanation calls the amiodarone/lidocaine trial 'ROC-ALIVE'; the trial is ROC-ALPS. The card does not name it. OTHER: DT1335356 (reversible causes list) sits in cluster C1-03 but is answered on C1-02b, where the Hs and Ts live. The universal termination rule's three criteria and the 2025 numbers (diastolic above 20 mmHg, SpO2 90–98%, glucose 70–180 mg/dL, 36 hours) are taken from the old Marrow-derived cards ACLS-20, ACLS-44, ACLS-34 and ACLS-61. C1-03b part g (lipid emulsion, traumatic arrest) comes from the CLUSTERS.md plan, not from a library question. Traps on C1-01b, C1-03a, C1-03b and C1-04b come from low-cohort questions where no option split was recorded; the 'from' line says so. C1-01b's trap rests on cohort 53–58%, the weakest evidence in the section; drop it if the checker wants only stronger traps. Real item 2025 M3-Q20 is recorded as 'PA pressure that matters in CPR'; it is answered as coronary perfusion (aortic diastolic) pressure on C1-01b."
+}

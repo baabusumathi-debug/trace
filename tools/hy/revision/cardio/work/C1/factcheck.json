@@ -1,0 +1,93 @@
+{
+ "verdict": "pass with fixes: 1 error, 1 outdated, 6 unclear, 1 style. Core numbers verified against AHA 2025 and ERC 2025; the \"at least 36 hours\" temperature-control duration is correct (AHA 2025) and stays.",
+ "fixes": [
+  {
+   "card": "C1-01b",
+   "field": "a",
+   "severity": "outdated",
+   "find": "The targets are an end-tidal CO2 above **10 mmHg** and an arterial diastolic pressure above **20 mmHg**.",
+   "replace": "Aim for an end-tidal CO2 of at least **10 mmHg**, ideally **20 mmHg** or more. The 2020 algorithm also asked for an arterial diastolic pressure above **20 mmHg**; the 2025 text sets no adult number.",
+   "source": "AHA 2025 Part 9 Adult ALS text and 2025 adult cardiac arrest algorithm (cpr.heart.org)",
+   "reason": "AHA 2025 gives ETCO2 at least 10, ideally 20 or more, and says adult data are inadequate to set a diastolic pressure; the 2025 algorithm CPR-quality box has no diastolic threshold. Diastolic >20 mmHg is the 2020 algorithm line. No library question tests the diastolic number."
+  },
+  {
+   "card": "C1-04b",
+   "field": "a",
+   "severity": "error",
+   "find": "Fever is then prevented up to **72 hours**.",
+   "replace": "European guidance instead prevents fever, at **37.5 °C or below**, for up to **72 hours**.",
+   "source": "AHA 2025 Part 11 Post-Cardiac Arrest Care (cpr.heart.org); ERC-ESICM 2025 post-resuscitation care (resus.org.uk summary)",
+   "reason": "The 36-hour minimum at 32-37.5 °C is correct for AHA 2025 (confirmed). But AHA 2025 has no separate \"then prevent fever to 72 h\" step; fever prevention at 37.5 °C or below for 36-72 h (72 h in the 2021/2022 version) is the ERC-ESICM rule. As written the card stitched two guidelines into one sequence."
+  },
+  {
+   "card": "C1-04b",
+   "field": "a",
+   "severity": "style",
+   "find": "**32–36 °C for 24 hours**",
+   "replace": "**32–36 °C for at least 24 hours**",
+   "source": "AHA 2020 Part 3 Adult BLS/ALS, post-arrest TTM",
+   "reason": "24 hours was the minimum, not the fixed duration."
+  },
+  {
+   "card": "C1-04b",
+   "field": "a",
+   "severity": "unclear",
+   "find": "- then **dexmedetomidine**, which sedates only lightly",
+   "replace": "- then **dexmedetomidine**, which sedates only lightly; DocT keys it over magnesium alone once counter-warming has failed",
+   "source": "questions.json TS326422 (key C dexmedetomidine; magnesium is option D) vs DT1335549",
+   "reason": "TS326422 offers magnesium and dexmedetomidine together after non-drug measures have failed and keys dexmedetomidine. The ladder as written puts magnesium in step one, so the reader would pick the wrong option."
+  },
+  {
+   "card": "C1-05",
+   "field": "a",
+   "severity": "unclear",
+   "find": "counts, once it has lasted 24 hours.",
+   "replace": "counts when recorded **24 hours or more** after ROSC (American guidance says 48 hours).",
+   "source": "ERC-ESICM 2025 post-resuscitation care (resus.org.uk summary); AHA 2025 Part 11 Post-Cardiac Arrest Care (cpr.heart.org)",
+   "reason": "ERC: bilaterally absent N20 at 24 h or later; AHA 2025: at 48 h or later. \"Once it has lasted 24 hours\" reads as a duration of the finding, which is not the guideline criterion (it is DocT/Irwin wording)."
+  },
+  {
+   "card": "C1-05",
+   "field": "a",
+   "severity": "unclear",
+   "find": "MRI is done on **days 3–7** and most often",
+   "replace": "MRI is done on **days 3–7** (guidelines say days 2–7) and most often",
+   "source": "AHA 2025 Part 11 Post-Cardiac Arrest Care (cpr.heart.org) rec 14.6; ERC-ESICM 2025 post-resuscitation care (resus.org.uk summary)",
+   "reason": "AHA 2025 and ERC both time MRI diffusion/ADC at 2-7 days; days 3-7 is the DocT key (TS322240, where the distractor is days 2-5). The writer flagged this in notes but not on the card."
+  },
+  {
+   "card": "C1-03b",
+   "field": "a",
+   "severity": "unclear",
+   "find": "European guidance also stops at **three shocks** until then.",
+   "replace": "European guidance also withholds adrenaline and stops at **three shocks** until then; American guidance allows standard drugs.",
+   "source": "ERC 2025 special circumstances (resus.org.uk): no adrenaline below 30 °C, delay shocks after three; AHA 2020 Part 3 hypothermia",
+   "reason": "ERC withholds adrenaline as well as antiarrhythmics below 30 °C; AHA considers standard ACLS drugs reasonable during rewarming. The DocT key (DT1335552) is the ERC line, so the card should say whose rule it is."
+  },
+  {
+   "card": "C1-03b",
+   "field": "a",
+   "severity": "unclear",
+   "find": "Then the fatal rhythm is **VF**, treated",
+   "replace": "Then the usual fatal rhythm with alternating current is **VF**, treated",
+   "source": "questions.json DT1335525 explanation (\"especially those involving alternating current\"); standard teaching: AC causes VF, lightning and direct current cause asystole",
+   "reason": "VF is the alternating-current rhythm; stated flat it clashes with the lightning row (asystole) for a reader who reasons \"more energy, same rhythm\"."
+  },
+  {
+   "card": "C1-04a",
+   "field": "a",
+   "severity": "unclear",
+   "find": "and a PaCO2 of **35–45 mmHg**.",
+   "replace": "and a PaCO2 of **35–45 mmHg**. The 2020 saturation range was 92–98%; European guidance uses 94–98%.",
+   "source": "AHA 2025 Part 11 Post-Cardiac Arrest Care (cpr.heart.org) (90-98%, PaO2 60-105); AHA 2020 (92-98%); ERC-ESICM 2025 post-resuscitation care (resus.org.uk summary) (94-98%)",
+   "reason": "90-98% is correct for AHA 2025, but an MCQ may still key the 2020 or ERC range; one line stops a correct older option being rejected."
+  }
+ ],
+ "ok_cards": [
+  "C1-01a",
+  "C1-02a",
+  "C1-02b",
+  "C1-03a"
+ ],
+ "notes": "VERIFIED BY WEB (AHA 2025 Parts 7, 9, 10, 11 and algorithms on cpr.heart.org; ERC 2025 summaries on resus.org.uk): depth at least 5 cm (excess >6 cm), rate 100-120, pulse check 10 s or less, rescue breathing 1 per 6 s, advanced airway 1 breath per 6 s, 30:2 before it; choking 5 back blows then 5 abdominal thrusts, chest thrusts in late pregnancy, CPR from compressions once unresponsive; biphasic per maker (e.g. 120-200 J) or maximum, monophasic 360 J, immediate CPR after shock; adrenaline 1 mg every 3-5 min, as soon as feasible in non-shockable, after initial shocks fail in shockable; amiodarone 300 then 150 mg, lidocaine 1-1.5 mg/kg; vasopressin no advantage; routine pacing not recommended; ultrasound only if it does not interrupt CPR; BLS/ALS/universal termination rules by service type; pregnancy: continuous left uterine displacement with fundus at or above the umbilicus (ERC: above 20 weeks), access above the diaphragm, resuscitative delivery ideally within 5 min, stop magnesium and give calcium; drowning: breaths first; post-ROSC: MAP 65 or more, SpO2 90-98% (PaO2 60-105), PaCO2 35-45, glucose 70-180, EEG if not following commands, no seizure prophylaxis, levetiracetam or valproate (ERC), emergency angiography for ST elevation; temperature 32-37.5 °C for at least 36 h (AHA 2025, COR 2a); prognosis at 72 h or later, two or more predictors (ERC), absent pupillary and corneal reflexes at 72 h, bilateral absent N20, NSE >60 at 48-72 h (ERC; AHA 2025 gives no threshold), status myoclonus within 72 h (ERC; AHA 2025 avoids the term and calls undifferentiated myoclonus uncertain), highly malignant EEG after 24 h (ERC; AHA: burst suppression off sedation at 72 h), CT reduced grey-white ratio, MRI diffusion at 2-7 days. NOT WEB-VERIFIED, accepted from standard knowledge: coronary perfusion pressure 15-20 mmHg; LVAD thresholds MAP 50 / ETCO2 20 (AHA 2017 statement); universal rule's three criteria (matches old card ACLS-20); AHA 2020 values (diastolic 20, SpO2 92-98, 32-36 °C for 24 h); adrenaline 'after the second shock' is the AHA algorithm position (ERC gives it after the third shock) - left as written because the zone-scan trap is built on the AHA sequence. The AHA Part 10 web text for pregnancy, hypothermia, LVAD and local anaesthetic was not reachable in full; pregnancy was checked on the 2025 algorithm PDF instead. KEYS OVERRULED: writer is right on all. MAP >80 (TS340731) is not current guidance (AHA 2025 MAP 65 or more; ERC >60-65). 32-34 °C (DT1335548) is superseded. 36 hours is correct, not an error. Magnesium for eclamptic arrest is labelled as DocT's answer beside the AHA stop-magnesium-give-calcium rule, which is right. HELP trial stays on the cut list as unconfirmed. C1-01b TRAP: KEEP. It is the weakest in the section (cohort 58% and 53%, neither of you lost it, no option split), but it is honest about that, the question repeats in two papers, about 45% of the cohort missed it, and the same concept is a real NEET 2025 item (M3-Q20). Dropping it would be defensible only under a rule that traps need a personal miss or cohort under 50%. CHECKS PASSED: all 81 questions mapped (77 to cards, 4 cut), 8 real items mapped and none cut; every count equals the lettered parts and letters match front to back on all 9 cards; fronts under 350 and backs under 1,300 characters (the fixes keep C1-03b near 1,300 as JSON and C1-04b about 1,260); anchors are logic sentences, no mnemonics; trap sources, cohorts and picked options match questions.json; facts_line '10 answers lost or guessed' matches the 10 wrong or guessed results; no card claims 'real NEET' wrongly. COVERAGE SPOT-CHECK (31 questions, all decided by the mapped card): TS436707, TS384900, DT1335408, TS445777, TS384929, TS424037, TS310889, TS426066, TS436709, TS298367, DT1335367, TS347020, TS469564, TS480499, DT1335350, DT1335359, TS384902, DT1335363, DT1335507, DT1335552, DT1335557, TS340731, TS347039, TS270340, TS384903, DT1335554, TS298330, TS262550, B005, Q001, TS322240, TS317865. Only TS326422 was not decided cleanly (fixed above). LEFT ALONE ON PURPOSE: 'airway obstruction raises CO2' (DocT key TS384929; complete obstruction would flatten the trace, but the key and Fink agree for partial obstruction); 'myoclonus with no EEG correlate is not suppressed' (matches the AHA 2025 line recorded on old cards ACLS-61/70; not re-verified on the web); DocT four-grade hypothermia scale (labelled as DocT's)."
+}

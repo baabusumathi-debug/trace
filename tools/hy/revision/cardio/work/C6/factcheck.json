@@ -1,0 +1,118 @@
+{
+ "verdict": "pass with fixes: 2 errors, 2 outdated, 5 unclear, 3 style. No bank key is wrongly overruled; all three overrules/qualifications by the writer are correct.",
+ "fixes": [
+  {
+   "card": "C6-01b",
+   "field": "anchor",
+   "find": "so only the shell makes the two ventricles compete",
+   "replace": "so the two ventricles compete for room in tamponade and in constriction, but not in restriction",
+   "severity": "error",
+   "source": "ESC 2015 pericardial guidelines; Mayo criteria for constriction (Talreja 2008)",
+   "reason": "Ventricular interdependence is exaggerated in tamponade as well as constriction (it is the mechanism of pulsus paradoxus, and card C6-01a says so). Only restriction lacks it. The old wording contradicted C6-01a."
+  },
+  {
+   "card": "C6-01b",
+   "field": "anchor",
+   "find": "constriction is a rigid shell that stops filling late",
+   "replace": "constriction is a rigid shell that lets the heart fill early and then stops it",
+   "severity": "unclear",
+   "source": "ESC 2015 pericardial guidelines",
+   "reason": "In constriction early diastolic filling is rapid (steep y descent, the dip) and halts abruptly in mid-diastole (the plateau). \"Stops filling late\" hides why the y descent is steep."
+  },
+  {
+   "card": "C6-01b",
+   "field": "a",
+   "find": "x prominent, **y absent**",
+   "replace": "x prominent, **y absent**; no Kussmaul sign",
+   "severity": "unclear",
+   "source": "ESC 2015 pericardial guidelines; Braunwald",
+   "reason": "Kussmaul sign present in constriction and absent in tamponade is a standard discriminator; the row gave it for constriction only."
+  },
+  {
+   "card": "C6-01a",
+   "field": "a",
+   "find": "means **tamponade or massive pulmonary embolism**",
+   "replace": "means the heart is obstructed: **tamponade or massive pulmonary embolism**",
+   "severity": "unclear",
+   "source": "Real NEET 2025 M3-Q19 (real_neet.json); obstructive shock physiology",
+   "reason": "Reading of the real item is sensible: a very high CVP reaching arterial diastolic pressure after ROSC is an obstructive pattern (and removes coronary perfusion pressure). Naming the principle makes the line reusable if the stem says pulmonary artery diastolic instead."
+  },
+  {
+   "card": "C6-01a",
+   "field": "a",
+   "find": "shows the IVC and right atrium",
+   "replace": "shows the dilated, non-collapsing IVC and the right atrium",
+   "severity": "unclear",
+   "source": "questions.json TS300886, TS347002, DT1334700",
+   "reason": "TS300886 is decided by a dilated IVC with a narrow pulse pressure and high CVP; the card named the view but not the finding."
+  },
+  {
+   "card": "C6-03b",
+   "field": "a",
+   "find": "High doses, more than two days or renal failure bring confusion and lactic acidosis.",
+   "replace": "High doses or more than two days bring cyanide toxicity: confusion and lactic acidosis. In renal failure thiocyanate itself builds up and causes confusion and seizures without acidosis.",
+   "severity": "error",
+   "source": "Goodman & Gilman; Rindone & Sloane 1992; FDA nitroprusside label",
+   "reason": "Two different toxicities were merged. Lactic acidosis is cyanide (high dose, long infusion, poor hepatic clearance or low thiosulfate). Renal failure causes thiocyanate accumulation, which gives neurotoxicity without lactic acidosis."
+  },
+  {
+   "card": "C6-03b",
+   "field": "a",
+   "find": "Treat with **sodium thiosulfate**, not cyanocobalamin.",
+   "replace": "Treat with **sodium thiosulfate** or hydroxocobalamin, not cyanocobalamin.",
+   "severity": "unclear",
+   "source": "FDA nitroprusside label; questions.json TS262556",
+   "reason": "Hydroxocobalamin is the cobalamin that binds cyanide; saying so explains why cyanocobalamin is the distractor in TS262556. Key (thiosulfate) unchanged."
+  },
+  {
+   "card": "C6-05",
+   "field": "a",
+   "find": "with a wedge of **15 or less**",
+   "replace": "with a wedge of **15 or less** and a resistance above **2 Wood units**",
+   "severity": "outdated",
+   "source": "ESC/ERS 2022 pulmonary hypertension guidelines",
+   "reason": "The 2022 definition of pre-capillary PH/PAH has three limbs: mPAP above 20, PAWP 15 or less, PVR above 2 WU. TS322264 uses \"PVR < 3 Wood units\" as a false option, so the resistance limb is tested."
+  },
+  {
+   "card": "SECTION",
+   "field": "cut",
+   "find": "is given long-term anticoagulation, because of the risk of catheter thrombosis",
+   "replace": "is given long-term anticoagulation in DocT's key; ESC 2022 no longer advises it routinely and decides case by case",
+   "severity": "outdated",
+   "source": "ESC/ERS 2022 pulmonary hypertension guidelines",
+   "reason": "Anticoagulation in idiopathic PAH was downgraded in 2022 (not generally recommended, individualised). The line stated the old key as current fact; the brief wants the DocT key named when guidance differs."
+  },
+  {
+   "card": "C6-02b",
+   "field": "a",
+   "find": " Treat the pain with an opioid.",
+   "replace": "",
+   "severity": "style",
+   "source": "FACTCHECK.md (nothing in a that q does not ask)",
+   "reason": "Part a asks only for heart rate and pressure targets; the opioid sentence is unasked. Card is at the length limit."
+  },
+  {
+   "card": "C6-04",
+   "field": "a",
+   "find": " Keep the heart rate slow.",
+   "replace": "",
+   "severity": "style",
+   "source": "FACTCHECK.md (nothing in a that q does not ask)",
+   "reason": "Part b asks for the sign of severity and the presenting symptom; rate control is already carried by the anchor. Card is at the length limit."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.facts_line",
+   "find": "20 answers lost or guessed",
+   "replace": "20 questions lost or guessed",
+   "severity": "style",
+   "source": "questions.json your_result",
+   "reason": "20 distinct questions have a wrong or guessed result; the number of wrong/guessed answers across Naven and HT is 27."
+  }
+ ],
+ "ok_cards": [
+  "C6-02a",
+  "C6-03a"
+ ],
+ "notes": "Checked and correct as written: tamponade CVP (x prominent, y absent), constriction (steep x and y, Kussmaul, septal bounce, mitral inflow variation 25% or more, square-root sign, equal diastolic pressures, discordant RV/LV systolic pressures), restriction (prominent y, LVEDP above RVEDP, concordant pressures, high BNP); RA collapse earliest and RV early-diastolic collapse most specific; PLAX fluid anterior to descending aorta is pericardial. Dissection: Stanford/DeBakey definitions; chronicity hyperacute under 24 h, acute to 14 d, subacute 15-90 d, chronic beyond 90 d (ESC 2014/2024 and SVS/STS 2020; matches DocT key C050); deadly triad per DocT; impulse control HR under 60 and SBP 100-120 (ESC 2024; AHA/ACC 2022 accepts HR 60-80, SBP under 120); beta-blocker first, then nitroprusside or nicardipine, never hydralazine; type B TEVAR indications. Blunt aortic injury: isthmus, left main bronchus depressed, esmolol with SBP under 100 and HR under 100 is DocT/ATLS 11 key and matches trauma anti-impulse practice (older ATLS text gives HR under 80, MAP 60-70; keep DocT key); grade I medical, grade III-IV TEVAR. Marfan repair at 5.0 cm, 4.5 cm with risk factors, 5.5 cm otherwise (ESC 2024; ACC/AHA 2022). Hypertensive emergency table: MAP down 20-25% in first hour; ICH SBP 140 with range 130-150 (AHA/ASA 2022), nicardipine/labetalol, avoid nitrates and nitroprusside; ischaemic stroke 185/110 before lysis, 180/105 after, 220/120 without lysis; pre-eclampsia under 160/110 within 30-60 min with labetalol/nifedipine/hydralazine (ACOG); phaeochromocytoma alpha-blocker first, then CCB, beta-blocker only after alpha; cocaine benzodiazepine, phentolamine, nitroprusside acceptable, no beta-blocker. NTG start 5 mcg/min, up by 5 every 3-5 min; propylene glycol toxicity; fenoldopam; clonidine rebound. Valves: AVA under 1.0 cm2 with symptoms (including low-flow low-gradient) needs AVR; short A2-OS means severe MS; AS with new AF is loss of atrial systole; IABP contraindicated in AR; TR with fever in a person who injects drugs is endocarditis; TEE for prosthetic valve; surgery for abscess/heart block/persistent infection. C6-05: mPAP above 20 (ESC 2022, DocT key 25 correctly overruled), ISHLT graft dysfunction CVP above 15 or wedge above 20 within 24 h, portopulmonary = arterial remodelling vs hepatopulmonary = dilatation with bubbles at 3-6 beats, low MA with normal R = platelets, Down syndrome AVSD then VSD. Overrules: DT1334840 (TEE keyed) overruled to CT angiography first, TEE if unstable: correct per ESC 2024 and consistent with TS262446. TS322264 (mPAP above 25) overruled to above 20: correct. TS411694 qualified (pericardiocentesis kept, thoracotomy added): correct. DT1335473 (urinary thiocyanate 'confirms') is a weak key since lactic acidosis points to cyanide, but it is the only relevant option; 'DocT confirms it with' is the right framing. Real item 2025 M3-Q19: the reading is sensible. After ROSC a CVP as high as arterial diastolic pressure is an obstructive pattern, tamponade or massive PE (tension pneumothorax is the third obstructive cause and could be an option). The recall wording is ambiguous: if the stem said CVP equals pulmonary artery diastolic pressure, that is equalisation of diastolic pressures and points to tamponade first; the card's part d already carries both lines, so either version is answerable. Only items in real_neet.json are called real; 'CVP x present, y absent' is listed as real in SECTION.md but is not in real_neet.json and the draft does not label it real. Traps: every 'from' matches the question source and your_result (TS270338 37% cohort; GT9 Q90 HT wrong guessed; AIM3 Q34, Q24, Q25, Q60, Q149; AIM2 Q132, Q59, Q100; GT8 Q148, Q16). No invented option splits. Counts equal lettered parts on all 8 cards; anchors are single logic sentences, no mnemonics; no arrows. Lengths: fronts all under 350; backs 1,198-1,401 characters (C6-03a 1,401 and C6-05 1,374 as JSON/table text, slightly over the 1,300 aim; acceptable, the two style deletions offset the additions). Coverage spot-check (28 questions, all decided by the mapped card): TS426451, TS347002, TS424298, TS384775, TS326535 (C6-01a/b); C050, TS322345, LB603596, TS262446 (C6-02a); LB603597, TS480339, TS384767, LB603598 (C6-02b); B010, TS480375, DT1335454, TS322221 (C6-03a); TS369120, TS300931, TS469598, A048 (C6-03b); C048, TS270345, TS454550 (C6-04); TS480480, DT1335089, TS262485, TS262538 (C6-05). TS270344's key (DeBakey II with visceral malperfusion) is covered; its option C (diastolic murmur with DeBakey III) is also a mismatch, the bank question is flawed but the card logic gives the keyed answer. Cut lines checked: all correct except TS300951 (fixed)."
+}

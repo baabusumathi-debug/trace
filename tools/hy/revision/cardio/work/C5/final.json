@@ -1,0 +1,251 @@
+{
+ "section": {
+  "code": "C5",
+  "title": "Measuring the circulation",
+  "short": "Measuring the circulation",
+  "foundation": "Every monitor here measures one of three things: how full the heart is (preload), how hard it pushes (contractility and output), or how tight the vessels are (afterload). Each number is only as good as the assumption behind it, so learn what each device assumes and you will know when it lies. Read the filling pressures first, then the output, then the resistance.",
+  "why_here": "The real paper asks this section directly: shock profiles, the catheter traces, when the wedge misleads, the foot arterial trace, ScvO2 against SvO2, and which echo view or Doppler mode. Your lost marks were single facts with a direction: balloon rupture, tricuspid regurgitation and thermodilution, PEEP and CVP, long tubing, and TEE for a prosthetic valve.",
+  "inside": [
+   "Shock profiles by the numbers",
+   "The pulmonary artery catheter",
+   "CVP and arterial waveforms",
+   "Cardiac output: methods and their errors",
+   "Oxygen delivery, SvO2 and the CO2 gap",
+   "Echo in the ICU"
+  ],
+  "facts_line": "12 real NEET items · 57 library questions · 5 answers lost and 5 guessed"
+ },
+ "blocks": [
+  {
+   "title": "The profile",
+   "cards": [
+    {
+     "id": "C5-01",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Shock profiles by the numbers",
+     "count": 6,
+     "anchor": "Find the one primary fault in each shock and let the other numbers follow: an empty tank, a failed pump and a blocked pipe all cut output so the vessels clamp down, while only loose vessels give high output.",
+     "q": "**How do the filling pressures, cardiac output, SvO2 and SVR differ in each state?**\na Hypovolaemic shock\nb Cardiogenic shock from the left ventricle\nc Right ventricular failure\nd Obstructive shock\ne Distributive shock\nf Normal late pregnancy",
+     "a": {
+      "cols": [
+       "",
+       "Filling pressures (CVP, PCWP)",
+       "Cardiac output and SvO2",
+       "SVR"
+      ],
+      "same": "Every shock ends in low oxygen delivery and a raised lactate. Three of the four have low output with high SVR, so the filling pressures are what separate them.",
+      "rows": [
+       [
+        "a Hypovolaemic",
+        "Both **low**: CVP below 5, PCWP below 8 mmHg",
+        "Both **low**",
+        "**High**"
+       ],
+       [
+        "b Cardiogenic (LV)",
+        "Both **high**: CVP above 15, PCWP above 18 mmHg",
+        "Both **low**; cardiac index below 2.2",
+        "**High**"
+       ],
+       [
+        "c RV failure",
+        "CVP **high**, PCWP low or normal. Congested liver and abdomen point to slow failure, often from pulmonary hypertension",
+        "Both **low**",
+        "**High**"
+       ],
+       [
+        "d Obstructive",
+        "CVP **high**. Tamponade: PCWP high and equal to CVP. Embolism, tension pneumothorax, massive effusion: PCWP low or normal",
+        "Both **low**",
+        "**High**"
+       ],
+       [
+        "e Distributive",
+        "Low or normal",
+        "Both **high**; SvO2 can reach 80%",
+        "**Low**: warm skin, wide pulse pressure"
+       ],
+       [
+        "f Late pregnancy (normal)",
+        "Unchanged",
+        "Output up **30–50%**, about 6–7 L/min",
+        "Down **20–30%**, about 850 dyn·s/cm⁵"
+       ]
+      ]
+     },
+     "why": "Cardiogenic shock is the only low-output state where the wedge pressure is high without the two sides being equal, because the blood dams up behind the left ventricle.",
+     "trap": null,
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Pressures and waveforms",
+   "cards": [
+    {
+     "id": "C5-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The pulmonary artery catheter",
+     "count": 6,
+     "anchor": "The tip looks forward through a still column of blood to the left atrium, so anything between the tip and the left ventricle makes the wedge read too high, and anything that fills the ventricle from the aortic side makes it read too low.",
+     "q": "**What does the pulmonary artery catheter show, and how can it mislead or harm?**\na The pressure traces as it advances (4)\nb What the wedge reflects, and when and where to read it\nc When the wedge reads higher than LVEDP\nd When LVEDP is higher than the wedge\ne A giant v wave on the wedge trace\nf An over-wedged trace, and the worst complication",
+     "a": "a There are four traces in order.\n- Right atrium: a low trace with a, c and v waves, about **2–8 mmHg**.\n- Right ventricle: systolic jumps to **15–30**, and diastolic stays near **zero**.\n- Pulmonary artery: the **diastolic rises** to 8–15 and a **dicrotic notch** appears.\n- Wedge: the trace falls to **6–12** and looks atrial again, with no notch.\nb The wedge reflects **pulmonary venous** pressure, which stands for left atrial pressure and LVEDP. Read it at **end-expiration** and end-diastole, with the tip in **West zone 3**. DocT words the timing as the end-expiratory ECG P wave.\nc The wedge reads higher than LVEDP in **mitral stenosis**, **left atrial myxoma**, **mitral regurgitation**, pulmonary vein obstruction and high PEEP.\nd LVEDP is higher than the wedge in **aortic regurgitation**, because the regurgitant jet closes the mitral valve early. A stiff left ventricle does the same. DocT's recall key says left atrial myxoma; that is reversed, because a myxoma blocks mitral inflow as mitral stenosis does.\ne A giant v wave means acute **mitral regurgitation**.\nf An over-wedged trace climbs steadily and loses its pulsation. **Deflate the balloon and withdraw** the catheter a little. A balloon left inflated, or inflated in a small distal branch, causes **pulmonary artery rupture**, seen as sudden haemoptysis, hypoxaemia and collapse.",
+     "why": "The entry into the pulmonary artery is recognised by the rise in diastolic pressure, because the pulmonary valve now holds the pressure up between beats.",
+     "trap": {
+      "text": "When the balloon is left inflated, the most serious complication is pulmonary artery rupture. Thrombus on the catheter tip is the wrong choice, because it comes from a catheter that stays in for days, not from the balloon.",
+      "from": "DocT GT7 Q8 · Naven picked thrombus formation on catheter tip"
+     },
+     "plus": false
+    },
+    {
+     "id": "C5-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "CVP and arterial waveforms",
+     "count": 6,
+     "anchor": "On the CVP trace x is the atrium relaxing and being pulled downwards in systole and y is the ventricle filling in early diastole, and on the arterial trace anything that distorts the wave moves systolic and diastolic in opposite directions and leaves the mean alone.",
+     "q": "**How do you read the CVP and arterial traces, and what distorts them?**\na The CVP waves and descents (5)\nb The CVP pattern in five conditions (5)\nc PEEP and CVP, and where the tip should lie\nd Dorsalis pedis against central aortic pressure\ne What long tubing does to an arterial line\nf Under-damped and over-damped traces",
+     "a": "a The **a** wave is atrial contraction and the **c** wave is the tricuspid valve bulging back. The **x** descent is atrial relaxation in systole. The **v** wave is venous filling against a closed valve, and the **y** descent is early ventricular filling.\nb Five conditions each change one part.\n- Tamponade: **x is prominent and y is absent**.\n- Constrictive pericarditis: x and y are both steep, and **y is prominent**.\n- Tricuspid regurgitation: a giant **c-v** wave replaces x.\n- Atrial fibrillation: there is **no a wave**.\n- AV dissociation: there are **cannon a** waves.\nc A PEEP of **10 cmH2O** raises CVP by only about **3 cmH2O**. The tip should lie in the **superior vena cava**, above the right atrium, pointing downwards.\nd In the foot the **systolic is higher**, the **diastolic is slightly lower** and the **mean is about the same**.\ne Long tubing **lowers the natural resonant frequency**, so the system rings and the trace is distorted. Keep tubing short, wide and stiff.\nf An under-damped trace overshoots, so systolic reads too high and diastolic too low. An over-damped trace is flat, so systolic reads too low and diastolic too high. The **mean stays true** in both.",
+     "why": "In tamponade the heart can only take blood in while it is ejecting, so the systolic x descent survives and the diastolic y descent disappears.",
+     "trap": {
+      "text": "PEEP of 10 cmH2O raises CVP by about 3 cmH2O, not 5, because the lungs pass on only part of the pressure. Long arterial tubing lowers the natural resonant frequency; it does not raise it.",
+      "from": "DocT All India Mock 2 (2026) Q58 · Naven picked ~5 cmH2O; DocT GT8 Q87 · Naven picked increased natural resonance frequency"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Flow, oxygen and echo",
+   "cards": [
+    {
+     "id": "C5-04a",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Cardiac output: methods and their errors",
+     "count": 4,
+     "anchor": "Thermodilution output is the inverse of the area under the temperature curve, so cold that lingers makes output look low and cold that is lost makes it look high; every other device is weakest at the one thing it has to assume.",
+     "q": "**How is cardiac output measured, and where does each method go wrong?**\na The reference method and how it calculates output\nb What makes thermodilution read too low or too high\nc The minimally invasive methods (5), and the others\nd The weak point of pulse contour and oesophageal Doppler, and what transpulmonary thermodilution adds",
+     "a": "a The reference method is **bolus thermodilution with a pulmonary artery catheter**. Output is **inversely** related to the area under the temperature curve.\nb **Tricuspid regurgitation underestimates** output, because the cold swings back and forth and the curve becomes long and flat. Lost or too little injectate and intracardiac shunts overestimate it.\nc The minimally invasive methods do not need a pulmonary artery catheter.\n- Arterial pressure waveform (pulse contour) analysis\n- Transpulmonary thermodilution\n- Lithium dilution\n- Oesophageal Doppler\n- Partial carbon dioxide rebreathing\nThe invasive ones are pulmonary artery thermodilution, the direct Fick method and left ventricular angiography. Echocardiography and bioimpedance are non-invasive. DocT lists them with the minimally invasive group, so never pick them as the invasive option.\nd Pulse contour assumes a steady vessel tone, so it fails in **severe vasoplegia with low SVR**. Oesophageal Doppler multiplies flow by aortic area, so the **aortic diameter**, which is squared, is its main error. Its corrected flow time falls with low preload but also with high afterload. Transpulmonary thermodilution adds **extravascular lung water and the permeability index**, which separate hydrostatic from permeability oedema.",
+     "why": "Regurgitant blood carries the cold back into the right atrium, so it reaches the thermistor late and slowly, and a bigger curve area always calculates as a smaller output.",
+     "trap": {
+      "text": "Tricuspid regurgitation underestimates thermodilution cardiac output; this is the answer in Oh's and in DocT. Studies report errors in both directions, but choose underestimate in an MCQ. DocT keeps the label \"variable\" for changes across the breathing cycle.",
+      "from": "DocT All India Mock 2 (2026) Q55 · Naven picked variable CO effect"
+     },
+     "plus": false
+    },
+    {
+     "id": "C5-04b",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Oxygen delivery, SvO2 and the CO2 gap",
+     "count": 4,
+     "anchor": "When flow falls the tissues first take more oxygen from each pass, so venous saturation falls before lactate rises, and carbon dioxide piles up in venous blood whenever flow is too slow to wash it out.",
+     "q": "**How do you judge whether flow and oxygen delivery are enough?**\na The oxygen delivery formula and its normal value\nb What a low and a high SvO2 mean\nc ScvO2 compared with SvO2, in health and in shock\nd The venous-to-arterial carbon dioxide gap",
+     "a": "a Oxygen delivery is **cardiac output × arterial oxygen content × 10**. Content is **1.34 × haemoglobin × saturation**, plus a small dissolved part of 0.003 × PaO2. Normal delivery is about **1,000 mL/min**. With an output of 2.5 L/min, haemoglobin 9 and saturation 95%, content is about 11.7 and delivery is about **290 mL/min**.\nb Normal SvO2 is **65–75%**. A low SvO2 means **increased oxygen extraction** because oxygen delivery is too low for demand, and it is an **early** sign that falls before lactate rises. A high SvO2 in shock means the tissues cannot extract oxygen, as in sepsis.\nc SvO2 is sampled from the pulmonary artery and ScvO2 from the superior vena cava. In health ScvO2 is **2–3% lower**. In shock the relation reverses and ScvO2 is about **5% higher**, because gut and kidney flow is cut and lower-body blood returns more desaturated.\nd The normal gap is **2–6 mmHg**. A gap **above 6** means blood flow is inadequate, even when mean arterial pressure and ScvO2 look acceptable.",
+     "why": "A normal or high ScvO2 in septic shock can hide poor flow because extraction has failed, and the carbon dioxide gap is the number that still shows it.",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "C5-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Echo in the ICU",
+     "count": 5,
+     "anchor": "Choose the view that lines the structure up with what you want: long-axis cuts for distances, the short-axis circle for wall motion, and the apical views for Doppler because flow runs straight towards the probe there.",
+     "q": "**Which echo view or measurement answers each bedside question?**\na What each of the four main views is best for (4)\nb The measures of left ventricular function and filling\nc Turning a jet velocity into a pressure\nd Reading the inferior vena cava\ne When TEE is needed, and when it is contraindicated",
+     "a": "a Each view has one best use.\n- **Parasternal long axis**: left ventricular outflow tract, aortic valve and **EPSS**.\n- **Parasternal short axis**: **regional wall motion**.\n- **Apical four-chamber**: **tricuspid regurgitation, RVSP** and TAPSE.\n- **Transgastric** plane on TEE: left ventricular size, function and wall motion.\nb EPSS is the gap between the mitral leaflet and the septum; more than about **7 mm** suggests a low ejection fraction. **VTI** is measured with **pulsed-wave Doppler** at the outflow tract. A hyperdynamic ventricle with normal filling means **low SVR**. A ventricle that empties completely, with kissing papillary muscles, means **hypovolaemia**.\nc The Bernoulli equation gives the gradient as **4 × velocity squared**. RVSP is that gradient **plus right atrial pressure**: a jet of 3.5 m/s gives 49 + 10, about **60 mmHg**.\nd A small vena cava that collapses by more than **50%** means low right atrial pressure. A dilated one with little collapse means **high right atrial pressure**. In a ventilated patient the cut-off is lower: variation above about **18–20%** means low right atrial pressure and fluid responsiveness.\ne TEE is needed for suspected **prosthetic valve endocarditis**, aortic dissection and left atrial thrombus. It is contraindicated by **oesophageal pathology**: stricture, tumour, perforation or recent surgery.",
+     "why": "A prosthetic valve throws an acoustic shadow over itself from the chest wall, so only the probe behind the heart can see vegetations on it.",
+     "trap": {
+      "text": "In suspected prosthetic valve endocarditis the test to ask for is TEE. A transthoracic echo that looks normal does not exclude it.",
+      "from": "DocT All India Mock 3 Q76 · HT missed"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS326479": "cut",
+  "TS326496": "C5-01",
+  "TS326502": "C5-01",
+  "TS298245": "C5-01",
+  "TS298283": "cut",
+  "TS322225": "C5-01",
+  "TS322349": "C5-01",
+  "TS412009": "C5-01",
+  "TS425981": "C5-01",
+  "TS436494": "C5-01",
+  "TS454568": "C5-01",
+  "DT1335416": "C5-01",
+  "DT1334802": "C5-01",
+  "DT1334806": "C5-01",
+  "DT1334808": "C5-01",
+  "DT1334809": "C5-01",
+  "DT1334820": "cut",
+  "TS326475": "C5-02",
+  "TS480483": "C5-02",
+  "TS480482": "C5-02",
+  "TS300914": "C5-02",
+  "TS412010": "C5-02",
+  "TS412011": "C5-02",
+  "TS436664": "C5-02",
+  "TS454616": "C5-02",
+  "TS445769": "C5-02",
+  "TS480481": "C5-03",
+  "TS298232": "C5-03",
+  "TS412012": "C5-03",
+  "TS469586": "C5-03",
+  "TS480484": "C5-04a",
+  "TS298303": "C5-04a",
+  "TS300841": "C5-04a",
+  "TS317912": "C5-04a",
+  "TS317942": "C5-04a",
+  "TS412013": "C5-04b",
+  "TS384939": "C5-04b",
+  "TS436499": "C5-04b",
+  "TS454570": "C5-04b",
+  "TS454571": "C5-04b",
+  "TS445756": "C5-04a",
+  "TS270329": "C5-04a",
+  "TS326410": "C5-05",
+  "TS326447": "C5-05",
+  "TS326485": "C5-05",
+  "TS346994": "C5-05",
+  "TS347015": "C5-05",
+  "TS317905": "C5-05",
+  "TS334089": "C5-05",
+  "TS340650": "C5-05",
+  "TS340703": "C5-05",
+  "TS340724": "C5-05",
+  "TS369103": "C5-05",
+  "TS384774": "cut",
+  "TS436624": "C5-05",
+  "TS445770": "C5-05",
+  "DT1334704": "C5-05"
+ },
+ "real_coverage": {
+  "2024 M3-Q3": "C5-04a",
+  "2024 M3-Q4": "C5-02",
+  "2024 M3-Q10": "C5-05",
+  "2024 M3-Q11": "C5-05",
+  "2024 M3-Q15": "C5-05",
+  "2025 M3-Q2": "C5-01",
+  "2025 M3-Q3": "C5-01",
+  "2025 M3-Q5": "C5-04b",
+  "2025 M3-Q6": "C5-03",
+  "2025 M3-Q7": "C5-02",
+  "2025 M3-Q21": "C5-02",
+  "2025 M3-Q22": "C5-03"
+ },
+ "cut": [
+  "TS326479: In the Guyton model, venous return is driven by mean systemic filling pressure minus right atrial pressure.",
+  "TS298283: True right ventricular failure is right ventricular dysfunction together with limited right ventricular filling, so a high CVP gives no more output.",
+  "DT1334820: Shock index is heart rate divided by systolic pressure; normal is 0.5–0.7, and above 0.9 suggests significant blood loss.",
+  "TS384774: Acoustic impedance is the resistance of a tissue to the passage of sound; it equals density times the speed of sound."
+ ],
+ "notes": "KEY OVERRULED: TS412010 (DocT 2025 Recall) keys left atrial myxoma for 'PCWP < LVEDP'. That is physiologically reversed: myxoma, like mitral stenosis, obstructs mitral inflow and makes the wedge read HIGHER than LVEDP. The real 2025 item (M3-Q7) and standard teaching give aortic regurgitation (early mitral closure), with a stiff left ventricle as the other cause. C5-02 parts c and d teach it that way and do not name the DocT key on the card, to avoid planting it; the checker may add 'DocT's recall key says myxoma; the real paper and physiology say aortic regurgitation' if wanted. KEYS KEPT WITH CAVEAT: TS480484 (tricuspid regurgitation underestimates thermodilution output) follows DocT and Oh's; the literature reports both directions, but underestimate is the exam answer. TS412013 keys SvO2 70–75% with ScvO2 65–70%; the card gives SvO2 65–75% and 'ScvO2 2–3% lower in health', which answers that item, and '5% higher in shock' for the real item. TS340724 (17 mm vena cava with more than 20% variation in a ventilated patient keyed low right atrial pressure) is answered from the card's 'variation means low pressure' line; the 18% distensibility cut-off for ventilated patients was left off to keep the card plain. TS298232 key says 'middle to superior SVC, tip directed inferiorly'; the card says superior vena cava above the right atrium, pointing down. SPLIT: cluster C5-04 is split into C5-04a (cardiac output methods and errors, 7 questions, real 2024 M3-Q3) and C5-04b (oxygen delivery, SvO2, ScvO2, CO2 gap, 5 questions, real 2025 M3-Q5) because seven parts would not fit in plain sentences. So the section has six cards, not five. C5-01 is a compare table with the shock types as ROWS and three measurement columns, because four shock types plus RV failure exceed the four-column limit the other way round; SvO2 shares a column with cardiac output since they always move together. No trap on C5-01 or C5-04b: neither doctor lost a question there. TRAP SOURCES: C5-03 carries two real losses in one trap field (AIM2 Q58 and GT8 Q87). The C5-05 trap (DocT All India Mock 3 Q76, HT missed TEE for prosthetic valve endocarditis) comes from SECTION.md only; that question is not in questions.json, so the option HT picked is unknown and none is stated. DISCREPANCY: SECTION.md says the section holds 13 real items; real_neet.json and clusters.json list 12, and all 12 are covered. Minimally invasive list follows the old Marrow card (pulse contour, transpulmonary thermodilution, lithium dilution, oesophageal Doppler, partial CO2 rebreathing); DocT's explanation also lumps bioimpedance and TEE under minimally invasive, the card calls them non-invasive. EPSS cut-off given as about 7 mm (standard); the old Marrow card ECHO-39 prints normal as below 10 mm. Not carded from the cluster plan because no question or real item asks it: derived PA catheter variables, pulse pressure variation, TAPSE cut-off, RUSH."
+}

@@ -1,0 +1,83 @@
+{
+ "verdict": "pass with fixes",
+ "fixes": [
+  {
+   "card": "C2-04a",
+   "field": "trap.text",
+   "find": "For heart rate 42 after a stent, the real 2025 paper is recalled with dopamine as the answer, while DocT's copy of it keys atropine. Read the stem: atropine is the first drug, and dopamine is right once atropine or pacing has failed. Noradrenaline is not the answer in either version.",
+   "replace": "For heart rate 42 after a stent, the real 2025 paper is recalled with dopamine as the answer, while DocT's copy of it keys atropine. Decide by the stem and the options. If atropine has already been given or has failed, or atropine is not among the options, answer dopamine. Choose atropine only when it is offered and has not yet been given. Noradrenaline and dobutamine are wrong in both versions.",
+   "severity": "unclear",
+   "source": "real_neet.json 2025 M1-Q11 and M1-Q7; questions.json TS412047 (DocT 2025 Recall keys atropine), TS270302; AHA adult bradycardia algorithm 2020/2025",
+   "reason": "The draft trap states both keys but leaves the reader without a decision when the stem reappears ('Read the stem' then repeats the general order). The real stem is known only as 'Post-stent bradycardia 42: dopamine', so the wording must hand the reader a rule that yields dopamine for that item (atropine already used, failed or not offered) while keeping atropine as the first drug in general. Dobutamine is also an option in the DocT copy and should be named as wrong."
+  },
+  {
+   "card": "C2-04a",
+   "field": "a",
+   "find": "Dopamine is the keyed answer.",
+   "replace": "When both are offered, **dopamine** is the keyed answer, twice in the real 2025 paper.",
+   "severity": "unclear",
+   "source": "real_neet.json 2025 M1-Q7, M1-Q11; TS411804 (options include both dopamine and epinephrine, key dopamine)",
+   "reason": "Makes clear that dopamine beats adrenaline when both appear, and ties the step to the two real 2025 items so the M1-Q11 stem is answered from the back of the card as well as from the trap."
+  },
+  {
+   "card": "C2-04a",
+   "field": "a",
+   "find": "In a child, oxygenate and ventilate first; **atropine** is for high vagal tone or primary AV block.",
+   "replace": "In a child, oxygenate and ventilate first, then give adrenaline; **atropine** is for high vagal tone or primary AV block.",
+   "severity": "unclear",
+   "source": "AHA PALS paediatric bradycardia algorithm 2020/2025; TS469569 explanation",
+   "reason": "As written the child's only drug is atropine. In PALS adrenaline is the drug for bradycardia that persists after oxygenation and ventilation, and atropine is reserved for vagal tone or primary AV block; a generic paediatric stem would otherwise be answered wrongly."
+  },
+  {
+   "card": "C2-01",
+   "field": "a",
+   "find": "Use **200 J** for AF and flutter",
+   "replace": "Use **at least 200 J** for AF and **200 J** for flutter",
+   "severity": "unclear",
+   "source": "2025 AHA Adult ALS guideline (AF: initial energy of at least 200 J is reasonable; flutter: 200 J may be reasonable) and 2025 AHA electrical cardioversion algorithm (AF 200 J, flutter 200 J, narrow-complex 100 J, monomorphic VT 100 J); TS424036 keys '> 200 J biphasic'",
+   "reason": "The 200 J figure and the 100 J figures are confirmed against the 2025 AHA text and algorithm. The guideline wording for AF is 'at least 200 J', and the bank item TS424036 keys '> 200 J', so the card should carry 'at least'."
+  },
+  {
+   "card": "C2-01",
+   "field": "trap.text",
+   "find": "(200 J in the 2025 update)",
+   "replace": "(at least 200 J in the 2025 update)",
+   "severity": "style",
+   "source": "2025 AHA Adult ALS guideline",
+   "reason": "Keeps the trap consistent with the corrected row b."
+  },
+  {
+   "card": "C2-02a",
+   "field": "a",
+   "find": "more than **48 hours** or an unknown time",
+   "replace": "more than **48 hours** or an unknown time (ESC 2024 lowers this to **24 hours**)",
+   "severity": "outdated",
+   "source": "2024 ESC/EACTS AF guideline (early cardioversion without 3 weeks of anticoagulation or TOE not recommended if AF has lasted more than 24 h); ACC/AHA 2023 AF keeps 48 h",
+   "reason": "48 hours is the older ESC and current American cut-off and still the usual MCQ answer, so keep it; but ESC 2024 moved the cut-off to 24 hours and an option written from it would otherwise look wrong. 3 weeks before and 4 weeks after are unchanged (TS334134)."
+  },
+  {
+   "card": "C2-02b",
+   "field": "a",
+   "find": "current guidance (ESC 2019) says",
+   "replace": "current guidance (ESC 2019, AHA 2025) says",
+   "severity": "style",
+   "source": "ESC 2019 SVT guideline (IV amiodarone not recommended in pre-excited AF); 2025 AHA Adult ALS (digoxin, non-dihydropyridine calcium blockers, beta-blockers and IV amiodarone should not be given in pre-excited AF/flutter)",
+   "reason": "The qualification of DocT's key is correct; the 2025 AHA guideline now says the same, which strengthens it."
+  },
+  {
+   "card": "C2-03b",
+   "field": "a",
+   "find": "and an ejection fraction below **35%** is referred for an **ICD**",
+   "replace": "is referred for an **ICD** whatever the ejection fraction (the stem gives **30%**)",
+   "severity": "unclear",
+   "source": "ESC 2022 ventricular arrhythmia/SCD guideline (secondary-prevention ICD after VF or unstable VT without reversible cause, independent of LVEF); TS347043",
+   "reason": "After an arrest with no reversible cause the ICD is a secondary-prevention indication at any ejection fraction; 35% is the primary-prevention threshold. Tying the two reads as if a survivor with a preserved ejection fraction would not get an ICD, which contradicts part c of the same card (Brugada, normal heart)."
+  }
+ ],
+ "ok_cards": [
+  "C2-03a",
+  "C2-04b",
+  "C2-05"
+ ],
+ "notes": "Verified against sources fetched 7 Dec 2026: 2025 AHA Adult ALS guideline text and the 2025 AHA electrical cardioversion algorithm (AF 200 J / 'at least 200 J', flutter 200 J, narrow-complex 100 J, monomorphic VT 100 J, polymorphic VT unsynchronised shock; pre-excited AF: no digoxin, verapamil/diltiazem, beta-blocker or IV amiodarone; atropine reasonable first, adrenaline or dopamine if unresponsive). The bradycardia dose table was not in the fetched part of the page; atropine 1 mg every 3-5 min to 3 mg, dopamine 5-20 micrograms/kg/min and adrenaline 2-10 micrograms/min are the AHA 2020 algorithm figures and I know of no 2025 change, and DocT's own 2025-labelled item TS384791 uses 1 mg up to 3 mg. Overrules judged: (1) TS426073 - writer is right. The stored key C (Mobitz I, benign, atropine) contradicts DocT's own explanation, which describes a constant PR with dropped beats in anterior MI, infranodal block and mandatory pacing; correct answer is B, and C2-04b parts b and d decide B. (2) Unstable torsades with a pulse: defibrillate (unsynchronised), per AHA 2020/2025 and real 2025 M3-Q8; DocT's TS270386 explanation (synchronised 100 J) is wrong on this point, the card is right, and the keyed answer to that question (more magnesium for stable recurrence) is still decided by part d. (3) Atropine 1 mg not 0.5 mg: correct. (4) Cardioversion energies: correct; DT1334886 (key '100 J' for unstable AF) is still answerable because it is the only cardioversion option. (5) Pre-excited AF and amiodarone: correct (ESC 2019, now also AHA 2025). (6) TS310930 SAH: handling is right. (7) TS412047 vs real 2025 M1-Q11: cannot be reconciled from inputs; trap reworded so the reader has a decision rule that gives dopamine for the real item. Bradycardia ladder order (atropine, then pacing, dopamine or adrenaline infusion if pacing fails or is not ready, then transvenous pacing) is correct; 'atropine first even in complete block' matches TS317868 and 'pace rather than repeat atropine in wide-QRS Mobitz II' matches TS310863 and TS384791. Traps: every `from` matches source and your_result (GT9 Q87, Q98, Q46 HT wrong-guessed; GT7 Q130 Naven blank; GT7 Q100 HT blank; GT9 Q94 HT blank; TS270384 cohort 61; TS270302 cohort 35; TS326423 cohort 45). No trap claims a picked option. Real-NEET labels appear only for items in real_neet.json. facts_line checks out (9 real, 95 questions, 13 results that are wrong, blank or guessed). Counts equal lettered parts on all eight cards; every part answered; no arrows or mnemonics; anchors are single logic sentences. C2-01 and C2-03a/b backs are about 1,300-1,330 characters, at the brief's limit. Coverage: all 95 questions mapped (91 to cards, 4 cut, cut lines correct). Spot-checked 26: TS326396, TS326423, TS326455, TS326466, DT1334881, DT1334886, TS300912, TS310863, TS317868, TS317917, TS322346, TS411804, TS412047, TS334072, TS334168, TS426073, TS424036, TS270386, TS270302, TS262575, TS436611, DT1335538, TS480584, DT1335409, TS384792, TS384791 - each mapped card decides the keyed (or correctly overruled) answer; TS424036 needs the 'at least 200 J' fix to be clean. Left as is but bank-dependent: abnormal automaticity for VT 24-72 h after MI, digoxin plus cautious beta-blocker in thyroid storm with heart failure, and equal arrhythmia risk for typical and atypical antipsychotics all follow DocT keys and are acceptable for the exam."
+}

@@ -1,0 +1,400 @@
+{
+ "section": {
+  "code": "C6",
+  "title": "Pericardium, aorta and valves",
+  "short": "Pericardium, aorta, valves",
+  "foundation": "These are the structures around the pump. A tight pericardium blocks preload, a torn aorta or a very high pressure is an afterload problem, and a faulty valve sets the heart rate and filling it can live with. Name which of these is failing and the drug or procedure follows.",
+  "why_here": "The real paper asks you to spot tamponade (after trauma, on a catheter trace, after an arrest), the nitroglycerin starting dose and the Down syndrome heart defect. You two lost marks on the second drug in dissection, blunt aortic injury targets, the Marfan threshold, the drug for intracerebral haemorrhage, and valve mechanisms.",
+  "inside": [
+   "Cardiac tamponade at the bedside",
+   "Tamponade, constriction or restriction",
+   "Aortic dissection: classify and confirm",
+   "Aortic dissection and injury: treatment",
+   "Hypertensive emergencies by condition",
+   "Emergency antihypertensives: doses, poisons, order",
+   "Valve lesions in the ICU",
+   "Right heart, transplant and cardiac surgery"
+  ],
+  "facts_line": "5 real NEET items · 102 library questions · 20 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "The heart that cannot fill",
+   "cards": [
+    {
+     "id": "C6-01a",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Cardiac tamponade at the bedside",
+     "count": 6,
+     "anchor": "The sac is full and cannot stretch, so one ventricle fills only at the cost of the other, and filling stops as soon as diastole begins.",
+     "q": "How do you recognise cardiac tamponade and what do you do?\na Beck's triad and the best bedside sign\nb Why pulsus paradoxus happens\nc Echo signs and the views that show them\nd CVP trace and catheter finding, including after an arrest\ne When to suspect it after trauma or a procedure\nf Treatment and what to avoid",
+     "a": "a Beck's triad is **hypotension**, **raised JVP** and **muffled heart sounds**, with a narrow pulse pressure. The best bedside sign is **pulsus paradoxus**: systolic pressure falls more than **10 mmHg** on inspiration.\nb Inspiration pulls more blood into the right ventricle. The sac cannot stretch, so the **septum bulges to the left** and the left ventricle fills less.\nc **Right atrial collapse** is the earliest sign. **Right ventricular collapse in early diastole** is the most specific. The **subcostal** view shows the IVC and right atrium. In the parasternal long-axis view, pericardial fluid lies **in front of the descending aorta** and pleural fluid lies behind it.\nd The CVP has a **prominent x descent and no y descent**. On a catheter the **diastolic pressures are equal** in all chambers. After an arrest, a CVP as high as the arterial diastolic pressure means **tamponade or massive pulmonary embolism**.\ne After blunt chest trauma, shock that does not respond to fluid with **equal air entry** is tamponade. New hypotension after PCI, a trans-septal puncture or cardiac surgery needs an **urgent echo**.\nf Do **urgent pericardiocentesis**; penetrating trauma with collapse goes to thoracotomy. Give fluid as a bridge. **Avoid intubation and positive pressure before drainage**, because they cut venous return.",
+     "why": "The y descent is the ventricle filling in early diastole, and in tamponade the ventricle is squeezed from the first moment of diastole, so the y descent disappears.",
+     "trap": {
+      "text": "New hypotension four hours after PCI, with no new ECG change, tempts you to repeat the angiogram. The right step is an urgent bedside echo, because coronary perforation with tamponade is the cause to exclude first.",
+      "from": "DocT Group GT 2 (TS270338) · only 37% of the cohort chose the echo"
+     },
+     "plus": false
+    },
+    {
+     "id": "C6-01b",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Tamponade, constriction or restriction",
+     "count": 7,
+     "anchor": "Tamponade squeezes all through diastole, constriction is a rigid shell that stops filling late, and restriction is stiff muscle in a normal sac, so only the shell makes the two ventricles compete.",
+     "q": "Three conditions stop the heart filling. How do you tell tamponade, constrictive pericarditis and restrictive cardiomyopathy apart?\na What limits filling\nb JVP waveform\nc Pulsus paradoxus\nd Echo\ne Catheter tracing\nf BNP\ng Treatment",
+     "a": {
+      "cols": [
+       "",
+       "Tamponade",
+       "Constrictive pericarditis",
+       "Restrictive cardiomyopathy"
+      ],
+      "same": "All three limit diastolic filling, so all three give a raised JVP and congestion with a preserved ejection fraction.",
+      "rows": [
+       [
+        "a What limits filling",
+        "Fluid under pressure, all through diastole",
+        "A rigid, often calcified sac: tuberculosis, cardiac surgery, radiation",
+        "Stiff muscle, such as amyloid, in a normal sac"
+       ],
+       [
+        "b JVP waveform",
+        "x prominent, **y absent**",
+        "x and y both steep; Kussmaul sign",
+        "y prominent"
+       ],
+       [
+        "c Pulsus paradoxus",
+        "Yes, more than 10 mmHg",
+        "Uncommon",
+        "No"
+       ],
+       [
+        "d Echo",
+        "Effusion with right atrial and right ventricular collapse",
+        "Septal bounce; mitral inflow varies by **25%** or more with breathing",
+        "Large atria; inflow does not vary with breathing"
+       ],
+       [
+        "e Catheter tracing",
+        "Diastolic pressures equal; no dip and plateau",
+        "Square root sign; diastolic pressures equal; RV and LV systolic pressures move in **opposite** directions with breathing",
+        "Square root sign; LV diastolic pressure higher than RV; RV and LV pressures move **together**"
+       ],
+       [
+        "f BNP",
+        "Not used",
+        "Low or nearly normal",
+        "High"
+       ],
+       [
+        "g Treatment",
+        "Drain the fluid",
+        "**Pericardiectomy**",
+        "Treat the cause; careful diuretics"
+       ]
+      ]
+     },
+     "why": "The rigid shell shields the heart from the fall in chest pressure on inspiration, so the left ventricle fills less while the right fills more, and their pressures move in opposite directions.",
+     "trap": {
+      "text": "The square root sign and equal diastolic pressures are tempting, but both are seen in constriction and in restriction. The finding that favours constriction is discordant RV and LV pressures during breathing.",
+      "from": "DocT GT9 Q90 · HT got it wrong (guessed)"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "The aorta",
+   "cards": [
+    {
+     "id": "C6-02a",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Aortic dissection: classify and confirm",
+     "count": 6,
+     "anchor": "Ask first whether the ascending aorta is involved, because that decides Stanford A and surgery, and the complications follow the branches the tear has reached.",
+     "q": "How do you classify an aortic dissection, predict its complications and confirm it?\na Stanford types A and B\nb DeBakey types I, II, IIIa and IIIb\nc Classes by time from onset (4)\nd Complications of the ascending and of the descending aorta\ne The deadly triad\nf Imaging to choose, and the effusion pitfall",
+     "a": "a Stanford **A** is any dissection that involves the **ascending aorta**. Stanford **B** begins beyond the left subclavian artery and spares the ascending aorta.\nb DeBakey **I** starts in the ascending aorta and extends past the arch. **II** stays in the ascending aorta. **III** starts in the descending aorta: **IIIa** stays above the diaphragm and **IIIb** extends below it.\nc Hyperacute is under **24 hours**, acute is up to **14 days**, subacute is **15 to 90 days** and chronic is beyond **90 days**.\nd The ascending aorta gives tamponade, aortic regurgitation, coronary occlusion and stroke. The descending aorta gives gut, kidney, spinal cord and leg ischaemia, so these do not fit DeBakey II.\ne The deadly triad is **hypotension or shock**, **absence of pain** and **branch vessel involvement**.\nf **CT angiography** is the first test in a stable patient, and **TEE** at the bedside is for a patient too unstable to move. The parasternal long-axis view shows the aortic root. Chest pain with a wide mediastinum and a pericardial effusion is type A dissection. Get the CT; do not go to the cath lab or needle the effusion. DocT's answer in one question is TEE; current guidance is CT first.",
+     "why": "Painless dissection is diagnosed late, so by then the flap has usually reached the branch vessels and the patient is in shock.",
+     "trap": {
+      "text": "Severe hypertension looks like the natural third feature, but it is not part of the deadly triad. The triad is shock, no pain and branch vessel involvement, seen as renal failure, gut ischaemia, stroke or a cold limb.",
+      "from": "DocT All India Mock 3 (2026) Q34 · Naven picked severe hypertension"
+     },
+     "plus": false
+    },
+    {
+     "id": "C6-02b",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Aortic dissection and injury: treatment",
+     "count": 5,
+     "anchor": "Each heartbeat's force extends the tear, so slow and soften the beat with a beta-blocker first, and only then lower the pressure with a vasodilator.",
+     "q": "How do you treat aortic dissection, blunt aortic injury and a large aorta in Marfan syndrome?\na Heart rate and pressure targets in dissection\nb Drug order, and the drug never given first\nc Type A against type B, and when type B needs a stent\nd Blunt aortic injury: site, chest film, targets, repair\ne Size thresholds for elective repair",
+     "a": "a Aim for a heart rate under **60** and a systolic pressure of **100 to 120 mmHg** within minutes. Treat the pain with an opioid.\nb Start an **esmolol** infusion first. If the pressure stays high once the rate is controlled, add **nitroprusside or nicardipine**. Never give a vasodilator alone or first, because reflex tachycardia increases the force on the wall. Hydralazine does this most.\nc Type A needs **emergency surgery**. Uncomplicated type B is treated with **drugs alone**. Type B with malperfusion, rupture or pain and pressure that cannot be controlled needs **endovascular stenting (TEVAR)**.\nd The aorta tears at the **isthmus**, just beyond the left subclavian artery. The chest film shows a wide mediastinum, a left haemothorax, the trachea pushed to the right and the **left** main bronchus pushed down. CT angiography confirms it. Give **esmolol** to a systolic pressure **under 100** and a heart rate **under 100**. An intimal tear (grade I) is treated with drugs alone; a false aneurysm or rupture needs TEVAR.\ne In Marfan syndrome, repair the ascending aorta electively at **5.0 cm**, or at **4.5 cm** with a family history of dissection or fast growth. Without Marfan syndrome the usual threshold is **5.5 cm**.",
+     "why": "The Marfan aortic wall is weak, so it dissects at a smaller size, and a stable 5.0 cm aorta is already at the operating threshold.",
+     "trap": {
+      "text": "After esmolol in type B dissection, hydralazine is wrong because it causes reflex tachycardia; add nitroprusside. In blunt aortic injury, nicardipine to under 120 is the borrowed dissection rule; the answer is esmolol to under 100. In Marfan syndrome a stable 5.0 cm aorta is repaired, not watched.",
+      "from": "DocT All India Mock 3 (2026) Q24 · Naven picked hydralazine; All India Mock 2 (2026) Q132 · Naven picked nicardipine, SBP under 120; All India Mock 3 (2026) Q25 · Naven picked annual surveillance"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Hypertensive emergencies",
+   "cards": [
+    {
+     "id": "C6-03a",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Hypertensive emergencies by condition",
+     "count": 7,
+     "anchor": "Lower the mean pressure by about a quarter in the first hour, unless the organ at risk sets its own number: faster and lower for the aorta and the lungs, gentler for the brain.",
+     "q": "For each hypertensive emergency, what is the target, the first drug and the drug to avoid?\na No special organ rule (encephalopathy)\nb Aortic dissection\nc Intracerebral haemorrhage\nd Ischaemic stroke\ne Pulmonary oedema or LV failure\nf Severe pre-eclampsia\ng Catecholamine excess",
+     "a": {
+      "cols": [
+       "",
+       "Target",
+       "First drug",
+       "Avoid"
+      ],
+      "same": "Each is a hypertensive emergency: a severe pressure, usually above 180/120, with acute organ damage, treated with a titratable intravenous drug.",
+      "rows": [
+       [
+        "a No special organ rule (encephalopathy)",
+        "Lower MAP by **20–25%** in the first hour",
+        "Labetalol or nicardipine",
+        "Normal pressure within hours"
+       ],
+       [
+        "b Aortic dissection",
+        "SBP **100–120** and heart rate under **60**, within minutes",
+        "Esmolol, then nitroprusside or nicardipine",
+        "A vasodilator alone; hydralazine"
+       ],
+       [
+        "c Intracerebral haemorrhage",
+        "SBP about **140** (130–150)",
+        "Labetalol or **nicardipine**",
+        "Nitroglycerin and nitroprusside: they raise ICP"
+       ],
+       [
+        "d Ischaemic stroke",
+        "Under **185/110** before lysis and 180/105 after; with no lysis, treat only above **220/120**",
+        "Labetalol or nicardipine",
+        "Lowering it further"
+       ],
+       [
+        "e Pulmonary oedema or LV failure",
+        "Rapid fall in afterload",
+        "**Nitroglycerin**, with a loop diuretic",
+        "Beta-blockers"
+       ],
+       [
+        "f Severe pre-eclampsia",
+        "Under **160/110**, within 30–60 minutes",
+        "IV labetalol, oral nifedipine or IV hydralazine",
+        "ACE inhibitors; nitroprusside"
+       ],
+       [
+        "g Catecholamine excess: phaeochromocytoma, cocaine, amphetamine, MAOI with tyramine",
+        "Lower MAP by 20–25% in the first hour",
+        "**Phentolamine**; a benzodiazepine first for stimulants; nitroprusside is safe in cocaine",
+        "A beta-blocker first, including labetalol"
+       ]
+      ]
+     },
+     "why": "Nitroglycerin and nitroprusside dilate cerebral vessels, so cerebral blood volume and ICP rise; nicardipine lowers the pressure without doing this.",
+     "trap": {
+      "text": "For blood pressure control in intracerebral haemorrhage when a beta-blocker is not enough, a nitroglycerin infusion is wrong because it raises ICP. The answer is IV nicardipine.",
+      "from": "DocT All India Mock 3 (2026) Q60 · Naven picked nitroglycerin infusion"
+     },
+     "plus": false
+    },
+    {
+     "id": "C6-03b",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Emergency antihypertensives: doses, poisons, order",
+     "count": 6,
+     "anchor": "Each vasodilator has one poison to remember, and in every catecholamine state the alpha receptor is blocked before the beta receptor.",
+     "q": "What must you know about the drugs used in hypertensive emergencies?\na Nitroglycerin: starting dose, best use and harms\nb Nitroprusside: its poison, the test and the antidote\nc The alternative in renal failure\nd Phaeochromocytoma: the order of drugs\ne Clonidine withdrawal\nf Acute severe hypertension in pregnancy",
+     "a": "a Start nitroglycerin at **5 micrograms per minute** and increase by 5 every 3 to 5 minutes. It dilates veins more than arteries, so it suits pulmonary oedema. A long infusion causes headache, tolerance, methaemoglobinaemia and **propylene glycol toxicity** with lactic acidosis and delirium. It does not cause cyanide toxicity.\nb Nitroprusside releases **cyanide**, which the body clears as thiocyanate. High doses, more than two days or renal failure bring confusion and lactic acidosis. DocT confirms it with a **thiocyanate level**. Treat with **sodium thiosulfate**, not cyanocobalamin.\nc **Fenoldopam** is a dopamine-1 agonist. It has no toxic metabolite and it increases renal blood flow.\nd Block alpha first: IV **phentolamine** in a crisis, or oral phenoxybenzamine before surgery. If the pressure is still high, add a **calcium channel blocker**. A beta-blocker comes only after alpha-blockade. Labetalol is not a safe first drug, because its beta effect is the stronger one.\ne Stopping clonidine suddenly causes a rebound surge. The treatment is to **restart clonidine**.\nf The first-line drugs are **IV labetalol, oral nifedipine and IV hydralazine**. Methyldopa is too slow and is only for chronic use. In **asthma** avoid labetalol and give nifedipine. With bradycardia give **hydralazine**. ACE inhibitors are contraindicated.",
+     "why": "A beta-blocker given first removes beta-2 vasodilatation and leaves alpha vasoconstriction unopposed, so the pressure rises further.",
+     "trap": {
+      "text": "When hypertension persists in phaeochromocytoma despite alpha-blockade, a beta-blocker before alpha-blockade is the wrong option. The adjunct to add is a calcium channel blocker.",
+      "from": "DocT GT8 Q148 · HT picked B (beta-blocker before alpha-blockade)"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Valves and the rest",
+   "cards": [
+    {
+     "id": "C6-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Valve lesions in the ICU",
+     "count": 5,
+     "anchor": "A narrowed valve wants a slow, full heart in sinus rhythm, and a leaking valve wants a faster heart with a low afterload so that blood goes forward.",
+     "q": "How do you handle each valve problem in the ICU?\na Aortic stenosis: what it needs, and when to replace the valve\nb Mitral stenosis: sign of severity, presenting symptom\nc Acute aortic and mitral regurgitation: drug and balloon pump\nd Tricuspid regurgitation in a person who injects drugs\ne Endocarditis: when to do TEE, when to operate",
+     "a": "a The thick, stiff ventricle needs a full preload, a slow rate and sinus rhythm. New AF causes sudden pulmonary oedema because **atrial systole is lost**. Severe stenosis, with an area under **1.0 cm²**, needs **valve replacement** once there are symptoms, including symptoms on an exercise test. This holds when the gradient is low because the stroke volume is low. Balloon valvuloplasty is only a bridge.\nb A **short interval between A2 and the opening snap means severe stenosis**, because a high left atrial pressure opens the valve early. Mitral stenosis is the valve lesion that presents with **haemoptysis**. Keep the heart rate slow.\nc Acute aortic regurgitation with pulmonary oedema is treated with **nitroprusside** to lower afterload while awaiting urgent surgery. A balloon pump is **contraindicated in aortic regurgitation** but it helps acute mitral regurgitation.\nd Fever with tricuspid regurgitation in a person who injects drugs is **infective endocarditis**. The signs are large CV waves, a pulsatile liver and a murmur that is louder on inspiration.\ne Do **TEE** when the transthoracic echo is not diagnostic, above all with a **prosthetic valve**. Operate urgently for heart failure or uncontrolled infection: an **abscess, new heart block** or fever that persists on antibiotics.",
+     "why": "The stiff ventricle in aortic stenosis fills late, from the atrial contraction, so losing that contraction in fast AF drops the output and backs blood into the lungs within hours.",
+     "trap": {
+      "text": "In aortic stenosis with new fast AF and pulmonary oedema, acute coronary thrombosis is wrong; the mechanism is loss of atrial systole. In a febrile person who injects drugs, pulmonary hypertension is the wrong cause of tricuspid regurgitation; it is infective endocarditis.",
+      "from": "DocT GT8 Q16 · Naven picked acute coronary thrombosis; All India Mock 3 (2026) Q149 · Naven picked pulmonary hypertension"
+     },
+     "plus": false
+    },
+    {
+     "id": "C6-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Right heart, transplant and cardiac surgery",
+     "count": 6,
+     "anchor": "Most of this card is a right ventricle facing a high pulmonary resistance: lower the resistance, keep the pressure up and never overfill it.",
+     "q": "What else is tested in cardiac intensive care?\na Pulmonary arterial hypertension: definition and clues\nb Right ventricular failure: what worsens it, what treats it\nc Portopulmonary against hepatopulmonary\nd Heart transplant: graft dysfunction and early shock\ne After cardiac surgery: low output and bleeding\nf The heart defect in Down syndrome",
+     "a": "a Mean pulmonary artery pressure is above **20 mmHg** with a wedge of **15 or less**. DocT's answer is above 25; current guidance is above 20. Exertional breathlessness is the commonest symptom. A loud P2 with Raynaud phenomenon suggests it.\nb Positive-pressure ventilation and high PEEP compress alveolar vessels and raise right ventricular afterload. After cardiac surgery, do not load fluid; give **inhaled nitric oxide**, which lowers pulmonary resistance without lowering systemic pressure.\nc Portopulmonary hypertension is **pulmonary arterial remodelling**: the pressure and resistance are high with a normal wedge. Hepatopulmonary syndrome is **vessel dilatation** with hypoxaemia, and bubbles reach the left atrium after **3 to 6 beats**.\nd Primary graft dysfunction is low output in the first **24 hours** despite full filling. Filling is adequate when the **CVP is above 15** or the wedge is above **20 mmHg**. Tamponade and pulmonary hypertension also cause early shock. T-cell rejection comes weeks later.\ne For low output after bypass surgery, optimise preload and afterload, correct electrolytes and then add an inotrope. For bleeding, send **TEG or ROTEM**: a low maximum amplitude with a normal R time means **platelets**.\nf The commonest defect in Down syndrome is the **atrioventricular septal defect (AV canal)**, and a ventricular septal defect is next.",
+     "why": "Graft dysfunction is only diagnosed once low filling is excluded, so the filling pressures must be clearly high, not just normal: CVP above 15, wedge above 20.",
+     "trap": {
+      "text": "For primary graft dysfunction, a wedge above 12 is wrong because that is a normal filling pressure; the answer is CVP above 15 (or wedge above 20). For portopulmonary hypertension, intrapulmonary dilatation is wrong because that is hepatopulmonary syndrome; the answer is pulmonary arterial remodelling.",
+      "from": "DocT All India Mock 2 (2026) Q59 · Naven picked PAoP above 12; All India Mock 2 (2026) Q100 · Naven picked intrapulmonary vascular dilatation"
+     },
+     "plus": true
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS326459": "C6-01a",
+  "TS347002": "C6-01a",
+  "TS300886": "C6-01a",
+  "TS322299": "C6-01a",
+  "TS411694": "C6-01a",
+  "TS334081": "C6-01a",
+  "TS384775": "C6-01a",
+  "TS426076": "C6-01a",
+  "TS424298": "C6-01a",
+  "TS436452": "C6-01a",
+  "TS445808": "C6-01a",
+  "TS262501": "C6-01a",
+  "TS270338": "C6-01a",
+  "DT1334700": "C6-01a",
+  "TS326421": "C6-01b",
+  "TS326535": "C6-01b",
+  "TS347008": "C6-01b",
+  "TS426451": "C6-01b",
+  "C050": "C6-02a",
+  "LB603596": "C6-02a",
+  "TS322345": "C6-02a",
+  "TS322357": "C6-02a",
+  "TS262446": "C6-02a",
+  "TS270344": "C6-02a",
+  "DT1334839": "C6-02a",
+  "DT1334840": "C6-02a",
+  "TS326400": "C6-02b",
+  "TS347038": "C6-02b",
+  "TS480339": "C6-02b",
+  "LB603597": "C6-02b",
+  "LB603598": "C6-02b",
+  "TS310833": "C6-02b",
+  "TS317906": "C6-02b",
+  "TS262502": "C6-02b",
+  "TS384767": "C6-02b",
+  "TS326393": "C6-03a",
+  "B010": "C6-03a",
+  "DT1334827": "C6-03a",
+  "DT1334828": "C6-03a",
+  "TS322221": "C6-03a",
+  "DT1335454": "C6-03a",
+  "TS426022": "C6-03a",
+  "TS480375": "C6-03a",
+  "TS326472": "C6-03a",
+  "TS326434": "C6-03b",
+  "TS346987": "C6-03b",
+  "TS384973": "C6-03b",
+  "TS454520": "C6-03b",
+  "TS469598": "C6-03b",
+  "TS326439": "C6-03b",
+  "TS326491": "C6-03b",
+  "TS298357": "C6-03b",
+  "A048": "C6-03b",
+  "TS310879": "C6-03b",
+  "TS262476": "C6-03b",
+  "TS300931": "C6-03b",
+  "TS310853": "C6-03b",
+  "TS369093": "C6-03b",
+  "TS310906": "C6-03b",
+  "TS262556": "C6-03b",
+  "DT1335473": "C6-03b",
+  "TS369120": "C6-03b",
+  "TS270303": "C6-03b",
+  "TS347029": "C6-04",
+  "TS300906": "C6-04",
+  "TS340702": "C6-04",
+  "TS334109": "C6-04",
+  "TS470204": "C6-04",
+  "C048": "C6-04",
+  "TS262469": "C6-04",
+  "TS270345": "C6-04",
+  "C049": "C6-04",
+  "B026": "C6-04",
+  "TS454550": "C6-04",
+  "TS326389": "C6-05",
+  "TS326517": "C6-05",
+  "TS480480": "C6-05",
+  "TS480476": "C6-05",
+  "DT1335085": "C6-05",
+  "DT1335089": "C6-05",
+  "TS310860": "C6-05",
+  "TS322264": "C6-05",
+  "TS322319": "C6-05",
+  "TS334110": "C6-05",
+  "TS334201": "C6-05",
+  "TS384915": "C6-05",
+  "TS436667": "C6-05",
+  "TS262485": "C6-05",
+  "TS298313": "C6-05",
+  "TS262538": "C6-05",
+  "TS298363": "cut",
+  "TS334096": "cut",
+  "TS270408": "cut",
+  "TS270341": "cut",
+  "TS326522": "cut",
+  "TS317839": "cut",
+  "TS322332": "cut",
+  "TS298238": "cut",
+  "TS300951": "cut",
+  "TS262462": "cut",
+  "TS262461": "cut",
+  "TS262537": "cut"
+ },
+ "real_coverage": {
+  "2024 M3-Q1": "C6-01a",
+  "2024 M3-Q2": "C6-01b",
+  "2025 M3-Q19": "C6-01a",
+  "2024 M3-Q14": "C6-03b",
+  "2024 M3-Q18": "C6-05"
+ },
+ "cut": [
+  "TS298363: Acute pericarditis is treated first with an NSAID, ibuprofen 600 mg three times a day, with colchicine added; steroids are not first-line.",
+  "TS334096: Fibrinous pericarditis is the acute type; adhesive, constrictive and effusive-constrictive are chronic types.",
+  "TS270408: The commonest cause of acute pericarditis is a viral infection (or idiopathic), even in a patient with renal failure.",
+  "TS270341: On echo the true lumen expands in systole and its colour flow is in phase with the heartbeat; cobwebs mark the false lumen, which is the larger one in the descending aorta.",
+  "TS326522: Malignant hypertension is endothelial injury with loss of nitric oxide, giving fibrinoid necrosis of arterioles and an activated renin-angiotensin system.",
+  "TS317839: Scleroderma renal crisis (severe hypertension and acute kidney injury after high-dose steroids) is treated with an ACE inhibitor such as captopril, even with a high creatinine.",
+  "TS322332: Echo is needed for a holosystolic, late systolic, diastolic or grade 3 or louder murmur; a soft mid-systolic murmur without symptoms does not need it.",
+  "TS298238: pH-stat keeps PaCO2 at 40 mmHg at the patient's actual temperature by adding CO2, so cerebral blood flow rises; alpha-stat does not correct for temperature.",
+  "TS300951: Idiopathic pulmonary arterial hypertension on IV epoprostenol is given long-term anticoagulation, because of the risk of catheter thrombosis.",
+  "TS262462: Eisenmenger syndrome is treated with a pulmonary vasodilator such as bosentan, an endothelin receptor antagonist.",
+  "TS262461: Venous air reaches the arteries only through a right-to-left shunt (Fallot, Eisenmenger, tricuspid atresia); a PDA shunts left to right, so it carries the least risk of arterial air embolism.",
+  "TS262537: Bradycardia just after heart transplant is sinus node dysfunction from surgical trauma; it is usually temporary and is managed with atrial pacing."
+ ],
+ "notes": "Splits (brief allows a split rather than compression): C6-01 into C6-01a (tamponade at the bedside, qa) and C6-01b (three-way compare); C6-02 into C6-02a (classify and confirm) and C6-02b (treatment, blunt aortic injury, Marfan); C6-03 into C6-03a (table by condition) and C6-03b (drug doses, toxicities, phaeochromocytoma order, pregnancy). C6-04 and C6-05 are single cards; C6-05 has plus true. Keys overruled or qualified: (1) DT1334840 keys TEE as the preferred test for suspected dissection; card C6-02a states 2024 ESC guidance, CT angiography first when stable and TEE at the bedside when too unstable to move (TS262446 in the same cluster keys CT). (2) TS322264 keys mean PAP above 25 mmHg for pulmonary arterial hypertension; card C6-05 gives the current ESC 2022 definition, above 20 mmHg, and names the older key. (3) TS411694 keys urgent pericardiocentesis as definitive management of tamponade after a gunshot wound; the card keeps pericardiocentesis as the answer and adds that penetrating trauma with collapse goes to thoracotomy (ATLS treats the needle as a bridge). Keys kept although guidance is looser: blunt aortic injury esmolol with SBP under 100 and heart rate under 100 (ATLS 11, DocT key); dissection chronicity uses the ESC classes (acute up to 14 days, subacute 15 to 90 days, chronic beyond 90), which is DocT's key and differs from the old Marrow card's IRAD classes (7 and 30 days); esmolol then vasodilator is keyed over labetalol alone, although labetalol is acceptable in guidelines; cocaine keyed to nitroprusside and methamphetamine and tyramine crisis to phentolamine, both placed in row g of C6-03a; DT1335473 thiocyanate level kept as DocT's confirming test. Assumptions: real item 2025 M3-Q19 is read as 'after arrest, CVP equal to arterial diastolic pressure means obstruction, tamponade or massive PE' and sits in C6-01a part d. The section task lists 'CVP x present, y absent' as real; it is not in this folder's real_neet.json but is on C6-01a part d and C6-01b row b. The ischaemic stroke row in C6-03a comes from the deck plan and guidelines; no library question in this cluster tests it. Traps: C6-01a uses a low-cohort question (37%) with no option split quoted; C6-02b, C6-04 and C6-05 each carry more than one real loss in a single trap object. HT's wrong guesses on B026 (TEE for prosthetic valve) and C048 (short A2 to opening snap) are covered in C6-04 parts e and b but not in its trap text. GT9 Q90 and the HT results for B026 and C048 do not record which option was picked."
+}
