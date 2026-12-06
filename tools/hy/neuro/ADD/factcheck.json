@@ -1,0 +1,69 @@
+{
+ "verdict": "pass_with_fixes",
+ "fixes": [
+  {
+   "card": "AD-02",
+   "field": "a",
+   "find": "Rhythmic activity at **2.5 Hz or slower** counts only with",
+   "replace": "Epileptiform discharges **faster than 2.5 Hz** count on their own. Discharges at **2.5 Hz or slower**, or rhythmic delta/theta activity faster than 0.5 Hz, count only with",
+   "severity": "major",
+   "source": "Salzburg consensus criteria for NCSE (Beniczky 2013; Leitinger 2015/2016)",
+   "reason": "The 2.5 Hz cut-off belongs to epileptiform discharges, not to rhythmic activity; rhythmic delta/theta qualifies at >0.5 Hz (theta is faster than 2.5 Hz). The draft also omitted that discharges >2.5 Hz qualify without any secondary criterion. Keyed option of AIM2#94 (typical spatiotemporal evolution) is unchanged."
+  },
+  {
+   "card": "AD-02",
+   "field": "a",
+   "find": "or improvement after an IV antiseizure drug (Salzburg criteria)",
+   "replace": "or EEG **and** clinical improvement after an IV antiseizure drug (Salzburg criteria for non-convulsive status epilepticus). EEG improvement alone is only 'possible'",
+   "severity": "minor",
+   "source": "Salzburg criteria (Leitinger 2015)",
+   "reason": "Criterion requires both EEG and clinical improvement; EEG-only response = possible NCSE. Also names what Salzburg criteria are for."
+  },
+  {
+   "card": "AD-02",
+   "field": "why",
+   "find": "but only briefly",
+   "replace": "but only for hours, until CSF bicarbonate re-buffers the pH",
+   "severity": "minor",
+   "source": "Standard cerebrovascular physiology (Brain Trauma Foundation hyperventilation guidance; Miller's Anesthesia)",
+   "reason": "'Briefly' was asserted without the reason; effect wanes over roughly 6-24 h as perivascular pH normalises."
+  },
+  {
+   "card": "AD-01",
+   "field": "a",
+   "find": "**NIHSS ≥10** and **PC-ASPECTS ≥6**.",
+   "replace": "**NIHSS ≥10** (stroke severity score) and **PC-ASPECTS ≥6** (posterior-circulation imaging score out of 10; higher means less established infarct). With NIHSS 6–9 the benefit is not established.",
+   "severity": "minor",
+   "source": "2026 AHA/ASA early management of AIS guideline; ATTENTION and BAOCHE trials (NEJM 2022)",
+   "reason": "Criteria confirmed (mRS 0-1, NIHSS >=10, PC-ASPECTS >=6, within 24 h). PC-ASPECTS was used unexplained; the NIHSS 6-9 boundary is the obvious distractor."
+  },
+  {
+   "card": "AD-01",
+   "field": "trap.text",
+   "find": "It reverses bleeding; it does not make lysis safe.",
+   "replace": "It reverses the drug in life-threatening bleeding; giving it to permit lysis is not recommended.",
+   "severity": "minor",
+   "source": "ANNEXA-4 / andexanet labelling; AHA/ASA AIS guideline",
+   "reason": "Andexanet reverses factor Xa inhibition, not bleeding itself; wording tightened."
+  },
+  {
+   "card": "AD-03",
+   "field": "a",
+   "find": "Send **urine antigen**;",
+   "replace": "Send **urine antigen** (detects only L. pneumophila serogroup 1, so add sputum PCR or culture);",
+   "severity": "minor",
+   "source": "ATS/IDSA CAP guideline 2019; CDC Legionella diagnostics",
+   "reason": "Urine antigen misses non-serogroup-1 disease; a negative test does not exclude Legionella. Frequently tested."
+  },
+  {
+   "card": "AD-03",
+   "field": "a",
+   "find": "**azithromycin or a respiratory quinolone**",
+   "replace": "**azithromycin or levofloxacin**",
+   "severity": "minor",
+   "source": "ATS/IDSA CAP guideline 2019",
+   "reason": "'Respiratory quinolone' was an unexplained term; levofloxacin is the standard agent."
+  }
+ ],
+ "notes": "No statement contradicts a keyed option; all 8 source questions still resolve to their keys (106 B, 134 C, 95 C, 138 A, 94 A, 84 C, 85 B, AIM3#77 B). No mnemonics found. Verified as written: basilar EVT criteria (2026 AHA/ASA: within 24 h, mRS 0-1, NIHSS >=10, PC-ASPECTS >=6; confirmed online); tirofiban before EVT no 90-day benefit (RESCUE BT, JAMA 2022); CBF 3-4%/mmHg over about 20-80 mmHg and the 15-20% arithmetic (textbooks quote 2-4%; card matches the key); microdialysis flow path (perfusate down outer channel, dialysate back up inner/central tube); SAH troponin as stress cardiomyopathy. Not changed but worth knowing: (1) DOAC rule: 2019 AHA/ASA allows lysis if no dose for >48 h or if appropriate drug-specific tests are normal; I could not retrieve the exact 2026 wording on anti-Xa, so the card rests on the 2019 text plus the mock key. (2) Neurogenic pulmonary oedema: 24-48 h follows the mock explanation; most reviews say 48-72 h. 'Early diuretics' is the keyed answer, but in practice care is mainly supportive (ventilation, ICP control) with cautious diuresis keeping euvolaemia; the trap already says this. (3) AD-01 trap names andexanet as the lure, but the recorded wrong pick for AIM2#106 was D (tenecteplase); AD-03 trap is from Mock 3 while the section title says Mock 2. Editorial, not factual."
+}

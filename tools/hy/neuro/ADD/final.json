@@ -1,0 +1,86 @@
+{
+ "section": {
+  "code": "N9",
+  "title": "Add-ons from the 6 Dec mocks",
+  "short": "Add-ons (Mock 2)",
+  "why_here": "All India Mock 2 (6 Dec) was the first paper the decks were not built from. They held 19 of its 26 neuro and infection questions and half-held 5 more. These three cards carry the 8 facts that were missing. Six had never been asked in the 3,300-question library or either real paper; two were waiting on the cut lists for exactly this.",
+  "inside": [
+   "Stroke reperfusion: three new rules",
+   "Neuromonitoring: a number, a rule, a catheter",
+   "Two late arrivals"
+  ],
+  "facts_line": "8 facts from a fresh paper · 3 cards · add after neuro section 8"
+ },
+ "blocks": [
+  {
+   "title": "Add-ons from the 6 Dec mocks",
+   "cards": [
+    {
+     "id": "AD-01",
+     "type": "qa",
+     "verb": "DECIDE",
+     "title": "Stroke reperfusion: three new rules",
+     "q": "Acute ischaemic stroke: what decides each case?\na On apixaban, arriving inside the lysis window\nb Basilar artery occlusion at 8 hours\nc IV tirofiban before thrombectomy",
+     "a": [
+      "a Normal PT and aPTT do **not** clear a recent DOAC dose (within 48 h). Get a **calibrated, drug-specific anti-Xa level**; lyse only if it is below the assay's threshold. A blocked large vessel still goes to **thrombectomy**.",
+      "b Thrombectomy up to **24 h** if previously independent (mRS 0–1), **NIHSS ≥10** (stroke severity score) and **PC-ASPECTS ≥6** (posterior-circulation imaging score out of 10; higher means less established infarct). With NIHSS 6–9 the benefit is not established.",
+      "c **No benefit** to 90-day outcome (RESCUE BT); not given routinely."
+     ],
+     "why": "Each answer turns on measured data, not the clock alone: is the drug still acting, is there brainstem left to save, does extra platelet block help.",
+     "trap": {
+      "text": "Apixaban 3 h ago, coagulation tests normal. Naven picked **substitute tenecteplase**: changing the clot-buster does not remove the DOAC's bleeding risk. **Andexanet** is the other lure: it reverses the drug in life-threatening bleeding, and giving it to permit lysis is not recommended. Answer: **calibrated anti-Xa level**.",
+      "from": "DocT All India Mock 2 (2026) · Naven wrong"
+     },
+     "plus": false
+    },
+    {
+     "id": "AD-02",
+     "type": "qa",
+     "verb": "RECALL",
+     "title": "Neuromonitoring: a number, a rule, a catheter",
+     "q": "Neuromonitoring:\na How much does cerebral blood flow change with PaCO₂?\nb When does slow rhythmic EEG activity count as a seizure?\nc Which way does fluid run in a microdialysis catheter?",
+     "a": [
+      "a About **3–4% per 1 mmHg** of PaCO₂ (within roughly 20–80 mmHg), within seconds. PaCO₂ 40 → 45 raises flow about **15–20%**; 40 → 35 lowers it about as much.",
+      "b Epileptiform discharges **faster than 2.5 Hz** count on their own. Discharges at **2.5 Hz or slower**, or rhythmic delta/theta activity faster than 0.5 Hz, count only with **typical evolution** (frequency, voltage or location changing, then stopping), or with subtle clinical signs, or EEG **and** clinical improvement after an IV antiseizure drug (Salzburg criteria for non-convulsive status epilepticus). EEG improvement alone is only 'possible'. Static rhythmic delta alone is not a seizure.",
+      "c Perfusate runs **down the outer channel** to the membrane at the tip, exchanges with brain fluid, and returns **up the central channel** as dialysate."
+     ],
+     "why": "CO₂ acidifies the fluid around brain arterioles and relaxes them, which is why hyperventilation lowers ICP fast but only for hours, until CSF bicarbonate re-buffers the pH.",
+     "trap": {
+      "text": "PaCO₂ 40 → 45: **3–4%** is the lure, but that is per mmHg. Multiply by the 5 mmHg rise: **15–20%**.",
+      "from": "DocT All India Mock 2 (2026) · Naven wrong"
+     },
+     "plus": false
+    },
+    {
+     "id": "AD-03",
+     "type": "qa",
+     "verb": "RECOGNISE",
+     "title": "Two late arrivals",
+     "q": "Name it and treat it:\na High-grade SAH, sudden severe hypoxaemia and bilateral infiltrates within hours\nb Severe pneumonia with confusion and acute kidney injury",
+     "a": [
+      "a **Neurogenic pulmonary oedema**: the sympathetic surge floods the lungs. Oxygen, ventilation with PEEP and **early diuretics**; it usually clears within **2–3 days**. A raised troponin here is stress, not a coronary event.",
+      "b Think **Legionella** (often low sodium and diarrhoea too). Send **urine antigen** (detects only L. pneumophila serogroup 1, so add sputum PCR or culture); treat with **azithromycin or levofloxacin**."
+     ],
+     "why": "Both are told apart by signs outside the lung: a brain storm behind one, a bug that also hits brain and kidney behind the other.",
+     "trap": {
+      "text": "SAH with flooded lungs: **aggressive fluids** tempts because SAH needs euvolaemia. Keep euvolaemia, but treat the oedema with diuretics.",
+      "from": "DocT All India Mock 3 (2026) · HT left blank"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "AIM2#106": "AD-01",
+  "AIM2#134": "AD-01",
+  "AIM2#95": "AD-01",
+  "AIM2#138": "AD-02",
+  "AIM2#94": "AD-02",
+  "AIM2#84": "AD-02",
+  "AIM3#77": "AD-03",
+  "AIM2#85": "AD-03"
+ },
+ "cut": [],
+ "notes": "Written from the mock explanations; fact-check pending."
+}
