@@ -1,0 +1,68 @@
+{
+ "fixes": [
+  {
+   "card": "R2-04",
+   "field": "a",
+   "find": "The costs are **auto-PEEP and less venous return**.",
+   "replace": "The costs are **auto-PEEP, less venous return and the need for deep sedation**.",
+   "severity": "lost_fact",
+   "reason": "Pre-rewrite listed three costs of inverse ratio ventilation; deep sedation was dropped and the front still implies a list."
+  },
+  {
+   "card": "R2-04",
+   "field": "a",
+   "find": "- The **OSCAR** trial showed **no benefit**.",
+   "replace": "- The **OSCAR** trial showed **no benefit**; the OSCILLATE trial showed **harm**.",
+   "severity": "lost_fact",
+   "reason": "OSCILLATE harm was dropped; real-NEET HFOV trial fact."
+  },
+  {
+   "card": "R2-04",
+   "field": "q",
+   "find": "f HFOV: the settings, gas transport and the trial result",
+   "replace": "f HFOV: the settings, gas transport and the two trial results",
+   "severity": "lost_fact",
+   "reason": "Front must ask for both trials (OSCAR and OSCILLATE)."
+  },
+  {
+   "card": "R2-04",
+   "field": "a",
+   "find": "It weans itself, so it needs",
+   "replace": "It works in passive patients and weans itself, so it needs",
+   "severity": "lost_fact",
+   "reason": "'Works in passive patients' dropped from ASV advantages (3 advantages originally)."
+  },
+  {
+   "card": "R2-07",
+   "field": "a",
+   "find": "- A **rising baseline** means rebreathing.",
+   "replace": "- **Cardiogenic oscillations** are small ripples from the heartbeat.\", \"- A **rising baseline** means rebreathing.",
+   "severity": "lost_fact",
+   "reason": "Cardiogenic oscillations (one of five abnormal traces) was dropped."
+  },
+  {
+   "card": "R2-07",
+   "field": "a",
+   "find": "b Four traces are abnormal.",
+   "replace": "b Five traces are abnormal.",
+   "severity": "lost_fact",
+   "reason": "Count must match after restoring cardiogenic oscillations."
+  },
+  {
+   "card": "R2-07",
+   "field": "q",
+   "find": "The abnormal traces and their meanings (4)",
+   "replace": "The abnormal traces and their meanings (5)",
+   "severity": "lost_fact",
+   "reason": "Count must match after restoring cardiogenic oscillations."
+  },
+  {
+   "card": "R2-07",
+   "field": "a",
+   "find": "- It rises with hypoventilation or return of spontaneous circulation (ROSC).",
+   "replace": "- It rises with hypoventilation, fever or return of spontaneous circulation (ROSC).",
+   "severity": "lost_fact",
+   "reason": "Fever dropped from the list of causes of a rise (three originally)."
+  }
+ ]
+}

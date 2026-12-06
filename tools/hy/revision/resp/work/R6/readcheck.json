@@ -1,0 +1,36 @@
+{
+ "fixes": [
+  {
+   "card": "R6-04",
+   "field": "a",
+   "find": "g The X-ray can be clear at first",
+   "replace": "g Give fluids carefully; colloid is no better than crystalloid. The X-ray can be clear at first",
+   "severity": "lost_fact",
+   "reason": "Pre-rewrite part g said careful fluids and that colloid is no better than crystalloid; the rewrite dropped it with no note."
+  },
+  {
+   "card": "R6-03",
+   "field": "a",
+   "find": "do not prevent re-expansion oedema, but **1.5 L** stays the usual ceiling per sitting.",
+   "replace": "do not prevent re-expansion oedema. The usual ceiling is still **1.5 L** per sitting.",
+   "severity": "unclear",
+   "reason": "The 'but' reads as if 1.5 L prevents the oedema."
+  },
+  {
+   "card": "R6-03",
+   "field": "a",
+   "find": "DocT's answer is a simple transudate; the sign only shows free flow.",
+   "replace": "DocT's key calls it a simple transudate, but the sign shows only free flow, not the fluid type.",
+   "severity": "unclear",
+   "reason": "'The sign' and 'answer' are ambiguous on a first read."
+  },
+  {
+   "card": "R6-06",
+   "field": "a",
+   "find": "Tachycardia is a **minor** Gurd criterion",
+   "replace": "Tachycardia counts only as a **minor** criterion in Gurd's criteria",
+   "severity": "unclear",
+   "reason": "Gurd is unexplained shorthand."
+  }
+ ]
+}

@@ -23,20 +23,31 @@
      "type": "qa",
      "verb": "RECALL ALL",
      "title": "Oxygen devices and HFNC",
-     "count": 23,
+     "count": 6,
      "anchor": "A device gives a reliable FiO2 only when its flow meets the patient's inspiratory flow, and gives pressure only when the circuit is nearly sealed.",
-     "q": "Say every number before you flip.\na Four devices: FiO2 and flow of each (4); simple-mask ceiling in the DocT key\nb PEEP: which of the four makes it, how much; which device of any kind gives the best\nc HFNC: flow, FiO2 range, four actions (4), what it does NOT change (tidal volume or rate?), first-choice indication\nd ROX index: formula, success cut-off, failure cut-offs at 2, 6, 12 h\ne PaCO2 rise on oxygen in COPD: three causes (3); the commonly blamed non-cause (CO2 production or drive?)\nf Obese supine, basal collapse: first move, angle, FRC gain; who needs HFNC instead",
+     "q": "What does each oxygen device deliver, and what does high-flow nasal oxygen (HFNC) add?\na The flow and FiO2 of the four devices (4)\nb Which device gives PEEP, and how much\nc What HFNC delivers and its actions (4)\nd The ROX index and its cut-offs\ne Why PaCO2 rises on oxygen in COPD (3)\nf The first move for basal collapse in an obese supine patient",
      "a": [
-      "a **Nasal cannula** 1–6 L/min: **0.24–0.44** (about **4% per litre**). **Simple (Hudson) mask** 5–10 L/min: **0.30–0.60** (DocT keys 'up to **65%**'). **Venturi**: **fixed** 0.24–0.60, set by the valve. **Non-rebreather** 10–15 L/min: **0.6–0.9**, the **highest of the masks**.",
-      "b **HFNC** only: about **3–5 cmH2O**, mouth closed (near 1 per 10 L/min). Non-rebreather, Venturi, Hudson: **none**. **Best** PEEP: **invasive ventilation** (sealed circuit).",
-      "c Up to **60 L/min**, FiO2 **0.21–1.0**, heated and humidified. **Washes out dead space**; **matches inspiratory flow**; **low PEEP**; humidity aids secretions and comfort. It does **not lower tidal volume** (the rate falls). First choice in hypoxaemia without hypercapnia, or when a mask is not tolerated.",
-      "d **ROX = (SpO2 ÷ FiO2) ÷ RR**. **≥4.88** at 2, 6 or 12 h predicts success. Failure: **<2.85** at 2 h, **<3.47** at 6 h, **<3.85** at 12 h.",
-      "e **V/Q mismatch** (oxygen releases hypoxic vasoconstriction; dead space rises), **Haldane effect** (oxygenated Hb carries less CO2), a small fall in drive. **Not** higher CO2 production.",
-      "f **Head up 30–45°**: FRC rises by up to **30%**, before PEEP or proning. Confused, mask-intolerant (e.g. elderly with rib fractures): **HFNC**."
+      "a Each device has its own range.",
+      "- Nasal cannula: **1–6 L/min** gives **0.24–0.44**, about **4% per litre**.",
+      "- Simple (Hudson) mask: **5–10 L/min** gives **0.30–0.60**. DocT's answer is 'up to **65%**'.",
+      "- Venturi mask: a **fixed** FiO2 of **0.24–0.60**, set by the valve.",
+      "- Non-rebreather: **10–15 L/min** gives **0.6–0.9**, the **highest of the masks**.",
+      "b Only **HFNC** gives PEEP, about **3–5 cmH2O** with the mouth closed. The masks give **none**. The best PEEP comes from **invasive ventilation**, because its circuit is sealed.",
+      "c HFNC gives heated, humidified gas at up to **60 L/min** with FiO2 **0.21–1.0**. It does **not lower tidal volume**; the rate falls. It is first choice in hypoxaemia without hypercapnia.",
+      "- It washes out dead space.",
+      "- It matches inspiratory flow.",
+      "- It gives a low PEEP.",
+      "- Humidity helps secretions and comfort.",
+      "d **ROX = (SpO2 ÷ FiO2) ÷ respiratory rate**. **≥4.88** at 2, 6 or 12 h predicts success. Failure is below **2.85** at 2 h, **3.47** at 6 h and **3.85** at 12 h.",
+      "e Three things raise PaCO2; higher CO2 production is **not** one.",
+      "- **V/Q mismatch**: oxygen releases hypoxic vasoconstriction, so dead space rises.",
+      "- **Haldane effect**: oxygenated haemoglobin carries less CO2.",
+      "- A small fall in respiratory drive.",
+      "f Raise the head to **30–45°** first. Functional residual capacity rises by up to **30%**. A confused, mask-intolerant patient (for example an elderly patient with rib fractures) needs **HFNC**."
      ],
      "why": "The non-rebreather tops the masks because its reservoir and one-way valves stop room air being drawn in; it still gives no PEEP.",
      "trap": {
-      "text": "Oxygen-induced hypercapnia: 'loss of hypoxic drive' is the old answer and only a minor part. DocT keys the Haldane effect as single best; choose 'worsened V/Q mismatch' when it is offered, as texts rank it first.",
+      "text": "'Loss of hypoxic drive' is the old answer for oxygen-induced hypercapnia, and it is only a minor part. DocT's answer is the Haldane effect as single best. Choose 'worsened V/Q mismatch' when it is offered, because textbooks rank it first.",
       "from": "DocT GT9 Q68 · HT lost it"
      },
      "plus": false
@@ -46,40 +57,40 @@
      "type": "ifthen",
      "verb": "RECALL ALL",
      "title": "NIV: where it helps and where it fails",
-     "count": 21,
+     "count": 6,
      "anchor": "NIV works where positive pressure reverses the problem (a tired pump or a wet heart) and fails where the lung itself is stiff and the drive is high.",
-     "q": "For each situation, say what to do and the numbers.\na COPD exacerbation: pH and PaCO2 window, mode, when NOT indicated, what predicts success and when\nb Cardiogenic pulmonary oedema: modes (2), drug, which pressure falls so afterload falls\nc Conditional uses (5); the catch for high-risk extubation\nd ILD exacerbation: verdict, why, DocT failure rate\ne De novo hypoxaemia or ARDS: when allowed (P/F), three failure signs with numbers, injury named by the VT sign\nf Neutropenic patient: what predicts NIV failure, and the DocT key",
+     "q": "Where does NIV help, where does it fail, and what do you do?\na COPD exacerbation: the pH and PaCO2 range, and the mode\nb Cardiogenic pulmonary oedema: modes, drug, why afterload falls\nc The conditional uses (5)\nd Interstitial lung disease: the verdict and why\ne New hypoxaemia or ARDS: when allowed, failure signs (3)\nf Neutropenia: what predicts NIV failure",
      "a": {
       "rows": [
        [
-        "a COPD, pH **7.25–7.35**, PaCO2 **>45**",
-        "**BiPAP first**; not if pH is normal. Better gas by **1–2 h** predicts success."
+        "a If COPD exacerbates with pH **7.25–7.35** and PaCO2 **above 45**",
+        "Then start **BiPAP** first. NIV is not indicated if the pH is normal. A better blood gas by **1–2 h** predicts success."
        ],
        [
-        "b Cardiogenic pulmonary oedema",
-        "**CPAP or BiPAP** plus **nitrates**. Higher intrathoracic pressure lowers LV **transmural pressure** (afterload) and venous return."
+        "b If the patient has cardiogenic pulmonary oedema",
+        "Then give **CPAP or BiPAP** plus **nitrates**. The higher intrathoracic pressure lowers LV **transmural pressure**, which is the afterload, and it lowers venous return."
        ],
        [
-        "c Conditional",
-        "Early **immunocompromised**; **post-operative**; **chest trauma**; **high-risk extubation** (preventive, not established failure); hypercapnic COPD weaned early to NIV."
+        "c If the use is conditional",
+        "Then NIV can help early in the **immunocompromised**, **after surgery**, in **chest trauma**, in **high-risk extubation** (as prevention, not for established failure), and in hypercapnic COPD weaned early onto NIV."
        ],
        [
-        "d **ILD exacerbation**",
-        "**Not useful**: stiff, non-recruitable lung; failure rate high (DocT quotes **>70%**)."
+        "d If **interstitial lung disease (ILD)** exacerbates",
+        "Then NIV is **not useful**, because the lung is stiff and cannot be recruited. The failure rate is high; DocT quotes **above 70%**."
        ],
        [
-        "e De novo hypoxaemia, ARDS",
-        "**Mild only** (P/F **>200**). Failing: P/F **<150**, VT **>9.5 mL/kg** (**P-SILI**), **HACOR >5** at 1 h; delay harms."
+        "e If hypoxaemia is new (de novo) or the patient has ARDS",
+        "Then use NIV in **mild** disease only, with P/F **above 200**. It is failing if P/F is **below 150**, VT is **above 9.5 mL/kg**, or the **HACOR score is above 5** at 1 h. The large VT causes patient self-inflicted lung injury (**P-SILI**), and delay harms."
        ],
        [
-        "f Neutropenic",
-        "**Severity of illness** (SOFA/APACHE; shock, ARDS). DocT keys **ECOG** status."
+        "f If the patient is neutropenic",
+        "Then **severity of illness** predicts NIV failure: the SOFA or APACHE score, shock, ARDS. DocT's answer is **ECOG** performance status."
        ]
       ]
      },
      "why": "In de novo hypoxaemia the mask hides a strong drive: pressure support plus effort gives large tidal volumes, so the lung is injured while the patient looks comfortable.",
      "trap": {
-      "text": "COPD with pH 7.28 and PaCO2 75 is NIV, not intubation: two DocT questions key NIV for this gas and one keys intubation. Intubate for pH below about 7.15, coma, arrest or failure on NIV.",
+      "text": "COPD with pH 7.28 and PaCO2 75 gets NIV, not intubation. Two DocT questions give NIV as the answer for this gas and one gives intubation. Intubate for a pH below about 7.15, coma, arrest or failure on NIV.",
       "from": "DocT COPD QBank (DT1334918) · 23% matched DocT's key (intubation); key overruled"
      },
      "plus": false
@@ -89,26 +100,38 @@
      "type": "ifthen",
      "verb": "RECALL ALL",
      "title": "NIV: when to stop, when not to start",
-     "count": 20,
+     "count": 6,
      "anchor": "NIV only buys time while the cause reverses: once the airway, the brain or the circulation cannot hold, it delays the tube that will be needed anyway.",
-     "q": "For each situation, say what to do and the numbers.\na Intubate: pH thresholds (2) and the real-stem value, clinical triggers (3), time to reassess\nb Contraindications: absolute (4), relative (4), as DocT classes them\nc One-word fix each: mouth leak (which mask), agitation (drug), nebuliser (what happens to NIV), low FRC or sleep apnoea (mode); what BiPAP adds to it",
+     "q": "When is NIV stopped or not started, and how are its problems fixed?\na The pH thresholds for intubation (2)\nb The clinical triggers for intubation (3)\nc The absolute contraindications (4)\nd The relative contraindications (4)\ne The fixes for mouth leak, agitation and a nebuliser dose\nf The mode for sleep apnoea, and what BiPAP adds",
      "a": {
       "rows": [
        [
-        "a Intubate",
-        "pH **<7.15** (real stem **6.9**), or <7.25 and worsening; somnolent; arrest; shock; no gain by **1–2 h**."
+        "a If the pH is low on NIV",
+        "Then intubate at pH **below 7.15**, or at pH below **7.25** and worsening. The real stem gave **6.9**."
        ],
        [
-        "b Contraindications",
-        "Absolute: **arrest, facial trauma or burns, fixed upper airway obstruction, vomiting**. Relative: **altered mental status**, unprotected airway, heavy secretions, shock."
+        "b If the patient is worsening clinically",
+        "Then intubate for somnolence, arrest or shock, or if there is no gain by **1–2 h**."
        ],
        [
-        "c Fixes",
-        "Nasal mask with mouth leak: **oronasal mask**. Sedation: **dexmedetomidine**. Nebuliser: **in-line, NIV stays on**. Low FRC or sleep apnoea: **CPAP** (BiPAP adds IPAP over EPAP for tidal volume)."
+        "c If a contraindication is absolute (as DocT classes them)",
+        "Then do not start NIV. The four are **arrest, facial trauma or burns, fixed upper airway obstruction and vomiting**."
+       ],
+       [
+        "d If a contraindication is relative",
+        "Then weigh the risk. The four are **altered mental status**, an unprotected airway, heavy secretions and shock."
+       ],
+       [
+        "e If there is a bedside problem",
+        "Then for mouth leak with a nasal mask, change to an **oronasal mask**. For agitation, sedate with **dexmedetomidine**. Give a nebuliser **in-line and keep NIV on**."
+       ],
+       [
+        "f If functional residual capacity is low, or the patient has sleep apnoea",
+        "Then use **CPAP**. BiPAP adds an inspiratory pressure (IPAP) over the expiratory pressure (EPAP) to give tidal volume."
        ]
       ]
      },
-     "why": "A failing patient on NIV looks better than he is; every hour of delay before intubation raises mortality.",
+     "why": "A failing patient on NIV looks better than he is, and every hour of delay before intubation raises mortality.",
      "trap": null,
      "plus": false
     }
@@ -122,22 +145,22 @@
      "type": "ladder",
      "verb": "RECALL ALL",
      "title": "Weaning ladder: readiness to extubation",
-     "count": 44,
+     "count": 6,
      "anchor": "Each rung asks one question in order: is the lung good enough, is the patient awake, can the pump carry the load alone, is the airway safe.",
-     "q": "Climb the six rungs; say every number before you flip.\na Readiness screen: cause, oxygenation numbers (4), circulation (vasopressor, systolic range, HR: 3), RASS range, patient signs (2)\nb Which setting comes down first and to what; which second\nc What is paired with the daily trial and its benefit; two old methods it is NOT\nd Trial: methods with settings (3), first choice and by whom, duration and when longer (2), what ATC does\ne Stop criteria (7) with thresholds; RSBI: formula, units, cut-off, how measured\nf Passed: extubation conditions (4), noradrenaline bar; failed: what and when to repeat; COPD now improved: first step; high-risk route",
+     "q": "What are the steps from readiness screen to extubation?\na The readiness screen: lung, circulation, patient\nb Which setting comes down first\nc What is paired with the daily breathing trial\nd The ways to run the trial (3) and its duration\ne When to stop the trial, and the rapid shallow breathing index\nf What to do after a pass, after a fail, for an improved COPD patient, and for a high-risk patient",
      "a": {
       "steps": [
-       "a **Screen daily.** Cause resolving; P/F **>150–200**; PEEP **≤5–8**; FiO2 **≤0.4–0.5**; SpO2 >90%. **No or minimal vasopressor**, systolic 90–160, HR ≤140. Awake or light sedation (**RASS −2 to 0**), triggers breaths, coughs.",
-       "b **FiO2 first** (to **0.4–0.5**), **then PEEP**.",
-       "c **Awakening trial paired with breathing trial** every day: shortens ventilation. Not gradual pressure-support weaning, not SIMV.",
-       "d **Trial:** **pressure support 5–8** (ATS/CHEST 2017 first choice), **T-piece**, or **CPAP 5**. **30 min** is as good as 120; up to **120 min** in COPD or high risk. **Automatic tube compensation** varies support with flow to cancel tube resistance.",
-       "e **Stop if:** RR **>35**; SpO2 **<90%**; HR **>140** or change **≥20%**; systolic **>180 or <90**; pH **<7.32** or PaCO2 up **>8**; agitation or sweating. **RSBI = RR ÷ VT in litres**; **<105** breaths/min/L passes; measure unassisted.",
-       "f **Passed:** extubate if awake, strong cough, few secretions and **off significant vasopressors** (noradrenaline 35 µg/min bars it). **Failed:** rest on a comfortable mode, find the cause, repeat in **24 h**. Intubated COPD now improved: **SBT first**, then extubate (high risk → straight to NIV)."
+       "a **Screen every day.** The cause is resolving, with P/F **above 150–200**, PEEP **≤5–8** and FiO2 **≤0.4–0.5**. SpO2 is **above 90%**. The patient needs **no or minimal vasopressor**, with systolic pressure **90–160** and heart rate **≤140**. The patient is awake or lightly sedated (**RASS −2 to 0**), triggers breaths and coughs.",
+       "b Bring **FiO2 down first**, to **0.4–0.5**, and **then PEEP**.",
+       "c Pair a daily **awakening trial with the breathing trial**; this shortens ventilation. It replaces gradual pressure-support weaning and SIMV, which are **not** the method.",
+       "d Run the trial on **pressure support 5–8** (the ATS/CHEST 2017 first choice), a **T-piece** or **CPAP 5**. **30 min** is as good as 120; allow up to **120 min** in COPD or high risk. **Automatic tube compensation** varies support with flow to cancel tube resistance.",
+       "e Stop if the respiratory rate is **above 35**, SpO2 **below 90%**, heart rate **above 140** or changed by **≥20%**, systolic pressure **above 180 or below 90**, pH **below 7.32**, PaCO2 up by **more than 8**, or the patient is agitated or sweating. The index (**RSBI**) is **respiratory rate ÷ VT in litres**; **below 105** breaths/min/L passes, measured unassisted.",
+       "f **After a pass**, extubate if the patient is awake, coughs strongly, has few secretions and is **off significant vasopressors**; noradrenaline at 35 µg/min bars it. **After a fail**, rest on a comfortable mode, find the cause and repeat in **24 h**. An intubated COPD patient who has improved gets a **spontaneous breathing trial (SBT) first**, then is extubated; a high-risk patient is extubated straight to NIV."
       ]
      },
      "why": "FiO2 falls first because high oxygen is toxic and causes absorption collapse, while PEEP is what keeps the lung open as oxygen comes down.",
      "trap": {
-      "text": "RSBI is RR ÷ VT in litres, not VT ÷ RR: 30 breaths at 0.3 L is 100. Below 105 passes (Yang and Tobin). The readiness numbers were also blank: P/F >150–200, PEEP ≤5–8, FiO2 ≤0.4–0.5.",
+      "text": "RSBI is respiratory rate ÷ VT in litres, not VT ÷ respiratory rate: 30 breaths at 0.3 L is 100. Below 105 passes (Yang and Tobin). The readiness numbers were also left blank: P/F above 150–200, PEEP ≤5–8, FiO2 ≤0.4–0.5.",
       "from": "Zone scan 13 Nov · wrote VT/RR"
      },
      "plus": false
@@ -147,20 +170,25 @@
      "type": "qa",
      "verb": "RECALL ALL",
      "title": "Weaning failure and after extubation",
-     "count": 48,
-     "anchor": "A failed trial is a load the patient cannot carry: find whether the heart, the pump, the nerve and muscle, or the airway gave way.",
-     "q": "Name the cause from the picture, then the numbers.\na Heart: name, preload and afterload effect, clues (4), treatment (3)\nb COPD rapid shallow breathing, rising PaCO2: name, load factors (3), two failure types it is NOT\nc CIP (nerve tests, velocity, CSF/CK: 3) vs CIM (nerve tests, sensation: 2); management (2); two useless treatments\nd Extubation-failure predictors (4); cough number; risk multiple despite RSBI pass\ne Stridor: test, cut-offs (mL, %), steroid and dose, timing\nf After extubation: NIV prophylaxis groups (3); established distress; NIV-first exception; tracheostomy indications (4); early vs mortality; pulsatile neck; catheter will not pass",
+     "count": 7,
+     "anchor": "A failed trial is a load the patient cannot carry, so find whether the heart, the breathing pump, the nerve and muscle, or the airway gave way.",
+     "q": "Why does a breathing trial fail, and what follows?\na The heart cause: name, mechanism, clues, treatment\nb The cause of rapid shallow breathing in COPD\nc Polyneuropathy versus myopathy on nerve tests\nd The predictors of extubation failure (4)\ne The stridor test and the steroid\nf Who gets NIV after extubation\ng The indications for tracheostomy (4), early versus mortality, a pulsatile neck, a catheter that will not pass",
      "a": [
-      "a **Weaning-induced pulmonary oedema**: pleural pressure turns negative, so **preload rises and LV afterload rises**. Clues: heart rate and **blood pressure rise**, new crackles, PEEP 10 dropped to 0; may come **30–60 min** in. **Diuretic**, nitrate, extubate to NIV.",
-      "b **Respiratory pump insufficiency**: load (resistance, intrinsic PEEP, hyperinflation) exceeds muscle capacity. **Not** low-frequency diaphragm fatigue; not central depression.",
-      "c **CIP**: **CMAP and SNAP both low**, velocity near normal, CSF and CK normal. **CIM**: **CMAP low, SNAP normal**, sensation intact. Both: **tracheostomy and physiotherapy**; no IVIG or plasma exchange.",
-      "d **Peak cough flow ≤60 L/min** (fivefold risk, even with RSBI <105); copious secretions; **GCS <8**; positive fluid balance.",
-      "e **Cuff leak <110 mL** (or <24% of VT): **methylprednisolone 20–40 mg** at least **4 h** before.",
-      "f High risk (COPD, heart failure, age >65): **extubate straight to NIV**. Established distress after extubation: **re-intubate; NIV delays it** (ERS/ATS 2017). Exception, COPD with hypercapnia: **NIV first**. Tracheostomy: prolonged ventilation, unprotected airway, airway oedema or facial trauma, cervical immobilisation. **Early does not lower mortality**. Pulsatile neck: **ultrasound first**. **Granuloma**: suction catheter will not pass."
+      "a The cause is **weaning-induced pulmonary oedema**. Pleural pressure turns negative, so **preload and LV afterload both rise**. Heart rate and **blood pressure rise** and new crackles appear after PEEP is removed, sometimes **30–60 min** in. Give a **diuretic** and a nitrate, and extubate to NIV.",
+      "b This is **respiratory pump insufficiency**: the load from resistance, intrinsic PEEP and hyperinflation exceeds muscle capacity. It is **not** low-frequency diaphragm fatigue or central depression.",
+      "c In critical illness polyneuropathy the motor (CMAP) and sensory (SNAP) amplitudes are **both low**, velocity is near normal, and CSF and CK are normal. In myopathy **CMAP is low but SNAP is normal**, so sensation is intact. Both need **tracheostomy and physiotherapy**; IVIG and plasma exchange do not help.",
+      "d Four findings predict failure.",
+      "- **Peak cough flow ≤60 L/min**: fivefold risk, even with RSBI below 105",
+      "- Copious secretions",
+      "- **GCS below 8**",
+      "- Positive fluid balance",
+      "e A **cuff leak below 110 mL** (or below 24% of tidal volume) predicts stridor. Give **methylprednisolone 20–40 mg** at least **4 h** before extubation.",
+      "f High-risk patients (COPD, heart failure, age above 65) are **extubated straight to NIV**. Established distress needs **re-intubation**, because NIV only delays it. The exception is COPD with hypercapnia: **NIV first**.",
+      "g The four are prolonged ventilation, an unprotected airway, airway oedema or facial trauma, and cervical immobilisation. **Early tracheostomy does not lower mortality.** A pulsatile neck needs **ultrasound first**; a suction catheter that will not pass suggests a **granuloma**."
      ],
      "why": "Afterload rises because LV transmural pressure is cavity pressure minus pleural pressure; a negative pleural pressure makes the wall work against more.",
      "trap": {
-      "text": "Trial failure after PEEP is removed in a heart-failure patient: preload AND afterload both rise. 'Preload up, afterload down' is the tempting wrong pair; afterload falls only when positive pressure is applied.",
+      "text": "When a trial fails after PEEP is removed in a heart-failure patient, preload and afterload both rise. 'Preload up, afterload down' is the tempting wrong pair; afterload falls only when positive pressure is applied.",
       "from": "DocT Group GT2 (TS270308) · 29% of users right"
      },
      "plus": false
@@ -175,48 +203,48 @@
      "type": "ifthen",
      "verb": "RECALL ALL",
      "title": "Oxygen targets across conditions",
-     "count": 27,
+     "count": 7,
      "anchor": "Oxygen is dosed to a saturation band: low enough to spare the CO2 retainer and the injured lung, high only where oxygen itself is the antidote.",
-     "q": "Give the SpO2 (and PaO2) target for each.\na General acutely ill adult: BTS band, ICU band, when to turn oxygen down\nb Other hypercapnic-risk groups (3): target, Venturi %, re-check gas when\nc ARDS: SpO2 and PaO2 bands\nd Acute coronary syndrome: threshold for oxygen; what to do at 95%\ne After cardiac arrest: starting FiO2 and until when; then target\nf Pregnancy: SpO2 and PaO2 targets; why\ng Two conditions (2) that get high-concentration oxygen whatever the SpO2: device and flow; why the oximeter misleads in one\nh Two lungs (2) where oxygen is withheld: threshold to start, target then",
+     "q": "What oxygen saturation do you aim for in each condition?\na A general acutely ill adult\nb Patients at risk of hypercapnia (3 groups)\nc ARDS\nd Acute coronary syndrome: when to give oxygen\ne After cardiac arrest: the starting dose and the later target\nf Pregnancy\ng Conditions given high-concentration oxygen whatever the SpO2 (2)\nh Lungs where oxygen is withheld (2)",
      "a": {
       "rows": [
        [
-        "a General acutely ill",
-        "**94–98%** (BTS). Many ICU guides **92–96%**; turn oxygen down above 96%."
+        "a If a general acutely ill adult",
+        "Then aim for **94–98%** (British Thoracic Society, BTS). Many ICU guides use **92–96%**, so turn oxygen down above 96%."
        ],
        [
-        "b COPD, obesity hypoventilation, neuromuscular or chest-wall disease",
-        "**88–92%**; **Venturi 24–28%**; blood gas in **30–60 min**. Never 'high flow to >96%'."
+        "b If COPD, obesity hypoventilation, or neuromuscular or chest-wall disease",
+        "Then aim for **88–92%** with a **Venturi mask at 24–28%**, and repeat the blood gas in **30–60 min**. Never give 'high flow to above 96%'."
        ],
        [
-        "c ARDS",
-        "SpO2 **88–95%**, PaO2 **55–80 mmHg** (ARDSNet)."
+        "c If ARDS",
+        "Then aim for SpO2 **88–95%** and PaO2 **55–80 mmHg** (ARDSNet)."
        ],
        [
-        "d Acute coronary syndrome",
-        "Oxygen **only if SpO2 <90%**. At 95%: **withhold**."
+        "d If acute coronary syndrome",
+        "Then give oxygen **only if SpO2 is below 90%**. At 95%, **withhold** it."
        ],
        [
-        "e After cardiac arrest",
-        "**100%** until SpO2 reads reliably, then **94–98%**."
+        "e If after cardiac arrest",
+        "Then give **100%** until the SpO2 reads reliably, and then aim for **94–98%**."
        ],
        [
-        "f Pregnancy",
-        "**≥95%** (PaO2 >70) for fetal oxygen delivery."
+        "f If pregnant",
+        "Then keep SpO2 **≥95%** (PaO2 above 70), for oxygen delivery to the fetus."
        ],
        [
-        "g Carbon monoxide; pneumothorax under observation",
-        "**Non-rebreather 15 L/min** whatever the SpO2. In CO the pulse oximeter reads falsely normal."
+        "g If carbon monoxide poisoning, or a pneumothorax under observation",
+        "Then give a **non-rebreather at 15 L/min** whatever the SpO2. In carbon monoxide poisoning the pulse oximeter reads falsely normal."
        ],
        [
-        "h Paraquat, bleomycin lung",
-        "**Withhold** unless SpO2 **<85%**; then aim **85–88%** (BTS)."
+        "h If paraquat poisoning or bleomycin lung",
+        "Then **withhold** oxygen unless SpO2 is **below 85%**, and then aim for **85–88%** (BTS)."
        ]
       ]
      },
-     "why": "The COPD band is 88–92% because extra oxygen undoes hypoxic vasoconstriction and loads CO2 off haemoglobin, raising PaCO2 within the hour.",
+     "why": "The COPD band is 88–92% because extra oxygen undoes hypoxic vasoconstriction and unloads CO2 from haemoglobin, which raises PaCO2 within the hour.",
      "trap": {
-      "text": "Acute coronary syndrome with SaO2 95%: low-flow nasal oxygen looks harmless but is wrong. Oxygen is given only below 90%; extra oxygen constricts coronary vessels.",
+      "text": "In acute coronary syndrome with SaO2 95%, low-flow nasal oxygen looks harmless but is wrong. Oxygen is given only below 90%, because extra oxygen constricts coronary vessels.",
       "from": "DocT All India Mock 1 (TS326510) · 66% of users right"
      },
      "plus": false

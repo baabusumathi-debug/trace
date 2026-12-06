@@ -1,0 +1,84 @@
+{
+ "fixes": [
+  {
+   "card": "R5-01",
+   "field": "a",
+   "find": "Causes are opioids, low drive and weak muscles.",
+   "replace": "Causes are opioids, low drive and weak muscles. Low inspired oxygen, as at altitude, is the other cause with a normal gradient.",
+   "severity": "lost_fact",
+   "reason": "TS317867 offers low barometric pressure; the normal-gradient cause was dropped."
+  },
+  {
+   "card": "R5-02",
+   "field": "a",
+   "find": "Intubate when vital capacity is **<20 mL/kg** or",
+   "replace": "Intubate when vital capacity is **<20 mL/kg** (the older rule is **<15**) or",
+   "severity": "lost_fact",
+   "reason": "Older <15 mL/kg threshold dropped; TS454601 uses 12 mL/kg."
+  },
+  {
+   "card": "R5-03",
+   "field": "a",
+   "find": "Vascular resistance also rises; it is lowest",
+   "replace": "Pulmonary vascular resistance also rises with PEEP; it is lowest",
+   "severity": "unclear",
+   "reason": "Subject of \"also rises\" is ambiguous."
+  },
+  {
+   "card": "R5-04",
+   "field": "a",
+   "find": "so only a **normal** result counts, at low or intermediate probability.",
+   "replace": "so only a **normal** result counts, at low or intermediate probability, and then you treat the other diagnosis. Over 50 years the cut-off is **age × 10**.",
+   "severity": "lost_fact",
+   "reason": "Action after a normal D-dimer and the age adjustment were dropped."
+  },
+  {
+   "card": "R5-04",
+   "field": "a",
+   "find": "Go straight to it at high probability and in ICU.",
+   "replace": "Go straight to it at high probability and in ICU, because Wells is not validated in ICU.",
+   "severity": "lost_fact",
+   "reason": "TS298227 and TS425287 turn on Wells not being validated in ICU."
+  },
+  {
+   "card": "R5-05",
+   "field": "a",
+   "find": "Then use **catheter treatment or surgical embolectomy**.",
+   "replace": "Then use **catheter treatment or surgical embolectomy**. **VA-ECMO** is a bridge.",
+   "severity": "lost_fact",
+   "reason": "VA-ECMO as a bridge dropped."
+  },
+  {
+   "card": "R5-05",
+   "field": "a",
+   "find": "Then place a **retrievable IVC filter**.",
+   "replace": "Then place a **retrievable IVC filter**. It is never routine.",
+   "severity": "lost_fact",
+   "reason": "TS326531 option C: routine filter is wrong."
+  },
+  {
+   "card": "R5-05",
+   "field": "a",
+   "find": "After delivery use **warfarin**.",
+   "replace": "After delivery use **warfarin** for at least **6 weeks**, and **3 months** in all.",
+   "severity": "lost_fact",
+   "reason": "Postpartum durations dropped."
+  },
+  {
+   "card": "R5-05",
+   "field": "a",
+   "find": "and avoid intubation and high PEEP.",
+   "replace": "give **noradrenaline** as the pressor, and avoid intubation and high PEEP.",
+   "severity": "lost_fact",
+   "reason": "Pressor of choice dropped."
+  },
+  {
+   "card": "R5-05",
+   "field": "a",
+   "find": "fails near a mean pulmonary artery pressure of **40**.",
+   "replace": "fails near a mean pulmonary artery pressure of **40**. In cardiac arrest with **PEA and organised activity**, think massive PE.",
+   "severity": "lost_fact",
+   "reason": "PEA clue dropped."
+  }
+ ]
+}

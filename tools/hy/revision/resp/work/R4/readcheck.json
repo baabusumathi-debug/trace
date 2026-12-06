@@ -1,0 +1,68 @@
+{
+ "fixes": [
+  {
+   "card": "R4-02",
+   "field": "a",
+   "find": "or asthma if it reverses.",
+   "replace": "or asthma if it reverses. In restrictive disease the ratio is **normal or high** and the FVC is low.",
+   "severity": "lost_fact",
+   "reason": "restrictive ratio/FVC dropped"
+  },
+  {
+   "card": "R4-02",
+   "field": "a",
+   "find": "Step 5 adds a **LAMA**.",
+   "replace": "Step 5 adds a **LAMA**, then high-dose ICS or a biologic.",
+   "severity": "lost_fact",
+   "reason": "step 5 escalation dropped"
+  },
+  {
+   "card": "R4-03",
+   "field": "a",
+   "find": "shows trapping, and an",
+   "replace": "shows trapping, a **high peak with a normal plateau** means high resistance, and an",
+   "severity": "lost_fact",
+   "reason": "peak-plateau pattern dropped"
+  },
+  {
+   "card": "R4-03",
+   "field": "a",
+   "find": "The strongest near-fatal predictor",
+   "replace": "A normal PaCO2 alone is a warning, not a reason for the tube. The strongest near-fatal predictor",
+   "severity": "lost_fact",
+   "reason": "warning-not-a-tube line dropped"
+  },
+  {
+   "card": "R4-03",
+   "field": "a",
+   "find": "It cuts the **threshold load** and",
+   "replace": "It cuts the **effort needed to trigger a breath (threshold load)** and",
+   "severity": "unclear",
+   "reason": "jargon"
+  },
+  {
+   "card": "R4-01",
+   "field": "q",
+   "find": "f DocT's keyed answers for each",
+   "replace": "f DocT's keyed answer for COPD and for asthma",
+   "severity": "unclear",
+   "reason": "'for each' vague"
+  },
+  {
+   "card": "R4-02",
+   "field": "q",
+   "find": "e Pregnancy: the risks and the uterotonics",
+   "replace": "e Pregnancy: the risks, the drugs to avoid and the safe uterotonics",
+   "severity": "unclear",
+   "reason": "'the uterotonics' ambiguous; drugs-to-avoid is asked by the back"
+  },
+  {
+   "card": "R4-04",
+   "field": "a",
+   "find": "A **larger tube raises** it, so",
+   "replace": "A **larger tube raises delivery**, so",
+   "severity": "unclear",
+   "reason": "'it' ambiguous"
+  }
+ ]
+}

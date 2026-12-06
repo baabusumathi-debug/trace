@@ -23,6 +23,9 @@ This summary helps you orient. It **does not prove** that content is unchanged; 
 
 ---
 
+## T-214 — 2026-12-07 — Claude — live + test — timer (standalone, no app version)
+- Revision Resp & MV preset: section R5 now 7 cards (PE split into four cards in the Part 2 rewrite); button reads "(40)". Card IDs match `tools/hy/revision/resp/Resp MV Revision - Part 2.pdf` for R2-03 onward.
+
 ## T-213 — 2026-12-06 — Claude — live + test — timer (standalone, no app version)
 - New deck preset **Revision Resp & MV (38)** in `timer/` and `test/timer/` (same file): sections R1–R6 (8, 7, 6, 5, 5, 7 cards), card IDs R1-01… matching `tools/hy/revision/resp/Resp MV Revision.pdf`. Loading it files any running session of another deck under Past sessions (existing behaviour).
 - Checked: script parses (`node --check`); live and test copies identical.

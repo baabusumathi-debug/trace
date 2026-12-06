@@ -8,8 +8,10 @@
    "Why the patient is hypoxic",
    "Respiratory failure types and oxygen transport",
    "West zones and hypoxic vasoconstriction",
-   "Is it a pulmonary embolism?",
-   "PE: treat by risk"
+   "Is it a PE? The scores",
+   "Is it a PE? The tests",
+   "PE: the unstable patient",
+   "PE: the stable patient, filters and pregnancy"
   ],
   "facts_line": "11 real NEET items · 91 library questions · 12 answers lost or guessed"
  },
@@ -22,51 +24,51 @@
      "type": "compare",
      "verb": "RECALL ALL",
      "title": "Why the patient is hypoxic",
-     "count": 10,
+     "count": 6,
      "anchor": "Oxygen fails to reach blood in only a few ways; the A–a gradient and the response to 100% oxygen tell them apart.",
-     "q": "Say the whole grid before you flip.\na Name the five mechanisms (5): A–a gradient, response to 100% oxygen, the mark, cases; which is commonest; the DocT key for ARDS and IPF\nb Alveolar gas equation: PH2O, R, and is PaO2 in it\nc Normal A–a for age, worked at 60 years, what widens it (3)",
+     "q": "How do you tell the causes of a low blood oxygen apart?\na The five mechanisms of hypoxaemia (5)\nb The A–a gradient in each\nc The response to 100% oxygen in each\nd The mark and typical cases of each, and the commonest\ne The alveolar gas equation\nf The normal A–a gradient for age, and what widens it (3)",
      "a": {
       "cols": [
-       "",
-       "A–a gradient",
-       "100% oxygen",
-       "Marks and cases"
+       "a Mechanism",
+       "b A–a gradient",
+       "c On 100% oxygen",
+       "d Mark and typical cases"
       ],
-      "same": "**PAO2 = FiO2 × (PB − 47) − PaCO2 ÷ 0.8**; PaO2 is not in it. Normal A–a = **age ÷ 4 + 4** (60 years → **19**). Age, V/Q mismatch and shunt widen it.",
+      "same": "e **PAO2 = FiO2 × (barometric pressure − 47) − PaCO2 ÷ 0.8**. Water vapour pressure is **47** and the respiratory quotient is **0.8**; PaO2 is not in the equation. f The normal A–a gradient is **age ÷ 4 + 4**, which is **19** at 60 years. Age, V/Q mismatch and shunt widen it.",
       "rows": [
        [
         "Hypoventilation",
         "**Normal**",
         "Corrects",
-        "PaCO2 **high**: opioid, low drive, weak muscles. Low inspired oxygen is the other normal-gradient cause."
+        "PaCO2 is **high**. Causes are opioids, low drive and weak muscles. Low inspired oxygen, as at altitude, is the other cause with a normal gradient."
        ],
        [
         "V/Q mismatch (low V/Q)",
         "**Wide**",
         "**Corrects**",
-        "**Commonest**; PaCO2 normal or low. COPD (still V/Q when PaCO2 is mildly raised), asthma. The bank keys it for ARDS when shunt is not offered."
+        "This is the **commonest**. PaCO2 is normal or low. Cases are asthma and COPD, even with a mildly raised PaCO2. DocT's answer for ARDS is V/Q mismatch when shunt is not offered."
        ],
        [
         "Shunt (V/Q = **0**)",
         "**Wide**",
         "**Does not correct**",
-        "FiO2 **1.0** with PaO2 **60**. Atelectasis, pneumonia, ARDS, intracardiac."
+        "PaO2 stays at **60** on FiO2 **1.0**. Cases are atelectasis, pneumonia, ARDS and intracardiac shunt."
        ],
        [
         "Diffusion limitation",
         "Wide",
         "Corrects",
-        "**Fibrosis**; shows on exertion. The bank keys it for IPF."
+        "The case is **fibrosis**, and it shows on exertion. DocT's answer for idiopathic pulmonary fibrosis is diffusion limitation."
        ],
        [
         "Dead space (V/Q **high**)",
         "Not the test",
         "Not the test",
-        "Ventilated, not perfused: **VD/VT** up, PaCO2–ETCO2 gap wide. **PE**, low output, excess PEEP."
+        "Lung is ventilated but not perfused. The dead space fraction (**VD/VT**) rises and the PaCO2-to-ETCO2 gap widens. Cases are **PE**, low cardiac output and excess PEEP."
        ]
       ]
      },
-     "why": "Dead space wastes ventilation, so it shows in CO2, not in the oxygen response; PE is its exam example (HT lost this on GT9 Q57).",
+     "why": "Dead space wastes ventilation, so it shows in carbon dioxide and not in the response to oxygen; PE is its exam example (HT lost this on GT9 Q57).",
      "trap": {
       "text": "A wide A–a gradient with a normal PaCO2 on room air is V/Q mismatch, the commonest cause. Hypoventilation needs a high PaCO2 and a normal gradient; shunt is chosen only when 100% oxygen fails.",
       "from": "DocT GT9 Q145 · HT lost it (guessed)"
@@ -78,18 +80,21 @@
      "type": "qa",
      "verb": "RECALL ALL",
      "title": "Respiratory failure types and oxygen transport",
-     "count": 29,
+     "count": 7,
      "anchor": "The lung fails at oxygenation, the pump fails at CO2, and oxygen delivery rides on haemoglobin and flow, not on PaO2.",
-     "q": "Say every number and formula before you flip.\na Types I–IV: defining gas and setting (4)\nb Acute hypercapnia: pH fall and HCO3 rise per 10 mmHg; chronic HCO3 rise; chronic HCO3 at PaCO2 60; COPD-flare gas pattern (4)\nc Effects of hypercapnia (4)\nd Ventilated and hypercapnic: which setting to raise, and which first\ne Neuromuscular failure: vital capacity to intubate; GBS rule; comfortable myasthenic (3)\nf CaO2 and DO2 formulae; normal DO2\ng Curve shifts right (4) and left (4)\nh Laplace law; surfactant effect",
+     "q": "How does breathing fail, and how is oxygen carried?\na The four types (4)\nb The pH and bicarbonate rules in hypercapnia\nc The effects of hypercapnia (4), and the setting to raise\nd When to intubate in neuromuscular failure\ne The oxygen content and delivery formulae\nf What shifts the curve right (4) and left (4)\ng Laplace's law and surfactant",
      "a": [
-      "a **I** hypoxaemic: PaO2 **<60**, PaCO2 normal or low. **II** hypercapnic: PaCO2 **>50**, pump failure (COPD, drive, muscles). **III** **peri-operative**: atelectasis. **IV** **shock**: normal lungs, starved respiratory muscles.",
-      "b pH falls **0.08 per 10 mmHg**. HCO3 rises **1 per 10** acute, **4 per 10** chronic: PaCO2 60 → **32**. COPD flare: low pH, high PaCO2, high HCO3.",
-      "c Cerebral **vasodilation**, pulmonary vasoconstriction, sympathetic surge, curve shifts right.",
-      "d Raise minute ventilation: tidal volume first if below **6 mL/kg** predicted weight, otherwise the **rate**.",
-      "e Vital capacity **<20 mL/kg** (older rule **<15**), or falling fast with rising work: intubate, even with normal gases. GBS is not for BiPAP; the bank intubates at **22** and falling. Comfortable myasthenic, no hypercapnia: **BiPAP** first.",
-      "f CaO2 = **1.34 × Hb × SaO2 + 0.003 × PaO2**. DO2 = **output × CaO2 × 10** (normal about **1000 mL/min**). So Hb, not PaO2, sets delivery.",
-      "g **Right**: high CO2, acid, heat, 2,3-DPG. **Left**: alkalosis, HbF, CO, **stored blood** (low 2,3-DPG holds its oxygen).",
-      "h **P = 2T/r**: small alveoli would empty into large ones. Surfactant lowers tension most in small alveoli."
+      "a The four types are:",
+      "- **I** hypoxaemic: PaO2 **<60**, PaCO2 normal or low",
+      "- **II** hypercapnic: PaCO2 **>50**, pump failure",
+      "- **III** **peri-operative**: atelectasis",
+      "- **IV** **shock**: normal lungs, starved respiratory muscles",
+      "b In acute hypercapnia pH falls **0.08** and HCO3 rises **1** per 10 mmHg. In chronic hypercapnia HCO3 rises **4** per 10, so it is **32** at a PaCO2 of 60. A COPD flare shows low pH with high PaCO2 and HCO3.",
+      "c It causes cerebral **vasodilation**, pulmonary vasoconstriction, a sympathetic surge and a right shift of the curve. Raise the tidal volume first if it is below **6 mL/kg** predicted weight; otherwise raise the **rate**.",
+      "d Intubate when vital capacity is **<20 mL/kg** (the older rule is **<15**) or falling fast, even with normal gases. Guillain-Barré is not for BiPAP; the bank intubates at **22** and falling. A comfortable myasthenic without hypercapnia gets **BiPAP** first.",
+      "e CaO2 = **1.34 × Hb × SaO2 + 0.003 × PaO2**. DO2 = **cardiac output × CaO2 × 10**, normally about **1000 mL/min**. Haemoglobin, not PaO2, sets delivery.",
+      "f It shifts **right** with high CO2, acid, heat and 2,3-DPG. It shifts **left** with alkalosis, fetal haemoglobin, carbon monoxide and **stored blood** (low 2,3-DPG).",
+      "g The law is **P = 2T/r**. Surfactant lowers tension most in small alveoli, so they do not empty into large ones."
      ],
      "why": "Dissolved oxygen is only 0.003 mL/dL per mmHg, so pushing PaO2 above 100 adds almost nothing once haemoglobin is full.",
      "trap": {
@@ -103,19 +108,23 @@
      "type": "qa",
      "verb": "RECALL ALL",
      "title": "West zones and hypoxic vasoconstriction",
-     "count": 17,
+     "count": 5,
      "anchor": "Blood flows only where vessel pressure beats alveolar pressure, and gravity adds vessel pressure towards the base.",
-     "q": "Say every pressure order before you flip.\na Zones 1, 2 and 3: pressure order and flow (3)\nb Where the catheter tip must lie, why, and when wedge is read\nc Excess PEEP or hypovolaemia: which zone grows, dead space, resistance and where it is lowest (3)\nd Erect: where ventilation and perfusion are greater; V/Q at apex and base; supine: which region is highest (4)\ne Hypoxic vasoconstriction: stimulus site, purpose and shunt effect, what blunts it (3)",
+     "q": "What decides where blood flows in the lung?\na The pressure order and flow in each West zone (3)\nb Where the catheter tip must lie, and when to read the wedge\nc What excess PEEP or hypovolaemia does to the zones\nd Where ventilation, perfusion and V/Q are greatest\ne Hypoxic vasoconstriction: stimulus, purpose and what blunts it (3)",
      "a": [
-      "a Zone **1**: **PA > Pa > Pv**. No flow: alveolar dead space.",
-      "- Zone **2**: **Pa > PA > Pv**. Flow depends on arterial minus alveolar pressure.",
-      "- Zone **3**: **Pa > Pv > PA**. Continuous flow. (PA = alveolar.)",
-      "b **Zone 3**: only there does a blood column join the tip to the left atrium. Read wedge at **end-expiration**.",
-      "c Turns zone 3 or 2 into **zone 1**: alveolar **dead space rises**. Resistance also rises; it is lowest at **FRC**.",
-      "d Erect: ventilation and perfusion are **both greater at the base**. Perfusion rises more, so V/Q is **highest at the apex** (about **3**) and lowest at the base (about **0.6**). Supine: higher in the **anterior** lung.",
-      "e Stimulus: low **alveolar** PO2. Small arteries constrict and send blood to ventilated lung, so shunt falls. Blunted by **volatile agents**, vasodilators and alkalosis."
+      "a PA is alveolar pressure, Pa arterial and Pv venous.",
+      "- Zone **1** is **PA > Pa > Pv**: there is no flow, so it is alveolar dead space.",
+      "- Zone **2** is **Pa > PA > Pv**: flow depends on arterial minus alveolar pressure.",
+      "- Zone **3** is **Pa > Pv > PA**: flow is continuous.",
+      "b The tip must lie in **zone 3**, because only there does a column of blood join the tip to the left atrium. Read the wedge pressure at **end-expiration**.",
+      "c They turn zone 3 or 2 into **zone 1**, so alveolar **dead space rises**. Pulmonary vascular resistance also rises with PEEP; it is lowest at functional residual capacity (**FRC**).",
+      "d In the erect lung ventilation and perfusion are **both greater at the base**. Perfusion rises more, so V/Q is **highest at the apex** (about **3**) and lowest at the base (about **0.6**). In the supine lung V/Q is higher in the **anterior** part.",
+      "e The stimulus is a low **alveolar** PO2. Small arteries constrict and send blood to ventilated lung, so shunt falls. It is blunted by:",
+      "- **volatile agents**",
+      "- vasodilators",
+      "- alkalosis"
      ],
-     "why": "Both ventilation and perfusion are best at the base; only the ratio is highest at the apex, because perfusion changes more steeply.",
+     "why": "Both ventilation and perfusion are greatest at the base; only the ratio is highest at the apex, because perfusion changes more steeply.",
      "trap": {
       "text": "'V/Q is greater at the bases in the erect patient' is the false statement. Ventilation and perfusion are each greater at the base; the ratio is greater at the apex.",
       "from": "Library TS334067 · only 35% of DocT users right"
@@ -131,20 +140,23 @@
      "id": "R5-04",
      "type": "qa",
      "verb": "RECALL ALL",
-     "title": "Is it a pulmonary embolism?",
-     "count": 41,
+     "title": "Is it a PE? The scores",
+     "count": 3,
      "anchor": "A score sets the probability, the probability picks the test, and the echo shows an untrained right ventricle under sudden load.",
-     "q": "Name all seven Wells items with points, then every cut-off.\na Wells items and points (7)\nb Wells cut-offs: two-level (2), three-level (3)\nc PERC: probability bar, number of criteria (2); YEARS items (3); D-dimer cut-offs (2)\nd D-dimer: sensitivity, when a normal result counts, age adjustment, useless in (2)\ne Reference test; straight to it when (2); pregnancy choice; proximal DVT on ultrasound\nf Echo signs with the 60/60 numbers (4); the one finding not seen\ng Chest film sign, lung ultrasound sign, ICU risk factors (4), the bedside pressure clue",
+     "q": "How do you decide whether this is a PE?\na The Wells items with their points (7)\nb The Wells cut-offs\nc The PERC rule and the YEARS items (3)",
      "a": [
-      "a **DVT signs 3**. **PE the most likely diagnosis 3**. **Heart rate >100: 1.5**. **Surgery or immobilisation in 4 weeks: 1.5**. **Previous PE or DVT: 1.5**. **Haemoptysis 1**. **Cancer 1**.",
-      "b **≤4** unlikely, **>4** likely. Three-level: **<2** low, **2–6** moderate, **>6** high.",
-      "c PERC: probability **<15%** and all **8** negative: **no test**. YEARS (DVT signs, haemoptysis, PE most likely): none present, D-dimer cut-off **1000**; any present, **500**.",
-      "d Sensitive (**>95%**), so only a **normal** result counts, at low or intermediate probability: then treat the other diagnosis. Over 50: **age × 10**. Raised in ICU and pregnancy: means nothing.",
-      "e **CTPA** is the reference test: straight to it at high probability and in ICU, where Wells is not validated. Pregnancy: CTPA or V/Q, both safe. **Proximal DVT** on ultrasound: anticoagulate, no more imaging.",
-      "f **RV dilatation**; **McConnell** (free wall still, apex moves); **60/60** (acceleration time **<60 ms**, TR gradient **<60 mmHg**); D-shaped LV. **Not** left atrial enlargement.",
-      "g **Westermark**: focal oligaemia. Ultrasound: subpleural infarcts. ICU risks: central line, **vasopressors**, sepsis, paralysis. Sudden respiratory failure with **high CVP** and a held blood pressure: PE."
+      "a The Wells items are:",
+      "- Signs of DVT: **3**",
+      "- PE the most likely diagnosis: **3**",
+      "- Heart rate above 100: **1.5**",
+      "- Surgery or immobilisation in 4 weeks: **1.5**",
+      "- Previous PE or DVT: **1.5**",
+      "- Haemoptysis: **1**",
+      "- Cancer: **1**",
+      "b Two-level: **≤4** is unlikely and **>4** is likely. Three-level: **<2** is low, **2–6** moderate and **>6** high.",
+      "c PERC (PE rule-out criteria): at a probability **<15%** with all **8** criteria negative, **no test** is needed. YEARS items are DVT signs, haemoptysis and PE most likely: with none the D-dimer cut-off is **1000**, with any it is **500**."
      ],
-     "why": "McConnell also occurs in RV infarction; an untrained RV cannot exceed 60 mmHg, so DocT keys 60/60 as most specific (HT lost GT9 Q79).",
+     "why": "'PE is the most likely diagnosis' is a judgement, not a sign, so it is the item that drops; it carries 3 points.",
      "trap": {
       "text": "You both scored 6 by leaving out 'PE is the most likely diagnosis' (3 points). DVT signs 3 + heart rate 1.5 + surgery 1.5 + PE most likely 3 = 9. Pick 6 only when 9 is not offered.",
       "from": "DocT GT8 Q10 · you both picked 6"
@@ -153,53 +165,83 @@
     },
     {
      "id": "R5-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Is it a PE? The tests",
+     "count": 4,
+     "anchor": "A test only means something against the pre-test probability: a sensitive test rules out in the unlikely, imaging rules in.",
+     "q": "Which tests confirm or rule out a PE, and what do they show?\na How to use the D-dimer\nb The reference test, and when to go straight to it\nc The echo signs (4), and the one not seen\nd The chest film and ultrasound signs, and the ICU risk factors (4)",
+     "a": [
+      "a D-dimer is sensitive (**>95%**), so only a **normal** result counts, at low or intermediate probability, and then you treat the other diagnosis. Over 50 years the cut-off is **age × 10**. It means nothing in ICU and pregnancy, where it is always raised.",
+      "b **CTPA** is the reference test. Go straight to it at high probability and in ICU, because Wells is not validated in ICU. In pregnancy CTPA and V/Q scan are both safe. A **proximal DVT** on ultrasound needs anticoagulation and no more imaging.",
+      "c They are **RV dilatation**, **McConnell** (free wall still, apex moving), **60/60** (acceleration time **<60 ms**, tricuspid gradient **<60 mmHg**) and a D-shaped LV. Left atrial enlargement is **not** seen.",
+      "d The film shows **Westermark** sign (focal oligaemia); ultrasound shows subpleural infarcts. ICU risks are a central line, **vasopressors**, sepsis and paralysis. Sudden respiratory failure with a **high CVP** (central venous pressure) and a held blood pressure suggests PE."
+     ],
+     "why": "McConnell sign also occurs in RV infarction, and an untrained RV cannot exceed 60 mmHg, so DocT's answer for the most specific sign is 60/60 (HT lost GT9 Q79).",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "R5-06",
      "type": "ifthen",
      "verb": "RECALL ALL",
-     "title": "PE: treat by risk",
-     "count": 42,
+     "title": "PE: the unstable patient",
+     "count": 3,
      "anchor": "Blood pressure, not clot size, decides reperfusion; everyone else gets an anticoagulant and time.",
-     "q": "Give the treatment and every dose before you flip.\na High risk: definition (3), heparin bolus and infusion, aPTT target, alteplase, arrest regimen\nb Lysis fails (2), bridge; absolute contraindications with windows (5)\nc Intermediate risk: drug, dose, monitoring, lysis role\nd Low risk, long term: drug class, duration\ne Cannot anticoagulate: device, two indications\nf Pregnancy: suspected, treatment, barred drugs (2), unstable, postpartum drug and durations (2)\ng Enoxaparin eGFR <30 or obese: monitoring and timing (DocT key); switch to what\nh Failing RV: fluid ceiling, pressor, avoid (2), inhaled drug, failure pressure, arrest rhythm",
+     "q": "How do you treat a PE according to its risk?\na High-risk PE: definition (3) and drug doses\nb Failed lysis, and its absolute contraindications (5)\nc The failing right ventricle",
      "a": {
       "rows": [
        [
-        "a High risk: arrest, shock, or systolic **<90**",
-        "Heparin **80 U/kg, then 18 U/kg/h** (aPTT **1.5–2.5×**) and **alteplase 100 mg over 2 h**. Arrest: **0.6 mg/kg over 15 min, max 50 mg**."
+        "a If high risk: arrest, shock or systolic **<90**",
+        "Then give heparin **80 U/kg, then 18 U/kg/h** (aPTT **1.5–2.5 times** control) and **alteplase 100 mg over 2 h**. In arrest give **0.6 mg/kg over 15 min**, maximum **50 mg**."
        ],
        [
-        "b Lysis failed or contraindicated",
-        "**Catheter treatment or surgical embolectomy**; VA-ECMO as bridge. Absolute: haemorrhagic stroke ever, ischaemic stroke in **6 months**, CNS tumour, major surgery or trauma in **3 weeks**, active bleeding."
+        "b If lysis fails or is contraindicated",
+        "Then use **catheter treatment or surgical embolectomy**. **VA-ECMO** is a bridge. Absolute contraindications are haemorrhagic stroke ever, ischaemic stroke within **6 months**, CNS tumour, major surgery or trauma within **3 weeks**, and active bleeding."
        ],
        [
-        "c Stable with RV dysfunction",
-        "**Enoxaparin 1 mg/kg twice daily** and watch. Lysis only as **rescue**."
-       ],
-       [
-        "d Low risk; long term",
-        "**DOAC over warfarin**, at least **3 months**."
-       ],
-       [
-        "e Active bleeding, or recurrence on treatment",
-        "**Retrievable IVC filter**; never routine."
-       ],
-       [
-        "f Pregnancy",
-        "Suspected: **heparin at once**, before imaging. Treat with **LMWH** throughout; no warfarin, no DOAC. Unstable: **systemic thrombolysis**. Postpartum: **warfarin**, at least **6 weeks** and 3 months in all."
-       ],
-       [
-        "g Enoxaparin, eGFR <30 or very obese",
-        "It accumulates: check **anti-Xa 4 h** after the dose (DocT key); ESC 2019 prefers **UFH** when CrCl **<30**."
-       ],
-       [
-        "h Failing right ventricle",
-        "Fluid **≤500 mL**; noradrenaline; avoid intubation and high PEEP; **inhaled nitric oxide** lowers resistance. An untrained RV fails near a mean PA pressure of **40**. PEA with organised activity: think massive PE."
+        "c If the RV is failing",
+        "Then limit fluid to **500 mL** give **noradrenaline** as the pressor, and avoid intubation and high PEEP. **Inhaled nitric oxide** lowers resistance. An untrained RV fails near a mean pulmonary artery pressure of **40**. In cardiac arrest with **PEA and organised activity**, think massive PE."
        ]
       ]
      },
-     "why": "A filter is the only option needing no anticoagulant or lytic, so active bleeding points to it (HT lost this on GT9 Q136).",
+     "why": "Alteplase 100 mg over 2 hours is the full dose; in arrest a faster 0.6 mg/kg bolus is used because there is no time.",
      "trap": {
       "text": "You said alteplase 20 mg over 2 h. The dose is 100 mg over 2 h; in cardiac arrest 0.6 mg/kg over 15 min, maximum 50 mg.",
       "from": "Zone scan 13 Nov · said 20 mg over 2 h"
      },
+     "plus": false
+    },
+    {
+     "id": "R5-07",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "PE: the stable patient, filters and pregnancy",
+     "count": 4,
+     "anchor": "Once the circulation holds, the question becomes which anticoagulant, for how long, and who cannot have one.",
+     "q": "How do you treat the stable PE, and the special cases?\na Intermediate-risk and low-risk PE\nb When to place an IVC filter (2)\nc PE in pregnancy and after delivery\nd Enoxaparin in renal failure or obesity",
+     "a": {
+      "rows": [
+       [
+        "a If stable: intermediate risk (RV dysfunction) or low risk",
+        "Then intermediate risk gets **enoxaparin 1 mg/kg twice daily**, with lysis only as **rescue**. Low risk and long-term treatment use a **direct oral anticoagulant (DOAC) over warfarin** for at least **3 months**."
+       ],
+       [
+        "b If actively bleeding, or PE recurs on treatment",
+        "Then place a **retrievable IVC filter**. It is never routine."
+       ],
+       [
+        "c If pregnant",
+        "Then start **heparin at once**, before imaging. Treat with **low-molecular-weight heparin**; warfarin and DOACs are barred. If unstable give **systemic thrombolysis**. After delivery use **warfarin** for at least **6 weeks**, and **3 months** in all."
+       ],
+       [
+        "d If on enoxaparin with eGFR **<30** or very obese",
+        "Then check **anti-Xa 4 h** after the dose, because it accumulates. That is DocT's answer; ESC 2019 prefers **unfractionated heparin** when creatinine clearance is **<30**."
+       ]
+      ]
+     },
+     "why": "A filter is the only option that needs no anticoagulant or lytic, so active bleeding points to it (HT lost this on GT9 Q136).",
+     "trap": null,
      "plus": false
     }
    ]
@@ -276,27 +318,27 @@
   "DT1334842": "R5-04",
   "DT1334967": "R5-04",
   "DT1334968": "R5-04",
-  "TS326395": "R5-05",
-  "TS326512": "R5-05",
-  "TS326517": "R5-05",
-  "TS326531": "R5-05",
-  "TS346957": "R5-05",
-  "TS347077": "R5-05",
-  "TS304947": "R5-05",
-  "TS304952": "R5-05",
-  "TS310860": "R5-05",
-  "TS317923": "R5-05",
-  "TS317974": "R5-05",
-  "TS340736": "R5-05",
-  "TS369074": "R5-05",
-  "TS369108": "R5-05",
-  "TS369198": "R5-05",
-  "TS384983": "R5-05",
-  "TS424521": "R5-05",
-  "TS436421": "R5-05",
-  "TS454523": "R5-05",
-  "TS262468": "R5-05",
-  "DT1334970": "R5-05"
+  "TS326395": "R5-06",
+  "TS326512": "R5-06",
+  "TS326517": "R5-06",
+  "TS326531": "R5-06",
+  "TS346957": "R5-06",
+  "TS347077": "R5-06",
+  "TS304947": "R5-06",
+  "TS304952": "R5-06",
+  "TS310860": "R5-06",
+  "TS317923": "R5-06",
+  "TS317974": "R5-06",
+  "TS340736": "R5-06",
+  "TS369074": "R5-06",
+  "TS369108": "R5-06",
+  "TS369198": "R5-06",
+  "TS384983": "R5-06",
+  "TS424521": "R5-06",
+  "TS436421": "R5-06",
+  "TS454523": "R5-06",
+  "TS262468": "R5-06",
+  "DT1334970": "R5-06"
  },
  "real_coverage": {
   "2024 M2-Q2": "R5-02",
@@ -309,7 +351,7 @@
   "2024 M3-Q9": "R5-04",
   "2025 M3-Q13": "R5-04",
   "2025 M3-Q23": "R5-04",
-  "2024 M7-Q1": "R5-05"
+  "2024 M7-Q1": "R5-06"
  },
  "cut": [
   "TS346952: histotoxic hypoxia = cyanide (normal delivery, cells cannot use oxygen) — single ask, 91% right, not gas-exchange failure",

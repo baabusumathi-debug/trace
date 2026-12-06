@@ -1,0 +1,164 @@
+{
+ "fixes": [
+  {
+   "card": "R3-01",
+   "field": "a",
+   "find": "A confused patient who cannot tolerate a mask needs **HFNC**.",
+   "replace": "A confused, mask-intolerant patient (for example an elderly patient with rib fractures) needs **HFNC**.",
+   "severity": "lost_fact",
+   "reason": "Required exam line lost its rib-fracture example."
+  },
+  {
+   "card": "R3-02",
+   "field": "q",
+   "find": "a COPD exacerbation: the gas window and the mode",
+   "replace": "a COPD exacerbation: the pH and PaCO2 range, and the mode",
+   "severity": "unclear",
+   "reason": "'Gas window' is shorthand."
+  },
+  {
+   "card": "R3-04",
+   "field": "a",
+   "find": "The patient needs **no or minimal vasopressor**.",
+   "replace": "SpO2 is **above 90%**. The patient needs **no or minimal vasopressor**, with systolic pressure **90–160** and heart rate **≤140**.",
+   "severity": "lost_fact",
+   "reason": "Readiness circulation numbers and SpO2 dropped."
+  },
+  {
+   "card": "R3-04",
+   "field": "a",
+   "find": "; this shortens ventilation.",
+   "replace": "; this shortens ventilation. It replaces gradual pressure-support weaning and SIMV, which are **not** the method.",
+   "severity": "lost_fact",
+   "reason": "Two old methods it is NOT dropped."
+  },
+  {
+   "card": "R3-04",
+   "field": "a",
+   "find": "**below 105** passes, measured unassisted.",
+   "replace": "**below 105** breaths/min/L passes, measured unassisted.",
+   "severity": "lost_fact",
+   "reason": "RSBI units dropped."
+  },
+  {
+   "card": "R3-04",
+   "field": "a",
+   "find": "An improved intubated COPD patient gets a **breathing trial first**; a high-risk patient is extubated straight to NIV.",
+   "replace": "An intubated COPD patient who has improved gets a **spontaneous breathing trial (SBT) first**, then is extubated; a high-risk patient is extubated straight to NIV.",
+   "severity": "lost_fact",
+   "reason": "Required line lost 'then extubate'."
+  },
+  {
+   "card": "R3-04",
+   "field": "q",
+   "find": "f What to do after a pass and after a fail",
+   "replace": "f What to do after a pass, after a fail, for an improved COPD patient, and for a high-risk patient",
+   "severity": "unclear",
+   "reason": "Front does not signal the COPD and high-risk parts."
+  },
+  {
+   "card": "R3-05",
+   "field": "a",
+   "find": "and CSF is normal",
+   "replace": "and CSF and CK are normal",
+   "severity": "lost_fact",
+   "reason": "CK normal dropped from CIP."
+  },
+  {
+   "card": "R3-05",
+   "field": "a",
+   "find": "and new crackles appear, sometimes",
+   "replace": "and new crackles appear after PEEP is removed, sometimes",
+   "severity": "lost_fact",
+   "reason": "PEEP-removal clue dropped."
+  },
+  {
+   "card": "R3-05",
+   "field": "a",
+   "find": "**cuff leak below 110 mL**",
+   "replace": "**cuff leak below 110 mL** (or below 24% of tidal volume)",
+   "severity": "lost_fact",
+   "reason": "Percentage cut-off dropped."
+  },
+  {
+   "card": "R3-05",
+   "field": "a",
+   "find": "**Early tracheostomy does not lower mortality.**",
+   "replace": "**Early tracheostomy does not lower mortality.** A pulsatile neck needs **ultrasound first**; a suction catheter that will not pass suggests a **granuloma**.",
+   "severity": "lost_fact",
+   "reason": "Pulsatile neck and granuloma facts dropped, not listed in cut."
+  },
+  {
+   "card": "R3-05",
+   "field": "q",
+   "find": "g The indications for tracheostomy (4)",
+   "replace": "g The indications for tracheostomy (4), early versus mortality, a pulsatile neck, a catheter that will not pass",
+   "severity": "unclear",
+   "reason": "Front must signal the restored facts."
+  },
+  {
+   "card": "R3-06",
+   "field": "q",
+   "find": "d Acute coronary syndrome, and after cardiac arrest",
+   "replace": "d Acute coronary syndrome: when to give oxygen\ne After cardiac arrest: the starting dose and the later target",
+   "severity": "unclear",
+   "reason": "Lettering: split so front and back both reach h."
+  },
+  {
+   "card": "R3-06",
+   "field": "q",
+   "find": "e Pregnancy",
+   "replace": "f Pregnancy",
+   "severity": "unclear",
+   "reason": "Re-letter."
+  },
+  {
+   "card": "R3-06",
+   "field": "q",
+   "find": "f Conditions given",
+   "replace": "g Conditions given",
+   "severity": "unclear",
+   "reason": "Re-letter."
+  },
+  {
+   "card": "R3-06",
+   "field": "q",
+   "find": "g Lungs where",
+   "replace": "h Lungs where",
+   "severity": "unclear",
+   "reason": "Re-letter."
+  },
+  {
+   "card": "R3-06",
+   "field": "a",
+   "find": "d If after cardiac arrest",
+   "replace": "e If after cardiac arrest",
+   "severity": "unclear",
+   "reason": "Duplicate d."
+  },
+  {
+   "card": "R3-06",
+   "field": "a",
+   "find": "e If pregnant",
+   "replace": "f If pregnant",
+   "severity": "unclear",
+   "reason": "Re-letter."
+  },
+  {
+   "card": "R3-06",
+   "field": "a",
+   "find": "f If carbon monoxide",
+   "replace": "g If carbon monoxide",
+   "severity": "unclear",
+   "reason": "Re-letter."
+  },
+  {
+   "card": "R3-06",
+   "field": "a",
+   "find": "g If paraquat",
+   "replace": "h If paraquat",
+   "severity": "unclear",
+   "reason": "Re-letter."
+  }
+ ]
+}

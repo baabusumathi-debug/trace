@@ -172,3 +172,6 @@ He likes walking through it section by section by voice, so keep each section sh
 - Neighbour check: first pass showed fronts cued only the headline items; every front was rewritten so each back item has a cue and a bracketed count; re-check: 96.5% of back items cued (332/344).
 - Timer: `timer/` and `test/timer/` have a "Load Revision Resp & MV (38)" preset (R1–R6).
 - Lesson for the next system: write fronts item-complete from the start (FRONTS.md rules into BRIEF.md), and expect 25–50 items per cluster card.
+
+## 7 Dec 2026: Part 2 readability rewrite
+Naven found the cards slow to parse (packed fronts, shorthand backs). Cards R2-03 to the end were rewritten (`REWRITE.md`: plain one-line question + 3–7 plain lettered parts; backs in short full sentences, no arrows) and checked (`READCHECK.md`: cold read + facts kept vs `prerewrite/`). Delivered as a separate file, `Resp MV Revision - Part 2.pdf` (30 cards), so his annotations on R1-01–R2-02 stay. PE split into four cards (R5-04 to R5-07). For the next system: write in this plain style from the start.
