@@ -1,0 +1,108 @@
+{
+ "verdict": "Sound. No wrong dose or threshold found. The real-NEET item (subcutaneous adrenaline 0.25 mg) is confirmed by both the Indian STG and WHO SEARO and stands as a bolded line on T11-02. Eleven fixes, none an error: the D-dimer line is re-sourced, the two untraceable study names are labelled as DocT's, and the stings list count is corrected.",
+ "fixes": [
+  {
+   "card": "T11-02",
+   "field": "a",
+   "find": "**The prophylaxis before antivenom is subcutaneous adrenaline (0.25 mg).**",
+   "replace": "**The prophylaxis before antivenom is subcutaneous adrenaline (0.25 mg of the 1 in 1,000 solution).** It is withheld in known hypertension or heart disease.",
+   "severity": "unclear",
+   "source": "MoHFW/NHM Standard Treatment Guidelines: Management of Snake Bite (Aug 2017), https://ncdc.mohfw.gov.in/uploads/pdf/Standard-Treatment-Guidelines-for-Management-of-Snake-Bite.pdf ('Routine use of prophylactic adrenaline is recommended before ASV, except in known hypertensive'; adult dose 0.25 mg of 0.1% solution subcutaneously; antihistamines and corticosteroids do not affect early reactions). WHO SEARO Guidelines for the management of snakebites, 2nd ed. 2016 (https://www.who.int/publications/i/item/9789290225300); 2010 edition text read at https://www.sctimst.ac.in/Post-flood-Management/General-Health-Care/snake-insects/snake_bite_WHO.pdf",
+   "reason": "Route and dose both confirmed (subcutaneous, 0.25 mg of 0.1%). The Indian guideline carries one exception that an MCQ can turn on: not in hypertensive or cardiovascular patients. The real-NEET bolded line is kept intact."
+  },
+  {
+   "card": "T11-02",
+   "field": "a",
+   "find": "intravenously over about an hour",
+   "replace": "intravenously over 30 to 60 minutes",
+   "severity": "unclear",
+   "source": "MoHFW/NHM Standard Treatment Guidelines: Management of Snake Bite (Aug 2017), https://ncdc.mohfw.gov.in/uploads/pdf/Standard-Treatment-Guidelines-for-Management-of-Snake-Bite.pdf ('ASV 10 vials stat as infusion over 30 minutes'; Quality Standard 5: 10 vials over 30 min). WHO SEARO: 30-60 minutes.",
+   "reason": "The Indian guideline prints 30 minutes; 'about an hour' is the upper end only."
+  },
+  {
+   "card": "T11-02",
+   "field": "a",
+   "find": "g Two trials are asked by name.",
+   "replace": "g DocT asks two study names. Neither could be traced to a published study under that name, so hold only the keyed line.",
+   "severity": "unclear",
+   "source": "Web search (standard and extended) for 'SAKTI' snakebite antivenom trial and 'INDIASNAKE' registry returned no study of either name (searched 9 Dec 2026). The Indian STG 2017 does state that low-dose infusion is as effective as high-dose bolus antivenom in vasculotoxic bites, which is the content DocT's SAKTI key points at.",
+   "reason": "The card presented both as real named trials. The keyed lines are accurately copied from DocT (TS412021 key B, DT1335495 key C) but the names are not verifiable, so the card should not vouch for them."
+  },
+  {
+   "card": "T11-02",
+   "field": "a",
+   "find": "A **dry bite** is a venomous snake that injected no venom; the patient is only observed.",
+   "replace": "A **dry bite** is a bite by a venomous snake that injects no venom; the patient is only observed.",
+   "severity": "style",
+   "source": "DT1335498 key C",
+   "reason": "The sentence defined a bite as a snake."
+  },
+  {
+   "card": "T11-04",
+   "field": "a",
+   "find": "DocT's predictor of needing dialysis is a **D-dimer above 4 mg/L**.",
+   "replace": "The early warning of kidney injury is a **D-dimer above 4 mg/L** (Australian Snakebite Project: 83 of 84 patients who went on to kidney injury or microangiopathy had one). DocT keys it as the predictor of dialysis.",
+   "severity": "unclear",
+   "source": "Isbister et al., D-dimer testing for early detection of VICC after snakebite in Australia (ASP-29), Med J Aust 2022;217:203 - https://pmc.ncbi.nlm.nih.gov/articles/PMC9541317",
+   "reason": "The figure is real and traceable: D-dimer exceeded 4 mg/L 2-24 h after the bite in 83 of 84 patients who developed VICC-related thrombotic microangiopathy or AKI (median 20 mg/L). The study did not test dialysis as an outcome, so 'predictor of dialysis' is DocT's wording; the card should give the source and keep DocT's key."
+  },
+  {
+   "card": "T11-04",
+   "field": "why",
+   "find": "which is why the marker of clot turnover predicts dialysis.",
+   "replace": "which is why the marker of clot turnover flags the kidney at risk.",
+   "severity": "style",
+   "source": "Isbister et al., D-dimer testing for early detection of VICC after snakebite in Australia (ASP-29), Med J Aust 2022;217:203 - https://pmc.ncbi.nlm.nih.gov/articles/PMC9541317",
+   "reason": "Matches what the source study shows (association with AKI or microangiopathy, not dialysis)."
+  },
+  {
+   "card": "T11-04",
+   "field": "q",
+   "find": "f The other stings (5)",
+   "replace": "f The other stings (6)",
+   "severity": "unclear",
+   "source": "draft.json T11-04 a",
+   "reason": "The back names six animals (red scorpion, bark scorpion, black widow, Loxosceles, funnel-web, box jellyfish); the bracketed count must match the list checked member by member."
+  },
+  {
+   "card": "T11-04",
+   "field": "a",
+   "find": "f Five other stings are asked.",
+   "replace": "f Six other stings are asked.",
+   "severity": "unclear",
+   "source": "draft.json T11-04 a",
+   "reason": "Same count correction."
+  },
+  {
+   "card": "T11-04",
+   "field": "a",
+   "find": "- **Funnel-web** slows sodium-channel inactivation. **Box jellyfish** stings are doused in **vinegar**.",
+   "replace": "- **Funnel-web spider**: the venom slows sodium-channel inactivation.\n- **Box jellyfish**: first aid is **vinegar**.",
+   "severity": "style",
+   "source": "DT1335642 key C; DT1335644 key D",
+   "reason": "Two animals shared one bullet, hiding the sixth member of the list."
+  },
+  {
+   "card": "T11-01",
+   "field": "a",
+   "find": "**Painful progressive swelling**, blisters and bruising",
+   "replace": "**Painful progressive swelling**, blisters and bruising; necrosis can follow",
+   "severity": "unclear",
+   "source": "DT1335487 (cohort 32%) keys Russell's viper for an image of local necrosis, with no cobra option",
+   "reason": "The card taught necrosis as the cobra's sign only, so it would not decide DT1335487, which coverage maps to this card."
+  },
+  {
+   "card": "SECTION",
+   "field": "cut",
+   "find": "DocT's answer is a pressure immobilisation bandage; the Indian protocol advises immobilisation without a tight bandage.",
+   "replace": "DocT's answer is a pressure immobilisation bandage, so pick it when the other options are a tourniquet, incision or steroids. The Indian protocol advises immobilising the limb like a fracture without a tight bandage, and leaves pressure immobilisation to trained staff when transport will take more than 30 minutes.",
+   "severity": "unclear",
+   "source": "MoHFW/NHM Standard Treatment Guidelines: Management of Snake Bite (Aug 2017), https://ncdc.mohfw.gov.in/uploads/pdf/Standard-Treatment-Guidelines-for-Management-of-Snake-Bite.pdf (immobilise 'in the same way as a fractured limb'; no tourniquet; pressure immobilisation only by qualified personnel when hospital arrival is expected in more than 30 minutes but under 3 hours). WHO SEARO: consider pressure immobilisation or pressure pad if equipment and skills are available.",
+   "reason": "Cutting it is right (single ask, cohort 93%) and stating both is right for an Indian exam; the line should also say what to pick in DocT's option set and when the Indian guideline does allow the bandage."
+  }
+ ],
+ "ok_cards": [
+  "T11-03"
+ ],
+ "notes": "VERIFIED AGAINST SOURCES. T11-02: indications (systemic envenoming, incoagulable 20WBCT, rapid/progressive swelling; not local pain alone) match WHO SEARO and the Indian STG. Start 10 vials, same dose in children: confirmed (STG). One vial neutralises 6 mg of Russell's viper venom: confirmed verbatim in the STG (venom yield 5-147 mg). 20WBCT repeated every 6 hours: confirmed. Repeat dose: WHO says repeat the same dose if blood is still incoagulable at 6 hours, which is DocT's key (DT1335478, another 10 vials) and what the card prints; the Indian STG 2017 instead continues 2 vials (low-dose) or 6 vials (high-dose) every 6 hours after the first 10 - keep the card on DocT's key, but know the STG differs. Not on the card and not asked in the library: neurotoxic bites get a second 10 vials if no improvement at 1-2 hours, maximum 20 vials; haemotoxic reconsider after 30. No absolute contraindication: confirmed (STG and WHO). Reaction: adrenaline 0.5 mg IM of 1 in 1,000: confirmed. Subcutaneous adrenaline 0.25 mg prophylaxis: confirmed in route and dose by the Indian STG (routine, except hypertensive/cardiovascular patients) and WHO 2016. T11-04: 20WBCT method (2 mL, clean new dry glass tube, 20 minutes) confirmed. D-dimer above 4 mg/L is supportable as an early marker of snakebite AKI/thrombotic microangiopathy (ASP-29) but not as a validated predictor of dialysis; attributing the dialysis wording to DocT was the right call. SAKTI and INDIASNAKE: not traceable as published studies; the cards copy DocT's keys accurately. T11-03: neostigmine 1.5 mg with atropine 0.6 mg trial and 'not for confirmed krait' are consistent with the STG; nothing to change. REAL-NEET FLOOR: intact (2024-M9-Q15 is a bolded line in T11-02 e and named in its trap). Traps: all four `from` lines match source, cohort and recorded result. Counts and lettered parts match except T11-04 f (fixed). No mnemonics. Spot-checked coverage on 16 questions (DT1335650, DT1335478, DT1335485, DT1335484, DT1335649, TS412024, TS412025, DT1335477, DT1335483, DT1335635, DT1335480, DT1335496, DT1335493, DT1335499, DT1335644, TS469535): all decided by the mapped card; DT1335487 only after the T11-01 fix. LENGTH. T11-02 (about 1,390 characters): the lines that no repeat, real item or loss supports are the INDIASNAKE bullet (single ask, cohort 88%, untraceable name; about 100 characters) and the dry-bite sentence (single ask, cohort 86%; about 95 characters); moving both to the cut list brings it to about 1,200. Keep SAKTI (asked twice), hump-nosed pit viper (twice), late krait (twice), the 6 mg vial (cohort 37%). SECTION.md names both lines, so this needs the main session's agreement. T11-04 (about 1,475): part c (antivenom does not restore factors at once; single ask, cohort 87%; about 125 characters) and the funnel-web bullet (single ask, cohort 76%; about 55 characters) can go to the cut list, bringing it to about 1,300. Keep bark scorpion (21%), Loxosceles (28%) and box jellyfish (32%) for their low cohorts, black widow (two questions) and the D-dimer line (recorded loss)."
+}

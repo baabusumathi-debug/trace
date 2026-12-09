@@ -156,6 +156,7 @@ td.r,th.r{text-align:right}
     <button id="bDeckResp">Load Revision Resp &amp; MV (40)</button>
     <button id="bDeckCard">Load Revision Cardiac (46)</button>
     <button id="bDeckRenal">Load Revision Renal &amp; CRRT (32)</button>
+    <button id="bDeckTox">Load Revision Toxicology (37)</button>
     <button id="bNewSess2">▶ New session</button>
     <span class="hint" id="deckMsg"></span>
   </div>
@@ -198,7 +199,14 @@ const DECKS = {
   // Revision · Renal & CRRT (9 Dec): card IDs K1-01… match the printed PDF.
   renal: { label: 'Revision Renal & CRRT', deck: mkDeck([
     ['K1','1 Finding AKI',6],['K2','2 Causes the exam names',9],['K3','3 Deciding on dialysis',4],
-    ['K4','4 Running CRRT',5],['K5','5 Drugs and the kidney',5],['K6','6 The kidney patient in the ICU',3]]) }
+    ['K4','4 Running CRRT',5],['K5','5 Drugs and the kidney',5],['K6','6 The kidney patient in the ICU',3]]) },
+  // Revision · Toxicology (9 Dec): card IDs T1-01… match the printed PDF.
+  tox: { label: 'Revision Toxicology', deck: mkDeck([
+    ['T1','1 Approach & toxidromes',2],['T2','2 Getting it out',1],['T3','3 Antidotes',3],
+    ['T4','4 Paracetamol & salicylate',4],['T5','5 Cardiac drugs',4],['T6','6 Organophosphates',3],
+    ['T7','7 Gases',4],['T8','8 Alcohols',3],['T9','9 Lithium',1],
+    ['T10','10 Recreational drugs',3],['T11','11 Bites & stings',4],['T12','12 Hyperthermic syndromes',2],
+    ['T13','13 The rest',3]]) }
 };
 const DEFAULT_DECK = DECKS.infection.deck;
 
@@ -542,6 +550,7 @@ $('bDeckNeuro').onclick = () => { $('deckIn').value = deckText(DECKS.neuro.deck)
 $('bDeckResp').onclick = () => { $('deckIn').value = deckText(DECKS.resp.deck); saveDeck($('deckIn').value); };
 $('bDeckCard').onclick = () => { $('deckIn').value = deckText(DECKS.cardiac.deck); saveDeck($('deckIn').value); };
 $('bDeckRenal').onclick = () => { $('deckIn').value = deckText(DECKS.renal.deck); saveDeck($('deckIn').value); };
+$('bDeckTox').onclick = () => { $('deckIn').value = deckText(DECKS.tox.deck); saveDeck($('deckIn').value); };
 $('bGo').onclick = () => { jump({s:+$('goSec').value, c:+$('goCard').value || 1}); closeOv(); toast('→ ' + cardId(S.pos)); };
 $('stopIn').addEventListener('change', e => { S.stop = e.target.value; save(); tick(); });
 $('targetIn').addEventListener('change', e => { const v = parseFloat(e.target.value); if (v > 0) { S.target = v; save(); tick(); } else e.target.value = S.target; });

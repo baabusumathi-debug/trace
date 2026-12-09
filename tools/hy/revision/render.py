@@ -73,13 +73,28 @@ SHADES = {
     'K4': ('#6D4C2F', '#AD8A66', '#F3EDE6'),   # running CRRT: tan brown
     'K5': ('#5A3A22', '#9C7653', '#F2ECE6'),   # drugs: walnut
     'K6': ('#6B5444', '#A8917F', '#F2EEEA'),   # kidney patient: taupe
+    # revision toxicology = shades of orange and rust (never violet/purple, and kept clear of renal brown); number + name always printed.
+    'T0': ('#8C3203', '#D2691E', '#FBE8DA'),   # cover: deep burnt orange
+    'T1': ('#A8420A', '#E07B3C', '#FCEADB'),   # approach & toxidromes: rust orange
+    'T2': ('#B35309', '#EC8B3C', '#FDEEDC'),   # getting it out: amber rust
+    'T3': ('#97380C', '#D4793F', '#FBEADC'),   # antidotes: burnt sienna
+    'T4': ('#BF5B10', '#F2954A', '#FEF0E0'),   # paracetamol & salicylate: tangerine
+    'T5': ('#8E3A14', '#CC7349', '#FAE9DF'),   # cardiac drugs: terracotta
+    'T6': ('#A64B07', '#E08A33', '#FCEDD9'),   # organophosphates: ochre orange
+    'T7': ('#C2541A', '#F08B50', '#FEEDE3'),   # gases: flame
+    'T8': ('#9E400E', '#DB8142', '#FBEBDD'),   # alcohols: copper orange
+    'T9': ('#B06012', '#E79A4E', '#FDF1E1'),   # lithium: bronze orange
+    'T10': ('#AA3D16', '#E0784B', '#FCE9E0'),  # recreational drugs: brick orange
+    'T11': ('#C06A10', '#F0A445', '#FEF3DF'),  # bites & stings: marigold
+    'T12': ('#93300F', '#CE6E42', '#FAE8DD'),  # hyperthermic syndromes: dark rust
+    'T13': ('#B4480D', '#EE8740', '#FDEDDD'),  # the rest: pumpkin
 }
 def shade(code):
     c = str(code)
     return [HexColor(x) for x in SHADES.get(c, SHADES.get(c[0] + '1', SHADES['N1']))]
 
-SUBJ = {'N': 'neuro', 'I': 'infection', 'R': 'resp & MV', 'C': 'cardiac', 'K': 'renal & CRRT'}
-KIND = {'N': 'high yield', 'I': 'high yield', 'R': 'revision', 'C': 'revision', 'K': 'revision'}
+SUBJ = {'N': 'neuro', 'I': 'infection', 'R': 'resp & MV', 'C': 'cardiac', 'K': 'renal & CRRT', 'T': 'toxicology'}
+KIND = {'N': 'high yield', 'I': 'high yield', 'R': 'revision', 'C': 'revision', 'K': 'revision', 'T': 'revision'}
 
 def md(s):
     s = html.escape(str(s), quote=False)
@@ -346,16 +361,19 @@ def cover(c, deck):
     S, Mid, T = shade(deck.get('cover_code', 'N0'))
     c.setFillColor(S); c.rect(0, 0, W, H, fill=1, stroke=0)
     c.setFillColor(Mid); c.circle(W - 10, H - 160, 120, fill=1, stroke=0)
-    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced(('revision  ·  ' if str(deck.get('cover_code', 'N0'))[0] in 'RCK' else 'hy rapid-fire  ·  ') + SUBJ.get(str(deck.get('cover_code', 'N0'))[0], 'neuro')))
+    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced(('revision  ·  ' if str(deck.get('cover_code', 'N0'))[0] in 'RCKT' else 'hy rapid-fire  ·  ') + SUBJ.get(str(deck.get('cover_code', 'N0'))[0], 'neuro')))
     flows = [P(deck['title'], 26, 'PopB', white, 1.15, space=10), P(deck.get('lead', ''), 10.2, 'Pop', white, 1.45, space=16)]
     for k, s in enumerate(deck.get('sections', []), 1):
         flows.append(R(f'<font name="PopB">{k}</font>&nbsp;&nbsp;&nbsp;<b>{md(s[0])}</b><br/><font size="8">{md(s[1])}</font>', 10.6, 'Pop', white, 1.3, space=8))
-    kif = KeepInFrame(W - 2 * M, H - 260, flows, mode='shrink'); w, h = kif.wrapOn(c, W - 2 * M, H - 260)
-    kif.drawOn(c, M, H - 95 - h)
     how = deck.get('how', [])
+    k2 = h2 = None
     if how:
         bx = [R('<font name="PopM" size="7">' + 'HOW TO USE THIS DECK' + '</font>', 7, color=white, space=4)] + [P(x, 8.4, 'DV', white, 1.35, space=2) for x in how]
         k2 = KeepInFrame(W - 2 * M - 24, 120, bx, mode='shrink'); w2, h2 = k2.wrapOn(c, W - 2 * M - 24, 120)
+    avail = (H - 95) - (40 + (h2 + 22 + 14 if h2 else 0))   # keep the list clear of the how-to box
+    kif = KeepInFrame(W - 2 * M, avail, flows, mode='shrink'); w, h = kif.wrapOn(c, W - 2 * M, avail)
+    kif.drawOn(c, M, H - 95 - h)
+    if how:
         c.setStrokeColor(white); c.setLineWidth(0.7); c.roundRect(M, 40, W - 2 * M, h2 + 22, 10, fill=0, stroke=1)
         k2.drawOn(c, M + 12, 40 + 11)
     c.showPage()

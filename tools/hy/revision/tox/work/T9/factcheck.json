@@ -1,0 +1,63 @@
+{
+ "verdict": "revise — two errors (one missing baseline number, one dialysis rule out of step with current guidance) and two clarity fixes; the real-NEET floor is intact",
+ "fixes": [
+  {
+   "card": "T9-01",
+   "field": "a",
+   "find": "c Lithium enters and leaves neurones slowly",
+   "replace": "c The therapeutic range is **0.6 to 1.2 mEq/L**, and toxicity begins above about **1.5 mEq/L**. Lithium enters and leaves neurones slowly",
+   "severity": "error",
+   "source": "WikEM lithium toxicity and StatPearls lithium (NBK519062): therapeutic 0.6 to 1.2 mEq/L, maintenance trough 0.8 to 1.0, levels above 1.5 mEq/L associated with toxicity and chronic toxicity occurring at lower levels than acute",
+   "reason": "The card quotes 4 and 2.5 mEq/L for dialysis and says the number can mislead, but never gives the range those numbers are multiples of. The card is titled 'level, kidney and dialysis' and the section task asks for the therapeutic range; without it the dialysis thresholds are unanchored."
+  },
+  {
+   "card": "T9-01",
+   "field": "a",
+   "find": "Dialyse for a level above **4 mEq/L**, or above **2.5 mEq/L** with neurological signs, kidney impairment or heart failure.",
+   "replace": "Dialyse for a level above **4 mEq/L** when kidney function is impaired, for a level above **5 mEq/L** on its own, or at any level at all for reduced consciousness, seizures or life-threatening dysrhythmias. The older teaching of **2.5 mEq/L** with neurological signs, kidney impairment or heart failure points the same way. Stop when the level is below **1 mEq/L** or the patient is clearly improving.",
+   "severity": "outdated",
+   "source": "EXTRIP lithium recommendations (Decker et al, Clin J Am Soc Nephrol 2015, PMC4422246): dialyse if kidney function is impaired and the level is above 4.0 mEq/L, or for decreased consciousness, seizures or life-threatening dysrhythmias irrespective of level; suggested if the level is above 5.0 mEq/L, if significant confusion is present, or if the expected time to fall below 1.0 mEq/L exceeds 36 hours; stop when the level is below 1.0 mEq/L or clinical improvement is apparent",
+   "reason": "A bare 'above 4' loses the kidney-function qualifier that the recommendation rests on, and omits the two rules most likely to be asked: any level with coma or seizures, and above 5 on its own. The card also gives no stopping point, although it tells them dialysis is often repeated. DT1335429 (level 5.0 with a convulsion) is decided by both halves of the corrected rule."
+  },
+  {
+   "card": "T9-01",
+   "field": "a",
+   "find": "A thiazide reduces urine volume but raises the lithium level.",
+   "replace": "A thiazide reduces urine volume but raises the lithium level, so it is used only with a lower lithium dose and close level monitoring.",
+   "severity": "unclear",
+   "source": "Current Psychiatry 2022, lithium-induced diabetes insipidus: pathophysiology and treatment (amiloride 5 mg daily increased to 10 mg daily, most supporting evidence, blocks ENaC and so lithium entry into principal cells); Kortenoeven et al, randomised crossover trial of amiloride 10 mg daily for 6 weeks (PMID 18596116); WikEM and StatPearls list thiazides among the drugs that raise lithium levels",
+   "reason": "The card is right on both counts and amiloride 5 to 10 mg daily is confirmed, so the overruled DocT thiazide key stands overruled. But 'raises the lithium level' stops short of the safety point a resident needs: a thiazide is not forbidden, it is given only with a dose cut and monitoring. One extra clause makes the statement safe without weakening the answer."
+  },
+  {
+   "card": "T9-01",
+   "field": "a",
+   "find": " and adenylate cyclase",
+   "replace": "",
+   "severity": "style",
+   "source": "questions.json: no question in this section tests glycogen synthase kinase-3, while adenylate cyclase inhibition is the key to TS480522 and is already taught in part e where the collecting duct mechanism is built",
+   "reason": "Part a is the only genuinely droppable text on this over-long card. Adenylate cyclase is stated again in part e where it decides TS480522, so naming it twice is the duplication, not the enzyme; glycogen synthase kinase-3 is the single unasked item but it is the shorter of the two and the real NEET item sits in the same sentence, so cut the repeated clause instead. Everything else in `a` carries a repeat, a real item or a recorded loss: the urea transporter in part e is the key to DT1335272, charcoal and forced diuresis in part g are the DT1335429 distractors, the lag in part c is TS469865, and the benzodiazepine is TS469547."
+  },
+  {
+   "card": "T9-01",
+   "field": "cut",
+   "find": "[]",
+   "replace": "[\"TS480522: Lithium also inhibits glycogen synthase kinase-3, which is thought to carry much of its mood-stabilising effect but is not the cause of the dilute urine.\"]",
+   "severity": "style",
+   "source": "BRIEF.md: cut lines carry single-ask or unasked detail with its own answer, ready to print",
+   "reason": "If part a is trimmed, the unasked enzyme should land on the cut list with its answer rather than disappear."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.why_here",
+   "find": "the dehydration mechanism four times",
+   "replace": "the dehydration mechanism five times",
+   "severity": "style",
+   "source": "questions.json: LB603483 with TS490496, and TS454507 with TS461062 and TS436239, is five asked items",
+   "reason": "The count understates the most-repeated item in the section."
+  }
+ ],
+ "ok_cards": [
+  "T9-01 parts a (inositol monophosphatase), b (acute gastrointestinal, chronic neurological), d (sodium-retention drug list), e (luminal sodium channel, adenylate cyclase, aquaporin-2, urea transporter), f (amiloride 5 to 10 mg daily), g (benzodiazepine for seizures, charcoal useless, dialysis repeated)"
+ ],
+ "notes": "Checked against sources: therapeutic range 0.6 to 1.2 mEq/L with toxicity above about 1.5; EXTRIP dialysis rules as quoted in the fix above, with no separate acute and chronic level thresholds in EXTRIP itself, so the acute-versus-chronic split the bank likes is best carried as the card already does, by saying chronic toxicity appears at modestly raised levels; amiloride 5 mg daily rising to 10 mg daily is confirmed as the specific treatment for lithium-induced nephrogenic diabetes insipidus, and the thiazide point is correct, so overruling DocT's DT1335265 thiazide key is right. One caution on DocT TS480380: its stem says a thiazide acts by impairing glomerular filtration, which is not the mechanism; the level rises because volume depletion increases proximal sodium and lithium reabsorption, which is what part d of the card says, so the card is right and the stem's wording is loose. Length: `a` is about 2,050 characters. Nothing else in it is droppable without losing a repeat, a real item or a recorded loss, so the only saving available is the duplicated adenylate cyclase clause in part a (about 20 characters) plus the unasked glycogen synthase kinase-3 if more room were needed; that is the honest answer, the card is over the aim because the section is one card carrying eleven questions, two real items and eight recorded losses. Real floor: 2024-M9-Q7 (inositol monophosphatase) and 2024-M9-Q8 (acute gastrointestinal, chronic neurological) are both bolded lines in parts a and b, so the floor is intact. Trap checked against results: LB603483 has HT wrong and guessed and Naven right but guessed, and the repeated TS454507 family has cohort 0 per cent in GT5, GT6 and GT7, so the trap's `from` is accurate and the distractors it names (reduced hepatic clearance, altered distribution) are real options B and C. Cross-references hold: the low anion gap is taught only on T1-02, dialysability on T2-01, and neither contradicts this card."
+}

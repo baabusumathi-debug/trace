@@ -1,0 +1,18 @@
+# Section T13 — Everything else that is asked (short: "The rest")
+Folder: /home/claude/trace/tools/hy/revision/tox/work/T13. Read /home/claude/trace/tools/hy/revision/tox/BRIEF.md first, then this file, then questions.json, real_neet.json and losses.md in full.
+Library questions in this section: **67**. Real NEET items: **3** (the floor — none may be cut). Recorded losses and guesses in this section (28).
+
+## Your 3 cards (fixed — do not add, split or rename)
+- `T13-01` Reversing the anticoagulants — suggested type `ifthen` (change it if the information wants another form)
+- `T13-02` The metals — suggested type `compare` (change it if the information wants another form)
+- `T13-03` One drug, one rescue — suggested type `qa` (change it if the information wants another form)
+
+## Task
+The largest basket - 67 questions and 28 recorded losses and guesses - so be ruthless: three cards, and everything single-ask goes to the cut list with its answer on one line. Three real NEET items, all bolded lines: PHENYTOIN is the contraindicated antiepileptic in theophylline seizures (2024); LEAD blood levels and the chelation thresholds (2024); and PROPOFOL INFUSION SYNDROME's mechanism - impaired mitochondrial fatty-acid oxidation and electron-transport-chain inhibition (2025). T13-01 (misc_group T13R, 22 questions): an if-then card over warfarin with major bleeding or intracranial haemorrhage (four-factor PCC plus IV vitamin K - vitamin K alone is too slow), a high INR with no bleeding (oral vitamin K), dabigatran (idarucizumab), and apixaban or rivaroxaban (andexanet alfa, or PCC if unavailable), plus the trap that a normal PT and aPTT do not exclude a direct oral anticoagulant effect. T13-02 (misc_group T13M, 16 questions): a compare card over lead, arsenic and mercury - the exposure, the clinical picture, the test and the chelator - with lead's real NEET levels and thresholds bolded, lead's two blocked enzymes (ALA dehydratase and ferrochelatase), wrist drop, basophilic stippling, the skeletal depot, and that steroids and lumbar puncture are avoided in lead encephalopathy (Naven and HT both lost lead questions on GT8); arsenic's sulfhydryl binding, torsades, the Guillain-Barre mimic, urinary metabolites, dimercaprol, and arsine gas causing haemolysis; mercury's acrodynia, and elemental mercury swallowed being benign. Aluminium's dialysis dementia goes to the cut list. T13-03: the one-drug-one-rescue set, chosen by what is asked and what they lost - isoniazid seizures needing PYRIDOXINE gram for gram (both lost this twice), sulfonylurea hypoglycaemia needing OCTREOTIDE, which is HT's recorded miss and Naven's too (dextrose alone rebounds), metformin lactic acidosis needing haemodialysis, ifosfamide encephalopathy needing methylene blue, iron overdose (when to observe, when to give deferoxamine), theophylline arrhythmia with its phenytoin trap, propofol infusion syndrome, exogenous insulin overdose shown by a low C-peptide, caustic ingestion where the airway comes first and the endoscopic grading decides, and botulism with its descending paralysis, its EMG incremental response and heptavalent antitoxin. Anything that does not fit goes on the cut list.
+
+## Reminders
+- Every real NEET item must be answered by a card and visible as a **bolded line** in `a` or named in the `trap`.
+- No mnemonics anywhere. The anchor is one plain sentence of logic or ordering.
+- Plain complete sentences in `a`, numbers in bold, no arrows or shorthand outside table cells.
+- One trap per card at most, and only a real one (a recorded pick, a low-cohort distractor, or a trap named above).
+- `cut` lines must each carry their own answer, ready to print.

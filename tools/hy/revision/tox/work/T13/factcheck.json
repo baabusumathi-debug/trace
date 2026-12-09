@@ -1,0 +1,142 @@
+{
+ "verdict": "Sound on the real-exam items: the lead thresholds, the phenytoin line and the propofol mechanism are all correct and bolded. Fifteen fixes. One number is wrong (propofol infusion syndrome 'more than a day' should be above 4 mg/kg/h for more than 48 hours); the rest add doses the questions test but the cards omitted (PCC, idarucizumab, pyridoxine rate, octreotide) and correct how the diazoxide key is described.",
+ "fixes": [
+  {
+   "card": "T13-03",
+   "field": "a",
+   "find": "after high-dose infusion for more than a day",
+   "replace": "after infusion above **4 mg/kg/h for more than 48 hours**",
+   "severity": "error",
+   "source": "StatPearls, Propofol Infusion Syndrome, https://www.ncbi.nlm.nih.gov/books/NBK541077/ (risk with more than 48 hours or about 4 mg/kg/h = 67 micrograms/kg/min; uncoupled oxidative phosphorylation in the electron transport chain and inhibited carnitine palmitoyltransferase/fatty-acid oxidation)",
+   "reason": "The mechanism line (real NEET 2025) is correct as printed. The duration was wrong: the defining exposure is above 4 mg/kg/h for more than 48 hours, and DocT's stems use 48 hours and 3 days."
+  },
+  {
+   "card": "T13-03",
+   "field": "a",
+   "find": "given intravenously over minutes",
+   "replace": "given intravenously at about **1 g per minute (6 g over 6 minutes)**, not over an hour",
+   "severity": "unclear",
+   "source": "LITFL Isoniazid toxicity, https://litfl.com/isoniazid-toxicity/ (1 g pyridoxine per gram of isoniazid; 5 g IV if dose unknown, 70 mg/kg in children; 0.5 g/min until seizures stop). DocT LB603484 key C '6 g over 6 minutes'.",
+   "reason": "LB603484 (asked 4 times, lost by both) is decided by the rate: the distractors are 5 g over 30 minutes and 6 g over 60 minutes. 'Over minutes' does not separate 6 minutes from 60. Gram-for-gram and the empiric 5 g are confirmed."
+  },
+  {
+   "card": "T13-03",
+   "field": "a",
+   "find": "then **octreotide**, which switches off insulin release; diazoxide is the older alternative.",
+   "replace": "then **octreotide 50 to 100 micrograms subcutaneously every 6 to 12 hours**, which switches off insulin release. **Diazoxide** also blocks insulin release and is the answer when octreotide is not among the options.",
+   "severity": "unclear",
+   "source": "Maryland Poison Center, Octreotide Antidote Facts, https://mdpoison.com (50-100 micrograms subcutaneously in adults, repeated at 6-12 hour intervals; 1-2 micrograms/kg in children; for recurrent hypoglycaemia after dextrose). Dougherty and Klein-Schwartz, J Med Toxicol 2010 (https://pmc.ncbi.nlm.nih.gov/articles/PMC3550273).",
+   "reason": "FACTCHECK.md requires the octreotide miss to carry its number; the card had no dose. LB603470 offers no octreotide option, so the card must make diazoxide the pick there."
+  },
+  {
+   "card": "T13-03",
+   "field": "trap.text",
+   "find": "DocT's answer in one version is diazoxide; current guidance prefers octreotide.",
+   "replace": "In that question octreotide was not offered, so the keyed answer was diazoxide, the only option that stops insulin release. Where both appear, octreotide is preferred.",
+   "severity": "unclear",
+   "source": "questions.json LB603470 options: A diazoxide, B glucagon, C hydrocortisone, D intravenous bicarbonate (key A); TS270399 key B (dextrose and octreotide)",
+   "reason": "The writer treated LB603470 as a key to overrule. It is not: octreotide is not among its options and diazoxide is the correct pick. Both residents lost this question, so the trap must send them to diazoxide, not leave them thinking the key was wrong."
+  },
+  {
+   "card": "SECTION",
+   "field": "notes",
+   "find": "One key overruled. LB603470 keys diazoxide",
+   "replace": "No key overruled in substance: LB603470 offers no octreotide option, so its diazoxide key stands. LB603470 keys diazoxide",
+   "severity": "unclear",
+   "source": "questions.json LB603470",
+   "reason": "Leading with octreotide is right as current practice; calling the key overruled is not."
+  },
+  {
+   "card": "T13-03",
+   "field": "a",
+   "find": "while scattered necrotic areas are grade IIIA.",
+   "replace": "while scattered necrotic areas are grade IIIA. Grade IIB is deep or circumferential ulceration without necrosis.",
+   "severity": "unclear",
+   "source": "Zargar endoscopic classification of caustic injury (Zargar et al., Gastrointest Endosc 1991): 2A superficial ulcers and exudates, 2B deep discrete or circumferential ulcers, 3A scattered necrosis, 3B extensive necrosis. From memory, not re-fetched.",
+   "reason": "Both residents picked grade IIB on TS469383; the card names IIIA and IIIB but not the grade they actually chose."
+  },
+  {
+   "card": "T13-01",
+   "field": "a",
+   "find": "Then give **four-factor prothrombin complex concentrate** with **slow intravenous vitamin K 5 to 10 mg**.",
+   "replace": "Then give **four-factor prothrombin complex concentrate 25 to 50 units/kg by INR** (50 units/kg above an INR of 6) with **slow intravenous vitamin K 5 to 10 mg**.",
+   "severity": "unclear",
+   "source": "2023 ACC/AHA/ACCP/HRS AF guideline, reversal-agent table (from package inserts), https://pmc.ncbi.nlm.nih.gov/articles/PMC11104284/table/T15; 2020 ACC Expert Consensus Decision Pathway on bleeding on oral anticoagulants (4F-PCC 25 units/kg for INR 2 to <4, 35 units/kg for INR 4-6, 50 units/kg for INR >6; vitamin K 10 mg IV over 10-20 min)",
+   "reason": "TS385017 keys '4-factor PCC 50 units/kg' at INR 7.2 and TS385019 offers '35 units/kg' as a distractor; the card had no PCC dose. Vitamin K 5 to 10 mg slow IV is confirmed."
+  },
+  {
+   "card": "T13-01",
+   "field": "a",
+   "find": "Then give **idarucizumab**, a monoclonal",
+   "replace": "Then give **idarucizumab 5 g intravenously** (two 2.5 g vials), a monoclonal",
+   "severity": "unclear",
+   "source": "2023 ACC/AHA/ACCP/HRS AF guideline, reversal-agent table (from package inserts), https://pmc.ncbi.nlm.nih.gov/articles/PMC11104284/table/T15; 2020 ACC Expert Consensus Decision Pathway on bleeding on oral anticoagulants (idarucizumab 5 g as two 2.5 g vials)",
+   "reason": "The dose was missing; dabigatran reversal is the most repeated item on this card (7 questions)."
+  },
+  {
+   "card": "T13-01",
+   "field": "a",
+   "find": "Then give **andexanet alfa**, a decoy factor Xa molecule.",
+   "replace": "Then give **andexanet alfa**, a decoy factor Xa molecule, as a bolus of 400 or 800 mg followed by a 2-hour infusion.",
+   "severity": "style",
+   "source": "2023 ACC/AHA/ACCP/HRS AF guideline, reversal-agent table (from package inserts), https://pmc.ncbi.nlm.nih.gov/articles/PMC11104284/table/T15; 2020 ACC Expert Consensus Decision Pathway on bleeding on oral anticoagulants (low dose 400 mg bolus then 4 mg/min for up to 120 min; high dose 800 mg bolus then 8 mg/min for up to 120 min)",
+   "reason": "Dose added for completeness; use for apixaban and rivaroxaban is confirmed."
+  },
+  {
+   "card": "T13-01",
+   "field": "a",
+   "find": "**four-factor prothrombin complex concentrate** is the answer.",
+   "replace": "**four-factor prothrombin complex concentrate** (2,000 units, or 25 to 50 units/kg) is the answer.",
+   "severity": "style",
+   "source": "2023 ACC/AHA/ACCP/HRS AF guideline, reversal-agent table (from package inserts), https://pmc.ncbi.nlm.nih.gov/articles/PMC11104284/table/T15; 2020 ACC Expert Consensus Decision Pathway on bleeding on oral anticoagulants (oral factor Xa inhibitors: 4F-PCC 2,000 units once or 25 to 50 units/kg, off label)",
+   "reason": "PCC as the substitute when andexanet is unavailable is confirmed (TS340706 keys PCC where andexanet is not offered); dose added."
+  },
+  {
+   "card": "T13-01",
+   "field": "a",
+   "find": "DocT applies this at an **INR of 8.4**.",
+   "replace": "DocT applies this at an **INR of 8.4** in a patient at high bleeding risk; the ACCP guideline otherwise reserves oral vitamin K for an INR above 10.",
+   "severity": "unclear",
+   "source": "Holbrook et al., ACCP 9th ed., Chest 2012;141(2 Suppl):e152S (INR 4.5-10 without bleeding: no routine vitamin K; INR above 10: oral vitamin K 2.5-5 mg) - from memory, not re-fetched. TS385019 stem: mechanical valve, CKD, aspirin.",
+   "reason": "Without the qualifier the card teaches oral vitamin K for any high INR; the keyed answer rests on the patient's bleeding risk."
+  },
+  {
+   "card": "T13-01",
+   "field": "trap.from",
+   "find": "cohort 0% recorded",
+   "replace": "cohort not recorded",
+   "severity": "style",
+   "source": "questions.json TS436493 cohort_pct 0 with no results",
+   "reason": "A cohort of 0 in this library means no cohort figure, not that nobody answered correctly."
+  },
+  {
+   "card": "T13-02",
+   "field": "a",
+   "find": "Oral succimer from 45 micrograms/dL. Dimercaprol with calcium EDTA from 70, or at any level with encephalopathy.**",
+   "replace": "Oral succimer from 45 micrograms/dL in a child. Dimercaprol with calcium EDTA from 70, or at any level with encephalopathy.** Dimercaprol goes first and EDTA follows 4 hours later. An adult is chelated for symptoms with a level above 70.",
+   "severity": "unclear",
+   "source": "CDC blood lead reference value 3.5 micrograms/dL since 28 Oct 2021 and chelation for children at 45 and above (https://archive.cdc.gov/www_atsdr_cdc_gov/csem/leadtoxicity/patient_treatment.html); MSD Manual Professional, Lead Poisoning (https://www.msdmanuals.com/en-in/professional/injuries-poisoning/poisoning/lead-poisoning): children chelated for encephalopathy or level above 45, succimer without encephalopathy, dimercaprol plus CaNa2EDTA with encephalopathy, hospitalise above 70, first dimercaprol dose 4 hours before EDTA, adults for symptoms plus level above 70.",
+   "reason": "All three printed thresholds (3.5, 45, 70/encephalopathy) are confirmed. They are paediatric thresholds, and the order of the two parenteral chelators is a standard MCQ; both were missing."
+  },
+  {
+   "card": "T13-02",
+   "field": "a",
+   "find": "In encephalopathy avoid **lumbar puncture, steroids, and hyperventilation to a PaCO2 of 25 to 30 mmHg**",
+   "replace": "In encephalopathy avoid **lumbar puncture** and **hyperventilation to a PaCO2 of 25 to 30 mmHg** (DocT's keyed answer); mannitol and hypertonic saline are allowed, and steroids are not recommended",
+   "severity": "unclear",
+   "source": "TS436230 key D with mannitol, hypertonic saline and head elevation as the acceptable options. StatPearls Lead Encephalopathy (https://www.statpearls.com/articlelibrary/viewarticle/24126) lists mannitol or hyperosmolar saline for raised pressure and does not mention steroids or lumbar puncture; MSD Manual is silent on all three.",
+   "reason": "The only keyed item is hyperventilation; the question's wrong options (mannitol, hypertonic saline) were not named, and 'steroids' could not be confirmed in either source, so it should not sit in bold beside the keyed answer."
+  },
+  {
+   "card": "SECTION",
+   "field": "cut",
+   "find": "DocT's answer is high-dose intravenous methylprednisolone to reduce stricture; current guidance does not support routine steroids, and oral steroids alone do not help.",
+   "replace": "DocT's answer is high-dose intravenous methylprednisolone for 3 days, which cut strictures from about 30% to 11% in children with grade IIB burns in one randomised trial; steroids are not used for grade I or grade III burns, and oral prednisolone alone does not help.",
+   "severity": "unclear",
+   "source": "Usta et al., High doses of methylprednisolone in the management of caustic esophageal burns, Pediatrics 2014 (https://www.qxmd.com/r/24864182): 83 children with grade IIb burns, methylprednisolone 1 g/1.73 m2 daily for 3 days, stricture 10.8% v 30% on endoscopy.",
+   "reason": "The cut line told the reader that guidance does not support DocT's key. For the exact setting in the stem (a child, deep circumferential burn without full-thickness necrosis, that is grade IIB) the key is supported by the trial it was written from."
+  }
+ ],
+ "ok_cards": [],
+ "notes": "VERIFIED AGAINST SOURCES. T13-01: four-factor PCC plus IV vitamin K for warfarin major bleeding, PCC 25/35/50 units/kg by INR, vitamin K 5-10 mg slow IV, idarucizumab 5 g, andexanet for apixaban and rivaroxaban with PCC (2,000 units or 25-50 units/kg) as the substitute: all confirmed against the ACC/AHA reversal table. Row e keeps DocT's rivaroxaban key with attribution, which is right; in practice apixaban is the drug least reflected in the PT, and a normal thrombin time excludes dabigatran. T13-02: lead 3.5 / 45 / 70-or-encephalopathy all confirmed (real NEET 2024-M9-Q9). Arsenic row (sulfhydryl enzyme inhibition, cholera-like diarrhoea with torsades, capillary-leak pulmonary oedema, Guillain-Barre mimic at a week, dimethylarsinic acid in urine, immediate intramuscular dimercaprol, arsine haemolysis treated by exchange transfusion) is consistent with DocT's keys and standard toxicology; not re-fetched. Mercury row (acrodynia, swallowed elemental mercury benign) matches the keys; one thing not on the card and not asked: dimercaprol is avoided in organic (methyl) mercury. T13-03: pyridoxine gram for gram and 5 g when unknown confirmed; octreotide dose confirmed; propofol mechanism confirmed (real NEET 2025-M9-Q2); deferoxamine above 500 micrograms/dL or with systemic toxicity matches DocT's key on TS469863 and standard teaching; botulism increment at 20 Hz and heptavalent antitoxin match the keys. LB603470: leading with octreotide is right, but the key is not wrong (no octreotide option) - see fixes. TS469866 amiodarone is carried as DocT's answer with esmolol named; esmolol is a distractor in that question, so in DocT's paper the pick is amiodarone - the card says so. REAL-NEET FLOOR: intact. 2024-M9-Q6 is a bolded line in T13-03 d; 2024-M9-Q9 is the bolded cell in T13-02 f; 2025-M9-Q2 is a bolded line in T13-03 e. Traps: T13-02 and T13-03 `from` lines match the recorded picks (LB603466 both picked A on GT8; LB603470 Naven picked B sure, HT wrong sure). Counts and lettered parts match. No mnemonics. Spot-checked coverage on 18 questions (TS385017, TS385019, TS340706, TS436493, TS326523, DT1335438, LB603466, TS469861, TS454505, TS461066, TS436230, TS436231, LB603484, TS454506, TS469863, TS469383, TS461145, TS300904): all decided by the mapped card once the PCC dose, pyridoxine rate and diazoxide fixes are in. LENGTH. T13-02 (about 1,900 characters): what can go without losing a repeat, real item or loss is (1) the whole Exposure row - no question asks exposure (about 190 characters); (2) the 'same' line, which repeats the anchor (about 190); (3) the mercury cells for mechanism, nerve lesion, test and chelator - the only mercury questions are acrodynia and swallowed elemental mercury (about 170), leaving mercury as two cells; (4) merging the nerve-lesion row into the picture row. That brings it to about 1,350 before the fixes above add about 150. T13-03 (about 2,230): what can go is metformin haemodialysis (single ask, cohort 85%; about 110), caustic 'airway first, intubate' (single ask, cohort 64%; about 130, keeping the grading that both lost), and 'and severe toxicity with haemodialysis' for theophylline (unasked here; dialysability is taught on T2-01). That is about 280 characters, to roughly 1,950 before fixes. Nothing else can leave without dropping a real item, a repeat (insulin C-peptide is asked three times, propofol three times, botulism four) or a recorded loss, so this card cannot reach 1,300 as one card; the honest remedy is to split it in two (a-d the drug rescues, e-g the syndromes), which SECTION.md currently forbids and the main session would have to allow."
+}

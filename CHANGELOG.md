@@ -4,7 +4,7 @@ Changelog format: 2 (stable entry IDs `T-NNN`, newest first). The rules for read
 
 In progress: none
 
-## State (as of entry T-205; timer row as of T-216)
+## State (as of entry T-205; timer row as of T-217)
 
 This summary helps you orient. It **does not prove** that content is unchanged; only a verified commit or content fingerprint does (`AGENTS.md` §12).
 
@@ -18,10 +18,17 @@ This summary helps you orient. It **does not prove** that content is unchanged; 
 | Meditation | Test build only. Sample scripts are read by the device voice, and **one Journal pilot recording** (`Trace › meditation › …_trace_pilot….mp3`) is loaded through the existing bridge. Real file verified in Naven's Chrome on 31 Oct: found, downloaded (6,381,340 bytes), decoded (531.72 s), and actually played to 0:12. Pause held and resume advanced. Not yet checked: offline playback, and whether the sound was actually heard. Nothing is automated or scheduled, and the producer's capabilities are unverified. |
 | Flow message pilot | Test build only. The route `#/pilot` sends **one** request, `req-<id>.json`, to `Trace › flowmsg` on the first Next after Reveal, and shows **one** plain-text reply from Journal, `res-<id>.json`, within 5 minutes. **One real round trip passed on 31 Oct (T-015)**, as an active-session pilot. Journal's watch was started by hand in chat, so that was **not** unattended automation. Since T-016, the test build also asks bridge v4 to wake Journal's webhook routine. **Two automatic wakes passed on 1 Nov with no chat watch** (request/reply pairs `fm-20261101-160706-k5qi7c` and `fm-20261101-161241-a2n8vw` are in Drive). Each took about 37–61 s from request to reply, nearly all of it on Journal's side. Naven then paused Journal work. **The current `JOURNAL_ENABLED` value is unconfirmed.** |
 | QBank/GT layer | Test 1.3.8 only. `test/data/qbank.json` (version in the file) holds, per card: bank chips (NEET 25 recall · Marrow · DocT · DocT GT), Top-up lines, Crossfire lines and checked corrections; plus 242 Top-up cards in 94 decks and 5 Top-up decks (80 cards: TU-NEURO 24, TU-IE 15, TU-TX 15, TU-AIR 13, TU-SAFE 13). Built by Claude from the DocT QBank, 20 DocT GTs and the Marrow map; every item was approved by Naven on 2 Nov. Source of truth for its content: the CCM project files `claude/QMap_FINAL_*.csv`. |
-| Study timer | **Live** · `timer/` (T-210, same files as `test/timer/`, T-209): shared-laptop wall clock + per-card timer; decks HY Infection (default since T-211), HY Neuro and Revision Resp & MV (T-213), Revision Cardiac (T-215), Revision Renal & CRRT (T-216). Standalone page; not part of the app shell or its versions. Live and test keep separate saved sessions. |
+| Study timer | **Live** · `timer/` (T-210, same files as `test/timer/`, T-209): shared-laptop wall clock + per-card timer; decks HY Infection (default since T-211), HY Neuro and Revision Resp & MV (T-213), Revision Cardiac (T-215), Revision Renal & CRRT (T-216), Revision Toxicology (T-217). Standalone page; not part of the app shell or its versions. Live and test keep separate saved sessions. |
 | Waiting on Naven | Device check of live 1.4.0 · meditation producer, times and input source · sign-off after the visual pilot |
 
 ---
+
+## T-217 — 2026-12-09 — Claude — live + test — timer (standalone, no app version) + tools
+- New deck preset **Revision Toxicology (37)** in `timer/` and `test/timer/` (same file): sections T1–T13 (2, 1, 3, 4, 4, 3, 4, 3, 1, 3, 4, 2, 3 cards), card IDs T1-01… matching `tools/hy/revision/tox/Toxicology Revision.pdf` (91 pages, 27 cut lines).
+- Toxicology revision deck built in `tools/hy/revision/tox/` by the cardiac/renal method: 386 pre-classified DocT questions in 13 fixed clusters (the 123 MISC questions placed by hand into clusters 6, 10, 12 and 13 via `misc_map.json`), 25 real-NEET items pulled from the 2024 and 2025 recall maps as a non-cuttable floor, writer brief, 13 section drafts, independent fact-checks with web verification of every dose (101 fixes applied), blind replay 358/365 then 362/365 after four card fixes. The three remaining misses are image-only snakebite stems the deck cannot carry.
+- Two cards added at Naven's request for real-NEET items that had no card anywhere: lipid emulsion for local-anaesthetic toxicity and calcium gluconate for hydrofluoric acid (both on T3-03).
+- `render.py`: shades of orange and rust T0–T13; `SUBJ`/`KIND` gain `T`; cover measures the how-to box first and sizes the section list to the space left above it (13 sections used to collide with it) — renal and cardiac covers re-rendered unchanged.
+- Checked: timer script parses; live and test copies identical; PDF renders without errors; renal (98 pages) and cardiac (125 pages) re-render unchanged after the `render.py` edit.
 
 ## T-216 — 2026-12-09 — Claude — live + test — timer (standalone, no app version) + tools
 - New deck preset **Revision Renal & CRRT (32)** in `timer/` and `test/timer/` (same file): sections K1–K6 (6, 9, 4, 5, 5, 3 cards), card IDs K1-01… matching `tools/hy/revision/renal/Renal CRRT Revision.pdf` (98 pages, 13 cut lines; K2-09 and K6-01–03 are "+ plus").

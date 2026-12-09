@@ -1,0 +1,120 @@
+{
+ "section": {
+  "code": "T1",
+  "title": "Approach and toxidromes",
+  "short": "Approach & toxidromes",
+  "foundation": "An unknown poisoning is named in two steps. First the bedside findings, which are the pupils, skin, bowel sounds and temperature, place the patient in a toxidrome. Then the blood gas and the two gaps show whether an acid or an alcohol is present.",
+  "why_here": "The 2024 paper asked two facts here: tricyclics are the commonest cause of anticholinergic effects, and lithium gives a low anion gap. Neither of you has a recorded loss in this section, so this is a quick opening pass.",
+  "inside": [
+   "The toxidromes side by side",
+   "The anion gap and the osmolal gap"
+  ],
+  "facts_line": "2 real NEET items · 16 library questions · 0 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Naming the poison from the bedside and the gas",
+   "cards": [
+    {
+     "id": "T1-01",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "The toxidromes side by side",
+     "count": 5,
+     "anchor": "Each toxidrome is one receptor system pushed up or down, so work out what that system does to the pupil, the sweat gland, the gut and heat production.",
+     "q": "For each toxidrome, give the pupils, the skin and bowel sounds, the temperature and vital signs, and the usual culprits.\na Sympathomimetic\nb Anticholinergic\nc Cholinergic\nd Opioid\ne Sedative-hypnotic",
+     "a": {
+      "cols": [
+       "",
+       "Pupils",
+       "Skin and bowel sounds",
+       "Temperature and vital signs"
+      ],
+      "same": "All five alter consciousness, so the name comes from the pupils, the skin, the bowel sounds and the temperature. Physostigmine reverses the anticholinergic patient whose QRS is narrow, so not in tricyclic overdose; its dose is on T3-02.",
+      "rows": [
+       [
+        "a Sympathomimetic (cocaine, amphetamine: they raise synaptic **dopamine and noradrenaline**, amphetamine by release and cocaine by blocking reuptake; an opioid never gives this picture)",
+        "**Large**, reactive",
+        "**Wet** with sweat; bowel sounds present",
+        "**Hot**; fast pulse, high blood pressure, agitation"
+       ],
+       [
+        "b Anticholinergic (**tricyclic antidepressants are the commonest cause**, ahead of antihistamines, atropine and datura)",
+        "**Large**, poorly reactive",
+        "**Dry**, flushed; bowel sounds **absent**; urine retained",
+        "**Hot**; fast pulse, delirium"
+       ],
+       [
+        "c Cholinergic (organophosphate, carbamate)",
+        "**Pinpoint**",
+        "**Wet** everywhere: sweat, saliva, tears, bronchial fluid; bowel sounds loud",
+        "Normal; **slow pulse**, wheeze, fasciculation and weakness"
+       ],
+       [
+        "d Opioid (morphine, heroin, dihydrocodeine)",
+        "**Pinpoint**, reactive",
+        "Normal skin; bowel sounds reduced",
+        "Low or normal; **slow breathing** with respiratory acidosis, slow pulse, coma"
+       ],
+       [
+        "e Sedative-hypnotic (benzodiazepine, barbiturate, alcohol)",
+        "**Normal** or mid-sized",
+        "Normal skin; bowel sounds normal",
+        "Low or normal; coma with **respiratory depression**, reduced tone and reflexes"
+       ]
+      ]
+     },
+     "why": "Dry skin is the one finding that separates anticholinergic from sympathomimetic poisoning, because fever, large pupils and confusion occur in both.",
+     "trap": {
+      "text": "When asked which drug class most commonly causes anticholinergic effects, antihistamines are the tempting choice. The answer is tricyclic antidepressants.",
+      "from": "Real NEET-SS 2024 (2024-M9-Q2) · antihistamines were the distractor"
+     }
+    },
+    {
+     "id": "T1-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The anion gap and the osmolal gap",
+     "count": 6,
+     "anchor": "An acid adds an unmeasured anion and widens the anion gap, an uncharged alcohol adds an osmole and widens the osmolal gap, and an unmeasured cation such as lithium narrows the anion gap.",
+     "q": "How do the two gaps point to the poison in an unexplained coma?\na The anion gap formula and its normal range\nb The poisons and states that raise the anion gap\nc The poison that lowers the anion gap, and why\nd The osmolal gap formula and its normal value\ne What raises the osmolal gap\nf How the two gaps change with time",
+     "a": "a The anion gap is sodium minus chloride minus bicarbonate, and it is normally **8 to 12**. Add **2.5** for every **1 g/dL** that albumin falls below 4.\nb A high anion gap means an added acid. The sources are:\n- lactate, from shock, metformin, cyanide, carbon monoxide, iron and isoniazid seizures\n- ketoacids, from diabetes, alcohol and starvation\n- methanol and ethylene glycol\n- salicylate\n- kidney failure\nc **Lithium is the poison least likely to give a high anion gap, because lithium gives a low anion gap.** It is an unmeasured cation, so chloride rises to balance it. Bromide and a low albumin also lower the gap.\nd Calculated osmolality is twice the sodium, plus glucose divided by **18**, plus urea nitrogen divided by **2.8**. The osmolal gap is measured minus calculated, and it is normally below **10**.\ne Uncharged small molecules raise the osmolal gap. They are methanol, ethylene glycol, isopropanol, ethanol, propylene glycol and mannitol. **Isopropanol raises the osmolal gap without acidosis**, because its metabolite is acetone.\nf Early on the parent alcohol gives a high osmolal gap with a normal anion gap. Later the acid metabolite gives a high anion gap, and the osmolal gap falls. A coma with bicarbonate **10** and an anion gap of **26** therefore needs **serum osmolality and both gaps** next.",
+     "why": "Lithium is counted as a positive charge that the formula does not measure, so the measured anions look too many and the gap shrinks.",
+     "trap": {
+      "text": "When asked which poison is least likely to cause a high anion gap acidosis, the answer is lithium. Lithium lowers the anion gap; it does not raise it.",
+      "from": "Real NEET-SS 2024 (2024-S-Q4)"
+     }
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS340725": "T1-02",
+  "TS317858": "T1-01",
+  "TS412027": "cut",
+  "TS412028": "T2-01",
+  "TS412032": "cut",
+  "TS412034": "T1-01",
+  "DT1335597": "T1-01",
+  "DT1335602": "T2-01",
+  "DT1335603": "T2-01",
+  "DT1335605": "T1-01",
+  "DT1335611": "cut",
+  "DT1335618": "T1-01",
+  "DT1335428": "cut",
+  "DT1335436": "T2-01",
+  "DT1335464": "T1-01",
+  "DT1335476": "T1-01"
+ },
+ "real_coverage": {
+  "2024-M9-Q2": "T1-01",
+  "2024-S-Q4": "T1-02"
+ },
+ "cut": [
+  "TS412027: Critical illness alters plasma protein binding, so the free fraction of a drug rises and toxicity appears at a lower total level.",
+  "TS412032: A urine drug screen detects only the drugs in its panel, mostly as metabolites, so a result needs confirmatory testing and never proves the cause.",
+  "DT1335611: Adult overdoses commonly involve more than one substance, and the stated drug, dose and time are often unreliable.",
+  "DT1335428: A patient found collapsed after a sedative overdose with high creatinine, high AST and blood on the dipstick has rhabdomyolysis from lying still."
+ ],
+ "notes": "No bank key overruled. Four questions classified into T1 are decontamination questions (TS412028 charcoal within 1 h, DT1335602 lavage, DT1335603 multi-dose charcoal, DT1335436 alkalinisation not for phencyclidine); they are mapped to T2-01, which owns those facts and answers each one. T1-01 is a compare table laid out with toxidromes as rows and findings as columns, to keep within 4 columns; the real 2024 tricyclic item is bolded in row b's label and repeated in the trap. TS317858 (asked twice) is answered in row a's label. Cohort 0 is read as no cohort data. Isopropanol is given one bolded line on T1-02; its full picture belongs to T8-02."
+}

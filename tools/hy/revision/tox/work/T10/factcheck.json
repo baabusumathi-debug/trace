@@ -1,0 +1,106 @@
+{
+  "verdict": "The clinical teaching is right and the two 6 December misses are both trapped, but the cocaethylene line, a named recent miss, carried no numbers at all, and the buprenorphine line states an ICU length-of-stay result from a trial that studied liver enzymes in community clinics. Eleven fixes. The writer's handling of the two conflicting DocT key pairs (diltiazem against nitroprusside against metoprolol; bicarbonate against magnesium) is correct and is kept; the wide-QRS and long-QT separation is confirmed against current resuscitation guidance. No real NEET items fall in this section, so there is no floor to break.",
+  "fixes": [
+    {
+      "card": "T10-02",
+      "field": "a",
+      "find": "**cocaethylene, an active metabolite with a longer half-life and greater cardiotoxicity, carrying a higher risk of sudden cardiac death** than either substance alone.",
+      "replace": "**cocaethylene, which forms only when the two are taken within about two hours of each other. Its half-life is about 2 hours against cocaine's 1 hour, it blocks the cardiac sodium and potassium channels more potently than cocaine, and its presence carries an 18- to 25-fold higher risk of sudden death than cocaine alone.**",
+      "severity": "error",
+      "source": "Cardiovascular risks of simultaneous use of alcohol and cocaine, a systematic review, J Clin Med 2024, PMC10935323: cocaethylene forms in the liver only when alcohol and cocaine are used within about two hours of each other; elimination half-life about 2 hours, roughly 2 to 5 times cocaine's; a more potent blocker of cardiac sodium and hERG potassium channels; its presence carries an 18- to 25-fold increase in sudden death compared with cocaine-only users. Cocaethylene: when cocaine and alcohol are taken together, PMC8956485: transesterification with ethanol, half-life about 2 hours against cocaine's 1 hour, thought to be over 10 times more cardiotoxic.",
+      "reason": "FACTCHECK.md names cocaethylene as a recent miss that must carry its numbers, and the card had none: 'longer half-life' and 'higher risk' are exactly the vague forms that lost the mark. The numbers are now on the card, and 'only with ethanol' is confirmed with its two-hour window."
+    },
+    {
+      "card": "T10-02",
+      "field": "trap.text",
+      "find": "formed only when the two are taken together, longer acting and more cardiotoxic than cocaine itself.",
+      "replace": "formed only when the two are taken together, with a half-life about twice cocaine's and an 18- to 25-fold higher risk of sudden death.",
+      "severity": "unclear",
+      "source": "J Clin Med 2024 systematic review, PMC10935323, as above; DocT TS480387 (key C cocaethylene, Naven wrong, picked A metadoxine, cohort 0%).",
+      "reason": "The trap is the line that gets read on a miss, so it should carry the two discriminating numbers rather than repeat the adjectives."
+    },
+    {
+      "card": "T10-03",
+      "field": "a",
+      "find": "**Buprenorphine** reduced withdrawal severity and ICU length of stay most effectively in ICU opioid withdrawal.",
+      "replace": "**Buprenorphine** is the keyed answer for opioid withdrawal in the ICU. The evidence behind it is outpatient: against clonidine it lowers withdrawal severity and more patients complete withdrawal, and it is about as effective as tapered methadone. DocT credits a START trial with an ICU length-of-stay benefit, but the real START trial compared buprenorphine with methadone for liver safety in community clinics and measured nothing in intensive care.",
+      "severity": "error",
+      "source": "Cochrane review CD002025, buprenorphine for managing opioid withdrawal (cochrane.org/evidence/CD002025): lower withdrawal severity and higher completion than clonidine or lofexidine, risk ratio 1.59, similar to tapered methadone, with no ICU setting studied. START is NIDA CTN-0027, NCT00315341, Starting Treatment with Agonist Replacement Therapies: about 1,300 patients entering community methadone programmes, buprenorphine-naloxone against methadone, comparing the effect on liver function (nida.nih.gov study page). DocT DT1335449 and DT1335450.",
+      "reason": "The card asserted an ICU length-of-stay result as fact. It comes from DocT's invented description of a real trial. Buprenorphine stays the answer, because both DocT questions key it and the outpatient evidence supports it, but the card must not teach a fabricated ICU trial result to two residents who may be asked about START by name."
+    },
+    {
+      "card": "T10-01",
+      "field": "a",
+      "find": "**Beta-blockers are contraindicated**, including labetalol, because blocking beta receptors leaves alpha-mediated vasoconstriction **unopposed** and worsens spasm and hypertension.",
+      "replace": "**Beta-blockers are contraindicated**, including labetalol, because blocking beta receptors leaves alpha-mediated vasoconstriction **unopposed** and worsens spasm and hypertension. The 2011 American Heart Association statement allows a combined alpha and beta blocker only as a weak option, and only after a nitrate or a calcium-channel blocker has already been given; in the bank and in the paper a beta-blocker is always the wrong choice.",
+      "severity": "unclear",
+      "source": "Management of cocaine-associated chest pain and myocardial infarction, AHA scientific statement 2008 and the 2011 guidelines, reviewed in PMC3228621: recent cocaine use is considered a contraindication to beta-blockade because of unopposed alpha stimulation; combined alpha and beta blockers are class IIb and only if nitroglycerin or a calcium-channel blocker has recently been given. DocT keys: TS262580 labetalol least appropriate, DT1335437 metoprolol contraindicated, DT1335448 beta-blockers contraindicated.",
+      "reason": "The contraindication is genuine and is confirmed, so the card's answer stands. The labetalol clause is the part that is not absolute in the guidance, and if they meet a stem asking what may be given after a vasodilator they need to know a combined blocker is the weak, late option rather than simply forbidden."
+    },
+    {
+      "card": "T10-01",
+      "field": "a",
+      "find": "1 to 2 mEq/kg in boluses**; lidocaine is the alternative.",
+      "replace": "1 to 2 mmol/kg in boluses**; lidocaine is the alternative, and current resuscitation guidance calls both reasonable.",
+      "severity": "unclear",
+      "source": "2023 AHA focused update on the management of patients with cardiac arrest or life-threatening toxicity due to poisoning, Lavonas et al, summarised at emdocs.net: sodium bicarbonate for wide-complex tachycardia or cardiac arrest from cocaine poisoning, class 2a; lidocaine for wide-complex tachycardia from cocaine poisoning, class 2a. The update gives no dose; 1 to 2 mmol/kg is the standard sodium-channel-blocker bolus and is the figure T3-02 and T5-04 print.",
+      "reason": "The dose is right but was written in mEq/kg while the two cards that own sodium bicarbonate dosing use mmol/kg; the same number in two units across one deck is a stumble, not a fact. Naming the guidance also tells them lidocaine is a true alternative and not a desperate measure, which is what the recorded loss turned on."
+    },
+    {
+      "card": "T10-01",
+      "field": "a",
+      "find": "A **calcium-channel blocker such as diltiazem** is the accepted adjunct for continuing ischaemia, and nitroprusside is a safe vasodilator in hypertensive emergency.",
+      "replace": "**Diltiazem is the keyed adjunct when ischaemia continues** after aspirin and nitroglycerin, and **nitroprusside is the keyed safe vasodilator** in a hypertensive emergency. Phentolamine is taught everywhere, but the 2011 statement still calls its evidence incomplete, so prefer it only when the stem offers nothing better.",
+      "severity": "unclear",
+      "source": "PMC3228621, reviewing the AHA 2008 statement and 2011 guidelines: first-line pharmacologic therapy for cocaine chest pain includes calcium-channel blockers and nitroglycerin; 'more research is required before phentolamine can be recommended as a first-line agent'; one human study showed improvement of coronary vasoconstriction with diltiazem. 2023 AHA focused update: vasodilators, that is nitrates, phentolamine or calcium-channel blockers, are reasonable for cocaine-induced coronary vasospasm or hypertensive emergency, class 2a. DocT TS480395 keys diltiazem, DT1335454 keys nitroprusside.",
+      "reason": "Both are keyed answers to separate questions and the card stated them as background. Marking which is keyed where is what lets the reader answer TS480395, where Naven guessed, and the phentolamine caveat stops the card contradicting that key by making phentolamine sound like the standard next drug."
+    },
+    {
+      "card": "T10-01",
+      "field": "a",
+      "find": "because much of the ST elevation is spasm or early repolarisation rather than occlusive thrombus.",
+      "replace": "because much of the ST elevation is spasm or early repolarisation rather than occlusive thrombus. A nitrate or a calcium-channel blocker goes in first, and fibrinolysis is kept for where no catheter laboratory can be reached.",
+      "severity": "unclear",
+      "source": "PMC3228621: medical therapy with nitroglycerin or calcium-channel blockers should be administered first, and a direct comparison of fibrinolysis with percutaneous intervention has never been performed in cocaine users. DocT TS454503 and TS436228 both key percutaneous coronary intervention when immediately available.",
+      "reason": "Both keyed stems say 'if immediately available' or 'preferred for definitive reperfusion'; the card should say what happens in the hospital where it is not available, which is the Indian stem most likely to follow."
+    },
+    {
+      "card": "T10-01",
+      "field": "a",
+      "find": "is treated with **magnesium sulphate**. \n",
+      "replace": "is treated with **magnesium sulphate**, because cocaine blocks the potassium channel as well and that rhythm is a long-QT rhythm, not a conduction one.\n",
+      "severity": "unclear",
+      "source": "DocT DT1335465 shows an ECG and keys intravenous magnesium sulphate (cohort 70%), while TS461056 keys sodium bicarbonate for a wide QRS from sodium-channel blockade (Naven wrong, picked verapamil). hERG potassium channel blockade by cocaine and cocaethylene: J Clin Med 2024 systematic review, PMC10935323.",
+      "reason": "The separation of the two rhythms is the single most valuable thing on this card and is correct, but it was asserted without the reason, and the trailing space after the sentence suggests it was added last. Giving the mechanism is what makes the split stick, and it also removes the stray whitespace."
+    },
+    {
+      "card": "T10-03",
+      "field": "a",
+      "find": "If pressure stays dangerous, add **phentolamine** or nicardipine; beta-blockers are avoided as in cocaine.",
+      "replace": "If pressure stays dangerous, **phentolamine is the keyed first choice**, with nicardipine as the alternative; beta-blockers, including labetalol, are avoided as in cocaine.",
+      "severity": "unclear",
+      "source": "DocT TS426022: best initial antihypertensive in methamphetamine toxicity with seizures, key D phentolamine, with labetalol, propranolol and nicardipine as the other options, cohort 0%. 2023 AHA focused update: sedation is recommended for severe agitation from sympathomimetic poisoning, class 1; vasodilators including phentolamine are reasonable, class 2a.",
+      "reason": "TS426022 forces a choice between phentolamine and nicardipine at a 0% cohort, and the card offered them as equals, so the reader has a coin toss on the question most likely to be repeated."
+    },
+    {
+      "card": "T10-03",
+      "field": "a",
+      "find": "and **fluid restriction** when the patient is stable near **128 mEq/L**",
+      "replace": "and **fluid restriction** for the patient who is stable with a concentrated urine, which is what DocT keys at a sodium of **128 mEq/L**; several references instead give hypertonic saline below **130 mEq/L**, so let the symptoms decide",
+      "severity": "unclear",
+      "source": "MSD Manual professional, methylenedioxymethamphetamine: MDMA increases secretion of arginine vasopressin, giving a syndrome resembling inappropriate antidiuresis; isotonic fluid for a serum sodium of 130 to 135 mmol/L and hypertonic saline below 130 mmol/L. DocT TS270391 keys fluid restriction at a sodium of 128 with urine sodium 105 and urine osmolality 352, in an asymptomatic patient, cohort 44%.",
+      "reason": "As written the card gives 128 as a fluid-restriction threshold, which collides with the common recommendation to give hypertonic saline below 130. Naming the key and the alternative keeps the DocT mark without teaching a number that would hold saline back from a symptomatic patient."
+    },
+    {
+      "card": "T10-03",
+      "field": "a",
+      "find": "which is what produces the hallucinogenic effect; care is a quiet room and a benzodiazepine.",
+      "replace": "which is what produces the hallucinogenic and psychedelic effect; care is a quiet room and a benzodiazepine.",
+      "severity": "style",
+      "source": "DocT TS480397 (key D, serotonin 5-HT2 receptor; Naven wrong, picked B alpha-1 adrenergic, cohort 0%, 6 December miss).",
+      "reason": "The keyed stem asks for the receptor behind the 'hallucinogenic and psychedelic' effects, and matching that wording makes the recall exact. The pharmacology itself is correct as written and needs no change."
+    }
+  ],
+  "ok_cards": [],
+  "notes": "CONFIRMED AGAINST SOURCES. (1) Beta-blockade in cocaine toxicity is genuinely contraindicated for unopposed alpha stimulation, and all three DocT keys agree; the only qualification is that a combined alpha and beta blocker is a weak, late option in the 2011 statement rather than absolutely forbidden. (2) Phentolamine, nitrates and calcium-channel blockers are all endorsed for cocaine vasospasm and hypertensive emergency by the 2023 AHA focused update at class 2a, so the card's order of drugs is sound; what needed stating was which agent each DocT question keys. (3) The bicarbonate-for-wide-QRS and magnesium-for-long-QT separation is right, and the 2023 update rates both bicarbonate and lidocaine reasonable for a wide-complex tachycardia from cocaine, class 2a. The 1 to 2 mmol/kg bolus is not in that update; it is the standard sodium-channel-blocker dose and matches T3-02 and T5-04, so it is kept with the unit harmonised. (4) Cocaethylene is formed only with cocaine plus ethanol, within about two hours, with a half-life of about 2 hours against cocaine's 1 hour, more potent sodium and potassium channel blockade, and an 18- to 25-fold higher risk of sudden death than cocaine alone; the systematic review is honest that the human haemodynamic effects are no larger than cocaine's, so 'more cardiotoxic' is best carried by the channel and sudden-death data, which the fix does. (5) Lysergic acid diethylamide's hallucinogenic effect is 5-HT2A agonism: correct as written, and the only change is to match the keyed stem's wording. (6) MDMA hyponatraemia is both excess hypotonic drinking and MDMA-driven vasopressin release: correct, and the mechanism is what TS317904 keys. (7) Buprenorphine for ICU opioid withdrawal: the keyed answer is right, the trial DocT names is not what DocT says it is, and the card had adopted DocT's description.\n\nREAL-NEET FLOOR: not applicable and intact. real_neet.json is empty for T10, real_coverage is empty by design, and no card claims a real-exam item.\n\nCOVERAGE SPOT-CHECK, 14 questions: LB603487 (T10-01 part a, coronary vasoconstriction), DT1335448 and DT1335437 and TS262580 (part c; TS262580 asks for the least appropriate and labetalol is reached by part c, which is why the labetalol clause has to stay), TS454503 and TS436228 (part d), TS461056 (part e, the recorded loss, decided), DT1335465 (part e, magnesium; decided only because part e separates the two rhythms), TS480393 (part f, Takotsubo), DT1335463 (part g, alveolar haemorrhage), TS412033 (part g, intracranial haemorrhage), TS480395 and DT1335454 (part b, now with the keys named), TS480387 (T10-02 part a and the trap), DT1335595 (T10-02 part b, whole-bowel irrigation, and the never-endoscopic point is correct), TS454502 (T10-02 part c, rupture), TS469382 (T10-02 part d, washout against withdrawal, which is HT's wrong pick B), TS461057 (T10-02 part e, non-depolarising blocker), TS317904 and TS270391 (T10-03 part c), DT1335573 and DT1335606 and DT1335623 and DT1335462 (T10-03 parts b and c), LB603485 and TS469869 (part d), TS262581 and DT1335451 (part e), TS480397 (part f, the miss), DT1335621 (part f, solvent), DT1335449 and DT1335450 and TS480391 (part g). Every mapping decides its keyed answer.\n\nOTHER CHECKS: counts match the lettered parts on all three cards (7, 5, 7). No mnemonics; all three anchors are plain logic sentences. Trap sources match losses.md exactly, including the two 6 December misses and the picked options, and each picked letter matches the option text in questions.json (TS461056 option C is verapamil, TS480387 option A is metadoxine, TS480397 option B is alpha-1 adrenergic). Both cut lines carry their own answers, and the DT1335458 line is honest that the DocT key is weak. One gap worth noting rather than fixing: the 2023 AHA focused update makes rapid external cooling a class 1 recommendation for life-threatening cocaine hyperthermia, and cooling appears on T10-02 part e and T10-03 part b but not on T10-01; that is acceptable, because the hyperthermia questions sit on the other two cards, and adding it to T10-01 would lengthen the longest card in the section.\n\nLENGTH. T10-01 is 1,672 characters and fix 5 to fix 8 add about 300. Three whole facts can go to the cut list without losing a repeat, a real item or a recorded loss: (a) the nitroprusside clause in part b, a single ask at 85% cohort with no recorded loss, cut as 'DT1335454: Nitroprusside is the safest vasodilator for a cocaine hypertensive emergency, because it dilates without touching the beta receptor.'; (b) the Takotsubo management clause 'it is supported medically and recovers', since TS480393 keys only the diagnosis, cut as 'TS480393: Cocaine Takotsubo syndrome is supported medically, with no reperfusion to do, and the apical ballooning resolves.'; (c) the demand and prothrombotic clause in part a, since LB603487 keys vasoconstriction alone, cut as 'LB603487: Cocaine also raises myocardial demand through tachycardia and hypertension and makes platelets stickier, on top of the spasm.' That leaves roughly 1,450 with the new material. T10-02 is 1,554 and fix 1 adds about 100; two facts can go: 'There is no antidote; management is the cocaine pathway with longer monitoring' (nothing asks it) as 'TS480387: There is no antidote to cocaethylene; treat as for cocaine and monitor longer, because it lasts about twice as long.', and 'the patient is not discharged until imaging is clear' as 'DT1335595: A body packer stays in hospital until imaging shows no retained packets, however well he looks.' That leaves about 1,400. T10-03 is 1,935 and is the hardest: eighteen questions map to it and almost every clause is a keyed answer. The only two spare facts are the solvent inhalation item (DT1335621, single ask, 43% cohort, no recorded loss), cut as 'DT1335621: A teenager with a Glasgow Coma Scale of 3 who is sitting up and talking ten minutes later has inhaled solvent glue; nothing else recovers that fast.', and the bruxism-and-sweating detail in part c, which DT1335462 keys but which is also carried by the MDMA line in part a. Removing the solvent item alone takes it to roughly 1,780; I would accept that over losing a keyed answer, and I have not asked for any plain sentence to be compressed."
+}

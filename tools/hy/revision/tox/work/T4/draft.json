@@ -1,0 +1,158 @@
+{
+ "section": {
+  "code": "T4",
+  "title": "Paracetamol and salicylate",
+  "short": "Paracetamol & salicylate",
+  "foundation": "Paracetamol harms through one reactive metabolite that glutathione normally removes, so everything asked here follows from how much of that metabolite is made and how much glutathione is left. Salicylate harms through two separate actions at once: it drives the respiratory centre and it uncouples oxidative phosphorylation, which is why the blood gas carries two disorders together. Both poisons are judged by a timed level, and both have a point at which the level stops deciding and the clinical state takes over.",
+  "why_here": "The real paper asked the bedside ferric chloride urine test for salicylate, and the library asks King's College criteria six times and the mixed salicylate blood gas five times. You two guessed why late N-acetylcysteine still works, and HT guessed the mixed acid-base pattern on a question the cohort scored zero on.",
+  "inside": [
+   "Paracetamol: metabolism, nomogram, who is at risk",
+   "N-acetylcysteine when the level will not decide",
+   "King's College criteria and liver failure",
+   "Salicylate from gas to dialysis"
+  ],
+  "facts_line": "1 real NEET item · 33 library questions · 3 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Paracetamol",
+   "cards": [
+    {
+     "id": "T4-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Paracetamol: metabolism, nomogram, risk",
+     "count": 6,
+     "anchor": "Only the small oxidative route makes the toxic metabolite, so every risk factor, every age difference and every chronic complication here is either more of that route or less glutathione to mop it up.",
+     "q": "Paracetamol overdose: how is the drug handled, who is at extra risk, and how does the poisoning run?\na The normal routes and the toxic one\nb Why young children tolerate more\nc Who is at extra risk and why\nd The nomogram and when the level is drawn\ne The four clinical stages\nf Chronic use with a high anion gap acidosis",
+     "a": "a Most of a dose is cleared by **glucuronidation** and **sulfation**, which are harmless. About **5 to 10 per cent** is oxidised by **cytochrome P450 2E1** to a reactive metabolite that glutathione neutralises until stores fall below about **30 per cent**.\nb In children under **10 years** the **sulfation** route predominates and has a large reserve, so accidental single doses below **200 mg/kg** rarely injure the liver.\nc Chronic alcohol use induces **CYP2E1** and lowers glutathione, so harm can follow doses at or below the usual maximum of **4 g a day**. Malnutrition, fasting and isoniazid act the same way.\nd The Rumack-Matthew nomogram is for paracetamol only, and only for a **single** ingestion at a **known** time. It needs a level drawn at **4 hours or later**, and the treatment line runs from **150 mg/L (15 mg/dL)** at 4 hours.\ne The stages are:\n- Stage 1, **0 to 24 hours**: nausea and vomiting, with normal blood tests.\n- Stage 2, **24 to 72 hours**: right upper quadrant pain with rising transaminases and INR.\n- Stage 3, **72 to 96 hours**: peak necrosis, with jaundice, encephalopathy, cerebral oedema, dysrhythmias, lactic acidosis, hypoglycaemia and kidney injury.\n- Stage 4, **4 days to 2 weeks**: recovery, or death.\nf Repeated therapeutic paracetamol in a malnourished patient depletes glutathione and lets **5-oxoproline, also called pyroglutamic acid**, accumulate, giving an unexplained high anion gap acidosis. Stopping the drug and giving N-acetylcysteine corrects it.",
+     "why": "Stage 3 at 72 to 96 hours is the one forgotten, because the patient looks well through stage 1 and the tests are still normal then.",
+     "trap": {
+      "text": "A level drawn before 4 hours is low and looks reassuring, but it cannot be plotted on the nomogram because absorption is incomplete; after a very large ingestion the right step is to start treatment and draw the level at 4 hours.",
+      "from": "DocT Drug-Related Disorders DT1335430 and DT1335439 · cohort 32 and 42 per cent"
+     },
+     "plus": false
+    },
+    {
+     "id": "T4-02",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "N-acetylcysteine when the level will not decide",
+     "count": 5,
+     "anchor": "The nomogram answers only one narrow question, a single timed ingestion, so in every situation where its assumptions fail the antidote is given first and the level argued about afterwards.",
+     "q": "When is N-acetylcysteine given without waiting for, or despite, the paracetamol level?\na If the time is unknown or the dose was staggered\nb If the patient comes late, after 24 hours\nc If there is acute liver failure of unclear cause\nd If the ingestion was massive\ne If an opioid such as codeine was taken with it",
+     "a": {
+      "rows": [
+       [
+        "a If the time of ingestion is unknown, or the dose was taken in a staggered way",
+        "Then start **N-acetylcysteine** at once and do not wait for a level, because the nomogram only applies to a single ingestion at a known time. The intravenous course is **150 mg/kg**, then **50 mg/kg**, then **100 mg/kg**, over **21 hours** in all."
+       ],
+       [
+        "b If the patient presents late, beyond 24 hours",
+        "Then give N-acetylcysteine regardless of the level, which may already be undetectable, and judge the outcome by **alanine aminotransferase**, **prothrombin time or INR**, pH and creatinine. Late benefit comes from **improved microvascular function and tissue oxygen delivery** and antioxidant effect, not from replacing glutathione."
+       ],
+       [
+        "c If a patient has acute liver failure and the cause is unclear",
+        "Then give N-acetylcysteine empirically, even without a history of overdose, because unrecognised paracetamol is a common cause and the treatment is safe."
+       ],
+       [
+        "d If the ingestion was massive, above about **30 g** or **200 mg/kg**",
+        "Then start N-acetylcysteine immediately, draw the **4-hour** level, and consider a higher-dose regimen if the level sits far above the treatment line. Activated charcoal within **1 to 2 hours** is on T2-01."
+       ],
+       [
+        "e If codeine or another opioid was co-ingested",
+        "Then still treat the paracetamol with N-acetylcysteine, because the opioid delays gastric emptying and absorption, so levels rise late. Give naloxone only for respiratory depression."
+       ]
+      ]
+     },
+     "why": "Late N-acetylcysteine is forgotten because it is taught as a glutathione precursor, and that explanation stops making sense once the drug has gone.",
+     "trap": {
+      "text": "At 48 hours with encephalopathy and vasopressors the antidote looks pointless, since there is no paracetamol left to detoxify; it is still given because it improves microvascular function and oxygen delivery and reduces mortality in established failure.",
+      "from": "DocT All India Mock 3 (2026) LB603458 · Naven picked C and HT answered correctly, both guessed"
+     },
+     "plus": false
+    },
+    {
+     "id": "T4-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "King's College criteria and liver failure",
+     "count": 5,
+     "anchor": "The criteria rank three organ failures: acid-base first on its own, then lactate on its own, and only then clotting, kidney and brain which must all three be present together.",
+     "q": "Paracetamol-induced acute liver failure: which findings call for transplant referral?\na The structure of the criteria (3)\nb The acid-base criterion standing alone\nc The three that must appear together\nd What is not a criterion\ne What else the stage brings, and the next step",
+     "a": "a Any **one** of three things qualifies a paracetamol patient for urgent transplant assessment:\n- an arterial **pH below 7.30**;\n- an arterial **lactate above 3.0 mmol/L**;\n- the triad of coagulopathy, kidney injury and encephalopathy in part c.\nb An arterial **pH below 7.30** more than **24 hours** after ingestion, persisting after adequate fluid resuscitation, is **sufficient on its own**. Lactate above **3.0 mmol/L** after resuscitation, or above **3.5 mmol/L** early, counts the same way.\nc The triad must be complete, all three together: **INR above 6.5**, equal to a prothrombin time above **100 seconds**; **creatinine above 3.4 mg/dL**, that is **300 micromol/L**; and **grade III or IV encephalopathy**.\nd Serum bilirubin, the transaminase level however high, and the platelet count are **not** criteria in paracetamol failure. **Factor V below 30 per cent** belongs to the **Clichy** criteria, and bilirubin above **17.6 mg/dL** belongs to the non-paracetamol King's College group. DocT's answer to one question is **MELD**; current guidance is that King's College criteria decide urgent listing after paracetamol, while MELD ranks chronic liver disease.\ne Expect lactic acidosis, hypoglycaemia, cerebral oedema and dysrhythmias at this stage. The next step once any criterion is met is referral for **emergency liver transplant evaluation**, with N-acetylcysteine continued throughout.",
+     "why": "The three-part triad is scored as a single criterion, so a patient with a high INR alone does not meet it while a pH of 7.25 alone does.",
+     "trap": {
+      "text": "A bilirubin above 17.4 mg/dL is offered as the King's College answer and is tempting because the patient is deeply jaundiced; in paracetamol failure bilirubin counts for nothing and the qualifying finding is the arterial pH below 7.30.",
+      "from": "DocT All India Mock 1 (2025) TS326509 · cohort 57 per cent; repeated as TS305014"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Salicylate",
+   "cards": [
+    {
+     "id": "T4-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Salicylate from gas to dialysis",
+     "count": 6,
+     "anchor": "Salicylate does two things at once, drives the respiratory centre and uncouples oxidative phosphorylation, so the gas carries a respiratory alkalosis and a metabolic acidosis together and treatment is aimed at keeping the blood alkaline and the urine more alkaline still.",
+     "q": "Salicylate poisoning: what does the blood gas show, how is it recognised and how is it treated?\na The acid-base picture in order\nb The bedside picture\nc The bedside urine test\nd Bicarbonate and urinary alkalinisation\ne When haemodialysis is indicated\nf What to avoid",
+     "a": "a Salicylate drives the respiratory centre directly, so the first change is a **primary respiratory alkalosis**. Uncoupling of oxidative phosphorylation then adds a **high anion gap metabolic acidosis**, and the usual finding is **both at once**, with a near-normal pH but a low carbon dioxide and a low bicarbonate together. A **late respiratory acidosis** means exhaustion or cerebral oedema and is near-terminal.\nb Expect **tinnitus** or deafness, vomiting, abdominal pain, deep rapid breathing, sweating, fever, then confusion. Non-cardiogenic pulmonary oedema and a low cerebral glucose despite normal blood glucose mark severe cases.\nc **Ferric chloride added to urine turns purple when salicylate is present, and the Phenistix strip uses the same reaction; both show presence only and not severity, so a serum level is still needed.**\nd Salicylate is a **weak acid**, so raising the urine pH to **7.5 to 8.0** ionises it and traps it in the tubule, which increases excretion. Give sodium bicarbonate **1 to 2 mEq/kg** then an infusion, aiming at a blood pH of **7.45 to 7.55**. It fails unless **potassium is replaced and kept normal**, because a potassium-depleted kidney secretes hydrogen ions and acidifies the urine. The method is on T2-01.\ne Dialyse for a level above **100 mg/dL** acutely, above **60 to 80 mg/dL** in chronic poisoning, or at any level with altered mental status, seizures, pulmonary or cerebral oedema, kidney injury, acidaemia despite bicarbonate, or a need for intubation.\nf Avoid intubation unless unavoidable, because losing the patient's own hyperventilation worsens acidaemia and drives salicylate into the brain. Acetazolamide and forced diuresis have no place.",
+     "why": "The near-normal pH misleads, because two opposite disorders of similar size leave the pH alone while both the carbon dioxide and the bicarbonate are low.",
+     "trap": {
+      "text": "A pH of 7.42 with a carbon dioxide of 20 and a bicarbonate of 13 reads as a simple metabolic acidosis with good respiratory compensation; in salicylate poisoning it is a mixed high anion gap metabolic acidosis and a primary respiratory alkalosis, because compensation never fully normalises the pH.",
+      "from": "DocT GT9 TS426521 · HT right but guessed, cohort 0 per cent; repeated in GT4"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS340729": "T4-02",
+  "TS386115": "T4-03",
+  "TS385051": "T4-04",
+  "LB603458": "T4-02",
+  "LB603474": "T4-01",
+  "TS317877": "T4-01",
+  "TS317934": "T4-01",
+  "TS317946": "T4-01",
+  "TS270379": "T4-01",
+  "TS270429": "T4-04",
+  "TS304971": "T4-03",
+  "TS305014": "T4-03",
+  "TS262553": "T4-04",
+  "TS262566": "T4-04",
+  "TS262567": "T4-02",
+  "TS262576": "T4-01",
+  "TS426521": "T4-04",
+  "DT1335065": "T4-03",
+  "DT1335608": "T4-04",
+  "DT1335610": "T4-01",
+  "TS326509": "T4-03",
+  "TS436482": "T4-04",
+  "DT1335421": "T4-01",
+  "DT1335424": "T4-02",
+  "DT1335425": "T4-04",
+  "DT1335426": "cut",
+  "DT1335427": "T4-02",
+  "DT1335430": "T4-02",
+  "DT1335434": "cut",
+  "DT1335439": "T4-01",
+  "DT1335440": "T4-04",
+  "TS310948": "T4-03",
+  "DT1334719": "T4-03"
+ },
+ "real_coverage": {
+  "2024-M9-Q1": "T4-04"
+ },
+ "cut": [
+  "DT1335426: In any paracetamol overdose the liver tests and INR must be followed; N-acetylcysteine is not given routinely to everyone who presents within 12 hours, but only when the timed level, the stated dose or the risk factors indicate it, and children over 6 are not protected.",
+  "DT1335434: Lactic acidosis is a recognised complication of paracetamol liver failure; older age and chronic alcohol use both worsen the prognosis, and hypoglycaemia is common within 12 hours of the onset of encephalopathy."
+ ],
+ "notes": "Keys overruled: DT1334719 keys MELD as the score for assessing risk of liver failure after paracetamol overdose; T4-03 names King's College criteria as the standard for urgent transplant listing in paracetamol failure and says MELD ranks chronic liver disease, naming DocT's key. DocT DT1335439 states 4-hour concentrations of 130 and 170 in mg/dL, which are implausible units for paracetamol; T4-01 states the treatment line as 150 mg/L (15 mg/dL) at 4 hours and avoids the DocT figures. Cross-references used as agreed: activated charcoal and urinary alkalinisation point at T2-01. DT1335424 is placed on T4-02 because its point is that the late presenter is judged by transaminase and clotting, not by the level."
+}

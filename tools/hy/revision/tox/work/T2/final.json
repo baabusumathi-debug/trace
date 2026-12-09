@@ -1,0 +1,77 @@
+{
+ "section": {
+  "code": "T2",
+  "title": "Getting the poison out",
+  "short": "Getting it out",
+  "foundation": "Removal follows the poison from the gut to the blood. Charcoal, lavage and irrigation act while it is still in the gut, alkaline urine traps weak acids, and dialysis filters only small water-soluble molecules that stay in the blood. Each method fails for poisons with the wrong chemistry, and the exam asks for those exceptions.",
+  "why_here": "The 2024 paper asked what not to do after caustic acid ingestion, and the answer was gastric lavage. Neither of you has a recorded loss here, but the bank's low-scoring items are lavage (33%) and phencyclidine (31%).",
+  "inside": [
+   "Charcoal, lavage, alkalinisation, dialysis"
+  ],
+  "facts_line": "1 real NEET item · 4 library questions (plus 4 answered here from T1) · 0 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "From the gut to the blood",
+   "cards": [
+    {
+     "id": "T2-01",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "Charcoal, lavage, alkalinisation, dialysis",
+     "count": 7,
+     "anchor": "Work from the mouth to the blood: bind it in the gut, empty the gut, flush the gut, trap it in the urine, then filter the blood, and each step works only for poisons with the right chemistry.",
+     "q": "Which way of removing a poison fits which situation?\na Single-dose charcoal, and what it does not bind\nb Multi-dose charcoal\nc Gastric lavage\nd Caustic acid or alkali\ne Whole-bowel irrigation\nf Urinary alkalinisation, and the poison it is not for\ng Dialysis: what it removes and what it does not",
+     "a": {
+      "rows": [
+       [
+        "a If a charcoal-binding poison was swallowed **within 1 hour** and the airway is safe",
+        "Then give one dose of activated charcoal, **1 g/kg**. It works best within the first hour. It does not bind iron, lithium, alcohols, caustics or hydrocarbons."
+       ],
+       [
+        "b If the drug is **sustained-release** or recirculates through the gut",
+        "Then give **repeated doses of charcoal**. The proven drugs are carbamazepine, dapsone, phenobarbital, quinine and theophylline."
+       ],
+       [
+        "c If the ingestion is **life-threatening and very recent**",
+        "Then gastric lavage may be considered, with the airway protected. It is never routine. A drowsy patient is intubated first; drowsiness alone does not forbid it."
+       ],
+       [
+        "d If the poison is a **caustic acid or alkali**",
+        "Then **do not perform gastric lavage in caustic acid ingestion.** Do not neutralise, induce vomiting or give charcoal either. Arrange endoscopy within **24 hours**."
+       ],
+       [
+        "e If the load is sustained-release tablets, iron, lithium or drug packets",
+        "Then use whole-bowel irrigation with polyethylene glycol at **1 to 2 litres an hour** until the rectal fluid is clear."
+       ],
+       [
+        "f If the poison is a **weak acid**: salicylate, phenobarbital, chlorpropamide",
+        "Then give sodium bicarbonate to a urine pH of **7.5 to 8.5** and keep potassium normal. **It cannot be used for phencyclidine**, which is a weak base."
+       ],
+       [
+        "g If the poison is small, water-soluble, little protein-bound and has a **low volume of distribution**",
+        "Then dialyse: **lithium, salicylate, methanol, ethylene glycol, metformin, valproate**. Dialysis fails for digoxin, tricyclics and calcium-channel blockers. It does not remove iron; deferoxamine does, and dialysis clears the **ferrioxamine complex** when the kidneys fail."
+       ]
+      ]
+     },
+     "why": "Dialysis can only clear what is in the blood, so a drug with a large volume of distribution sits in the tissues out of the filter's reach.",
+     "trap": {
+      "text": "In caustic acid ingestion the step that must not be done is gastric lavage. The tube can perforate the injured oesophagus, and neutralising the acid generates heat.",
+      "from": "Real NEET-SS 2024 (2024-S-Q3)"
+     }
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS454498": "T3-03",
+  "TS445818": "T3-03",
+  "TS369096": "T2-01",
+  "TS436234": "T2-01"
+ },
+ "real_coverage": {
+  "2024-S-Q3": "T2-01"
+ },
+ "cut": [],
+ "notes": "No bank key overruled. TS454498 (lipid emulsion 1.5 mL/kg bolus) and TS445818 (bupivacaine arrest, lipid emulsion) were classified into T2 but are answered on T3-03, which owns lipid emulsion. T2-01 also answers four questions filed under T1 (TS412028, DT1335602, DT1335603, DT1335436). DT1335603: DocT's answer for a sustained-release drug is repeated charcoal, kept as keyed; the EAPCCT/AACT position papers also support whole-bowel irrigation for sustained-release tablets, which is row e. TS436234: the key (dialysis removes the ferrioxamine complex) is consistent with the SECTION line that dialysis does not remove iron itself; both are stated in row g. Metformin's ExTRIP thresholds (lactate above 20 mmol/L, pH 7.0 or below, or failure of standard care) were left for the section that owns metformin, to keep row g short. The trap is the real 2024 item as SECTION.md names it; the card is about 1,500 characters because seven rows are required by SECTION.md."
+}

@@ -1,0 +1,14 @@
+# Recorded losses and guesses in this section (13)
+- LB603485 · DocT All India Mock 3 (2026) · Naven right but guessed · picked A · cohort 88% · PCP intoxication: rhabdomyolysis
+- TS454502 · DocT GT7 · Naven right but guessed · cohort 0% · Cocaine body packer: rupture toxicity
+- TS461056 · DocT GT7 · Naven wrong, guessed · picked C · cohort 0% · Cocaine: wide QRS give bicarbonate
+- TS461057 · DocT GT7 · Naven wrong, guessed · picked B · cohort 0% · Cocaine: paralytic choice for hyperthermia
+- TS480397 · DocT All India Mock 2 (2026) · Naven wrong, guessed · picked B · cohort 0% · LSD: 5-HT2A agonism
+- TS480395 · DocT All India Mock 2 (2026) · Naven right but guessed · picked B · cohort 0% · Cocaine chest pain: benzodiazepine then phentolamine
+- TS480393 · DocT All India Mock 2 (2026) · Naven right but guessed · picked D · cohort 0% · Cocaine: Takotsubo cardiomyopathy
+- TS480391 · DocT All India Mock 2 (2026) · Naven right but guessed · picked C · cohort 0% · Pentazocine: precipitated opioid withdrawal
+- TS480387 · DocT All India Mock 2 (2026) · Naven wrong, guessed · picked A · cohort 0% · Cocaethylene: cardiac risk with cocaine plus ethanol
+- TS469382 · DocT GT8 · Naven right but guessed · cohort 0% · Cocaine washout syndrome
+- TS469382 · DocT GT8 · HT wrong, guessed · picked B · cohort 0% · Cocaine washout syndrome
+- TS469869 · DocT GT8 · Naven right but guessed · cohort 0% · PCP: rigidity, rhabdomyolysis
+- TS469869 · DocT GT8 · HT right but guessed · cohort 0% · PCP: rigidity, rhabdomyolysis

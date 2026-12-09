@@ -1,0 +1,52 @@
+{
+ "verdict": "Accurate. No errors; every dose checks. Five small fixes tighten wording that a close MCQ could turn on. 0 errors, 0 outdated, 4 unclear, 1 style.",
+ "fixes": [
+  {
+   "card": "T12-02",
+   "field": "a",
+   "find": "**bromocriptine 2.5 mg** orally every **8 hours**, which restores dopamine, and with **dantrolene** for severe rigidity. **DocT keys bromocriptine as the drug of choice.**",
+   "replace": "**bromocriptine 2.5 mg** orally every **6 to 8 hours**, which restores dopamine, and with **dantrolene 1 to 2.5 mg/kg** intravenously for severe rigidity or extreme fever. **DocT keys bromocriptine as the drug of choice**, even with dantrolene among the options.",
+   "severity": "unclear",
+   "source": "DocT All India Mock 2 TS480378 explanation (Tintinalli 9e p. 1211): bromocriptine 2.5 mg orally 3 to 4 times a day. Quebec poison centre antidote monograph, bromocriptine: 2.5-10 mg by mouth or tube every 6 to 8 h; dantrolene 'can also be considered' if rigidity is severe and resistant.",
+   "reason": "The qualification is confirmed, not reversed. No guideline ranks the two; bromocriptine is the specific dopamine agonist and dantrolene is the add-on for severe rigidity, which fits DocT's key on DT1335418 (cohort 52%). The interval is 6 to 8 hours in both DocT's source and the monograph, and the card should say that the key holds when dantrolene is offered, since that is the choice the question forces."
+  },
+  {
+   "card": "T12-02",
+   "field": "a",
+   "find": "before cooling or bicarbonate: **2.5 mg/kg**",
+   "replace": "before cooling or bicarbonate, and DocT keys it even over 100% oxygen: **2.5 mg/kg**",
+   "severity": "unclear",
+   "source": "DocT DT1335520 (options: 100% oxygen, dantrolene, ice packs, bicarbonate; key dantrolene, cohort 61%). MHAUS emergency protocol: dantrolene 2.5 mg/kg, repeated; more than 10 mg/kg may be needed.",
+   "reason": "The tempting distractor in DT1335520 is 100% oxygen, which the card did not name. The dose of 2.5 mg/kg up to 10 mg/kg is confirmed."
+  },
+  {
+   "card": "T12-01",
+   "field": "a",
+   "find": "a serotonergic drug plus clonus, or tremor with hyperreflexia.",
+   "replace": "a serotonergic drug plus spontaneous clonus, or inducible or ocular clonus with agitation or sweating, or tremor with hyperreflexia.",
+   "severity": "unclear",
+   "source": "Dunkley et al., QJM 2003 (Hunter Serotonin Toxicity Criteria); Boyer and Shannon, NEJM 2005;352:1112.",
+   "reason": "Only spontaneous clonus is sufficient alone. Inducible or ocular clonus needs agitation or diaphoresis with it, and a criteria question would test that difference."
+  },
+  {
+   "card": "T12-01",
+   "field": "a",
+   "find": "Antihistamine, atropine, tricyclic; within 1 to 2 hours",
+   "replace": "Antihistamine, atropine, tricyclic; within hours, under 12",
+   "severity": "style",
+   "source": "Boyer and Shannon, NEJM 2005, Table 2: anticholinergic 'toxidrome' develops in under 12 hours, as does serotonin syndrome; neuroleptic malignant syndrome 1 to 3 days; malignant hyperthermia 30 minutes to 24 hours.",
+   "reason": "The standard comparison table that exam items are copied from gives under 12 hours. One to two hours is typical but is not the printed figure."
+  },
+  {
+   "card": "T12-02",
+   "field": "a",
+   "find": "DocT also keys hypersalivation to chlorpromazine, although clozapine is the classic cause.",
+   "replace": "DocT also keys hypersalivation to chlorpromazine when it is the only antipsychotic offered; if clozapine is among the options, clozapine is the answer.",
+   "severity": "unclear",
+   "source": "DocT DT1335423/DT1335431 (options chlorpromazine, cocaine, dosulepin, L-DOPA; key chlorpromazine, cohort 59%). Clozapine sialorrhoea is the standard association (LITFL 'Seizures, Sedation and Saliva'; Tintinalli antipsychotics chapter).",
+   "reason": "The qualification is confirmed. Chlorpromazine is the best of the four options because cocaine, dosulepin and L-DOPA all dry the mouth or do not sedate, but clozapine remains the classic cause. The card now tells the reader which to choose in each option set instead of only noting the disagreement."
+  }
+ ],
+ "ok_cards": [],
+ "notes": "Checked and confirmed: cyproheptadine 12 mg then 2 mg every 2 hours (Boyer and Shannon 2005); paralysis and ventilation above 41 C (41.1 C in the source); dantrolene 2.5 mg/kg repeated to 10 mg/kg; succinylcholine and volatile agents as triggers with rising end-tidal carbon dioxide earliest; loxapine and clozapine for seizures (DocT, Tintinalli 9e p. 1210); monoamine oxidase inhibitor poisoning delayed 6-12 hours and lasting 1-4 days (Tintinalli 9e p. 1206, DocT's distractor B is the onset delay). T12-01 rows match the Boyer and Shannon comparison table for tone, reflexes, pupils, skin and bowel sounds. Both qualified keys stand as qualified; neither should be reversed. The DocT hypersalivation item looks like a rewrite of an older UK question whose original answer may have been clomethiazole; that could not be verified and is not put on the card. Real-NEET floor: real_neet.json is empty, the card makes no real-NEET claim, and facts_line says 0, so the floor is intact. Traps: T12-01 cites TS262582 (Group GT1, cohort 29%, no recorded pick, low-cohort distractor allowed); T12-02 cites TS480377, Naven picked D, matching losses.md. Counts: T12-01 has 4 lettered rows, T12-02 has 7 parts and part e asks for 2. No mnemonics. Physostigmine is correctly left to T3-02. cut is empty. Coverage spot-checked on all 17 questions; each mapped card decides the key. T12-02's back reaches about 1,490 characters after these fixes."
+}

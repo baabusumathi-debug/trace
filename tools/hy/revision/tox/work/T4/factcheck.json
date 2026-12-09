@@ -1,0 +1,102 @@
+{
+ "verdict": "revise — four errors, all numeric or definitional; the real-NEET floor is intact",
+ "fixes": [
+  {
+   "card": "T4-03",
+   "field": "a",
+   "find": "bilirubin above **17.6 mg/dL** belongs to the non-paracetamol King's College group",
+   "replace": "bilirubin above **17.4 mg/dL**, that is **300 micromol/L**, is one of the five items in the non-paracetamol King's College group, where an INR above **6.5** alone qualifies or any **three** of the five do",
+   "severity": "error",
+   "source": "King's College selection criteria for super-urgent listing, Clin Med 2020 (PMC7539708 table 3) and O'Grady criteria as tabulated at PMC2933761 table 2: non-paracetamol bilirubin >300 micromol/L (17.4 mg/dL); INR >6.5 alone, or any three of five",
+   "reason": "17.6 is wrong and contradicts this card's own trap, which prints 17.4; both DocT questions on this point offer 17.4 as the distractor, so the number must match. The non-paracetamol arm the card contrasts also needs its structure named, or the contrast teaches nothing."
+  },
+  {
+   "card": "T4-03",
+   "field": "a",
+   "find": "Lactate above **3.0 mmol/L** after resuscitation, or above **3.5 mmol/L** early, counts the same way.",
+   "replace": "Lactate above **3.0 mmol/L** after full fluid resuscitation at about **12 hours**, or above **3.5 mmol/L** after early resuscitation within **4 hours**, counts the same way.",
+   "severity": "unclear",
+   "source": "Bernal et al modified King's criteria as tabulated at PMC137288 table 2 and MDCalc 532: lactate >3.5 mmol/L after early fluid resuscitation (<4 h), or >3.0 mmol/L after full fluid resuscitation (12 h)",
+   "reason": "The two lactate thresholds are distinguished only by their timing, and the card prints the numbers without the hours, so the pair looks arbitrary and cannot be reproduced."
+  },
+  {
+   "card": "T4-03",
+   "field": "a",
+   "find": "The triad must be complete, all three together:",
+   "replace": "The triad must be complete, all three together within a **24-hour** period:",
+   "severity": "unclear",
+   "source": "King's College criteria as tabulated at PMC7539708 table 3 and PMC137288 table 2: creatinine, prothrombin time and encephalopathy grade all met within a 24-hour period",
+   "reason": "The 24-hour window belongs to the triad, not to the pH criterion; without it the card cannot answer a stem that spreads the three findings over days."
+  },
+  {
+   "card": "T4-03",
+   "field": "trap.from",
+   "find": "repeated as TS305014",
+   "replace": "the same option split appears in TS305014",
+   "severity": "style",
+   "source": "questions.json: TS326509 and TS305014 are separate question ids with different stems and ids lists",
+   "reason": "TS305014 is not a repeat of TS326509; it is a different question that offers the same distractor."
+  },
+  {
+   "card": "T4-02",
+   "field": "a",
+   "find": "d If the ingestion was massive, above about **30 g** or **200 mg/kg**",
+   "replace": "d If the ingestion was massive, **30 g** or more, or the level is above twice the treatment line",
+   "severity": "error",
+   "source": "2023 US/Canada consensus on acetaminophen poisoning (JAMA Netw Open 2023;6:e2327739): high-risk ingestion is at least 30 g or a level above the 300 mg/L at 4 hours line; the toxic-dose threshold that merely prompts assessment is 10 g or 200 mg/kg (also ANZ guidelines, MJA 2020;212:175)",
+   "reason": "200 mg/kg is the ordinary toxic dose that triggers assessment, not a massive ingestion; equating the two makes every overdose 'massive' and loses the distinction the high-dose regimen rests on."
+  },
+  {
+   "card": "T4-02",
+   "field": "a",
+   "find": "The intravenous course is **150 mg/kg**, then **50 mg/kg**, then **100 mg/kg**, over **21 hours** in all.",
+   "replace": "The intravenous course is **150 mg/kg** over 1 hour, **50 mg/kg** over 4 hours, then **100 mg/kg** over 16 hours, which is **300 mg/kg** over **21 hours**. The two-bag version gives **200 mg/kg** over 4 hours then **100 mg/kg** over 16 hours, the same total.",
+   "severity": "outdated",
+   "source": "2023 US/Canada consensus (JAMA Netw Open 2023;6:e2327739): any regimen delivering at least 300 mg/kg over the first 20 to 24 hours, loading dose infused over at least 1 hour, and treatment not stopped at a fixed 20 to 21 hours; ANZ two-bag regimen 200 mg/kg over 4 h then 100 mg/kg over 16 h (MJA 2020;212:175 Box 7)",
+   "reason": "Three bare numbers without their infusion times cannot be reproduced in a viva or matched to an option, and the two-bag regimen now used in Australasia and asked as an alternative is missing."
+  },
+  {
+   "card": "T4-02",
+   "field": "a",
+   "find": "consider a higher-dose regimen if the level sits far above the treatment line",
+   "replace": "double the second part to **200 mg/kg** over 16 hours if the level is more than twice the treatment line, that is above **300 mg/L** at 4 hours",
+   "severity": "unclear",
+   "source": "ANZ paracetamol guidelines (MJA 2020;212:175): if the initial level is more than double the nomogram line, the second bag is doubled to 200 mg/kg over 16 hours; 2023 US/Canada consensus high-risk line 300 mg/L at 4 hours",
+   "reason": "'A higher-dose regimen' names no dose, and this is the one place the deck can give it."
+  },
+  {
+   "card": "T4-01",
+   "field": "a",
+   "find": "It needs a level drawn at **4 hours or later**",
+   "replace": "It needs a level drawn between **4 and 24 hours**",
+   "severity": "unclear",
+   "source": "2023 US/Canada consensus (JAMA Netw Open 2023;6:e2327739): the nomogram applies to concentrations drawn 4 to 24 hours after a single acute ingestion; treatment line 150 mg/L (150 microgram/mL) at 4 hours confirmed",
+   "reason": "The nomogram has an upper bound as well as a lower one; a level at 30 hours cannot be plotted, which is exactly what DT1335424 turns on. The 150 mg/L figure is confirmed correct, and DocT's 130 and 170 mg/dL in DT1335439 are indeed mis-stated units for 130 and 170 mg/L."
+  },
+  {
+   "card": "T4-04",
+   "field": "a",
+   "find": "Dialyse for a level above **100 mg/dL** acutely, above **60 to 80 mg/dL** in chronic poisoning, or at any level with altered mental status, seizures, pulmonary or cerebral oedema, kidney injury, acidaemia despite bicarbonate, or a need for intubation.",
+   "replace": "Dialyse for a level above **100 mg/dL** acutely, above **90 mg/dL** when kidney function is impaired, or above **60 to 80 mg/dL** in chronic poisoning. Dialyse at any level for altered mental status, seizures, an arterial pH of **7.20 or below**, new hypoxaemia needing oxygen, pulmonary or cerebral oedema, or failure of bicarbonate treatment.",
+   "severity": "error",
+   "source": "EXTRIP salicylate recommendations (Juurlink et al, Ann Emerg Med 2015; summarised with thresholds at cumming.ucalgary.ca salicylate pearl 2024): dialyse above 7.2 mmol/L (about 100 mg/dL), above 6.5 mmol/L (about 90 mg/dL) with impaired kidney function, pH below 7.20, altered mental status, new hypoxaemia requiring oxygen, or failure of standard therapy",
+   "reason": "Two published indications are missing (pH 7.20 or below, and new hypoxaemia requiring oxygen), the 90 mg/dL kidney-impairment threshold is absent, and 'kidney injury' is printed as an indication on its own when it is only a level-lowering qualifier. The card already tells them to avoid intubation, so listing intubation as a dialysis indication reads as a contradiction."
+  },
+  {
+   "card": "T4-04",
+   "field": "a",
+   "find": "**potassium is replaced and kept normal**",
+   "replace": "**potassium is replaced and kept at 4 to 5 mmol/L**",
+   "severity": "unclear",
+   "source": "EAPCCT/AACT position paper on urine alkalinization (Proudfoot, Krenzelok, Vale, J Toxicol Clin Toxicol 2004;42:1): hypokalaemia is the commonest complication and must be corrected; practical target 4.0 to 5.0 mmol/L (Calgary salicylate pearl 2024), withholding potassium in oliguric or anuric failure",
+   "reason": "'Normal' is a range wide enough to include 3.5, at which the urine will not alkalinise; the number is what makes the rule usable."
+  }
+ ],
+ "ok_cards": [
+  "T4-01 (apart from the nomogram window)",
+  "T4-02 structure and the late-presenter logic",
+  "T4-03 pH below 7.30 after fluid resuscitation and the INR 6.5 / creatinine 3.4 mg-dL / grade III-IV triad",
+  "T4-04 acid-base sequence, ferric chloride real item, urine pH 7.5 to 8.0, blood pH 7.45 to 7.55, bicarbonate 1 to 2 mEq/kg"
+ ],
+ "notes": "King's College criteria, checked threshold by threshold: pH below 7.30 after adequate fluid resuscitation is correct and is sufficient alone; the published tables attach 'after fluid resuscitation' to pH and, in the UK super-urgent listing version, 'more than 24 hours after ingestion' as the card already says, so that qualifier stands. Lactate is correct in value but needs its two timings. The triad numbers (INR above 6.5 or prothrombin time above 100 s, creatinine above 3.4 mg/dL or 300 micromol/L, grade III or IV encephalopathy) are all correct; the 24-hour window is the only missing element. Non-paracetamol arm: INR above 6.5 alone, or any three of five (age under 10 or over 40, non-A non-B or drug-induced or indeterminate cause, jaundice to encephalopathy over 7 days, INR above 3.5, bilirubin above 17.4 mg/dL). Clichy factor V is below 20 per cent under age 30 and below 30 per cent at 30 or over; the card's flat 30 per cent matches the DocT option and is acceptable. Overruling DocT's MELD key on DT1334719 is correct. The writer's rejection of DocT's 130 and 170 mg/dL 4-hour figures is correct: those are mg/L values mislabelled, and 150 mg/L (15 mg/dL) at 4 hours is the right treatment line; the high-risk line is 300 mg/L at 4 hours. N-acetylcysteine total 300 mg/kg over 20 to 24 hours is confirmed, with the warning that treatment is not stopped at a fixed 21 hours if the level or transaminases are still abnormal. Salicylate: urine pH 7.5 to 8.0 and the potassium rule are confirmed; the chronic 60 to 80 mg/dL figure is classic teaching rather than an EXTRIP number, but it is what the bank asks and is kept. Real floor: 2024-M9-Q1 (ferric chloride, presence not severity) is a bolded line in T4-04 part c, so the floor is intact. Coverage spot-checked on DT1335421, TS317934, DT1335610, TS262576, TS317877, TS270379, TS386115, TS385051, DT1335425, DT1335424, DT1335427, DT1335430 and TS426521; each maps to a card that decides the keyed answer. Minor points not raised as fixes: T4-03 part e repeats the stage-3 complications already given on T4-01 part e and could be shortened if space is needed; the CYP2E1 fraction is variously given as 5 to 10 or 5 to 15 per cent and the card's figure is defensible."
+}

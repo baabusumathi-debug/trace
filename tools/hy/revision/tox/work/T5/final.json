@@ -1,0 +1,141 @@
+{
+ "section": {
+  "code": "T5",
+  "title": "The cardiac drugs",
+  "short": "Cardiac drugs",
+  "foundation": "Each cardiac poison has one lesion and one repair that goes round it. Fab binds digoxin, glucagon bypasses the beta receptor, insulin feeds the heart a calcium-channel blocker has starved, and a sodium load overcomes a blocked sodium channel. Read the ECG and the potassium first, because they choose the repair.",
+  "why_here": "The real paper asked digoxin immune Fab as the drug of choice (2024) and high-dose insulin after glucagon, fluids and pressors failed (2025). You two lost marks on the Fab vial calculation, the glucagon dose, the insulin mechanism, Fab in arrest and the Fab indications.",
+  "inside": [
+   "Digoxin toxicity and Fab",
+   "Beta-blocker overdose",
+   "Calcium-channel blocker overdose and HIET",
+   "Sodium-channel blockers and clonidine"
+  ],
+  "facts_line": "2 real NEET items · 34 library questions · 15 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "The cardiac drugs",
+   "cards": [
+    {
+     "id": "T5-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Digoxin toxicity and Fab",
+     "count": 7,
+     "anchor": "One 40 mg vial of Fab binds half a milligram of digoxin, so every calculation is only finding the body load in milligrams and doubling it.",
+     "q": "Digoxin poisoning: when to give Fab and how many vials?\na The drug of choice and its indications (5)\nb Vials from the ingested dose\nc Vials from the serum level, and when nothing is known\nd The predictor of death\ne The characteristic rhythm\nf Fab in cardiac arrest\ng The late relapse in kidney failure",
+     "a": "a **Digoxin immune Fab is the drug of choice for digoxin toxicity.** Any one of these alone is an indication:\n- a ventricular arrhythmia, or a bradycardia or block with shock; a tolerated sinus bradycardia does not count\n- **potassium above 5 mEq/L** in acute overdose\n- more than **10 mg** swallowed by an adult\n- a level above **10 ng/mL** at 6 hours\n- shock or organ failure\nb Body load is the ingested dose times **0.8**, and vials are the body load divided by **0.5**. So **8 mg** swallowed is a load of 6.4 mg and needs **13 vials**. AHA 2023 and DocT skip the 0.8 and give one vial per 0.5 mg swallowed, which is **16 vials**; pick the figure that is offered. A stated body load of **4 mg** needs **8 vials**.\nc Vials equal the level in ng/mL times the weight in kg, divided by **100**. A level of **10 ng/mL** at **60 kg** needs **6 vials**. When neither dose nor level is known, give **10 vials and repeat once** in acute overdose, and **6 vials** in chronic toxicity.\nd **Potassium above 5.5 mEq/L** at presentation predicts death in acute overdose; the level and the visual symptoms do not.\ne **Bidirectional ventricular tachycardia**, a wide-complex rhythm whose axis alternates beat to beat, points to a cardiac glycoside.\nf Fab is still given during arrest, **10 to 20 vials** empirically. **Return of circulation can follow delayed Fab**, so resuscitation is continued.\ng Fab-digoxin complexes are cleared by the kidney. In kidney failure they linger and release drug, so **free digoxin rebounds** days later.",
+     "why": "Hyperkalaemia measures how much of the sodium-potassium pump is blocked, which is why it predicts death and is itself a reason for Fab.",
+     "trap": {
+      "text": "A stated total body load is already absorbed drug, so it is only divided by 0.5: a load of 4 mg needs 8 vials, not 16. The 0.8 is used only when the question gives the swallowed dose. For a swallowed dose two conventions exist. The product label multiplies by 0.8, so 8 mg needs 13 vials. AHA 2023 and DocT use one vial for every 0.5 mg swallowed, so 8 mg needs 16 vials. Work out both and pick the one that is offered; with 2, 4, 8 and 16 on the paper the answer is 16.",
+      "from": "DocT All India Mock 2 (2026) TS480405 · Naven picked D (16 vials) · his 6 Dec miss"
+     },
+     "plus": false
+    },
+    {
+     "id": "T5-02",
+     "type": "ladder",
+     "verb": "RECALL ALL",
+     "title": "Beta-blocker overdose",
+     "count": 6,
+     "anchor": "Each step goes further round the blocked beta receptor: first rate and volume, then glucagon's own receptor, then insulin feeding the cell, then machines.",
+     "q": "Beta-blocker overdose with bradycardia and shock: what is the order of rescue?\na The first two measures\nb Glucagon: bolus and infusion, in overdose and in anaphylaxis\nc The next drug therapy and the vasopressor choice\nd The extra drug when propranolol widens the QRS\ne The rescue steps when drugs fail\nf Which beta-blockers dialysis removes",
+     "a": {
+      "steps": [
+       "a Give a **fluid bolus** and **atropine 0.5 to 1 mg**; atropine often fails because the block is not vagal.",
+       "b **Glucagon is the drug of choice** when fluids and catecholamines fail. Give **3 to 10 mg** intravenously over 3 to 5 minutes (**50 to 150 micrograms/kg**), then infuse **3 to 5 mg per hour**; AHA 2023 prints 2 to 10 mg, then 1 to 15 mg per hour. It raises cyclic AMP through its own receptor, and it causes vomiting. In **anaphylaxis on a beta-blocker** that resists adrenaline the bolus is smaller: **1 to 5 mg** over 5 minutes, then **5 to 15 micrograms per minute**.",
+       "c Start **high-dose insulin** next (dose on T5-03) with a vasopressor. **Adrenaline** suits bradycardia with a weak heart; **noradrenaline** supports rate and tone together and is DocT's keyed answer.",
+       "d Propranolol also blocks sodium channels. A QRS above **100 ms** is treated with **sodium bicarbonate 1 to 2 mEq/kg**, and glucagon does not correct it.",
+       "e When drugs fail, the steps are **pacing**, then **VA-ECMO**. **Lipid emulsion** is only a last resort for a fat-soluble drug, and AHA 2023 does not expect it to help.",
+       "f **Atenolol and sotalol** are water-soluble and dialysable; **propranolol** is not, and metoprolol only slightly. DocT keys haemodialysis for atenolol shock refractory to glucagon and pressors, and that is the answer to pick whenever the drug named is **atenolol or sotalol** and dialysis is offered, even against high-dose insulin. On the ward it runs the other way: current guidance gives **high-dose insulin first** and adds dialysis for atenolol or sotalol mainly when the kidneys are impaired. In the exam, follow the key."
+      ]
+     },
+     "why": "Glucagon works because its receptor sits beside the beta receptor and drives the same cyclic AMP, so the block is bypassed and not competed with.",
+     "trap": {
+      "text": "Knowing that glucagon is the answer is not enough; the dose is asked. In overdose the bolus is 3 to 10 mg intravenously over 3 to 5 minutes, then 3 to 5 mg per hour. The question Naven missed was anaphylaxis on a beta-blocker, where the bolus is 1 to 5 mg, not 0.5 to 0.8 mg, followed by 5 to 15 micrograms per minute. With a normal QRS the bypass drug is glucagon, not sodium bicarbonate.",
+      "from": "DocT All India Mock 2 (2026) TS480588 · Naven picked B (0.5 to 0.8 mg), his 6 Dec miss · DocT GT7 TS454496 · HT picked A (sodium bicarbonate)"
+     },
+     "plus": false
+    },
+    {
+     "id": "T5-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Calcium-channel blocker overdose and HIET",
+     "count": 6,
+     "anchor": "A calcium-channel blocker starves the heart twice, by blocking calcium entry and by stopping insulin release, so calcium and then insulin are the two repairs.",
+     "q": "Calcium-channel blocker overdose: what rescues the circulation?\na The therapy when glucagon, fluids and pressors have failed\nb Its dose and monitoring\nc How it works\nd What calcium does and does not improve\ne The vasopressor in amlodipine\nf Removing the drug: gut and dialysis",
+     "a": "a **High-dose insulin euglycaemic therapy (HIET) is the answer when a beta-blocker or calcium-channel blocker overdose stays hypotensive after glucagon, fluids and pressors.**\nb Give regular insulin **1 unit/kg** as a bolus, then **1 unit/kg per hour**, raised up to **10 units/kg per hour**. Give dextrose **0.5 g/kg** with the bolus if glucose is under **200 mg/dL**, then infuse it. Check glucose every **15 to 30 minutes** and potassium hourly, replacing potassium only below **3 mEq/L**.\nc The shocked heart switches from fatty acids to glucose, and the drug blocks insulin release, which explains the hyperglycaemia. Insulin restores **myocardial glucose use**, so contractility rises **without extra oxygen demand**. It does not open calcium channels.\nd Calcium improves **blood pressure, cardiac output and AV conduction**. **Heart rate is the least likely to rise.** The dose is **1 to 2 g of calcium chloride** (10 to 20 mL of 10%) or **3 to 6 g of calcium gluconate** (30 to 60 mL of 10%), repeated every 10 to 20 minutes.\ne Amlodipine causes warm vasodilatory shock with a good heart and reflex tachycardia, so **noradrenaline** is first, not phenylephrine alone or dobutamine.\nf **Whole-bowel irrigation** helps after a sustained-release preparation, and charcoal is still allowed. **Dialysis is useless** because the **volume of distribution is large** and protein binding is high.",
+     "why": "Insulin is an inotrope here because a poisoned heart can only burn glucose, and glucose cannot enter the cell without insulin.",
+     "trap": {
+      "text": "High-dose insulin does not act on the calcium channel. Its cardiac benefit is enhanced myocardial glucose use, which raises contractility without raising oxygen demand.",
+      "from": "DocT GT7 TS461046 · Naven picked B (direct calcium-channel activation)"
+     },
+     "plus": false
+    },
+    {
+     "id": "T5-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Sodium-channel blockers and clonidine",
+     "count": 7,
+     "anchor": "A blocked sodium channel slows the upstroke, so the QRS width is both the measure of the poisoning and the trigger for the sodium load that overcomes it.",
+     "q": "Sodium-channel blocker overdose, and clonidine: what do you look for and give?\na The first test and the ECG signs\nb What the QRS duration predicts\nc Bicarbonate: trigger, dose and target\nd Hypotension that persists after fluid\ne Other drugs with the same lesion (3)\nf The clonidine overdose picture\ng Clonidine withdrawal",
+     "a": "a An **ECG is the first action** in any tricyclic or unknown overdose. The signs are a wide QRS, a **tall terminal R in aVR** and right axis deviation. Anticholinergic signs with a wide QRS and hypotension mean a tricyclic.\nb **QRS duration**, not the dose or the level, predicts events. Above **100 ms** predicts seizures and above **160 ms** predicts ventricular arrhythmia.\nc A QRS above **100 ms** or a ventricular arrhythmia is treated with **sodium bicarbonate 1 to 2 mEq/kg**, repeated until the QRS narrows. The target pH is **7.50 to 7.55**. Lidocaine is second line.\nd After **30 mL/kg** of fluid, give **sodium bicarbonate whatever the QRS**, then **noradrenaline**. More fluid is not the answer.\ne The same lesion and the same bicarbonate apply to:\n- **flecainide**, which widens the QRS\n- **lamotrigine**, which causes seizures in overdose\n- propranolol (T5-02)\nf Clonidine mimics an opioid with **pinpoint pupils, coma and slow breathing**, plus bradycardia and hypotension. **Naloxone does not reliably reverse it.**\ng Stopping clonidine suddenly causes **rebound hypertension** with sweating and anxiety. The treatment is to **restart clonidine**.",
+     "why": "Bicarbonate works twice: the sodium load competes at the blocked channel, and the alkaline pH loosens the drug from it.",
+     "trap": {
+      "text": "In rebound hypertension after stopping clonidine, the wrong move is a new intravenous drug such as labetalol or hydralazine. The right first step is to restart oral clonidine, because the surge comes from the missing drug.",
+      "from": "DocT GT2, GT5 and Group GT3 TS317968 · asked three times, cohort 38% · distractor A (labetalol IV)"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS340651": "T5-02",
+  "TS385053": "T5-04",
+  "LB603459": "T5-04",
+  "LB603460": "T5-04",
+  "LB603461": "T5-03",
+  "TS454496": "T5-02",
+  "TS454497": "T5-02",
+  "TS454499": "T5-03",
+  "TS454500": "T5-01",
+  "TS317968": "T5-04",
+  "TS262568": "T5-04",
+  "TS262577": "T5-01",
+  "TS262578": "T5-04",
+  "TS461046": "T5-03",
+  "TS461049": "T5-03",
+  "TS461050": "T5-03",
+  "TS461053": "T5-01",
+  "TS461054": "T5-01",
+  "DT1335609": "T5-04",
+  "DT1335613": "T5-03",
+  "DT1335615": "T5-01",
+  "TS480363": "T5-04",
+  "TS480406": "T5-02",
+  "TS480405": "T5-01",
+  "TS445824": "T5-02",
+  "TS445753": "T5-01",
+  "TS469376": "T5-02",
+  "TS469378": "T5-03",
+  "TS469379": "T5-01",
+  "TS436224": "T5-01",
+  "TS436222": "T5-03",
+  "DT1335432": "T5-04",
+  "DT1335441": "T5-04",
+  "DT1335443": "T5-01"
+ },
+ "real_coverage": {
+  "2024-M9-Q14": "T5-01",
+  "2025-M9-Q1": "T5-03"
+ },
+ "cut": [
+  "TS454499: Verapamil and diltiazem act on the heart itself, so their overdose causes bradycardia, heart block and pump failure, unlike the warm vasodilatory shock of amlodipine.",
+  "TS436222: High-dose insulin takes 15 to 60 minutes to raise the cardiac output, so it is started early and the vasopressor is continued meanwhile."
+ ],
+ "notes": "All 34 questions map to a card. The two cut lines are details trimmed from T5-03 to meet the length limit; they are filed under the question each belongs to (TS454499, TS436222), and those questions are still answered on T5-03, so their coverage stays T5-03. Keys overruled or qualified: (1) TS340651/TS414794 atenolol shock refractory to glucagon and vasopressors, DocT key C haemodialysis: AHA 2023 poisoning update and the 2025 real NEET item make high-dose insulin the next step; ExTRIP 2021 suggests dialysis for atenolol or sotalol mainly with kidney impairment. T5-02 f states both. (2) DT1335443 8 mg swallowed, DocT key 16 vials: with 0.8 bioavailability the figure is 12.8, rounded to 13; 16 is the nearest option and ignores bioavailability. Stated in the T5-01 trap. (3) TS480363 is labelled 'vasopressor after fluids' but its key is sodium bicarbonate regardless of QRS; T5-04 d gives bicarbonate then noradrenaline, so both are taught. (4) TS480406 keys noradrenaline with adrenaline not offered; T5-02 c gives both. Glucagon numbers: 3-10 mg bolus then 3-5 mg/h is the standard textbook range; AHA 2023 quotes 2-10 mg then 1-15 mg/h. T3-02 should point here and match. T5-03 d points to T3-03 for the calcium dose; if T3-03 does not carry it, the dose is calcium chloride 10% 10-20 mL (or gluconate 10% 30-60 mL), repeated every 10-20 minutes. Lipid emulsion: AHA 2023 does not recommend it routinely for beta-blocker or calcium-channel blocker poisoning, so it is written as a last resort. The 2025 real item is bolded on T5-03 a and is also answered by T5-02 c."
+}

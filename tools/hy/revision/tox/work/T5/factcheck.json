@@ -1,0 +1,144 @@
+{
+ "verdict": "Sound on the formulas and the insulin regimen, but not printable as it stands: the glucagon card teaches the wrong setting for the dose Naven actually missed, the Fab trap calls a DocT key wrong that AHA 2023 supports, and one cross-reference points at a card that does not hold the dose. 5 errors, 1 outdated, 9 unclear, 0 style.",
+ "fixes": [
+  {
+   "card": "T5-02",
+   "field": "a",
+   "find": "then infuse **3 to 5 mg per hour**. It raises cyclic AMP through its own receptor, and it causes vomiting.",
+   "replace": "then infuse **3 to 5 mg per hour**; AHA 2023 prints 2 to 10 mg, then 1 to 15 mg per hour. It raises cyclic AMP through its own receptor, and it causes vomiting. In **anaphylaxis on a beta-blocker** that resists adrenaline the bolus is smaller: **1 to 5 mg** over 5 minutes, then **5 to 15 micrograms per minute**.",
+   "severity": "error",
+   "source": "DocT All India Mock 2 (2026) Q30, id TS480588, in tools/gt/mock_6dec (key C, 1-5 mg IV; explanation cites Oh's Intensive Care Medicine 9e: 1-5 mg over 5 min then 5-15 micrograms/min). Overdose figures: AHA 2010 ACLS Part 12.7 (3-10 mg over 3-5 min, then 3-5 mg/h; 0.05-0.15 mg/kg); AHA 2023 focused update on poisoning (Lavonas et al., Circulation 2023;148:e149), Table 2 and recommendation tables (2-10 mg bolus, 1-15 mg/h).",
+   "reason": "The glucagon dose Naven missed on 6 Dec was not the overdose dose. It was glucagon for adrenaline-resistant anaphylaxis in a patient on a beta-blocker, options 0.1-0.5 / 0.5-0.8 / 1-5 / 10-15 mg, key 1-5 mg, and he picked 0.5-0.8. That question is in no tox section's questions.json, so this card is the only place the deck can carry it. The card's 3-10 mg alone would not have chosen '1-5 mg' with confidence. The overdose figure itself is right and should stay as 3-10 mg then 3-5 mg/h, with the AHA 2023 range named once."
+  },
+  {
+   "card": "T5-02",
+   "field": "q",
+   "find": "b Glucagon: bolus and infusion",
+   "replace": "b Glucagon: bolus and infusion, in overdose and in anaphylaxis",
+   "severity": "error",
+   "source": "Follows the fix above; brief rule that every answered item is asked on the front.",
+   "reason": "The front must ask for the anaphylaxis dose now that the back carries it. The front stays under 350 characters."
+  },
+  {
+   "card": "T5-02",
+   "field": "trap.text",
+   "find": "The bolus is 3 to 10 mg intravenously over 3 to 5 minutes, and the infusion is 3 to 5 mg per hour.",
+   "replace": "In overdose the bolus is 3 to 10 mg intravenously over 3 to 5 minutes, then 3 to 5 mg per hour. The question Naven missed was anaphylaxis on a beta-blocker, where the bolus is 1 to 5 mg, not 0.5 to 0.8 mg, followed by 5 to 15 micrograms per minute.",
+   "severity": "error",
+   "source": "DocT All India Mock 2 (2026) Q30, TS480588 (tools/gt/mock_6dec/merged.json, AIM2#30: naven 'w', pick B).",
+   "reason": "The trap must name the wrong choice that was actually made. The recorded pick was B (0.5-0.8 mg) on the anaphylaxis question."
+  },
+  {
+   "card": "T5-02",
+   "field": "trap.from",
+   "find": "Naven's 6 Dec miss (glucagon dose, named in SECTION.md)",
+   "replace": "DocT All India Mock 2 (2026) TS480588 · Naven picked B (0.5 to 0.8 mg), his 6 Dec miss",
+   "severity": "unclear",
+   "source": "tools/gt/mock_6dec/merged.json AIM2#30 and the raw review capture (mcqid TS480588, marked_wrong B).",
+   "reason": "Cites the real question, paper and pick in place of a pointer to SECTION.md."
+  },
+  {
+   "card": "T5-01",
+   "field": "trap.text",
+   "find": "DocT's other item keys 16 vials for 8 mg swallowed because it skips the 0.8; the true figure is 13, and 16 was the nearest option.",
+   "replace": "For a swallowed dose two conventions exist. The product label multiplies by 0.8, so 8 mg needs 13 vials. AHA 2023 and DocT use one vial for every 0.5 mg swallowed, so 8 mg needs 16 vials. Work out both and pick the one that is offered; with 2, 4, 8 and 16 on the paper the answer is 16.",
+   "severity": "error",
+   "source": "DigiFab prescribing information (DailyMed setid c05ee6a5-c98b-45f4-83fd-40781639d653): body load = amount ingested x bioavailability (0.8 for tablets), 25 tablets of 0.25 mg = 10 vials. AHA 2023 focused update on poisoning (Lavonas et al., Circulation 2023;148:e149), Table 2 and recommendation tables: 'acute overdose: 1 vial for every 0.5 mg digoxin ingested'.",
+   "reason": "The writer's reading of the DocT key is half right. 12.8 rounded to 13 is the label figure, and 16 is the correct pick among 2/4/8/16. But 16 is not merely 'the nearest option' or a DocT slip: AHA 2023 itself prints one vial per 0.5 mg ingested with no bioavailability factor, which gives exactly 16. Calling 13 'the true figure' would lose the mark if a paper offered 13 and 16 with the AHA rule in mind, and teaches the residents to distrust a key that current guidance supports."
+  },
+  {
+   "card": "T5-01",
+   "field": "a",
+   "find": "So **8 mg** swallowed is a load of 6.4 mg and needs **13 vials**.",
+   "replace": "So **8 mg** swallowed is a load of 6.4 mg and needs **13 vials**. AHA 2023 and DocT skip the 0.8 and give one vial per 0.5 mg swallowed, which is **16 vials**; pick the figure that is offered.",
+   "severity": "unclear",
+   "source": "DigiFab prescribing information (DailyMed setid c05ee6a5-c98b-45f4-83fd-40781639d653); AHA 2023 focused update on poisoning (Lavonas et al., Circulation 2023;148:e149), Table 2 and recommendation tables.",
+   "reason": "Both formulas and both worked numbers on the card are arithmetically right (8 x 0.8 = 6.4; 6.4 / 0.5 = 12.8, rounded up to 13; 4 / 0.5 = 8; 10 x 60 / 100 = 6). The back must also carry the 16-vial convention, since that is the keyed answer of DT1335443 (cohort 31%)."
+  },
+  {
+   "card": "T5-01",
+   "field": "a",
+   "find": "A level of **10 ng/mL** at **60 kg** needs **6 vials**.",
+   "replace": "A level of **10 ng/mL** at **60 kg** needs **6 vials**. When neither dose nor level is known, give **10 vials and repeat once** in acute overdose, and **6 vials** in chronic toxicity.",
+   "severity": "unclear",
+   "source": "DigiFab prescribing information (DailyMed setid c05ee6a5-c98b-45f4-83fd-40781639d653): acute ingestion of unknown amount 20 vials, given as 10 then a further 10; chronic toxicity 6 vials in adults and children of 20 kg or more, 1 vial under 20 kg. AHA 2023 focused update on poisoning (Lavonas et al., Circulation 2023;148:e149), Table 2 and recommendation tables: critically ill with unknown dose, 10-20 vials.",
+   "reason": "The empiric doses are the third standard way a Fab dose is asked and the card had only the arrest figure. The arrest figure of 10 to 20 vials on part f is confirmed by the AHA 2023 table. This takes the back to about 1,520 characters; if that is too long, drop the 'stated body load of 4 mg' sentence from b, which the trap already carries."
+  },
+  {
+   "card": "T5-01",
+   "field": "q",
+   "find": "c Vials from the serum level",
+   "replace": "c Vials from the serum level, and when nothing is known",
+   "severity": "unclear",
+   "source": "Follows the fix above.",
+   "reason": "The front must ask for the empiric dose now that part c answers it."
+  },
+  {
+   "card": "T5-01",
+   "field": "a",
+   "find": "- a life-threatening arrhythmia, ventricular or severe brady",
+   "replace": "- a ventricular arrhythmia, or a bradycardia or block with shock; a tolerated sinus bradycardia does not count",
+   "severity": "unclear",
+   "source": "DocT GT7 TS461053 explanation (Irwin and Rippe 9e p. 3740): stable isolated bradycardia can be monitored; potassium above 5.0 mEq/L is the indication. DigiFab prescribing information (DailyMed setid c05ee6a5-c98b-45f4-83fd-40781639d653) lists severe sinus bradycardia or heart block not responsive to atropine.",
+   "reason": "Both residents picked 'bradycardia' over 'potassium above 5' on TS461053. 'Severe brady' is shorthand and does not tell them that sinus bradycardia with a held pressure is not an indication."
+  },
+  {
+   "card": "T5-03",
+   "field": "a",
+   "find": "The dose is on T3-03.",
+   "replace": "The dose is **1 to 2 g of calcium chloride** (10 to 20 mL of 10%) or **3 to 6 g of calcium gluconate** (30 to 60 mL of 10%), repeated every 10 to 20 minutes.",
+   "severity": "error",
+   "source": "AHA 2023 focused update on poisoning (Lavonas et al., Circulation 2023;148:e149), Table 2 and recommendation tables: calcium chloride 2000 mg, calcium gluconate 6000 mg, titrated to blood pressure. St-Onge et al., Crit Care Med 2017 consensus on calcium-channel blocker poisoning: 10-20 mL of 10% chloride or 30-60 mL of 10% gluconate every 10-20 min.",
+   "reason": "Broken cross-reference. T3-03 as drafted carries calcium gluconate only for hydrofluoric acid and magnesium toxicity and has no calcium-channel blocker dose, and CLUSTERS.md does not list this pointer among the agreed ones. The dose has to be printed here."
+  },
+  {
+   "card": "T5-03",
+   "field": "a",
+   "find": "Check glucose every **30 minutes** and potassium hourly.",
+   "replace": "Check glucose every **15 to 30 minutes** and potassium hourly, replacing potassium only below **3 mEq/L**.",
+   "severity": "unclear",
+   "source": "Ontario Poison Centre high-dose insulin protocol 2024 (bolus 1 unit/kg, infusion 1 unit/kg/h raised by 1 unit/kg/h every 20-30 min to 10; dextrose if glucose under 200 mg/dL; glucose every 20 min in the first hour; potassium hourly, replace below 3 mmol/L). WikEM high-dose insulin therapy (glucose every 15-30 min). AHA 2023 focused update on poisoning (Lavonas et al., Circulation 2023;148:e149), Table 2 and recommendation tables (1 unit/kg, then 1-10 units/kg/h).",
+   "reason": "The bolus, infusion, ceiling, 0.5 g/kg dextrose and the 200 mg/dL threshold are all confirmed. Glucose is checked more often than half-hourly at the start in every protocol found, and the potassium threshold is the number an MCQ would ask."
+  },
+  {
+   "card": "SECTION",
+   "field": "cut",
+   "find": "High-dose insulin takes 15 to 45 minutes to raise the cardiac output",
+   "replace": "High-dose insulin takes 15 to 60 minutes to raise the cardiac output",
+   "severity": "unclear",
+   "source": "WikEM high-dose insulin therapy: 'response is delayed for 30 to 60 minutes'. Toxicology reviews (Engebretsen et al., Clin Toxicol 2011) give 15-45 minutes; the 2011 abstract could not be fetched, so that figure is from memory.",
+   "reason": "Published figures run from 15-45 to 30-60 minutes. The wider range is safe against either option set and keeps the teaching point, which is that the effect is delayed and the vasopressor is continued."
+  },
+  {
+   "card": "T5-02",
+   "field": "a",
+   "find": "DocT keys haemodialysis for refractory atenolol shock; current guidance gives high-dose insulin first and adds dialysis.",
+   "replace": "DocT keys haemodialysis for atenolol shock refractory to glucagon and pressors. Current guidance gives **high-dose insulin first** and adds dialysis for atenolol or sotalol mainly when the kidneys are impaired, so choose insulin if it has not yet been given.",
+   "severity": "unclear",
+   "source": "AHA 2023 focused update on poisoning (Lavonas et al., Circulation 2023;148:e149), Table 2 and recommendation tables: high-dose insulin for beta-blocker hypotension refractory to or with vasopressors, class 1; haemodialysis for life-threatening atenolol or sotalol 'may be reasonable', class 2b. ExTRIP beta-adrenergic antagonists, Bouchard et al., Crit Care 2021;25:201 (PMC8194226): dialysis suggested for atenolol or sotalol with kidney impairment and refractory bradycardia and hypotension (weak, very low evidence); no recommendation with normal kidney function; assumes all other priority measures including high-dose insulin are in place.",
+   "reason": "The writer is right and DocT is wrong on TS340651/TS414794. DocT's own explanation rests on the claim that high-dose insulin works only for fat-soluble beta-blockers, which no guideline supports. The stem has no kidney impairment and no insulin given, so insulin is the guideline answer, and the 2025 real NEET item keyed insulin after glucagon, fluids and pressors. The card stated this too briefly to decide the question and left out the kidney condition that the notes relied on."
+  },
+  {
+   "card": "T5-02",
+   "field": "a",
+   "find": "**propranolol** and metoprolol are not.",
+   "replace": "**propranolol** is not, and metoprolol only slightly.",
+   "severity": "unclear",
+   "source": "ExTRIP beta-adrenergic antagonists, Bouchard et al., Crit Care 2021;25:201 (PMC8194226): dialysable - atenolol, nadolol, sotalol; slightly - metoprolol; not - propranolol, carvedilol, labetalol.",
+   "reason": "ExTRIP grades metoprolol as slightly dialysable, not undialysable. Propranolol is the one it recommends against."
+  },
+  {
+   "card": "T5-02",
+   "field": "a",
+   "find": "then **lipid emulsion** for a fat-soluble drug as a last resort, then **VA-ECMO**.",
+   "replace": "then **VA-ECMO**. **Lipid emulsion** is only a last resort for a fat-soluble drug, and AHA 2023 does not expect it to help.",
+   "severity": "outdated",
+   "source": "AHA 2023 focused update on poisoning (Lavonas et al., Circulation 2023;148:e149), Table 2 and recommendation tables: VA-ECMO reasonable for refractory cardiogenic shock (2a); intravenous lipid emulsion 'not likely to be beneficial for life-threatening beta-blocker poisoning' (class 3).",
+   "reason": "The draft put lipid ahead of ECMO in the rescue order. AHA 2023 supports ECMO and advises against lipid for beta-blockers, so the order is reversed and the guideline position stated. This still matches T3-03, which calls lipid a last-line rescue for propranolol."
+  }
+ ],
+ "ok_cards": [
+  "T5-04"
+ ],
+ "notes": "Settled against sources. (1) Fab: both formulas and all four worked numbers are correct against the DigiFab label; the level formula is level x kg / 100; one 40 mg vial binds 0.5 mg. The 16-vial key for 8 mg swallowed is the AHA 2023 convention (one vial per 0.5 mg ingested), not an error, so the card now carries both conventions. Empiric doses: 10 vials repeated once for acute, 6 for chronic, 10-20 in arrest or the critically ill. Indications: the label now prints potassium above 5.5 mEq/L in adults and a steady-state level above 6 ng/mL for chronic toxicity; DocT (Irwin and Rippe, Tintinalli) keys potassium above 5 and a level above 10 ng/mL at 6 hours, which the card keeps because those are the tested figures. (2) Glucagon: print 3-10 mg over 3-5 minutes (50-150 micrograms/kg), then 3-5 mg/h for overdose, name AHA 2023's 2-10 mg and 1-15 mg/h once, and add the anaphylaxis dose of 1-5 mg then 5-15 micrograms/min, which is the question Naven actually missed (TS480588). T3-02 only points here, so nothing conflicts. (3) High-dose insulin: 1 unit/kg bolus, 1 unit/kg/h raised to 10, dextrose 0.5 g/kg if glucose under 200 mg/dL - all confirmed. (4) Atenolol: the writer's overrule stands. (5) T5-02 ladder length: justified. The doses are the named miss and cannot be carried in one sentence a step; steps b and f run to three or four sentences after these fixes and a, c, d, e stay at one or two. Do not trim b. (6) T5-04 checked and left alone: QRS above 100 ms for seizures and 160 ms for ventricular arrhythmia, bicarbonate 1-2 mEq/kg to pH 7.50-7.55, bicarbonate whatever the QRS after 30 mL/kg (DocT, Tintinalli 9e p. 1199), restart clonidine. Its trap cites a 38% cohort question with no recorded pick, which the brief allows. Real-NEET floor intact: 2024-M9-Q14 is the bolded first line of T5-01 a, and 2025-M9-Q1 is the bolded line of T5-03 a. Traps: T5-01 (TS480405, Naven D), T5-03 (TS461046, Naven B) and T5-02's second source (TS454496, HT A, GT7) match questions.json and losses.md. Counts match the lettered parts on all four cards. Coverage spot-checked on 25 of 34 questions; each mapped card decides the keyed or overruled answer once the 16-vial fix is in. AHA 2010 glucagon wording and the 15-45 minute insulin onset are from memory because the pages would not load; everything else was read from the cited source."
+}

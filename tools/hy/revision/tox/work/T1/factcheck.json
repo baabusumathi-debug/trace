@@ -1,0 +1,27 @@
+{
+ "verdict": "Pass with 2 small fixes. Both real 2024 items are bolded and named in the traps. No dose errors; formulas and normal ranges are correct.",
+ "fixes": [
+  {
+   "card": "T1-01",
+   "field": "a",
+   "find": "they release **dopamine and noradrenaline** into the synapse; an opioid never does this",
+   "replace": "they raise synaptic **dopamine and noradrenaline**, amphetamine by release and cocaine by blocking reuptake; an opioid never gives this picture",
+   "severity": "error",
+   "source": "Standard pharmacology (Goldfrank's Toxicologic Emergencies, cocaine and amphetamine chapters): cocaine blocks the monoamine reuptake transporters, amphetamines cause presynaptic release. Not looked up this pass; no uncertainty.",
+   "reason": "Cocaine does not release catecholamines, it blocks reuptake; a mechanism MCQ on cocaine would be answered wrongly from this line. The keyed answer to TS317858 (amphetamine-type party drug, increased synaptic dopamine release) is still decided. 'An opioid never does this' read as a claim about dopamine release, which is untrue of opioids; DT1335605 only needs 'an opioid does not give this toxidrome'."
+  },
+  {
+   "card": "T1-01",
+   "field": "a",
+   "find": "Physostigmine reverses the anticholinergic patient; its dose is on T3-02.",
+   "replace": "Physostigmine reverses the anticholinergic patient whose QRS is narrow, so not in tricyclic overdose; its dose is on T3-02.",
+   "severity": "unclear",
+   "source": "T3-02 part a of this deck (physostigmine avoided with a wide QRS); CIUSSS Capitale-Nationale antidote monograph, physostigmine: contraindicated with QRS widening or other intraventricular conduction problem (https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/physostigmine)",
+   "reason": "Row b bolds tricyclics as the commonest anticholinergic cause and the shared line then offers physostigmine without the limit, which invites physostigmine for a tricyclic overdose. T3-02 already carries the limit; the pointer should not contradict it."
+  }
+ ],
+ "ok_cards": [
+  "T1-02"
+ ],
+ "notes": "Real-NEET floor intact: 2024-M9-Q2 is bolded in T1-01 row b and named in its trap; 2024-S-Q4 is bolded in T1-02 part c and named in its trap. The tricyclic line follows the real exam's key; in poison-centre data antihistamines are at least as common a cause, so it must stay worded as the exam's answer, which it is. T1-02 checked: anion gap 8 to 12, albumin correction 2.5 per 1 g/dL, osmolality 2 x Na + glucose/18 + BUN/2.8, osmolal gap below 10, and 138 - 102 - 10 = 26 for TS340725 are all correct. Lithium's low gap is real but only appears at high levels; the card's wording is fine for the MCQ. Counts match (5 and 6); every part is answered; anchors are logic sentences; no mnemonics. Trap sources match SECTION.md; no option split invented. Coverage spot-checked on all 16: TS340725, DT1335464, DT1335476, DT1335605, DT1335618, DT1335597, TS412034, TS317858 are decided by the mapped T1 card, and TS412028, DT1335602, DT1335603, DT1335436 are decided by T2-01 rows a, c, b and f. All four cut lines carry their answer. T1-01's table is about 1,400 characters, slightly over the aim, but nothing in it is unasked."
+}

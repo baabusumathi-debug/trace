@@ -1,0 +1,178 @@
+{
+  "verdict": "Clinically sound and the real-NEET floor is answered on cards, but the card that owns fomepizole prints three numbers that would mislead at the bedside and in the paper: no interval on the third dose step, no dialysis dose change, and a treatment threshold of an osmolal gap above 25 when guidance treats above 10. The thiamine item, a real-exam line, is written so it can be read as 'withhold glucose'. The psychosis card contradicts the real stem it is built on by making intact orientation the discriminator. Nineteen fixes; the writer's two overrules of DocT (fomepizole first in severe ethylene glycol poisoning, benzodiazepines first in delirium tremens) are both confirmed against sources and kept.",
+  "fixes": [
+    {
+      "card": "T8-01",
+      "field": "a",
+      "find": "then 15 mg/kg while treatment continues.**",
+      "replace": "then 15 mg/kg every 12 hours. During haemodialysis it is given every 4 hours, because dialysis removes it.**",
+      "severity": "error",
+      "source": "Fomepizole label dosing, drugs.com/dosage/fomepizole.html and Utah Poison Control, poisoncontrol.utah.edu/news/2023/09/fomepizole-antidote: 15 mg/kg load, 10 mg/kg every 12 hours for four doses, then 15 mg/kg every 12 hours; every 4 hours during haemodialysis, or 1 to 1.5 mg/kg/hour by infusion; stop when the level is under 20 mg/dL with a normal pH.",
+      "reason": "The third dosing step had no interval, so the card reads as a continuous 15 mg/kg. The dialysis change is the part the exam asks and it was absent, although T3-02 already prints 'every 4 hours during dialysis'. The card that owns the dose must carry it."
+    },
+    {
+      "card": "T8-01",
+      "field": "a",
+      "find": "Start on suspicion alone: an **osmolal gap above 25 mOsm/kg**, an unexplained high anion gap acidosis, or a stated ingestion.",
+      "replace": "Start on suspicion alone: a stated or suspected ingestion with an **osmolal gap above 10 mOsm/kg**, or a suspected ingestion with pH below **7.3** and bicarbonate below **20**, or an unexplained high anion gap acidosis. A gap **above 25 mOsm/kg** is the figure DocT keys for the value that most strongly supports a toxic alcohol, not the bar for starting treatment.",
+      "severity": "error",
+      "source": "AACT practice guidelines on ethylene glycol (1999) and methanol (2002, PMID 12216995) as tabulated in the Calgary toxic-alcohol pearl, cumming.ucalgary.ca/sites/default/files/teams/127/CPT Pearl Toxic Alcohols.pdf: treat if ethylene glycol is above 3 mmol/L or methanol above 6 mmol/L, or suspected ingestion with an osmol gap above 10, or suspected ingestion with pH below 7.3 and bicarbonate below 20 mmol/L. DocT TS262563 keys 'osmolal gap >25 mOsm'.",
+      "reason": "Printed as the treatment threshold, 25 would have a resident withhold fomepizole from a patient with a gap of 15. The guideline trigger is 10 with a history. The 25 is kept because TS262563 asks it, but labelled as what it is."
+    },
+    {
+      "card": "T8-01",
+      "field": "a",
+      "find": "Dialyse for **pH below 7.25 to 7.30**, visual signs, a very high level, or acidosis that will not correct; fomepizole is given as well, not instead.",
+      "replace": "Dialyse for **pH below 7.25 to 7.30**, new visual loss, coma or seizures, a level above **50 mg/dL**, or acidosis that will not correct. ExTRIP's stricter thresholds are pH **7.15 or below**, an anion gap above **24**, and methanol above **70 mg/dL** once fomepizole is running. Fomepizole is given as well, not instead.",
+      "severity": "unclear",
+      "source": "ExTRIP methanol recommendations, Crit Care Med 2015, PMID 25493973: coma, seizures, new vision deficit, pH 7.15 or below, persistent acidosis, anion gap above 24 mmol/L, methanol above 700 mg/L with fomepizole, 600 with ethanol, 500 with no blocker, impaired kidney function; stop below 200 mg/L. Label guidance (drugs.com fomepizole dosage): consider dialysis for renal failure, metabolic acidosis or a level of 50 mg/dL or more.",
+      "reason": "'A very high level' carried no number on the one card where the level decides the answer: TS340640 turns on 45 mg/dL against a 50 mg/dL cut-off and a 20 mg/dL stop line. Both the classical and the ExTRIP figures are now printed and labelled so neither keyed stem is contradicted."
+    },
+    {
+      "card": "T8-01",
+      "field": "a",
+      "find": "Dialyse for the same acidosis thresholds and for **acute kidney injury**;",
+      "replace": "Dialyse for coma, seizures or **acute kidney injury**, for an anion gap above **27**, or for glycolate above **12 mmol/L**; with fomepizole running and the kidney intact, the level alone calls for dialysis only above about **310 mg/dL**;",
+      "severity": "outdated",
+      "source": "ExTRIP ethylene glycol recommendations, Crit Care 2023;27:56, PMID 36765419: dialyse for coma, seizures or acute kidney injury; for glycolate above 12 mmol/L or anion gap above 27 (suggested at 8 to 12 and 23 to 27); on fomepizole, for an ethylene glycol concentration above 50 mmol/L, about 310 mg/dL, or an osmol gap above 50. Stop when the anion gap is below 18.",
+      "reason": "ExTRIP 2023 moved ethylene glycol away from a level-only trigger when the antidote is running and made the anion gap and glycolate the operative numbers. Without this the methanol cell's 50 mg/dL is read across and the card is a generation out of date on the poison the section leads with."
+    },
+    {
+      "card": "T8-01",
+      "field": "a",
+      "find": "Osmolal gap early, high anion gap acidosis late; ocular signs with a normal lactate.",
+      "replace": "Osmolal gap early, high anion gap acidosis late; lactate is normal or only mildly raised, far too little to explain the gap.",
+      "severity": "unclear",
+      "source": "EMCrit Internet Book of Critical Care, toxic alcohols, emcrit.org/?p=437876: lactate is fairly low, under about 5 mmol/L, and too small to explain the anion gap; in ethylene glycol a point-of-care lactate oxidase assay can read glycolate as lactate, giving a lactate gap.",
+      "reason": "'A normal lactate' is too absolute, as formate raises it modestly late, and a resident who sees lactate 4 will discard the diagnosis. 'Ocular signs' is a clinical finding already given in row b, not a laboratory one."
+    },
+    {
+      "card": "T8-01",
+      "field": "a",
+      "find": "Where fomepizole is unavailable, **oral or intravenous ethanol** works because ethanol competes for the same enzyme; aim for a level near **100 mg/dL**.",
+      "replace": "For either poison, where fomepizole is unavailable, **oral or intravenous ethanol** works because ethanol competes for the same enzyme; aim for a blood ethanol of **100 to 150 mg/dL**.",
+      "severity": "unclear",
+      "source": "EMCrit Internet Book of Critical Care, toxic alcohols: ethanol is second-line when fomepizole is unavailable, target blood alcohol 100 to 150 mg/dL.",
+      "reason": "Sitting in the ethylene glycol column of a compare table, the ethanol stand-in reads as specific to ethylene glycol, and TS262562 asks it of methanol (moonshine). The target is a range, not a single value."
+    },
+    {
+      "card": "T8-01",
+      "field": "a",
+      "find": "Also start for a measured level above **20 mg/dL**.",
+      "replace": "For either poison, also start for a measured level above **20 mg/dL**.",
+      "severity": "style",
+      "source": "AACT practice guidelines as tabulated in the Calgary toxic-alcohol pearl: ethylene glycol above 3 mmol/L, methanol above 6 mmol/L, both about 20 mg/dL.",
+      "reason": "Same column problem: the 20 mg/dL trigger is common to both poisons but is printed only in the ethylene glycol cell."
+    },
+    {
+      "card": "T8-01",
+      "field": "trap.text",
+      "find": "dialysis is added, not substituted.",
+      "replace": "dialysis is added, not substituted. DocT nevertheless keys **haemodialysis** in the one stem where acidosis and renal failure are already established and the options separate the two; where an option offers dialysis with fomepizole, take the pair.",
+      "severity": "unclear",
+      "source": "ExTRIP ethylene glycol 2023 (PMID 36765419) keeps the alcohol dehydrogenase blocker running through dialysis and treats dialysis as an addition; fomepizole label dosing provides for dosing during dialysis. DocT keys: TS340640 haemodialysis (cohort 46%), TS347049 fomepizole loading dose (cohort 33%), DT1335594 haemodialysis and fomepizole together.",
+      "reason": "The writer's overrule is right on the medicine and the trap teaches the right instinct, but the trap body never told the reader what DocT actually keys in the established-damage stem; that appeared only in the `from` line. Both conflicting keys must be visible where they are read, or the reader loses the TS340640 mark while getting TS347049 right."
+    },
+    {
+      "card": "T8-02",
+      "field": "a",
+      "find": "**Propylene glycol** is the solvent in lorazepam, diazepam and nitroglycerin infusions.",
+      "replace": "**Propylene glycol** is the solvent in lorazepam, diazepam, phenobarbital, pentobarbital and nitroglycerin infusions.",
+      "severity": "unclear",
+      "source": "DocT LB603419 stem: barbiturate coma for refractory status epilepticus, propylene glycol toxicity suspected, key D haemodialysis. Formulation fact from standard pharmacology, not separately verified in this pass.",
+      "reason": "The only recorded guess that maps to this card is a barbiturate-coma stem (Naven, right but guessed, cohort 80%), and the card named every propylene glycol carrier except the barbiturates."
+    },
+    {
+      "card": "T8-02",
+      "field": "a",
+      "find": "**intravenous dextrose in saline, with thiamine given first**",
+      "replace": "**intravenous dextrose in saline together with thiamine**, the thiamine given first or alongside but never delaying the dextrose",
+      "severity": "unclear",
+      "source": "Schabelman and Kuo, J Emerg Med 2012, PMID 22104258, as summarised in the UMEM educational pearl 1797: the available evidence does not support withholding glucose until thiamine can be given. DocT TS298224 keys 'intravenous dextrose and thiamine' as one step.",
+      "reason": "'Thiamine given first' in a ketoacidosis card reads as permission to hold dextrose from a hypoglycaemic, ketotic drinker. The keyed answer is the pair."
+    },
+    {
+      "card": "T8-02",
+      "field": "a",
+      "find": "raises measured osmolality to **350 mOsm/kg or more**",
+      "replace": "raises measured osmolality by about **22 mOsm/kg for every 100 mg/dL**, which is the level divided by **4.6**, so a heavy drinker can measure **385 mOsm/kg**",
+      "severity": "unclear",
+      "source": "Standard ethanol osmolal conversion, ethanol molecular weight 46, so mg/dL divided by 4.6, as used on T1-02 for the osmolal gap; DocT DT1335620 stem gives a measured osmolality of 385 mOsm/kg with a normal gap, and TS262563 gives ethanol 100 mg/dL to be subtracted before the gap is called unexplained. The conversion was not separately looked up in this pass.",
+      "reason": "'350 or more' is not a property of ethanol and cannot be used. The usable number is the contribution per 100 mg/dL, which is what TS262563 needs to reach the keyed gap above 25 and what makes DT1335620's 385 explicable."
+    },
+    {
+      "card": "T8-03",
+      "field": "anchor",
+      "find": "an antipsychotic for the hallucinating patient who is otherwise oriented",
+      "replace": "an antipsychotic for the patient who hallucinates after a binge and has none of the other three",
+      "severity": "error",
+      "source": "real_neet.json item 2024-S-Q2: 'Binge alcohol with altered sensorium and psychosis: responds to antipsychotics'.",
+      "reason": "The real item's patient has an altered sensorium. Teaching intact orientation as the discriminator steers the reader away from the keyed answer in the very stem this card exists to answer."
+    },
+    {
+      "card": "T8-03",
+      "field": "a",
+      "find": "**Alcohol-induced psychosis follows a binge with hallucinations and delusions in a patient who is otherwise oriented, and it responds to antipsychotics.**",
+      "replace": "**Alcohol-induced psychosis follows a binge with hallucinations and delusions, and it responds to antipsychotics.** The real stem also had an altered sensorium, so clouding does not exclude it. What points to it is a recent binge rather than days of abstinence, no ophthalmoplegia or ataxia, no tremor or autonomic storm, and a normal glucose.",
+      "severity": "error",
+      "source": "real_neet.json item 2024-S-Q2 (the item line; the full real stem is not in the folder).",
+      "reason": "The bolded real-exam line itself carried the contradiction. Rewritten so the discriminators hold whether or not the sensorium is clear, and the four-way split is kept."
+    },
+    {
+      "card": "T8-03",
+      "field": "trap.text",
+      "find": "With orientation intact and no ophthalmoplegia or autonomic storm, it is",
+      "replace": "With a recent binge rather than days of abstinence, no ophthalmoplegia or ataxia, no autonomic storm and a normal glucose, it is",
+      "severity": "error",
+      "source": "real_neet.json item 2024-S-Q2.",
+      "reason": "The trap repeated 'orientation intact' while citing the real item that describes an altered sensorium."
+    },
+    {
+      "card": "T8-03",
+      "field": "a",
+      "find": "and give it before any glucose**, because glucose in a depleted patient can precipitate Wernicke encephalopathy.",
+      "replace": "each dose infused slowly, and give it before glucose**, because a carbohydrate load in a depleted patient can precipitate Wernicke encephalopathy. In a hypoglycaemic patient the glucose still goes in at once with thiamine alongside; it is never withheld while thiamine is found.",
+      "severity": "error",
+      "source": "Dose and route confirmed: Merck Manual (professional), Wernicke encephalopathy, 500 mg intravenously over 30 minutes three times daily; patient.info, acute alcohol withdrawal and delirium tremens, two Pabrinex pairs, 500 mg thiamine, intravenously three times daily for three days. On the ordering: Schabelman and Kuo, J Emerg Med 2012, PMID 22104258, via UMEM pearl 1797, 'the available evidence does not support withholding glucose treatment until thiamine can be administered'; Merck adds that Wernicke after glucose is rarely seen except with prolonged glucose infusions given before thiamine.",
+      "reason": "The 500 mg three times daily for 3 days, intravenous, is right and is the real-exam line, so it stays bolded. 'Before any glucose' is the overstated form the brief warned about: the teaching rests on case reports and animal work, the risk is prolonged glucose without thiamine, and a hypoglycaemic patient must not wait. The card can no longer be read as 'withhold glucose'."
+    },
+    {
+      "card": "T8-03",
+      "field": "why",
+      "find": "can tip a depleted patient into Wernicke encephalopathy.",
+      "replace": "can tip a depleted patient into Wernicke encephalopathy; the danger is sustained glucose without thiamine, not one rescue dose.",
+      "severity": "unclear",
+      "source": "Merck Manual (professional), Wernicke encephalopathy: rarely seen except with prolonged glucose infusions prior to thiamine administration; UMEM pearl 1797 on Schabelman and Kuo.",
+      "reason": "Keeps the why line consistent with the corrected part d, which is the sentence the reader will remember."
+    },
+    {
+      "card": "T8-03",
+      "field": "a",
+      "find": "DocT's answer in one delirium tremens question is phenobarbital; current guidance keeps benzodiazepines first and adds phenobarbital when they fail.",
+      "replace": "DocT keys phenobarbital in two questions, each naming a trial for a mortality benefit. Neither trial supports it: the Veterans Administration cooperative study compared chlordiazepoxide, chlorpromazine, hydroxyzine and thiamine and contained no phenobarbital, and no randomised trial shows a mortality benefit for phenobarbital. Answer phenobarbital to those two stems and benzodiazepines to every other withdrawal question.",
+      "severity": "unclear",
+      "source": "Kaim et al, Am J Psychiatry 1969, the VA cooperative study of four drugs (PMC6875791): chlordiazepoxide, chlorpromazine, hydroxyzine and thiamine against placebo, no phenobarbital arm and no mortality result; chlordiazepoxide prevented progression to delirium tremens and reduced seizures. ASAM 2020 alcohol withdrawal guideline highlights, J Hosp Med (mdedge.com article 249617): benzodiazepines remain first-line, phenobarbital an acceptable alternative for severe withdrawal, and no randomised trials of phenobarbital in medical inpatients.",
+      "reason": "The writer's position is confirmed. Two corrections to the card: there are two such DocT questions (DT1335453 at 16% cohort naming MATCH, DT1335456 naming the VA study), not one, and the card should state plainly that the mortality claim has no trial behind it, so the reader can answer the bank's stems and still treat correctly."
+    },
+    {
+      "card": "T8-03",
+      "field": "a",
+      "find": "withdrawal seizures at **12 to 48 hours**, peaking near **24 hours**",
+      "replace": "withdrawal seizures at **6 to 48 hours**, most often near **24 hours**",
+      "severity": "unclear",
+      "source": "AMBOSS alcohol withdrawal: withdrawal seizures usually 8 to 48 hours after cessation. patient.info, acute alcohol withdrawal: seizures 24 to 48 hours, symptoms peaking about 72 hours. The classical textbook window is 6 to 48 hours; sources disagree on the lower bound, none supports 12 as a floor.",
+      "reason": "A seizure at 8 hours is still a withdrawal seizure, and a 12-hour floor would have the reader reject the diagnosis. The peak at 24 hours is right and is where DT1335013's stem sits."
+    },
+    {
+      "card": "SECTION",
+      "field": "section.why_here",
+      "find": "Both of you guessed on the toxic alcohol",
+      "replace": "Between you, you guessed on the toxic alcohol",
+      "severity": "style",
+      "source": "losses.md: TS347049 is HT's guess, LB603419 and TS480389 are Naven's.",
+      "reason": "No question in this section was guessed by both of them; the line overstates the record it cites."
+    }
+  ],
+  "ok_cards": ["T8-02"],
+  "notes": "CONFIRMED AGAINST SOURCES. (1) Fomepizole: 15 mg/kg load, 10 mg/kg every 12 hours for four doses, then 15 mg/kg every 12 hours, and every 4 hours during haemodialysis; stop when the level is under 20 mg/dL with a normal pH and no symptoms. Agrees with T3-02, which also prints the 4-hourly dialysis dosing, so no cross-reference conflict after the fix. (2) Fomepizole first with dialysis alongside in severe ethylene glycol poisoning: the writer's overrule of TS340640 stands. Every source starts the alcohol dehydrogenase blocker on suspicion and keeps it running through dialysis, and ExTRIP 2023 treats extracorporeal treatment as an addition, not a substitute. The trap is strengthened rather than reversed. (3) Benzodiazepines first-line for withdrawal, withdrawal seizures and delirium tremens, phenobarbital as the adjunct when they fail: confirmed, and the writer is right that the cited trials do not support a phenobarbital mortality benefit. The VA cooperative study had no phenobarbital arm at all, and Project MATCH was a psychotherapy-matching trial (that last point from knowledge, not fetched). (4) Thiamine 500 mg intravenously three times daily for 3 days: confirmed as a recognised regimen; Merck prints 500 mg three times daily for 2 days then 250 mg daily for 5 days, patient.info prints 500 mg three times daily for 3 days in delirium tremens, so the card's figure is sourceable and is also the real-exam wording. The before-glucose claim is the part that needed qualifying, not the dose. (5) Methanol dialysis thresholds: both the classical set (pH below 7.25 to 7.30, visual signs, level above 50 mg/dL, refractory acidosis, renal failure) and ExTRIP's (pH 7.15 or below, anion gap above 24, methanol above 70 mg/dL on fomepizole, coma, seizures, vision, impaired kidney function) are now on the card and labelled. (6) Ethylene glycol dialysis thresholds changed with ExTRIP 2023: anion gap above 27, glycolate above 12 mmol/L, coma, seizures or acute kidney injury, and a level-only trigger of about 310 mg/dL when fomepizole is running. This was the most out-of-date item in the section.\n\nREAL-NEET FLOOR: intact. 2024-M9-Q12 fomepizole is a bolded line in T8-01 row d; 2025-M8-Q10 thiamine is a bolded line in T8-03 part d and survives the rewording (dose, route, frequency, duration and the before-glucose wording all stay bolded); 2024-S-Q2 psychosis is a bolded line in T8-03 part e and is also named in the trap, but it contradicted its own source until fix 12 to 14, which is the most important group of fixes in this section after the fomepizole numbers.\n\nCOVERAGE SPOT-CHECK, 13 questions: TS340640 (T8-01, decided by row f plus the trap, which now names the DocT key), TS347049 (T8-01 row e, fomepizole on the gap alone), TS262563 (T8-01 row e, osmolal gap above 25 - only correct after fix 2 keeps the 25 on the card as the diagnostic figure), TS262562 (T8-01 row d, ethanol defers fomepizole), TS317871 (row a, oxalic acid for renal toxicity), TS412026 (row c, calcium oxalate crystals most specific), TS317892 (row a, formic acid for ocular toxicity), TS262464 (T8-01, high anion gap with an osmolal gap; the stem's measured osmolality of 278 with sodium 144 gives essentially no gap, so this stem is decided by exclusion rather than by the card's teaching - the weakest mapping in the section, though the key is still reachable), TS480389 and TS262564 (T8-02 part a and its trap, isopropanol without acidosis), LB603419 and TS310920 and TS369120 (T8-02 part b, propylene glycol; the barbiturate carrier was missing, fix 9), TS298224 (T8-02 part c, dextrose with thiamine), DT1335620 (T8-02 part d - only decidable after fix 11 gives a usable ethanol-to-osmolality conversion), TS322356 (T8-03 part c, magnesium sulphate), DT1335013 (T8-03 parts a and b), TS480582 (T8-03 part d, type B1 lactic acidosis), DT1335453 and DT1335456 (T8-03 part b, both keys now named). Every mapping holds.\n\nOTHER CHECKS: counts match the lettered parts on all three cards (6, 5, 5). Anchors are plain logic sentences, no mnemonics anywhere in the section. Both cut lines carry their own answers. Trap sources match losses.md: TS347049 is HT right-but-guessed at 33% cohort, TS480389 is Naven right-but-guessed with option D at 0% cohort; no option split is invented, although neither recorded pick is reported with the option text, so the T8-02 trap wisely describes the wrong reading rather than naming an option. Cross-references: lithium's low anion gap is left to T1-02 as agreed, and the osmolal gap formula and dialysability list stay on T1-02 and T2-01; T8 does not repeat or contradict them. The delirium tremens window of 48 to 96 hours is the classical figure and is kept, although patient.info gives 48 to 72 and says onset may be as early as 24 hours - not changed, because 48 to 96 is what the bank and the Indian textbooks use.\n\nLENGTH. T8-01 is 1,946 characters and is the card to shorten, but note that fixes 1 to 4 add roughly 300 characters of numbers that cannot be dropped. Three whole facts can go to the cut list without touching a repeat, a real item or a recorded loss: (a) 'putaminal necrosis is the late lesion' - no question in questions.json asks it, so cut as 'The late lesion of methanol poisoning is bilateral putaminal necrosis on imaging, long after the acidosis is treated.'; (b) 'urine may fluoresce' - no question asks it, and it is unreliable in practice, so cut as 'Antifreeze fluorescein makes some ethylene glycol urine fluoresce under ultraviolet light; its absence excludes nothing.'; (c) the hypocalcaemia clause in row b is asked only as part of TS317871's stem, whose key is oxalic acid, so it can be cut as 'Calcium oxalate precipitation in ethylene glycol poisoning drops the ionised calcium, giving hypocalcaemia with a long QT.' That brings the card to roughly 1,750, which is as far as it goes while carrying two sets of dialysis thresholds; I would accept that rather than lose a number. T8-03 is 1,598 characters, and fixes 13 to 15 add about 250. One whole fact can go: the type B1 lactic acidosis sentence in part d (TS480582, a single ask, no repeat, no recorded loss by either of them), cut as 'Thiamine deficiency impairs pyruvate dehydrogenase and causes a type B1 lactic acidosis with a high anion gap and no shock.' Nothing else on T8-03 is spare: the whole timing ladder, hypomagnesaemia, both phenobarbital stems, the thiamine real item and the psychosis real item are all load-bearing. I have not asked for any plain sentence to be compressed."
+}

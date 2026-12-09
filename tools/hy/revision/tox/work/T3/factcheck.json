@@ -1,0 +1,70 @@
+{
+ "verdict": "Pass after fixes. Two errors (flumazenil's overdose regimen, haloperidol called anticholinergic) and five clarifications; all five real 2024 items are bolded. The T3-02 doses the writer flagged were looked up and are all correct.",
+ "fixes": [
+  {
+   "card": "T3-01",
+   "field": "a",
+   "find": "Flumazenil is given as **0.2 mg IV**, repeated each minute up to **1 mg**, and it reverses benzodiazepine respiratory depression.",
+   "replace": "Flumazenil starts at **0.2 mg IV** over 30 seconds, then 0.3 mg and 0.5 mg doses a minute apart up to **3 mg** in overdose; the ceiling is **1 mg** when reversing procedural sedation. It reverses benzodiazepine respiratory depression.",
+   "severity": "error",
+   "source": "Flumazenil injection USP prescribing information, Dosage and Administration (DailyMed setid c5da455f-3213-ab11-e053-2995a90a54ee): overdose 0.2 mg over 30 s, then 0.3 mg, then 0.5 mg at 1-minute intervals to a cumulative 3 mg; reversal of sedation 0.2 mg at 60-second intervals to a maximum 1 mg.",
+   "reason": "The card is about overdose but printed the sedation-reversal regimen. The overdose ceiling is 3 mg, not 1 mg. The 0.2 mg first dose (option A of TS412031) is unchanged."
+  },
+  {
+   "card": "T3-01",
+   "field": "a",
+   "find": "gets **2 mg IV** at once.",
+   "replace": "gets **2 mg IV** at once; the label range is 0.4 to 2 mg, repeated every 2 to 3 minutes.",
+   "severity": "unclear",
+   "source": "WikEM Naloxone (after Tintinalli): 2 mg IV for the apnoeic or near-apnoeic patient, 0.04 to 0.05 mg for the opioid-dependent patient (https://wikem.org/wiki/Naloxone). UCSF Hospital Handbook, Opioid Overdose (after UpToDate): apnoeic 0.2 to 1 mg, cardiopulmonary arrest 2 mg, spontaneously breathing 0.04 to 0.05 mg (https://hospitalhandbook.ucsf.edu/content/15-opioid-overdose).",
+   "reason": "2 mg for 'apnoeic and cyanotic' is Tintinalli's figure and DocT's key, and is kept. Other current references give 0.2 to 1 mg for apnoea and reserve 2 mg for arrest, so the range is printed in case 2 mg is not among the options."
+  },
+  {
+   "card": "T3-02",
+   "field": "trap.text",
+   "find": "haloperidol is itself anticholinergic",
+   "replace": "haloperidol lowers the seizure threshold and lengthens the QT without reversing anything",
+   "severity": "error",
+   "source": "Standard pharmacology: haloperidol has negligible muscarinic affinity (it is the low-anticholinergic antipsychotic); antipsychotics are avoided in anticholinergic delirium because of seizure threshold, QT and impaired heat loss (Goldfrank's, antimuscarinic chapter). Not retrievable online this pass; no uncertainty.",
+   "reason": "Haloperidol is not anticholinergic; the printed reason is false and could cost a mark on an antipsychotic side-effect question."
+  },
+  {
+   "card": "T3-02",
+   "field": "a",
+   "find": "for four doses, then 15 mg/kg. It is given",
+   "replace": "for four doses, then 15 mg/kg every 12 hours. It is given",
+   "severity": "unclear",
+   "source": "Fomepizole prescribing information as reproduced at https://www.drugs.com/dosage/fomepizole.html: 15 mg/kg load, 10 mg/kg every 12 hours for 4 doses, then 15 mg/kg every 12 hours; every 4 hours during haemodialysis.",
+   "reason": "The interval after the fifth dose was missing; doses and the 4-hourly dialysis rule are verified correct."
+  },
+  {
+   "card": "T3-02",
+   "field": "a",
+   "find": "then **8 mg/kg an hour**.",
+   "replace": "then **8 mg/kg an hour**, which is about 2 g then 500 mg an hour in an adult (T6-02).",
+   "severity": "unclear",
+   "source": "WHO regimen as stated in PMC4279350 (30 mg/kg loading over 20 to 30 minutes, then 8 mg/kg/h); CIUSSS antidote monograph, pralidoxime: 1 to 2 g load, then 8 to 10 mg/kg/h, maximum 650 mg/h.",
+   "reason": "T6-02 prints the same regimen as 2 g then 500 mg per hour. Both are right; the link stops the two cards looking like different answers."
+  },
+  {
+   "card": "T3-03",
+   "field": "a",
+   "find": "The first bolus is **1.5 mL/kg** over about 1 minute.",
+   "replace": "The first bolus is **1.5 mL/kg** over 2 to 3 minutes, or **100 mL** above 70 kg.",
+   "severity": "outdated",
+   "source": "ASRA LAST checklist (2020 version) as summarised by UCSF Pain Management (https://pain.ucsf.edu/node/566): 100 mL over 2 to 3 minutes for patients over 70 kg, repeat once or twice, maximum about 12 mL/kg, adrenaline 1 microgram/kg or less, avoid vasopressin and lidocaine.",
+   "reason": "The one-minute bolus is the older AAGBI wording; ASRA now gives 2 to 3 minutes and a fixed 100 mL above 70 kg. The keyed 1.5 mL/kg (TS454498) is unchanged."
+  },
+  {
+   "card": "T3-03",
+   "field": "a",
+   "find": "Reflexes go near **10 mEq/L** and breathing fails near **12 mEq/L**.",
+   "replace": "Reflexes are lost between **7 and 10 mEq/L** and breathing fails between **10 and 12 mEq/L**; the therapeutic range is 4 to 7.",
+   "severity": "unclear",
+   "source": "ACOG-derived table at https://perinatology.com/Reference/OBRx/Magnesium.htm: therapeutic 4 to 7 mEq/L, loss of reflexes above 7 mEq/L (9 mg/dL), respiratory paralysis above 10 mEq/L (12 mg/dL), arrest above 25 mEq/L; antidote 10 mL of 10% calcium gluconate (1 g). Williams Obstetrics gives 10 and 12 mEq/L.",
+   "reason": "The card printed only the Williams figures. ACOG puts both thresholds lower, and an MCQ may offer either, so the ranges that span both sources are printed."
+  }
+ ],
+ "ok_cards": [],
+ "notes": "Real-NEET floor intact, all five: 2024-M9-Q11 (naloxone) bolded in T3-01 a; 2024-S-Q1 (partial naloxone, marked flumazenil) bolded in T3-01 d; 2024-S-Q6 (seeds, physostigmine) bolded in T3-02 a; 2024-M9-Q10 (bupivacaine arrest, lipid) bolded in T3-03 a; 2024-M9-Q3 (hydrofluoric acid, calcium gluconate by three routes) bolded in T3-03 c. T3-02 doses, each looked up and correct as printed: N-acetylcysteine 150 mg/kg over 1 h, 50 mg/kg over 4 h, 100 mg/kg over 16 h (Acetadote labelling via epocrates; agrees with T4-02's 21 hours); atropine 2 mg doubled every 5 minutes (PMC4279350 gives a 2 to 3 mg bolus doubled every 5 minutes; T6-01 prints 1.8 to 3 mg, which agrees); pralidoxime 30 mg/kg then 8 mg/kg/h (WHO regimen, PMC4279350); hydroxocobalamin 5 g over 15 minutes, repeatable to 10 g, and sodium thiosulfate 12.5 g (CHEMM/Cyanokit labelling, https://chemm.hhs.gov/antidote_cyanide.htm; agrees with T7-03); fomepizole 15 mg/kg then 10 mg/kg 12-hourly for four doses then 15 mg/kg 12-hourly, 4-hourly on dialysis (label). Physostigmine 0.5 to 2 mg slowly, no faster than 1 mg a minute, is within the monograph range. Deferoxamine 15 mg/kg/h, pyridoxine gram for gram or 5 g, octreotide 50 micrograms subcutaneously and bicarbonate 1 to 2 mmol/kg are standard and agree with T13-03, T5-02 and T5-04. Naloxone: 2 mg for the apnoeic patient and 0.04 mg titrated for the breathing or dependent patient are both supported (sources in the fix); the two-thirds-of-the-waking-bolus hourly infusion is Goldfrank's rule (PMC5753997). Duration: references give a half-life of about 60 minutes and an effect of roughly 20 to 90 minutes, some longer; DocT keys 60 minutes (DT1335626) and the card's 'about 60 minutes' is right for the exam. BENZO-REV: no trial of that name can be found in any registry or search; it appears to be invented by the question bank. The real flumazenil overdose trial is RUFUS (Edinburgh, intramuscular flumazenil for reduced consciousness after suspected benzodiazepine overdose, ISRCTN14373275). Leaving the trial unnamed on the card was right. Naloxone withdrawal seizures (DT1335455) are rare outside neonates but the key is kept and the card states it as keyed. Lipid emulsion infusion 0.25 mL/kg/min, two repeat boluses, 12 mL/kg ceiling, adrenaline at 1 microgram/kg or less and no vasopressin or lidocaine are confirmed. Methylene blue 1 to 2 mg/kg over 5 minutes agrees with T7-04. Traps: T3-01's matches losses.md exactly (LB603465, Naven picked A, HT wrong, cohort 21%); T3-03's matches (TS426005, HT guessed); T3-02's rests on HT's guess at a 91% cohort question and no recorded pick, so it is a weak trap but not an invented one. Counts 5, 7, 6 match the fronts; every part is answered; anchors are logic sentences; no mnemonics; cut list empty. All 20 coverage mappings were read against the cards and each is decided, including TS340596/TS317869 and TS480382 (tricyclic co-ingestion), TS340617 (withhold), DT1335601 (co-ingested sedative), DT1335604 and DT1335607 (prolonged monitoring), DT1335445 (pulmonary oedema), TS384974 and TS270383 (magnesium)."
+}

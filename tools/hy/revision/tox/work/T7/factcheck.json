@@ -1,0 +1,81 @@
+{
+ "verdict": "Sound on structure and on both real NEET items, but the headline number is wrong. The 100% oxygen carboxyhaemoglobin half-life printed on T7-01 (40 to 60 minutes) is below the only measured figure in poisoned patients (74 minutes, Weaver, Chest 2000), and that is the card's named recent miss, so it is fixed to carry both the measured figure and the bank's option. Seven other fixes: the pregnancy hyperbaric threshold, the delayed-syndrome prognosis, the methylene blue infusion time, two trap attributions and one fabricated detail in section.why_here. The writer was right to refuse the 'COMA Trial'.",
+ "fixes": [
+  {
+   "card": "T7-01",
+   "field": "a",
+   "find": "- **40 to 60 minutes** on 100% oxygen",
+   "replace": "- about **60 to 90 minutes** on 100% oxygen: the measured mean in poisoned patients is **74 minutes**, and the DocT bank and older texts print **40 to 50 minutes**, which is still the option to choose when the alternative is 2 hours",
+   "severity": "error",
+   "source": "Weaver LK, Howe S, Hopkins R, Chan KJ. Carboxyhemoglobin half-life in carbon monoxide-poisoned patients treated with 100% oxygen at atmospheric pressure. Chest 2000;117(3):801-8 (doi 10.1378/chest.117.3.801): mean 74 +/- 25 minutes, range 26 to 148, n = 93 - the current reference value, as reviewed in PMC10907397. Merck Manual Professional, Carbon Monoxide Poisoning: about 1.5 hours on 100% oxygen.",
+   "reason": "This is the card's named recent miss (LB603624), so the number must be right and must still answer the bank. The only study of poisoned patients on 100% oxygen gives 74 minutes, and Merck gives about 1.5 hours, so 40 to 60 minutes understates it; the bank's keyed option is 40 to 50 minutes. The replacement prints the measured figure and tells them which option to pick, so they cannot lose the mark either way. Weaver 2000 decides the figure."
+  },
+  {
+   "card": "T7-01",
+   "field": "trap.text",
+   "find": "It is about **40 to 60 minutes**; 4 to 6 hours is the room air figure and 20 to 30 minutes is the hyperbaric figure.",
+   "replace": "The measured mean is **74 minutes**, so about **1 to 1.5 hours**; where the options offer **40 to 50 minutes** against 2 hours, the 40 to 50 minute option is the one to pick. 4 to 6 hours is the room air figure and 20 to 30 minutes is the hyperbaric figure.",
+   "severity": "error",
+   "source": "Weaver, Chest 2000;117:801-8 (mean 74 +/- 25 min); Merck Manual Professional (about 1.5 h on 100% oxygen); questions.json LB603624, key C '40-50 minutes', distractor B '2 hours'.",
+   "reason": "The trap must carry the corrected number, or the trap and the body of the card would disagree after the fix above. The room air (4 to 6 hours, measured about 320 minutes) and hyperbaric (20 to 30 minutes at 2.5 to 3 atmospheres) figures are verified and unchanged."
+  },
+  {
+   "card": "T7-01",
+   "field": "a",
+   "find": "a level above 25% (above 20% in pregnancy)",
+   "replace": "a level above 25%, or pregnancy with a level above **15 to 20%** or any sign of fetal distress",
+   "severity": "unclear",
+   "source": "ACEP clinical policy summary, AAFP 2008 (indications cited are loss of consciousness, altered mental status, pregnancy and a high carboxyhaemoglobin level; no numeric cut-off is evidence-based, and all trials excluded pregnant women); LITFL, Hyperbaric oxygen for carbon monoxide poisoning (pregnancy listed as an indication in its own right, with no level given).",
+   "reason": "Pregnancy is an indication in its own right and the level quoted for it varies between sources (15% and 20% are both printed); a single '20%' presented as fact is not supportable. The 25% figure for non-pregnant adults is the usual textbook threshold and is kept, with the acidosis and neurological indications, which is what TS411217 (12% with pH 7.15, keyed to hyperbaric oxygen) and DT1335592 actually turn on."
+  },
+  {
+   "card": "T7-02",
+   "field": "a",
+   "find": "and most patients recover within a year.",
+   "replace": "Recovery is slow and incomplete: about **half to three quarters** recover, usually over months and up to about two years.",
+   "severity": "error",
+   "source": "Thom SR et al., Delayed neuropsychologic sequelae after carbon monoxide poisoning (Ann Emerg Med 1995; PMID 7710151) and the review distributed with it: onset typically 2 to 40 days, mean about 6 days; in large clinical series about 50 to 75% of patients with delayed sequelae recover spontaneously over roughly two years.",
+   "reason": "'Most recover within a year' overstates the prognosis. The published figure is 50 to 75% recovering over about two years, with parkinsonism, paralysis or cortical blindness persisting in the rest. Onset '2 days to 6 weeks' and the globus pallidus and parkinsonism teaching are verified and unchanged."
+  },
+  {
+   "card": "T7-04",
+   "field": "a",
+   "find": "intravenously** over 5 minutes, repeated once if needed.",
+   "replace": "intravenously** over **5 to 30 minutes**, repeated once after an hour if the level stays high or symptoms persist.",
+   "severity": "unclear",
+   "source": "StatPearls, Methylene Blue (NBK557593): 1 mg/kg IV over 5 to 30 minutes, a second 1 mg/kg dose after 1 hour if methaemoglobin remains above 30% or symptoms persist; single doses of 3 mg/kg or more cause hypotension and falsely reduced oxygenation readings.",
+   "reason": "The 1 to 2 mg/kg dose is kept because it is the real NEET item's own wording (2025-M9-Q3) and the usual tox-text dose, but the infusion time is 5 to 30 minutes and the repeat is at one hour, not 'once if needed'. Current guidance also leans to 1 mg/kg first, which the 1 to 2 mg/kg range already allows."
+  },
+  {
+   "card": "T7-02",
+   "field": "trap.from",
+   "find": "as the chosen distractor",
+   "replace": "as the tempting distractor",
+   "severity": "style",
+   "source": "questions.json DT1335584: cohort 27%, results list empty (no recorded pick).",
+   "reason": "'Chosen' implies a recorded pick; there is none. The trap is legitimate as a low-cohort distractor and otherwise accurate."
+  },
+  {
+   "card": "T7-04",
+   "field": "trap.from",
+   "find": "as the chosen distractor",
+   "replace": "as the tempting distractor",
+   "severity": "style",
+   "source": "questions.json DT1335188: cohort 43%, results list empty (no recorded pick).",
+   "reason": "Same wording problem. The content of the trap is right: methylene blue is contraindicated in G6PD deficiency, it does interfere with co-oximetry and pulse oximetry, and ascorbic acid is the alternative (DT1335188 key C)."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.why_here",
+   "find": "which both of you answered as 2 hours",
+   "replace": "which Naven answered as 2 hours and HT also answered wrongly",
+   "severity": "error",
+   "source": "losses.md: 'LB603624 - Naven wrong, sure - picked B'; 'LB603624 - HT wrong, sure' with no option recorded.",
+   "reason": "HT's pick is not recorded, so attributing the 2-hour answer to both invents a detail the results do not hold."
+  }
+ ],
+ "ok_cards": [
+  "T7-03"
+ ],
+ "notes": "The 'COMA Trial' question is settled in the writer's favour. The Cochrane review of hyperbaric oxygen for carbon monoxide poisoning (PMC7066484) lists the randomised trials as Raphael 1989, Thom 1995, Mathieu 1996, Scheinkestel 1999, Weaver 2002 and Annane 2010; there is no trial named COMA, so DocT's key to DT1335471 is a fiction and naming the two real trials is correct. Both descriptions check out: Weaver 2002 (n = 152, sham dives, cognitive sequelae 25% with hyperbaric oxygen against 46.1% with normobaric at 6 weeks, benefit maintained at 12 months, stopped early for benefit and criticised for an endpoint change) and Scheinkestel 1999 (n = 191, 2.8 atmospheres daily, no benefit and worse learning scores at completion, only 46% followed up). The card's framing - offered on clinical indications rather than on proven benefit for everyone - is the right reading. Other numbers verified: carbon monoxide affinity about 250 times that of oxygen; cyanosis masked and the oximeter falsely normal; co-oximetry needed for the diagnosis; room air half-life 4 to 6 hours (measured mean about 320 minutes, range 128 to 409, Peterson and Stewart 1970); hyperbaric half-life 20 to 30 minutes at 2.5 to 3 atmospheres (Merck gives about 20 minutes at 3 atmospheres, and the bank key TS322292 is 20 minutes); oxygen until symptoms clear and the level is below 5%; bleomycin and bullous lung disease as relative contraindications (DT1334928 key B); reduced arterial oxygen content with a normal PaO2 as the mechanism of the shock (TS300876 key B); globus pallidus lesions, delayed leukoencephalopathy, parkinsonism, outcome tracking exposure duration not peak level (DT1335576, TS426048), and corticosteroids not helping (DT1335578 key D). T7-03 passes unchanged: complex IV inhibition and histotoxic hypoxia, lactate above 10 mmol/L as the bedside marker with the acidosis rather than the carboxyhaemoglobin level deciding empirical treatment (DT1335581 key B), hydroxocobalamin 5 g intravenously over 15 minutes forming cyanocobalamin with red discolouration and co-oximetry interference (CHEMM cyanide antidote page; Cyanokit labelling - a second 5 g dose may follow), sodium thiosulfate 12.5 g as the sulfur donor (CHEMM), sodium nitrite avoided after smoke inhalation because the methaemoglobin it creates is added to existing carboxyhaemoglobin and oxygen carriage falls further (Upstate Burn Center cyanide management guideline states the prohibition for house-fire victims and concomitant carbon monoxide poisoning; the reason the card gives is the standard physiological one and matches bank keys DT1335563 and TS270423), and nitroprusside cyanide and thiocyanate toxicity confirmed by the thiocyanate level with co-infused thiosulfate preventing it (DT1335473, TS262556, TS310906). Real-NEET floor intact: 2024-M9-Q13 (central cyanosis masked) bolded on T7-01 a, 2025-M9-Q3 (inhaled nitric oxide, methylene blue 1 to 2 mg/kg) bolded on T7-04 d. Coverage spot-checked on LB603624, DT1335475, TS322292, TS317899, DT1335570, TS411217, DT1335592, DT1334928, TS300876, TS454509, DT1335567, DT1335572, DT1335576, DT1335578, DT1335471, TS385056, DT1335571, DT1335581, DT1335563, TS270423, DT1335586, DT1335473, TS262556, TS385057, TS317898, TS385050, TS480507, DT1335188: the mapped card decides the keyed answer in each case. Nothing is cut and nothing in a card goes unasked; counts, anchors and the no-mnemonic rule are in order."
+}

@@ -1,0 +1,63 @@
+{
+ "verdict": "Sound overall. Three cards, all three real NEET items answered as bolded lines, no key overruled wrongly, and the aluminium phosphide and paraquat lines are accurate. Six fixes: the atropine titration interval and the over-absolute atropine endpoint, the pralidoxime dose stated only in grams, the delayed polyneuropathy window, the unsupported 'reduced dose' for non-depolarising relaxants, and one trap attribution that implies picks the results do not record.",
+ "fixes": [
+  {
+   "card": "T6-01",
+   "field": "a",
+   "find": "**double the dose every 5 minutes**",
+   "replace": "**double the dose every 3 to 5 minutes**",
+   "severity": "unclear",
+   "source": "LITFL CCC, Organophosphate poisoning (Eddleston-based protocol): 1-3 mg IV, doubling every 3-5 minutes until endpoints, then 10-20% of the loading dose per hour (https://litfl.com/ccc/organophosphate-poisoning). The 5-minute interval also appears in the Indian cohort protocol (PMC4279350), so both are in use; 3 to 5 minutes covers them.",
+   "reason": "The card prints a single 5-minute interval; the escalation interval in current protocols is 3 to 5 minutes. The rest of the regimen (1.8-3 mg bolus, doubling, 10-20% of the loading dose per hour) is verified and correct."
+  },
+  {
+   "card": "T6-01",
+   "field": "a",
+   "find": "It is not pupil size, not heart rate and not muscle strength.",
+   "replace": "Pupil size and muscle strength do not guide the dose. A heart rate above **80 per minute** and a systolic pressure above **80 mmHg** are secondary targets, but the secretions decide the dose.",
+   "severity": "unclear",
+   "source": "LITFL CCC Organophosphate poisoning (endpoints: clear chest with resolution of bronchorrhoea AND heart rate above 80/min); PMC4279350 atropinisation endpoints (heart rate above 100, dry mouth, clear lungs, mid-dilated pupils).",
+   "reason": "A dry chest is the primary endpoint and is the bank's keyed answer (DT1335472, DT1335582), so the teaching point stands. But 'not heart rate' is too absolute: published atropinisation endpoints include a heart rate and pressure floor. The softened wording still answers both bank questions and will not mislead on the ward."
+  },
+  {
+   "card": "T6-02",
+   "field": "a",
+   "find": "then an infusion of **500 mg per hour** while poisoning continues.",
+   "replace": "then an infusion of **500 mg per hour** while poisoning continues. In weight terms this is the World Health Organization regimen, **30 mg/kg** loaded over 20 to 30 minutes, then **8 mg/kg each hour**.",
+   "severity": "style",
+   "source": "WHO pralidoxime regimen as cited in PMC4279350 (30 mg/kg IV load, then 8 mg/kg/h, continued up to 7 days or until fasciculations and weakness resolve) and LITFL CCC Organophosphate poisoning (30 mg/kg over 20 minutes then 8 mg/kg/h, in adults a 2 g load then 500 mg/h).",
+   "reason": "The gram figures (2 g over 30 minutes, then 500 mg per hour) are verified correct and match the bank key DT1335566. The mg/kg form is the one guidance states and the one an examiner may print, so both belong on the card; it costs one sentence."
+  },
+  {
+   "card": "T6-02",
+   "field": "a",
+   "find": "delayed polyneuropathy at **2 to 3 weeks**",
+   "replace": "delayed polyneuropathy from about **1 to 3 weeks**",
+   "severity": "unclear",
+   "source": "Standard description of organophosphate-induced delayed polyneuropathy (onset roughly 1 to 3 weeks, typically 2 to 3); the bank's own stem DT1335577 places it at 7 days.",
+   "reason": "As printed, the window excludes the bank's own 7-day stem (DT1335577, keyed to OPIDP), so a reader holding '2 to 3 weeks' could reject the keyed answer. Widening the window keeps the ordering logic (hours, days, weeks) intact."
+  },
+  {
+   "card": "T6-02",
+   "field": "a",
+   "find": "Use a non-depolarising relaxant at a reduced dose.",
+   "replace": "Use a non-depolarising relaxant instead, titrated to effect, because the response in these patients is unpredictable.",
+   "severity": "unclear",
+   "source": "Clin Toxicol 2019 randomised rocuronium study in organophosphate poisoning (PMID 31364415): dose requirements were titrated to neuromuscular monitoring and the effect on the junction was unpredictable; no guidance recommends a routinely reduced non-depolarising dose, and resistance as well as prolongation is reported.",
+   "reason": "The succinylcholine half is correct and is the real NEET item. 'At a reduced dose' for non-depolarisers is not supported by any guidance found; titration to effect is what is actually advised."
+  },
+  {
+   "card": "T6-01",
+   "field": "trap.from",
+   "find": "as the chosen distractors",
+   "replace": "as the distractors",
+   "severity": "style",
+   "source": "questions.json DT1335472: cohort 63%, results list empty (no recorded pick by Naven or HT).",
+   "reason": "'Chosen' implies a recorded pick; this question has no results entry. The trap is still legitimate as a low-cohort distractor, so only the wording needs correcting."
+  }
+ ],
+ "ok_cards": [
+  "T6-03"
+ ],
+ "notes": "Verified and left alone: irreversible acetylcholinesterase inhibition with carbamates reversible; the muscarinic and nicotinic lists; hyperthermia excluded from the cholinergic toxidrome (DT1335469 key A); atropine 1.8 to 3 mg bolus with maintenance at 10 to 20% of the loading dose per hour (LITFL); organophosphates as India's commonest poisoning (DT1335587 key D); pralidoxime reactivating cholinesterase before ageing; intermediate syndrome at 24 to 96 hours with neck flexor, proximal, facial and respiratory weakness needing ventilation (fits TS340634 at 72 h, DT1335466 at 48 h, TS436226 on day 3); QTc prolongation as a severity marker only (TS469380 key D, cohort 0%, both residents wrong - trap attribution matches results exactly); non-cardiogenic pulmonary oedema (DT1335564). T6-03: organochlorine with adrenaline avoided for myocardial sensitisation (LB603612 key C) and strychnine's complete relaxation between spasms with preserved consciousness, treated with high-dose benzodiazepines then paralysis (TS454538, TS436243, TS469868 - trap attribution matches the recorded picks) are all accurate. The two lines the user asked for by name check out: aluminium phosphide releases phosphine, causes profound refractory hypotension with severe metabolic acidosis, has no known specific antidote and is managed supportively with 30 to 100% mortality (Indian J Crit Care / review PMC3162709); paraquat causes corrosive injury then progressive pulmonary fibrosis and supplemental oxygen aggravates the free-radical lung injury, so it is withheld unless hypoxaemia is severe. Neither is removed. Real-NEET floor intact: 2024-S-Q5 (atropine bolus then infusion) bolded on T6-01 d, 2024-M9-Q4 (pralidoxime when atropine is not offered) bolded on T6-02 b, 2024-M9-Q5 (succinylcholine contraindicated) bolded on T6-02 e. Coverage spot-checked on DT1335580, DT1335582, DT1335472, DT1335474, DT1335469, DT1335587, DT1335622, DT1335568, TS270424, TS262530, DT1335616, DT1335585, DT1335566, TS412030, TS340634, DT1335575, TS436226, DT1335466, DT1335577, TS469380, DT1335564, LB603612, TS454538, TS436243, TS469868: in each case the mapped card decides the keyed answer. TS454501 is the only cut and its line carries the answer. Counts, anchors and the no-mnemonic rule are all in order."
+}

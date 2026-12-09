@@ -1,0 +1,16 @@
+# Recorded losses and guesses in this section (15)
+- LB603460 · DocT All India Mock 3 (2026) · Naven right but guessed · picked B · cohort 65% · Lamotrigine overdose: sodium channel seizures
+- TS454496 · DocT GT7 · HT wrong, sure · picked A · cohort 0% · Beta-blocker overdose: glucagon
+- TS461046 · DocT GT7 · Naven wrong, guessed · picked B · cohort 0% · CCB overdose: HIET mechanism
+- TS461049 · DocT GT7 · Naven wrong, guessed · picked C · cohort 0% · Amlodipine overdose: vasopressor first-line
+- TS461050 · DocT GT7 · Naven right but guessed · cohort 0% · CCB overdose: dialysis ineffective large Vd
+- TS461053 · DocT GT7 · Naven wrong, guessed · picked C · cohort 0% · Digoxin: Fab indications
+- TS461053 · DocT GT7 · HT wrong, guessed · picked C · cohort 0% · Digoxin: Fab indications
+- TS461054 · DocT GT7 · Naven right but guessed · cohort 0% · Digoxin: bidirectional VT
+- TS461054 · DocT GT7 · HT blank · cohort 0% · Digoxin: bidirectional VT
+- TS480363 · DocT All India Mock 2 (2026) · Naven right but guessed · picked A · cohort 0% · TCA: hypotension give vasopressor after fluids
+- TS480406 · DocT All India Mock 2 (2026) · Naven right but guessed · picked D · cohort 0% · Beta-blocker toxicity: adrenaline or noradrenaline choice
+- TS480405 · DocT All India Mock 2 (2026) · Naven wrong, guessed · picked D · cohort 0% · Digoxin Fab: vial dose calculation
+- TS469378 · DocT GT8 · HT right but guessed · cohort 0% · HIET: metabolic inotropic effect
+- TS469379 · DocT GT8 · Naven wrong, guessed · picked A · cohort 0% · Digoxin Fab in cardiac arrest
+- TS469379 · DocT GT8 · HT wrong, guessed · picked A · cohort 0% · Digoxin Fab in cardiac arrest

@@ -1,0 +1,29 @@
+# Recorded losses and guesses in this section (28)
+- LB603602 · DocT All India Mock 3 (2026) · Naven right but guessed · picked B · cohort 73% · Arsenic: acute GI toxicity torsades
+- LB603381 · DocT All India Mock 3 (2026) · HT right but guessed · cohort 57% · Ifosfamide encephalopathy: methylene blue
+- LB603381 · DocT GT8 · Naven right but guessed · cohort 57% · Ifosfamide encephalopathy: methylene blue
+- LB603381 · DocT GT8 · HT wrong, guessed · picked D · cohort 57% · Ifosfamide encephalopathy: methylene blue
+- LB603466 · DocT GT8 · Naven wrong, sure · picked A · cohort 68% · Lead: skeletal depot
+- LB603466 · DocT GT8 · HT wrong, guessed · picked A · cohort 68% · Lead: skeletal depot
+- LB603470 · DocT All India Mock 3 (2026) · Naven wrong, sure · picked B · cohort 49% · Sulfonylurea poisoning: octreotide diazoxide
+- LB603470 · DocT All India Mock 3 (2026) · HT wrong, sure · cohort 49% · Sulfonylurea poisoning: octreotide diazoxide
+- LB603484 · DocT GT8 · Naven wrong, guessed · picked B · cohort 57% · Isoniazid: pyridoxine gram-for-gram
+- LB603484 · DocT GT8 · HT wrong, sure · picked A · cohort 57% · Isoniazid: pyridoxine gram-for-gram
+- TS454505 · DocT GT7 · Naven blank · cohort 0% · Arsenic: urinary metabolite
+- TS454505 · DocT GT7 · HT wrong, guessed · picked B · cohort 0% · Arsenic: urinary metabolite
+- TS454506 · DocT GT7 · Naven wrong, guessed · picked B · cohort 0% · Isoniazid seizures: pyridoxine plus benzodiazepine
+- TS461144 · DocT GT7 · Naven right but guessed · cohort 0% · Botulism: heptavalent antitoxin
+- TS461144 · DocT GT7 · HT wrong, sure · picked D · cohort 0% · Botulism: heptavalent antitoxin
+- TS461145 · DocT GT7 · Naven wrong, guessed · picked A · cohort 0% · Botulism: EMG incremental response
+- TS461145 · DocT GT7 · HT wrong, sure · picked D · cohort 0% · Botulism: EMG incremental response
+- TS461064 · DocT GT7 · Naven right but guessed · cohort 0% · Arsenic: chelation with dimercaprol
+- TS461066 · DocT GT7 · Naven right but guessed · cohort 0% · Arsine gas: haemolysis and exchange transfusion
+- TS461066 · DocT GT7 · HT blank · cohort 0% · Arsine gas: haemolysis and exchange transfusion
+- TS469383 · DocT GT8 · Naven wrong, guessed · picked A · cohort 0% · Corrosive injury: endoscopic grading
+- TS469383 · DocT GT8 · HT wrong, guessed · picked A · cohort 0% · Corrosive injury: endoscopic grading
+- TS469384 · DocT GT8 · HT right but guessed · cohort 0% · Arsenic: noncardiogenic pulmonary oedema
+- TS469861 · DocT GT8 · Naven wrong, sure · picked D · cohort 0% · Lead: ALA dehydratase and ferrochelatase block
+- TS469861 · DocT GT8 · HT blank · cohort 0% · Lead: ALA dehydratase and ferrochelatase block
+- TS469862 · DocT GT8 · HT blank · cohort 0% · Carbon tetrachloride: free radical hepatotoxicity
+- TS469863 · DocT GT8 · HT wrong, guessed · picked B · cohort 0% · Iron overdose: asymptomatic observe
+- TS469866 · DocT GT8 · HT blank · cohort 0% · Theophylline: arrhythmia treatment
