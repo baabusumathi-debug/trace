@@ -5,7 +5,7 @@ import sys, re, pypdf
 r = pypdf.PdfReader(sys.argv[1]); w = pypdf.PdfWriter()
 def kind(p):
     t = re.sub(r'[\s\x00]+', '', p.extract_text() or '')
-    if not re.match(r'[A-Z]\d-\d\d', t): return '-'          # card pages start with their card id
+    if not re.match(r'[A-Z]\d+-\d\d', t): return '-'          # card pages start with their card id
     if 'ANSWER' in t: return 'A'
     if 'RECALLALL' in t: return 'Q'
     return '-'
