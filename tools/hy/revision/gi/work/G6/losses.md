@@ -1,0 +1,13 @@
+# Recorded losses and guesses in this section (12)
+- LB603628 · DocT GT8 Q67 · HT right but guessed · key B · Tagged RBC scan: minimum bleed rate
+- LB603628 · DocT All India Mock 3 (2026) Q10 · Naven right but guessed · picked B · key B · Tagged RBC scan: minimum bleed rate
+- LB603631 · DocT All India Mock 3 (2026) Q13 · Naven right but guessed · picked A · key A · Small bowel angiodysplasia: recurrent maroon stools
+- LB603634 · DocT All India Mock 3 (2026) Q16 · Naven wrong, guessed · picked C · key A · Acalculous cholecystitis: percutaneous cholecystostomy
+- LB603634 · DocT All India Mock 3 (2026) Q16 · HT right but guessed · key A · Acalculous cholecystitis: percutaneous cholecystostomy
+- TS460900 · DocT GT7 Q53 · Naven blank · key B · Toxic megacolon: extensive ulceration endoscopy
+- TS460900 · DocT GT7 Q53 · HT wrong, guessed · picked A · key B · Toxic megacolon: extensive ulceration endoscopy
+- TS460937 · DocT GT7 Q56 · Naven right but guessed · key A · LGIB: tagged RBC scan for slow bleed
+- TS460937 · DocT GT7 Q56 · HT wrong, sure · picked D · key A · LGIB: tagged RBC scan for slow bleed
+- TS469383 · DocT GT8 Q57 · Naven wrong, guessed · picked A · key C · Caustic oesophageal injury: Zargar grade 3B
+- TS469383 · DocT GT8 Q57 · HT wrong, guessed · picked A · key C · Caustic oesophageal injury: Zargar grade 3B
+- B016 · DocT All India Mock 2 (2026) Q66 · Naven wrong, sure · picked C · key A · Fulminant UC: absolute indication for surgery

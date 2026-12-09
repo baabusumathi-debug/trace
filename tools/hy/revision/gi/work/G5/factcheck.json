@@ -1,0 +1,70 @@
+{
+ "verdict": "Sound section; one error (calorie line cannot reach the TS262495 key and blurs the ESPEN 70% rule), three clarity fixes, three style fixes. All three real NEET items are answered and bolded; both named traps are present and match the records.",
+ "fixes": [
+  {
+   "card": "G5-01",
+   "field": "a",
+   "find": "c Give less than the energy burnt in the first days: about **70% of measured expenditure**, or **20-25 kcal/kg/day** if unmeasured. Rise to **80-100%** between **day 3 and day 7**. A **60 kg** patient needs **1,500 kcal**, so start near **1,050 kcal**.",
+   "replace": "c Give less than the energy burnt in the first days: at most **70% of expenditure**, measured by calorimetry or estimated at **20-25 kcal/kg/day**. With calorimetry rise to **80-100%** after **day 3**; with an estimate stay below 70% for the **first week**. A **60 kg** patient at 25 kcal/kg burns **1,500 kcal**, so give **1,050 kcal**. The older ASPEN 2016 full goal is **25-30 kcal/kg/day**, so an **80 kg** patient's goal is **2,100 kcal**.",
+   "severity": "error",
+   "source": "ESPEN ICU guideline 2019/2023 (rec. on hypocaloric feeding: <=70% of measured EE early, 80-100% after day 3; with predictive equations below 70% of estimated needs for the first week) as tabulated in https://pmc.ncbi.nlm.nih.gov/articles/PMC10318839/table/Tab1 ; ASPEN/SCCM 2016 (McClave) 25-30 kcal/kg/day, cited in the TS262495 explanation",
+   "reason": "Two problems. (1) The draft reads as if 20-25 kcal/kg/day is the reduced starting dose, but in ESPEN it is the estimate of expenditure of which 70% is given (the card's own 1,500 to 1,050 example shows this); and with an equation ESPEN keeps the patient below 70% for the whole first week, not only to day 3. (2) Coverage failure: TS262495 (80 kg, key A 2,100 kcal, cohort 32%) is mapped to this card, but 20-25 kcal/kg gives 1,600-2,000 and steers the reader to the wrong option B 1,800. The ASPEN 2016 25-30 kcal/kg goal must be on the card for the key to be reachable. New length of a about 1,440 characters."
+  },
+  {
+   "card": "G5-02",
+   "field": "a",
+   "find": "high risk on both.",
+   "replace": "high risk on both. DocT, following ASPEN 2016, advances a high-risk patient to goal feeds within **24-48 hours**, watching for refeeding.",
+   "severity": "unclear",
+   "source": "ASPEN/SCCM 2016 (McClave et al., JPEN 2016;40:159-211): high nutrition risk (NRS-2002 >=5 or NUTRIC >=5) or severely malnourished patients advanced toward goal as quickly as tolerated over 24-48 h while monitoring for refeeding; TS262496 explanation",
+   "reason": "TS262496 (cohort 26%) is mapped to G5-02, but the card gave only the cut-off, not what a high score changes. Without this line the card cannot decide the keyed answer (the 76-year-old septic patient is the one advanced to goal early)."
+  },
+  {
+   "card": "G5-02",
+   "field": "a",
+   "find": "minus urine urea nitrogen plus **4**",
+   "replace": "minus the sum of urine urea nitrogen and **4**",
+   "severity": "unclear",
+   "source": "Nitrogen balance = protein intake/6.25 - UUN - 4 (https://practicalgastro.com/wp-content/uploads/2024/03/Nutrition-February-2024.pdf ; Dickerson, Hosp Pharm 2005)",
+   "reason": "As written the sentence can be read as (intake/6.25 - UUN) + 4, which has the wrong sign on the 4 g of non-urea and insensible loss. Note that the DocT explanation for TS270420 also misprints it as (UUN - 4)."
+  },
+  {
+   "card": "G5-03",
+   "field": "a",
+   "find": "Slow EN if the gastric residual",
+   "replace": "Delay EN if the gastric residual",
+   "severity": "unclear",
+   "source": "ESPEN ICU guideline 2019/2023: enteral feeding should be delayed when gastric residual volume exceeds 500 mL/6 h; ESICM 2017 early-EN guideline lists gastric aspirate >500 mL/6 h among reasons to delay EN",
+   "reason": "The guideline verb at the 500 mL per 6 hours threshold is delay (hold), not slow; an MCQ option will use that word."
+  },
+  {
+   "card": "G5-01",
+   "field": "a",
+   "find": "f An RQ above **1**",
+   "replace": "f A respiratory quotient (RQ) above **1**",
+   "severity": "style",
+   "source": "BRIEF.md (spell out abbreviations once)",
+   "reason": "RQ is used on this back without being spelled out."
+  },
+  {
+   "card": "G5-02",
+   "field": "a",
+   "find": "An RQ outside **0.67-1.3**",
+   "replace": "A respiratory quotient outside **0.67-1.3**",
+   "severity": "style",
+   "source": "BRIEF.md; range itself verified in AARC CPG 2004 section 9.1.2 (https://www.aarc.org/wp-content/uploads/2014/08/09.04.1073.pdf)",
+   "reason": "RQ is used in part e before it is defined in part f."
+  },
+  {
+   "card": "G5-03",
+   "field": "a",
+   "find": "**nitric oxide and VIP**",
+   "replace": "**nitric oxide and vasoactive intestinal peptide (VIP)**",
+   "severity": "style",
+   "source": "BRIEF.md (spell out abbreviations once)",
+   "reason": "VIP is not spelled out anywhere on the card."
+  }
+ ],
+ "ok_cards": [],
+ "notes": "VERIFIED AGAINST SOURCES. NUTRIC table and the lead's fact-check: age 50-<75 = 1, >=75 = 2; APACHE II 15-<20 = 1, 20-<28 = 2, >=28 = 3; SOFA 6-<10 = 1, >=10 = 2; comorbidities >=2 = 1; days hospital to ICU >=1 = 1; IL-6 >=400 = 1 (https://pmc.ncbi.nlm.nih.gov/articles/PMC5009025/table/t2). Case = 1+2+1+1+1 = 6, key B correct; lead is right that DocT's '>2 comorbidities' is a misprint (read literally it gives 5, the distractor A). High risk 5-9 without IL-6 and 6-10 with IL-6 (Heyland 2011, Rahman 2016) accepted from knowledge; the fetched table did not print the cut-offs. Indirect calorimetry: RQ physiological range 0.67-1.3, FiO2 >0.60, leaks incl. chest tubes, dialysis CO2 loss all confirmed in the AARC guideline. ESPEN: EN within 48 h, PN by day 3-7 if EN contraindicated, 70% then 80-100% after day 3, protein 1.3 g/kg/day progressively, all confirmed (PMC10318839 Tab1). ASPEN 2016: EN 24-48 h, protein 1.2-2.0, 25-30 kcal/kg; ASPEN 2022 update: 12-25 kcal/kg for the first 7-10 days. Nitrogen balance formula confirmed; the usual goal is quoted variously (-4 to +4 equilibrium in one source, +4 to +6 in DocT citing Dickerson), and +4 needs no change under either, so key C stands. ACCEPTED FROM KNOWLEDGE, NOT LOOKED UP: EPaNIC (late PN day 8, fewer infections), NRS-2002 >=3 at risk and >=5 high risk (ASPEN 2016), refeeding start 10-20 kcal/kg with thiamine first (ASPEN 2020), erythromycin first-line then metoclopramide (ESPEN), ESICM 2017 reasons to delay EN, PN cholestasis, MCT absorption. KEYS: all 20 checked; none needs overruling. TS384977 (1,050) and TS262495 (2,100) rest on different guidelines (ESPEN 70% rule vs ASPEN 2016 full goal); the fixed part c now carries both. TS298328 says ALP is normal, atypical for PN cholestasis (ALP and GGT usually rise) but the card wording is safe. REAL FLOOR: 2024-S-Q7 bolded in G5-01 d; 2025-M10-Q7 bolded in G5-01 a and b; 2024-S-Q8 bolded in G5-03 b. No 'real NEET' claim outside real_neet.json. TRAPS: G5-01 from-line matches TS460944 (GT7 Q59, Naven wg, picked C, key B); G5-02 from-line matches TS340723 results and losses.md (Mock 3 Q27 Naven 1 Dec and HT 6 Dec blank, HT GT9 Q4 blank). The G5-02 trap is a blank rather than a wrong pick, as SECTION.md directs. G5-03 trap null is acceptable (no recorded loss; lowest cohort there is 69%). OTHER CHECKS: counts 7/6/6 match lettered parts; a lengths 1,222/1,249/1,115 before fixes and about 1,440/1,390/1,150 after, all under 1,700; anchors are plain logic, no mnemonics; NUTRIC only on G5-02; G5-01 g points at G4-03, which does teach pancreatitis feeding (24-48 h mild, 24-72 h severe) with no contradiction; both cut lines carry answers; facts_line 6 losses matches losses.md. Coverage: all 20 questions checked against mapped cards; only TS262495 and TS262496 failed and both are fixed above. ok_cards is empty because every card has at least one fix; G5-03's are wording only."
+}

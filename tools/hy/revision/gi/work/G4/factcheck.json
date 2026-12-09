@@ -1,0 +1,90 @@
+{
+ "verdict": "pass with fixes",
+ "fixes": [
+  {
+   "card": "G4-03",
+   "field": "a",
+   "find": "current guidance (ACG and AGA 2024) is moderate fluid.",
+   "replace": "current guidance (ACG 2024, which words it as \"moderately aggressive\" with extra boluses only for hypovolaemia) follows the moderate WATERFALL rate.",
+   "severity": "outdated",
+   "source": "ACG 2024 guideline (Tenner et al., Am J Gastroenterol 2024; mdcalc.com/guidelines/10120/acg/management-acute-pancreatitis); AGA initial-management guideline is 2018 (gastro.org/clinical-guidance/initial-management-of-acute-pancreatitis-ap); WATERFALL NEJM 2022 (PMID 36103415)",
+   "reason": "There is no AGA 2024 acute pancreatitis guideline (the AGA document is 2018 and says goal-directed). ACG 2024 uses the words \"moderately aggressive\", so an MCQ option with that phrase must be recognised as the right one. WATERFALL figures on the card (20 mL/kg then 3 mL/kg/h versus 10 mL/kg if hypovolaemic then 1.5 mL/kg/h; overload 20.5% versus 6.3%) were checked and are correct."
+  },
+  {
+   "card": "G4-03",
+   "field": "trap.text",
+   "find": "When the options are prophylactic antibiotics, early necrosectomy, parenteral nutrition and early IV crystalloid, the fluid option is still the answer; the trap is to read it as a flood. Current practice is moderate goal-directed Ringer's lactate.",
+   "replace": "Gastric atony and absent bowel sounds tempt waiting for flatus, bowel rest or central parenteral nutrition. With no mechanical obstruction the answer is post-pyloric enteral feeding now.",
+   "severity": "error",
+   "source": "questions.json TS460942 results; losses.md (DocT GT7 Q58, Naven right but guessed, key A); ESPEN 2020 acute pancreatitis / ESPEN 2023 ICU nutrition",
+   "reason": "The draft trap rests on TS386114, which has no cohort data (cohort_pct 0 = not recorded) and no recorded attempt, so it is neither a picked option nor a genuine low-cohort distractor; SECTION.md names no trap for this card. The recorded guess on this card is TS460942 (feeding through ileus), which the brief says should drive the trap. The fluid-key caveat stays in part a, so nothing is lost. No picked option is recorded, so none is named."
+  },
+  {
+   "card": "G4-03",
+   "field": "trap.from",
+   "find": "DocT NEET-SS Critical Care Group Grand Test 2 (TS386114) · key B, \"early aggressive IV crystalloid\"",
+   "replace": "DocT GT7 Q58 (TS460942) · Naven right but guessed, HT right · key A",
+   "severity": "error",
+   "source": "questions.json TS460942 results; losses.md",
+   "reason": "Matches the recorded result for the replaced trap; no option split invented."
+  },
+  {
+   "card": "G4-05",
+   "field": "a",
+   "find": "Interleukin-10, anti-TNF antibodies, the platelet-activating factor antagonist lexipafant, steroids and antibiotics all failed.",
+   "replace": "Interleukin-10, platelet-activating factor blockade, steroids and antibiotics failed in trials, and anti-TNF antibodies have no human proof. Lexipafant is the platelet-activating factor antagonist that failed to prevent organ failure in severe pancreatitis.",
+   "severity": "unclear",
+   "source": "Reviews of PEP pharmacoprophylaxis (pmc.ncbi.nlm.nih.gov/articles/PMC3604601: IL-10 later trials negative, steroids negative); Sherman et al. 2009 (recombinant PAF acetylhydrolase negative for PEP); Johnson et al. Gut 2001 (lexipafant in predicted severe acute pancreatitis, negative); ESGE 2020 ERCP adverse events guideline (PMID 31863440)",
+   "reason": "Lexipafant was trialled for organ failure in severe acute pancreatitis, not for post-ERCP prevention; that is exactly how TS480541 frames it (\"in acute necrotizing pancreatitis to block systemic inflammatory organ failure ... targets platelet-activating factor\"). Anti-TNF has only animal data for PEP, so \"failed\" overstates it; \"no human proof\" still makes option B wrong. Checked against the reviews I could open; I did not find a human anti-TNF PEP trial."
+  },
+  {
+   "card": "G4-05",
+   "field": "trap.text",
+   "find": "but anti-TNF, interleukin-10 and lexipafant all failed.",
+   "replace": "but anti-TNF has no human proof, and interleukin-10 and platelet-activating factor antagonists failed in trials.",
+   "severity": "unclear",
+   "source": "as above",
+   "reason": "Keeps the trap consistent with the corrected part d; wrong choice (B) and right choice (D) unchanged and match All India Mock 2 (2026) Q9, Naven picked B, wrong and sure."
+  },
+  {
+   "card": "G4-05",
+   "field": "a",
+   "find": "Give aggressive Ringer's lactate around the procedure (**3 mL/kg/h** during, a **20 mL/kg** bolus after) if there is no overload risk. Place a pancreatic duct stent in high-risk patients.",
+   "replace": "Aggressive Ringer's lactate around the procedure (**3 mL/kg/h** during, a **20 mL/kg** bolus after, then **3 mL/kg/h** for **8 hours**) also protects if there is no overload risk; ESGE uses it when NSAIDs are contraindicated. This rate is for prevention only; treatment is on G4-03. Place a pancreatic duct stent in high-risk patients.",
+   "severity": "unclear",
+   "source": "ESGE 2020 ERCP-related adverse events guideline (Dumonceau et al., Endoscopy 2020, PMID 31863440); pmc.ncbi.nlm.nih.gov/articles/PMC7866941 (20 mL/kg bolus after ERCP then 3 mL/kg/h for 8 hours)",
+   "reason": "The regimen was incomplete (the 8-hour infusion was missing) and its place was unstated: ESGE recommends it for patients who cannot have NSAIDs and are not at risk of overload. Without the pointer the card appears to contradict G4-03, where 3 mL/kg/h is the harmful WATERFALL rate; CLUSTERS.md teaches the treatment rate on G4-03 only."
+  },
+  {
+   "card": "G4-02",
+   "field": "a",
+   "find": "Moderately severe: organ failure under 48 h, or local complication",
+   "replace": "Moderately severe: organ failure under 48 h, or a local or systemic complication",
+   "severity": "unclear",
+   "source": "Revised Atlanta classification 2012 (Banks et al., Gut 2013;62:102-111)",
+   "reason": "Revised Atlanta defines moderately severe as transient organ failure and/or local or systemic complications (including exacerbation of comorbidity) without persistent organ failure; \"local\" alone is incomplete."
+  },
+  {
+   "card": "G4-02",
+   "field": "anchor",
+   "find": "or waits for the pancreas to show necrosis (Ranson at 48 hours, CT after 72 hours)",
+   "replace": "or needs time before it can be read (Ranson at 48 hours, CT for necrosis after 72 hours)",
+   "severity": "style",
+   "source": "Ranson criteria (5 at admission, 6 at 48 h)",
+   "reason": "Ranson does not measure necrosis; only the CT index does. The ordering logic is kept."
+  },
+  {
+   "card": "G4-04",
+   "field": "a",
+   "find": "MERINO showed piperacillin-tazobactam is inferior to meropenem.",
+   "replace": "MERINO could not show piperacillin-tazobactam to be as good as meropenem (more deaths at 30 days).",
+   "severity": "unclear",
+   "source": "MERINO, Harris et al., JAMA 2018;320:984-994 (30-day mortality 12.3% vs 3.7%; non-inferiority not met)",
+   "reason": "MERINO was a non-inferiority trial in ceftriaxone-resistant E. coli/Klebsiella bacteraemia; the result is \"non-inferiority not shown\", not a proven inferiority claim. Answer (meropenem) unchanged."
+  }
+ ],
+ "ok_cards": [
+  "G4-01"
+ ],
+ "notes": "Verified and correct as written: diagnosis 2 of 3 with enzymes above 3 times normal; lipase bolded as the real NEET 2024 item on G4-01 (the only real item; no other \"real NEET\" claim anywhere, and TS411712 \"2025 Recall\" is not presented as real); triglycerides above 1,000 mg/dL; contrast CT after 72 h; Grey Turner / Cullen / sentinel loop; modified Marshall (score 2 or more; PaO2/FiO2 300 or less, creatinine 1.9 mg/dL or more, SBP under 90 not fluid-responsive); BISAP five items and 3 or more; Ranson 11 signs and 3 or more; APACHE II 8 or more; CT severity index 0-4 plus 0/2/4/6 with 7-10 severe; WATERFALL regimens and 20.5% versus 6.3% overload (primary outcome 22.1% versus 17.3%, not significant; PMID 36103415); oral feeding 24-48 h (ACG 2024) and enteral 24-72 h; nasogastric equals nasojejunal; no prophylactic antibiotics (ACG 2024); PANTER (major complications or death 40% versus 69%, 35% drainage alone); TENSION (no difference in the primary endpoint, fewer fistulas, shorter stay) - the writer's qualification of DocT's \"fewer complications\" key is right; POINTER (no benefit of immediate drainage); ESGE 2020 rectal diclofenac or indomethacin 100 mg (ESGE says immediately before; \"before or after\" follows ASGE and the lead, acceptable); pancreatic stent in selected high-risk patients; ACG 2024: no early (72 h) ERCP in biliary pancreatitis without cholangitis. Lead-checked key (Mock 2 Q9, NSAIDs, Naven picked B) is correct and the trap is present with the right paper, question, person and option. Keys overruled by the writer that I agree with: DT1335118 (ultrasound still done; only CT unnecessary), TS326530 (mechanical/hydrostatic injury rather than pure contrast toxicity, key still the best option), TS386114 and TS326407 (moderate rather than aggressive fluid; the keyed options remain the best offered). Not changed but worth knowing: \"only drug class proven\" on G4-05 d is the lead's wording and right for the MCQ, although ESGE also suggests sublingual glyceryl trinitrate 5 mg when NSAIDs and hydration are both contraindicated. Post-ERCP definition strictly says enzymes at more than 24 h; card says \"at 24 hours\", left. G4-01 trap is a genuine low-cohort item (DT1335118, 41%). Structure: counts match lettered parts on all five cards; every a under 1,700 characters before and after fixes (after: G4-03 about 1,300, G4-05 about 1,560); no mnemonics; anchors are single logic sentences; 13 cut lines each carry an answer; coverage 37 card / 13 cut / 0 out of scope, and 16 mapped questions spot-checked (TS340649, TS386058, TS386060, A010, DT1335119, DT1334711, TS326532, TS460942, TS270422, TS411712, TS480563, DT1334732, DT1335122, DT1335137, TS480541, B010) are each decided by the mapped card. Cross-references: Ringer's lactate rate taught on G4-03 only (G4-05 now points to it); enteral feeding in pancreatitis on G4-03. draft.json notes field also says \"ACG/AGA 2024\"; the AGA guideline is 2018 (not printed, no fix entered). BRIEF.md itself lists \"AGA 2024\", which is where the slip came from."
+}

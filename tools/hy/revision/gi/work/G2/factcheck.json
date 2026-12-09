@@ -1,0 +1,97 @@
+{
+ "verdict": "pass with fixes: no wrong threshold, dose or trial result found; one trap that breaks the trap rule, one outdated number, five clarity fixes on low-cohort or overruled questions, three style fixes",
+ "fixes": [
+  {
+   "card": "G2-05",
+   "field": "trap.text",
+   "find": "For the first episode, rifaximin tempts because it is the newer drug. Lactulose is first; rifaximin is added when encephalopathy recurs on lactulose.",
+   "replace": "Asked which trial showed that rifaximin prevents recurrent encephalopathy, CONFIRM is the liver-sounding distractor, but it tested terlipressin in hepatorenal syndrome. The answer is Bass, NEJM 2010.",
+   "severity": "error",
+   "source": "questions.json DT1335096 (cohort 29%), TS322273 (cohort 88%), TS386112 (no cohort, no results); Bass NEJM 2010;362:1071; Wong (CONFIRM) NEJM 2021;384:818",
+   "reason": "The trap was not a real trap by the brief's rule: TS322273 was answered right by 88% of the cohort, TS386112 has no cohort figure, and neither Naven nor HT has a recorded attempt on either. Lactulose-first is already stated in step b. The only genuinely low-cohort question on this card is DT1335096 (29% right, the trial name), so the trap is moved there."
+  },
+  {
+   "card": "G2-05",
+   "field": "trap.from",
+   "find": "DocT GT6 and Transplantation & Liver Failure · TS322273; DocT GT2 TS386112",
+   "replace": "DocT Hepatic Encephalopathy & Hepatic Syndromes · DT1335096, cohort 29% right",
+   "severity": "error",
+   "source": "questions.json DT1335096",
+   "reason": "Pairs with the trap.text fix; cites the low-cohort question the new trap comes from."
+  },
+  {
+   "card": "G2-02",
+   "field": "a",
+   "find": "DocT's answer is platelets before endoscopy at **42,000**; current guidance is to proceed without correction.",
+   "replace": "DocT's answer is platelets before endoscopy at **42,000** (the older below-**50,000** rule). Current guidance (AASLD 2021, EASL 2022) is to proceed without correction, and to weigh platelets below **50,000** only for a high-risk procedure where bleeding cannot be controlled locally.",
+   "severity": "unclear",
+   "source": "AGA guideline 2021 (O'Shea, Gastroenterology 161:1615); AASLD 2021 (Northup, Hepatology 73:366); EASL 2022 CPG on bleeding and thrombosis in cirrhosis (J Hepatol 76:1151); summary table at https://pmc.ncbi.nlm.nih.gov/articles/PMC9944544",
+   "reason": "The overrule of DT1335172 is right by all three liver guidelines (no routine correction of platelets or INR), but the card hid where the key's number comes from. The 50,000 figure survives in EASL 2022 only for high-risk procedures without local haemostasis, and it is the figure an examiner writing 'platelets 42,000' has in mind; the reader needs both to judge a real-exam stem."
+  },
+  {
+   "card": "G2-01",
+   "field": "a",
+   "find": "at **1-3** points each.",
+   "replace": "at **1-3** points each. Three points is bilirubin above **3 mg/dL**, albumin below **2.8 g/dL**, INR above **2.3**, moderate ascites or grade **3-4** encephalopathy.",
+   "severity": "unclear",
+   "source": "Pugh 1973 / standard Child-Turcotte-Pugh table (bilirubin <2, 2-3, >3 mg/dL; albumin >3.5, 2.8-3.5, <2.8 g/dL; INR <1.7, 1.7-2.3, >2.3)",
+   "reason": "Coverage maps TS386066 (work out the class from bilirubin 3.5, albumin 2.8, INR 2.1, moderate ascites, grade 2 encephalopathy) to this card, but the card gave only the class totals, so it could not decide the answer. With the cut-offs the sum is 3+2+2+3+2 = 12, class C, the keyed answer. Card stays under the cap (about 1,500 characters)."
+  },
+  {
+   "card": "G2-01",
+   "field": "a",
+   "find": "Bilirubin is in both; SGOT, SGPT and ALP are in neither.",
+   "replace": "Bilirubin is also in both, but of the options the paper gave (SGOT, SGPT, INR, ALP) only INR is in either score.",
+   "severity": "unclear",
+   "source": "real_neet.json 2024-M5-Q12",
+   "reason": "The bolded line calls INR 'the' shared marker and the next sentence says bilirubin is shared too, which reads as a contradiction. The real item's options did not include bilirubin; saying so removes the clash and keeps the real-NEET line intact."
+  },
+  {
+   "card": "G2-04",
+   "field": "a",
+   "find": "- diuretics with low sodium or potassium",
+   "replace": "- low sodium or potassium from diuretics (when both are offered, the low sodium is the trigger)",
+   "severity": "unclear",
+   "source": "questions.json DT1335091 (key A hyponatraemia, cohort 25%); EASL 2022 HE guideline lists hyponatraemia as an independent precipitant",
+   "reason": "DT1335091 offers hyponatraemia and furosemide as separate options and keys hyponatraemia; only 25% got it. The bullet merged the two, so the card could not decide the lowest-cohort question mapped to it."
+  },
+  {
+   "card": "G2-04",
+   "field": "a",
+   "find": "- grade 2: lethargic, disoriented to time, odd behaviour, **asterixis**",
+   "replace": "- grade 2: lethargic, disoriented to time (DocT also keys 'time and place' here if awake), odd behaviour, **asterixis**",
+   "severity": "unclear",
+   "source": "questions.json DT1335082/DT1335092 and TS334203 (key grade 2, cohorts 68% and 54%); AASLD/EASL 2014 West Haven table",
+   "reason": "The stem 'disoriented to time and place, slurred speech, asterixis' is asked three times and keyed grade 2, while strict West Haven puts disorientation to place in grade 3. The writer recorded this in notes only; the card's 'grossly disoriented' on grade 3 would pull a reader to the wrong option."
+  },
+  {
+   "card": "G2-04",
+   "field": "a",
+   "find": "which swells them and makes free radicals.",
+   "replace": "which swells them and makes free radicals. Cerebral oedema in acute liver failure is on G1-03.",
+   "severity": "style",
+   "source": "CLUSTERS.md cross-references; G1/draft.json G1-03 part a already points at G2-04",
+   "reason": "CLUSTERS.md says G1-03 and G2-04 each point at the other. G1-03 points here; this card had no pointer back."
+  },
+  {
+   "card": "G2-01",
+   "field": "title",
+   "find": "Grading the cirrhotic: Child-Pugh, MELD, ACLF",
+   "replace": "Grading the cirrhotic: Child-Pugh, MELD and ACLF",
+   "severity": "style",
+   "source": "SECTION.md and CLUSTERS.md fixed card list",
+   "reason": "Card titles are fixed ('do not rename'); the fixed title has 'and' and is still 8 words."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.inside",
+   "find": "Grading the cirrhotic: Child-Pugh, MELD, ACLF",
+   "replace": "Grading the cirrhotic: Child-Pugh, MELD and ACLF",
+   "severity": "style",
+   "source": "SECTION.md and CLUSTERS.md fixed card list",
+   "reason": "Same title fix on the divider list."
+  }
+ ],
+ "ok_cards": [],
+ "notes": "Verified against sources (web): CANONIC 28-day mortality 22.1/32.0/76.7% and bacterial infection as commonest precipitant (33%) (Moreau 2013, PMC4415197); CLIF-C OF thresholds bilirubin >=12, creatinine >=2 or RRT, HE grade 3-4, INR >=2.5, vasopressors, PaO2/FiO2 <=200, and the ACLF-1 definition (PMC6180662); AASLD 2021 sodium correction goal 4-6 and ceiling 8 mmol/L per 24 h in high-risk patients, albumin 6-8 g per litre for paracentesis over 5 L, spironolactone 400 mg and furosemide 160 mg maxima (CCJM 2023 summary of AASLD 2021, AASLD fellow page); AGA 2021, AASLD 2021 and EASL 2022 all 'no routine correction' of platelets or INR before procedures (PMC9944544). Accepted from standard knowledge without a change: Child-Pugh classes 5-6/7-9/10-15; MELD parts, MELD-Na, MELD 3.0 (adds albumin and female sex), 90-day mortality, referral at 15; factor VIII high and factor II low with factor V normal; TEG reading; oxazepam/lorazepam and levetiracetam; ANSWER (40 g twice weekly for 2 weeks then weekly, 18-month survival benefit); SAAG 1.1; West Haven grades; glutamine, zinc, manganese; triphasic waves and non-hepatic hyperammonaemia (lead's wording followed); lactulose 2-3 stools; rifaximin 550 mg twice daily with Bass 2010 (hazard ratio 0.42 for breakthrough episodes, 0.50 for admission, so 'roughly halved' holds); LOLA; protein 1.2-1.5 g/kg; neomycin toxicity; TIPS. Real-NEET floor: all three items are bolded in `a` on the mapped cards (G2-01 a, G2-05 step c, G2-03 d); no 'real NEET' claim is made for a DocT Recall item beyond real_neet.json. Traps: the SECTION-named trap on G2-04 matches paper, question, person, date, pick (C Wernicke) and key (A); G2-02 trap matches losses.md (GT7 Q90, Naven right but guessed) and its GT5 repeat TS436192; G2-01 (TS346995, 24%) and G2-03 (DT1335146, 30%) are genuine low-cohort traps with correct sources; G2-05 trap replaced (see fix). Keys: DT1335172 overrule upheld but qualified on the card; DT1335311 ('all of the above' including a high-fat meal) correctly not taught; DT1335066 fluid restriction is right; DT1335091 hyponatraemia key accepted and now visible. Counts, lettered parts, anchors (no mnemonics), cut lines (each carries its answer; CONFIRM/diaphragm/HBV lines correct) all pass. All `a` fields remain under 1,700 characters after fixes (largest G2-01, 1,559). Coverage spot-check of 16 questions (TS445820, TS386066, DT1335072, DT1335063, TS346995, TS436211, TS411649, TS461041, DT1335172, TS460969, TS262584, DT1335066, DT1335146, DT1335091, DT1335082, DT1335096): all decided by the mapped card except TS386066, DT1335091 and DT1335082 before the fixes above. The writer's notes still say 'fluid restriction 1-1.5 L below 125' as a checked number; current guidelines print 1 L. Every card carries at least one fix (G2-03 and G2-05 only minor), so ok_cards is empty."
+}

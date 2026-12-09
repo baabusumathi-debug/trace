@@ -1,0 +1,151 @@
+{
+ "section": {
+  "code": "G1",
+  "title": "Acute liver failure",
+  "short": "Acute liver failure",
+  "foundation": "Acute liver failure is a previously healthy liver failing within weeks, so it stops clearing ammonia, making glucose and making clotting factors. The speed of failure predicts how much the brain swells and how likely the liver is to recover. The King's College criteria pick out the patient who will die without a transplant.",
+  "why_here": "No real NEET item fell here; the library asks the King's College numbers, the O'Grady timing paradox and N-acetylcysteine again and again.\nBoth of you guessed why late N-acetylcysteine still helps in paracetamol failure.",
+  "inside": [
+   "What acute liver failure is and its causes",
+   "King's College criteria and the transplant decision",
+   "Keeping the brain and the body alive"
+  ],
+  "facts_line": "0 real NEET items · 33 library questions · 2 answers guessed"
+ },
+ "blocks": [
+  {
+   "title": "Acute liver failure",
+   "cards": [
+    {
+     "id": "G1-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "What acute liver failure is and its causes",
+     "count": 4,
+     "anchor": "Acute liver failure is a healthy liver failing fast, so the faster it fails the more the brain swells but the more likely the liver is to recover, and the cause decides the specific treatment.",
+     "q": "What is acute liver failure, how is it timed, and what causes it?\na The definition and its time limit\nb The three timing bands and what each predicts (3)\nc The causes asked (5)\nd N-acetylcysteine beyond the paracetamol window",
+     "a": "a Acute liver failure is an **INR of 1.5 or more** with **encephalopathy** in a patient with **no prior liver disease**, within **26 weeks** of onset. Known cirrhosis makes it acute-on-chronic failure instead.\nb The O'Grady bands time the gap from jaundice to encephalopathy.\n- **Hyperacute, up to 7 days**: typically paracetamol; **most cerebral oedema** but **best spontaneous survival**.\n- **Acute, 8 to 28 days**: typically hepatitis B; an intermediate course.\n- **Subacute, 5 to 12 weeks**: drug reaction or seronegative; **least oedema** but **worst prognosis** without transplant.\nc These are the causes asked.\n- **Paracetamol**, the commonest hyperacute cause.\n- **Idiosyncratic drug injury**, such as **isoniazid** weeks into therapy.\n- **Hepatitis B reactivation** under immunosuppression, with HBsAg and IgM anti-HBc positive.\n- **Amanita phalloides** amatoxin, with gut symptoms first and liver failure days later.\n- **Autoimmune hepatitis**: give steroids, but list for transplant if there is **no improvement within 7 days**. Anti-smooth muscle antibody marks type 1 and anti-LKM1 marks type 2.\nd **N-acetylcysteine** is given in paracetamol failure at any time, even at 48 hours with shock, because it **improves microcirculation and oxygen delivery**. In non-paracetamol failure it improves transplant-free survival in **early coma (grade 1 to 2)**, so start it empirically when the cause is unknown. Dosing and the nomogram are in the toxicology deck.",
+     "why": "The fast hyperacute liver swells the brain most because ammonia rises abruptly, yet that same liver was healthy days ago and regenerates, so it survives without a transplant more often than the slow subacute one.",
+     "trap": {
+      "text": "Late N-acetylcysteine is not pointless or given for the gut. At 48 hours with encephalopathy and vasopressors it is still given because it improves microvascular function and tissue oxygen delivery.",
+      "from": "DocT All India Mock 3 (2026) Q113 · Naven (1 Dec) picked C, right but guessed; HT (6 Dec) right but guessed"
+     }
+    },
+    {
+     "id": "G1-02",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "King's College criteria and the transplant decision",
+     "count": 5,
+     "anchor": "Paracetamol kills through acid and kidney failure on top of clotting failure, so its arm is led by pH; the other causes kill slowly through a failing liver, so their arm is led by INR, age, bilirubin and a long jaundice-to-coma gap.",
+     "q": "Which patient with acute liver failure needs an emergency transplant?\na The single finding that is enough\nb The combination that is enough\nc The tempting values that do not count\nd The French alternative\ne What meeting the criteria triggers, and where MELD fits",
+     "a": {
+      "cols": [
+       "",
+       "Paracetamol",
+       "Non-paracetamol"
+      ],
+      "same": "Both arms pick the patient who will die without a transplant, and the King's College criteria, not bilirubin, ammonia or MELD, are the standard prognostic tool.",
+      "rows": [
+       [
+        "a Enough alone",
+        "Arterial **pH <7.3** after fluid resuscitation and over 24 h from ingestion, or lactate **>3 mmol/L** after resuscitation",
+        "**INR >6.5**"
+       ],
+       [
+        "b Enough in combination",
+        "All three within 24 h: **INR >6.5**, creatinine **>3.4 mg/dL (300 µmol/L)**, encephalopathy **grade 3 to 4**",
+        "Any **3 of 5**: age **<10 or >40**; drug, halothane or seronegative cause; jaundice to encephalopathy **>7 days**; **INR >3.5**; bilirubin **>17.5 mg/dL (300 µmol/L)**"
+       ],
+       [
+        "c Not a criterion",
+        "AST above 1000, bilirubin, platelet count",
+        "Bilirubin **>10 mg/dL** (the threshold is 17.5); pH and creatinine belong to the paracetamol arm"
+       ],
+       [
+        "d Clichy criteria",
+        "Grade 3 to 4 encephalopathy with **factor V <20%** under 30 years or **<30%** over 30",
+        "Same"
+       ],
+       [
+        "e Meeting them",
+        "**Emergency transplant evaluation now**; do not wait to repeat enzymes",
+        "Same; autoimmune failure with no steroid response at 7 days also qualifies"
+       ],
+       [
+        "e Listing and MELD",
+        "Listed at **top urgency** (super-urgent, UNOS Status 1A), outside MELD",
+        "Same; DocT keys MELD as the risk score, see notes"
+       ]
+      ]
+     },
+     "why": "Bilirubin above 10 mg/dL looks like a criterion, but the non-paracetamol threshold is 17.5 mg/dL, and bilirubin plays no part at all in the paracetamol arm.",
+     "trap": {
+      "text": "Factor V below 30% is the Clichy criterion, not King's College. In a paracetamol case with INR 7.2, creatinine 3.8 and grade 3 coma, the King's College finding is arterial pH below 7.3.",
+      "from": "DocT All India Mock 1 (2025) TS326509 · cohort 57%; no recorded attempt by either of you"
+     }
+    },
+    {
+     "id": "G1-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Keeping the brain and the body alive",
+     "count": 6,
+     "anchor": "The failing liver stops clearing ammonia, making glucose and making clotting factors, so care protects the swelling brain first, then replaces the clearing, the glucose and, only when needed, the clotting.",
+     "q": "How do you keep the brain and the body alive in acute liver failure?\na The ammonia level that predicts cerebral oedema\nb When to intubate and how to ventilate\nc The sodium target and how to reach it\nd Renal replacement and what to watch on it\ne Glucose and lactate\nf Clotting and plasma",
+     "a": "a Astrocytes turn ammonia into glutamine and swell. Arterial ammonia **above 150 to 200 µmol/L** that does not fall with treatment marks a **high risk of cerebral oedema**. The encephalopathy mechanism itself is on G2-04.\nb Intubate at **grade 3 to 4 encephalopathy** to protect the airway. Keep PaCO2 normal at **34 to 42 mmHg**, sedate with propofol, and **avoid hypoventilation**, especially during transfers, because rising CO2 raises intracranial pressure. Hyperventilate only briefly for a surge.\nc Keep sodium high with **hypertonic saline**, at **145 to 155 mmol/L** in high-risk patients; EASL's general target is 140 to 150. Give mannitol or hypertonic saline for pressure surges.\nd Start **continuous** renal replacement early for persistent hyperammonaemia, because it clears ammonia without swinging the pressure. On it, watch **phosphate**, which falls fast as the filter removes it and the regenerating liver consumes it.\ne Hypoglycaemia is common, so check glucose often and infuse dextrose to about **140 mg/dL**. In paracetamol failure **lactic acidosis** is a recognised complication, and lactate **above 3 mmol/L** after resuscitation predicts death.\nf A high INR does not mean bleeding, because clotting is rebalanced. Do **not** give plasma routinely; give it only for **active bleeding or an invasive procedure** such as an ICP monitor.",
+     "why": "Phosphate is the value to watch on continuous dialysis in liver failure, because the filter removes it and the regenerating liver takes it up at the same time.",
+     "trap": null
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS340652": "cut",
+  "TS340677": "G1-01",
+  "TS340729": "G1-01",
+  "TS386115": "G1-02",
+  "TS384776": "G1-02",
+  "LB603458": "G1-01",
+  "TS317877": "cut",
+  "TS304971": "G1-02",
+  "TS305014": "G1-02",
+  "A005": "G1-01",
+  "TS262542": "cut",
+  "TS262567": "G1-01",
+  "TS262572": "cut",
+  "TS411660": "cut",
+  "TS426648": "G1-01",
+  "TS425290": "cut",
+  "TS347010": "G1-01",
+  "TS347032": "G1-01",
+  "B049": "cut",
+  "DT1335065": "G1-02",
+  "DT1335069": "G1-01",
+  "DT1335075": "G1-01",
+  "DT1335619": "cut",
+  "TS334149": "cut",
+  "TS326409": "G1-01",
+  "TS326488": "G1-01",
+  "TS326509": "G1-02",
+  "TS369110": "G1-01",
+  "TS369130": "G1-03",
+  "TS369155": "G1-03",
+  "DT1335434": "G1-03",
+  "TS310948": "G1-02",
+  "DT1334719": "G1-02"
+ },
+ "real_coverage": {},
+ "cut": [
+  "TS340652: A patient with a myeloproliferative disorder who develops abdominal pain, tender hepatomegaly, ascites, jaundice and liver failure has Budd-Chiari syndrome (hepatic vein thrombosis).",
+  "TS262542: In post-transplant vasoplegia, angiotensin II, vasopressin, methylene blue and hydroxocobalamin raise blood pressure; angiotensin I is the drug least likely to help.",
+  "TS262572: Confusion, hyperkalaemia, acidosis and a rising creatinine months after liver transplant on tacrolimus, with a normal CT, point to tacrolimus toxicity.",
+  "TS411660: When a calcineurin inhibitor such as cyclosporine damages the kidneys after liver transplant, sirolimus (an mTOR inhibitor) is the kidney-sparing alternative.",
+  "TS425290: Painful hepatomegaly, weight gain, ascites and rising bilirubin within weeks of stem cell transplant is sinusoidal obstruction (veno-occlusive) syndrome, and severe disease with organ failure is treated with defibrotide.",
+  "B049: Rapidly rising liver enzymes and biliary failure in the first days after liver transplant with absent hepatic arterial flow on Doppler is hepatic artery thrombosis, needing urgent revascularisation or re-transplant.",
+  "DT1335619: Zieve syndrome (alcohol excess with jaundice, haemolytic anaemia and hypertriglyceridaemia) is treated supportively with abstinence.",
+  "TS334149: Haemolysis, rifampicin and indinavir cause isolated unconjugated hyperbilirubinaemia; Rotor syndrome causes conjugated hyperbilirubinaemia.",
+  "TS317877: Paracetamol poisoning with jaundice, INR 3 and a rising creatinine has reached the hepatic failure stage (stage 3, usually 72 to 96 hours), where cerebral oedema and dysrhythmias are expected; right upper quadrant tenderness belongs to stage 2."
+ ],
+ "notes": "Keys overruled or qualified: DT1334719 keys MELD as the score for risk in paracetamol overdose; of the options (APACHE II, MELD, SOFA, Child-Pugh) MELD is the least wrong, but current guidance (EASL 2017) uses the King's College criteria for the transplant decision and lists acute liver failure at super-urgent priority outside MELD, so the card states King's College as the standard and names DocT's MELD key in the table. TS426648 keys anti-LKM1 as most specific for autoimmune hepatitis; anti-LKM1 is specific for type 2 and anti-smooth muscle (anti-actin) for type 1, and anti-SLA/LP is the most specific overall, so the card teaches the type split without endorsing the key. TS317877 keys cerebral oedema at 36 hours; strict paracetamol staging puts 36 hours in stage 2, but the labs (jaundice, INR 3, creatinine 2.5) are stage 3, so the cut line teaches by the labs. Sodium: SECTION's 145-155 mmol/L (hypertonic saline prophylaxis in high-risk patients) is written with EASL 2017's general 140-150 beside it. Lactate: EASL 2017 lists lactate >3 mmol/L after resuscitation within the paracetamol King's arm (the 3.5 at 4 h figure is the Bernal modification), so 3 is used. PaCO2 34-42 mmHg and glucose about 140 mg/dL are from EASL 2017. G1-02 trap is a moderate-cohort distractor (57%), not a recorded pick. Nomogram and NAC dosing pointed to the toxicology deck. Ammonia mechanism points to G2-04."
+}

@@ -1,0 +1,286 @@
+{
+ "section": {
+  "code": "G3",
+  "title": "The complications of portal hypertension",
+  "short": "Portal hypertension",
+  "foundation": "Portal hypertension dilates the gut circulation and opens new channels around and through the liver. The kidney clamps down (HRS), the gut leaks bacteria into ascites (SBP), the collaterals burst (varices), and the lung vessels either open (HPS) or close (PoPH). Each complication is treated by reversing its own piece of that one circulation.",
+  "why_here": "No real NEET item yet, but the mocks ask HRS-AKI criteria, variceal escalation and HPS again and again.\nYou lost marks on the HRS-AKI criteria (both of you), PPIs versus TIPS, platypnoea versus orthodeoxia, HPS grading and PoPH mechanism.",
+  "inside": [
+   "HRS-AKI: the criteria",
+   "HRS-AKI: why it happens, how treated",
+   "Spontaneous bacterial peritonitis",
+   "Variceal bleed: the first 24 hours",
+   "Variceal bleed: TIPS, balloon and beyond",
+   "Hepatopulmonary syndrome: recognising and grading it",
+   "HPS and portopulmonary hypertension side by side"
+  ],
+  "facts_line": "0 real NEET items · 52 library questions · 7 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "The kidney and the ascites",
+   "cards": [
+    {
+     "id": "G3-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "HRS-AKI: the criteria",
+     "count": 5,
+     "anchor": "HRS-AKI is a diagnosis of exclusion on a kidney that is structurally normal, so every criterion either proves the setting or removes a rival cause: volume, shock, drugs, or kidney damage.",
+     "q": "What must be true before a rising creatinine in cirrhosis is called HRS-AKI?\na The setting and the creatinine rise\nb The volume challenge it must fail\nc The two other causes to exclude\nd The signs of structural kidney injury (3)\ne What the ICA classification changed",
+     "a": "a The patient has **cirrhosis with ascites** and AKI by ICA-AKI criteria. Creatinine rises by **0.3 mg/dL or more within 48 hours**, or by **50% or more within 7 days**.\nb Creatinine does **not improve** after **2 consecutive days** of diuretic withdrawal and albumin **1 g/kg** a day. **If creatinine improves with albumin, it was prerenal AKI, not HRS.** The 2024 ADQI-ICA update shortens this to no improvement within **24 hours** of adequate volume; the mocks still use 2 days.\nc There is **no shock**, and **no current or recent nephrotoxic drug** such as NSAIDs, aminoglycosides or contrast.\nd There is **no structural kidney injury**, which means none of these:\n- proteinuria over **500 mg/day**\n- microhaematuria over **50 red cells per high-power field**\n- an abnormal kidney ultrasound\nA low urine sodium (under **10 mmol/L**) fits HRS but is not a criterion.\ne **HRS-AKI replaces type 1 HRS** and needs **no fixed creatinine cut-off and no minimum AKI stage**; the old 2.5 mg/dL in 2 weeks rule is gone. **HRS-NAKI replaces type 2 HRS** and contains HRS-AKD (kidney dysfunction under 3 months) and HRS-CKD (3 months or more).",
+     "why": "A kidney that recovers with albumin was simply under-filled, so improvement with albumin argues against HRS rather than for it.",
+     "trap": {
+      "text": "Asked which is NOT a criterion, you both picked 'No parenchymal kidney disease'. That is a true criterion. The odd one out is 'Serum creatinine improves with albumin': HRS is defined by NO response to albumin.",
+      "from": "DocT All India Mock 3 (2026) Q4 (also GT8 Q65, GT9 Q147) · Naven (1 Dec) and HT (6 Dec) both picked C, sure; key B"
+     },
+     "plus": false
+    },
+    {
+     "id": "G3-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "HRS-AKI: why it happens, how treated",
+     "count": 6,
+     "anchor": "The gut vessels dilate and the kidney clamps down to defend pressure, so treatment squeezes the gut bed back (vasoconstrictor) and refills the circulation (albumin), and only a new liver removes the cause.",
+     "q": "Why does the cirrhotic kidney fail, and how is HRS-AKI treated?\na The central circulatory change\nb What else contributes, and what does not\nc The first step in any cirrhotic AKI\nd The drug pair and its alternatives\ne The trial warning about terlipressin\nf Non-responders and the cure",
+     "a": "a **Splanchnic arterial vasodilation** lowers effective arterial volume. Renin-angiotensin, sympathetic and vasopressin activation then cause **renal vasoconstriction**, so Doppler shows a high renal resistive index in a normal-sized kidney.\nb **Cardiac dysfunction** (a fixed cardiac output) and **systemic inflammation** from gut bacterial translocation add to it. **Tubular and glomerular lesions are not part of HRS.**\nc **First remove risk factors and monitor**: stop diuretics, NSAIDs and nephrotoxins, treat infection and replace lost volume. Albumin after large-volume paracentesis is on G2-03.\nd **Terlipressin plus albumin** (20 to 40 g a day) is first line, by bolus every 4 to 6 hours or by continuous infusion. **Noradrenaline plus albumin** is used in the ICU or where terlipressin is unavailable; midodrine with octreotide is the weakest choice. Diuretics, ACE inhibitors and routine dialysis are wrong.\ne **CONFIRM (2021)** showed terlipressin **improves HRS reversal but increases respiratory failure**, mostly from fluid overload, with **no survival benefit**. Avoid it with SpO2 under **90%** or volume overload, and expect poor response with creatinine over **5 mg/dL**.\nf **Non-response to vasoconstrictors** predicts the worst prognosis. **Liver transplant** is the cure; TIPS helps selected patients, and dialysis is a bridge to transplant.",
+     "why": "Albumin given alongside terlipressin fills a stiff, poorly pumping heart, which is why the respiratory failure in CONFIRM came with the kidney benefit.",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "G3-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Spontaneous bacterial peritonitis",
+     "count": 6,
+     "anchor": "Gut bacteria cross into low-protein ascites one species at a time, so the count diagnoses it, a gram-negative drug treats it, albumin guards the kidney, and anything polymicrobial points to a hole instead.",
+     "q": "How do you diagnose and treat spontaneous bacterial peritonitis?\na The diagnostic ascitic count\nb The usual organisms\nc The antibiotic of choice\nd The albumin that protects the kidney\ne How it can present in the ICU\nf Who gets prophylaxis, and how secondary peritonitis differs",
+     "a": "a An ascitic **neutrophil count over 250/mm3** diagnoses SBP, without waiting for culture. Tap every cirrhotic with ascites who is admitted.\nb It is usually a **single gut gram-negative**, **E. coli** then Klebsiella. Low-protein ascites (under **1.5 g/dL**) is the main risk.\nc **IV cefotaxime or ceftriaxone** treats community-acquired SBP. Hospital-acquired cases need piperacillin-tazobactam or a carbapenem, guided by local resistance. Oral ciprofloxacin is for prophylaxis, not treatment.\nd Give **albumin 1.5 g/kg on day 1 and 1 g/kg on day 3**. It cuts kidney failure and death, most of all with creatinine over **1 mg/dL** or bilirubin over **4 mg/dL**. Terlipressin, midodrine and octreotide treat HRS but do not prevent it.\ne It may show only as **encephalopathy, AKI or septic shock**, without abdominal pain. **A cirrhotic with ascites in shock has SBP until a tap proves otherwise.**\nf Prophylaxis is given after a **first SBP episode** (long term), during a **variceal bleed** (ceftriaxone), and with low-protein ascites plus kidney or liver dysfunction. Suspect **secondary peritonitis** when the fluid is polymicrobial or shows protein over **1 g/dL**, glucose under **50 mg/dL** or high LDH; it needs CT and surgery.",
+     "why": "Albumin on days 1 and 3 is forgotten because it treats no infection; it is given because SBP is the commonest trigger of HRS-AKI.",
+     "trap": {
+      "text": "For preventing kidney failure in SBP, terlipressin, midodrine or octreotide with albumin are tempting because they treat HRS. The right answer is albumin alone: 1.5 g/kg now and 1 g/kg on day 3.",
+      "from": "DocT GT 2 (Open for All) · cohort only 20% correct (TS270377)"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "The variceal bleed",
+   "cards": [
+    {
+     "id": "G3-04",
+     "type": "ladder",
+     "verb": "RECALL ALL",
+     "title": "Variceal bleed: the first 24 hours",
+     "count": 6,
+     "anchor": "Every step lowers portal pressure or protects against what the bleed sets off, so secure the airway, drop the pressure with drugs, cover infection, transfuse sparingly, then band the varix.",
+     "q": "What do you do, in order, in the first 24 hours of a variceal bleed?\na The airway decision\nb The first drug\nc The antibiotic\nd The transfusion threshold\ne The endoscopy and its first-line therapy\nf The drug that has no role",
+     "a": {
+      "steps": [
+       "a **Intubate before endoscopy** if the patient is confused or encephalopathic, or bleeding massively, to protect the airway from aspiration.",
+       "b Start a **vasoactive drug as soon as a variceal bleed is suspected, before endoscopy**: **terlipressin**, **octreotide** (50 micrograms bolus, then 50 micrograms an hour) or somatostatin, continued for **2 to 5 days**.",
+       "c Give **ceftriaxone 1 g a day for up to 7 days** to every cirrhotic with a GI bleed. It cuts infection, rebleeding and death.",
+       "d Transfuse red cells at **haemoglobin under 7 g/dL**, aiming for **7 to 8 g/dL** (Baveno VII; older guidance says 7 to 9), even with stable coronary disease. **Over-transfusion raises portal pressure and rebleeding.** Do not correct INR with plasma.",
+       "e Perform **endoscopy within 12 hours** once stable. **Endoscopic band ligation is first line**; sclerotherapy is used only when banding is not possible.",
+       "f **Proton pump inhibitors have no role** in controlling a variceal bleed; they belong to peptic ulcer bleeding."
+      ]
+     },
+     "why": "Extra blood refills the portal system as well as the arteries, so liberal transfusion pushes the varix pressure back up and restarts the bleed.",
+     "trap": {
+      "text": "Before endoscopy in a hypotensive Child C bleed, 'immediate endoscopy' or 'IV pantoprazole' tempt. The next step after resuscitation is the vasoactive infusion (octreotide); endoscopy follows within 12 hours.",
+      "from": "DocT GI Bleed (DT1335098) · cohort 59% correct"
+     },
+     "plus": false
+    },
+    {
+     "id": "G3-05",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "Variceal bleed: TIPS, balloon and beyond",
+     "count": 6,
+     "anchor": "TIPS is chosen by when and why: salvage (rescue) when drugs and bands fail or the bleed returns within 5 days, pre-emptive when the bleed is controlled but the liver is poor, and drugs plus bands for everyone after.",
+     "q": "After the first steps, which escalation fits which variceal bleed?\na Bleeding not controlled by drugs and banding\nb The bridge to TIPS\nc Bleeding controlled in a high-risk patient\nd Rebleeding within 5 days\ne Preventing the next bleed\nf The commonest complication of TIPS",
+     "a": {
+      "rows": [
+       [
+        "a If it still bleeds heavily despite vasoactive drug, antibiotics and banding",
+        "Then place **salvage TIPS** urgently. DocT's option calls it early TIPS within 24-48 hours; current guidance calls this salvage TIPS, and keeps pre-emptive TIPS for controlled bleeds within 72 hours."
+       ],
+       [
+        "b If you need a bridge to TIPS",
+        "Then use a **Sengstaken-Blakemore balloon for no more than 24 hours** after intubation, or a self-expanding oesophageal metal stent. Sudden hypoxaemia and high airway pressure after inflation means the balloon is in the trachea."
+       ],
+       [
+        "c If bleeding is controlled but the patient is Child C 10-13, or Child B 8-9 with active bleeding at endoscopy",
+        "Then place **pre-emptive TIPS within 72 hours, ideally within 24 hours**; it improved survival in the Garcia-Pagan trial. **Child C 14 or more** is futile."
+       ],
+       [
+        "d If it rebleeds within 5 days",
+        "Then treat it as failure, the same as row a: a second endoscopy and **rescue TIPS** (rescue and salvage mean the same)."
+       ],
+       [
+        "e If the patient survives the bleed",
+        "Then give **non-selective beta-blocker plus band ligation**. If banding is unsuitable, give **beta-blocker plus nitrate**."
+       ],
+       [
+        "f If TIPS has been placed",
+        "Then watch for **hepatic encephalopathy**, its commonest complication (see G2-05)."
+       ]
+      ]
+     },
+     "why": "Pre-emptive TIPS is placed after the bleeding has stopped, because its job is to stop a poor liver from rebleeding, not to stop the current bleed.",
+     "trap": {
+      "text": "Still bleeding heavily despite octreotide and antibiotics, you picked 'start high-dose PPIs'. PPIs have no role in varices. The answer was TIPS: this is salvage TIPS for uncontrolled bleeding, not the pre-emptive kind.",
+      "from": "DocT All India Mock 3 (2026) Q6 · Naven (1 Dec) picked B, sure; key A"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "The lungs",
+   "cards": [
+    {
+     "id": "G3-06",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Hepatopulmonary syndrome: recognising and grading it",
+     "count": 6,
+     "anchor": "Dilated lung capillaries at the bases let blood pass too fast to load oxygen, so the patient is worse upright, bubbles cross late, and the PaO2 grades it.",
+     "q": "How do you recognise hepatopulmonary syndrome and grade it?\na The definition (3)\nb The symptom and the sign on sitting up\nc Why upright posture makes it worse\nd The bubble echo finding\ne The grades by PaO2 (4)\nf The cure and the transplant priority",
+     "a": "a It needs all three:\n- liver disease or portal hypertension\n- an A-a gradient of **15 mmHg or more** (**20 or more over 64 years**)\n- **intrapulmonary vascular dilatation**\nb **Platypnoea** is breathlessness worse sitting or standing and better lying down; it is a symptom. **Orthodeoxia** is the measured fall in oxygen on standing: PaO2 drops by **5% or more, or 4 mmHg or more**.\nc The dilated vessels lie mostly at the **lung bases**, so standing sends more blood through them and the shunt grows. The chest X-ray is usually clear.\nd On contrast (bubble) echo, bubbles reach the **left atrium after 3 or more heartbeats (usually beats 3 to 6)**, which means an intrapulmonary shunt. Bubbles in fewer than 3 beats mean an intracardiac shunt.\ne On room air:\n- mild: PaO2 **80 mmHg or more**\n- **moderate: 60 to under 80 mmHg**\n- severe: 50 to under 60 mmHg\n- very severe: **under 50 mmHg**\nf No drug works. **Liver transplant reverses it** over months, and PaO2 **under 60 mmHg** earns a MELD exception point for priority.",
+     "why": "Orthodeoxia is the number and platypnoea is the feeling, and both come from basal shunts filling more when the patient is upright.",
+     "trap": [
+      {
+       "text": "Breathlessness worse sitting up and better lying down was answered as orthodeoxia. That feeling is platypnoea; orthodeoxia is the measured fall in PaO2 on standing.",
+       "from": "DocT All India Mock 3 (2026) Q8 · HT (6 Dec) picked A, sure; key B · Naven right but guessed (1 Dec)"
+      },
+      {
+       "text": "Moderate HPS was missed. Moderate is PaO2 60 to under 80 mmHg; 80 or more is mild, 50 to under 60 is severe.",
+       "from": "DocT GT9 Q121 · HT wrong, guessed; key B"
+      }
+     ],
+     "plus": false
+    },
+    {
+     "id": "G3-07",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "HPS and portopulmonary hypertension side by side",
+     "count": 6,
+     "anchor": "The same portal hypertension opens the lung vessels in one disease and closes them in the other, so HPS is a gas-exchange problem and PoPH is a pressure problem.",
+     "q": "How do hepatopulmonary syndrome and portopulmonary hypertension differ?\na The mechanism\nb Gas exchange\nc The echo finding\nd The right heart catheter numbers\ne Treatment\nf Effect on liver transplant",
+     "a": {
+      "cols": [
+       "",
+       "Hepatopulmonary syndrome (HPS)",
+       "Portopulmonary hypertension (PoPH)"
+      ],
+      "same": "Both are lung complications of portal hypertension that cause breathlessness in cirrhosis, and both change the transplant decision.",
+      "rows": [
+       [
+        "a Mechanism",
+        "Intrapulmonary vascular dilatation",
+        "**Pulmonary arterial vasoconstriction and remodelling**"
+       ],
+       [
+        "b Gas exchange",
+        "Hypoxaemia, wide A-a gradient, orthodeoxia",
+        "Oxygen near normal or mildly low"
+       ],
+       [
+        "c Echo",
+        "Bubbles in left atrium after 3 or more beats; normal right ventricle",
+        "High RV systolic pressure, dilated right ventricle"
+       ],
+       [
+        "d Right heart catheter",
+        "Normal pressure and low PVR",
+        "**mPAP >20, PVR >2 Wood units, PAWP 15 or less** (older texts: mPAP 25 or more, PVR >3)"
+       ],
+       [
+        "e Treatment",
+        "Oxygen; no effective drug",
+        "Pulmonary vasodilators; stop beta-blockers; avoid TIPS"
+       ],
+       [
+        "f Liver transplant",
+        "Cures it; PaO2 <60 gets priority",
+        "mPAP 35 or more: treat first; **45 or more: contraindicated**"
+       ]
+      ]
+     },
+     "why": "Right heart catheterisation separates them, because only PoPH raises the pulmonary artery pressure and resistance.",
+     "trap": {
+      "text": "For the process characteristic of PoPH you picked intrapulmonary vascular dilatation. Dilatation is HPS. PoPH is pre-capillary pulmonary hypertension from arterial vasoconstriction and remodelling.",
+      "from": "DocT All India Mock 2 (2026) Q100 · Naven (6 Dec) picked A, sure; key D"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "LB603621": "G3-01",
+  "TS304964": "G3-01",
+  "DT1335081": "G3-01",
+  "TS384998": "G3-02",
+  "DT1335084": "G3-02",
+  "DT1335086": "G3-02",
+  "DT1335087": "G3-02",
+  "DT1335090": "G3-02",
+  "TS300924": "G3-02",
+  "DT1335064": "G3-02",
+  "TS334156": "G3-02",
+  "DT1334738": "G3-03",
+  "TS386108": "G3-03",
+  "TS270377": "G3-03",
+  "DT1334816": "G3-03",
+  "TS322234": "G3-03",
+  "DT1335078": "G3-03",
+  "TS334094": "G3-03",
+  "TS480578": "G3-03",
+  "DT1335143": "G3-03",
+  "DT1335147": "G3-03",
+  "TS340599": "G3-04",
+  "TS340709": "G3-04",
+  "TS386107": "G3-04",
+  "DT1335180": "G3-04",
+  "TS262519": "G3-04",
+  "TS346983": "G3-04",
+  "TS347003": "G3-04",
+  "DT1335071": "G3-04",
+  "TS326480": "G3-04",
+  "DT1335098": "G3-04",
+  "DT1335109": "G3-04",
+  "LB603623": "G3-05",
+  "LB603629": "G3-05",
+  "TS305027": "G3-05",
+  "A012": "G3-05",
+  "TS411801": "G3-05",
+  "TS326495": "G3-05",
+  "TS310941": "G3-05",
+  "DT1335106": "G3-05",
+  "DT1335113": "G3-05",
+  "LB603626": "G3-06",
+  "TS317975": "G3-06",
+  "TS426650": "G3-06",
+  "DT1335083": "G3-06",
+  "C001": "G3-06",
+  "DT1335089": "G3-06",
+  "TS334099": "G3-06",
+  "B050": "G3-07",
+  "DT1335085": "G3-07",
+  "DT1335088": "cut",
+  "DT1335077": "cut"
+ },
+ "real_coverage": {},
+ "cut": [
+  "DT1335088: Of the MELD components (bilirubin, INR, creatinine, with sodium in MELD-Na), creatinine tracks the onset of hepatorenal syndrome most closely, because it is the only one that measures the kidney.",
+  "DT1335077: Sudden profuse haematemesis with shock in a cirrhotic with ascites is a variceal bleed even with NSAID use or known GAVE, because GAVE bleeds slowly and chronically."
+ ],
+ "notes": "Keys overruled or reworded: (1) DT1335113 key C 'TIPS as first-line therapy' for long-term prevention of rebleeding is wrong; current guidance (Baveno VII) is EVL plus non-selective beta-blocker (option B), with pre-emptive TIPS only in high-risk patients; DocT's own explanation says B. Taught as EVL plus NSBB on G3-05 row e. (2) LB603623 key A 'Early TIPS within 24-48 hours' for an uncontrolled bleed: right option, loose wording; lead's fact-check wording used verbatim on G3-05 row a (salvage TIPS; pre-emptive TIPS within 72 h for controlled bleeds). (3) DT1335106 'TIPSS within 24 hours' (Garcia-Pagan): taught as within 72 h, ideally under 24 h (Baveno VII). (4) DT1335098 orders antibiotics after vasoactive drug; both are given at presentation, card gives drug first, antibiotic alongside. Checked by web: Baveno VII pre-emptive TIPS criteria (Child C 10-13 or B 8-9 with active bleeding, within 72 h, Child C 14+ futile, rebleed in 5 days = salvage); PoPH transplant thresholds (treat at mPAP >35, mPAP >=45 absolute contraindication, ILTS). Cross-references kept: paracentesis albumin points to G2-03, TIPS encephalopathy points to G2-05. Extra traps added from low cohort: G3-03 (TS270377, 20%) and G3-04 (DT1335098, 59%). No real NEET items in this section."
+}

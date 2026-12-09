@@ -1,0 +1,1436 @@
+[
+ {
+  "t": "SURG",
+  "real": 3,
+  "lib": 20,
+  "asks": 28,
+  "gt": 3,
+  "res": {
+   "naven": {
+    "wg": 2,
+    "r": 1
+   },
+   "ht": {
+    "rg": 1,
+    "r": 1,
+    "wg": 1
+   }
+  },
+  "wrong": [
+   "NAVEN All India Mock 3 (2026) Q16 [wg] picked C: Endoscopic sphincterotomy | key A: Bedside cholecystostomy | Acalculous cholecystitis: percutaneous cholecystostomy",
+   "NAVEN GT8 Q57 [wg] picked A: Grade II-B | key C: Grade III-B | Caustic oesophageal injury: Zargar grade 3B",
+   "HT GT8 Q57 [wg] picked A: Grade II-B | key C: Grade III-B | Caustic oesophageal injury: Zargar grade 3B"
+  ],
+  "concepts": [
+   [
+    "Acalculous cholecystitis: percutaneous cholecystostomy",
+    1
+   ],
+   [
+    "Caustic oesophageal burn: steroids and stricture",
+    1
+   ],
+   [
+    "Acute cholecystitis: HIDA scan when US inconclusive",
+    1
+   ],
+   [
+    "Small bowel obstruction: strangulation needs surgery",
+    1
+   ],
+   [
+    "Esophageal perforation: stent for contained",
+    1
+   ],
+   [
+    "Refractory gastroparesis: venting gastrostomy",
+    1
+   ],
+   [
+    "Post-Whipple haemorrhage: IR consultation",
+    1
+   ],
+   [
+    "Postoperative ileus: NG decompression and fluids",
+    1
+   ],
+   [
+    "Open abdomen: temporary closure, early fascial closure",
+    1
+   ],
+   [
+    "ICU diarrhoea: review medications, prokinetics",
+    1
+   ],
+   [
+    "Perforated peptic ulcer: pneumoperitoneum",
+    1
+   ],
+   [
+    "Caustic oesophageal injury: Zargar grade 3B",
+    1
+   ],
+   [
+    "Caustic ingestion with airway burns: intubation",
+    1
+   ],
+   [
+    "Bile peritonitis after liver biopsy",
+    1
+   ],
+   [
+    "Caustic injury: oesophageal perforation mediastinitis",
+    1
+   ],
+   [
+    "Biliary colic vs cholecystitis",
+    1
+   ],
+   [
+    "Modified multivisceral transplant: organs included",
+    1
+   ],
+   [
+    "Acalculous cholecystitis: features",
+    1
+   ],
+   [
+    "Postoperative ileus: reduction measures",
+    1
+   ],
+   [
+    "Diarrhoea: major stool anion bicarbonate",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "NUT",
+  "real": 3,
+  "lib": 20,
+  "asks": 27,
+  "gt": 5,
+  "res": {
+   "naven": {
+    "b": 1,
+    "r": 1,
+    "wg": 1,
+    "rg": 1
+   },
+   "ht": {
+    "b": 2,
+    "r": 2,
+    "rg": 1
+   }
+  },
+  "wrong": [
+   "HT GT9 Q4 [b] picked -: (no pick recorded) | key B: 6 | NUTRIC score calculation",
+   "NAVEN All India Mock 3 (2026) Q27 [b] picked -: (no pick recorded) | key B: 6 | NUTRIC score calculation",
+   "HT All India Mock 3 (2026) Q27 [b] picked -: (no pick recorded) | key B: 6 | NUTRIC score calculation",
+   "NAVEN GT7 Q59 [wg] picked C: Replace glucose with lipids | key B: Reduce glucose and fat | Overfeeding: RQ >1 reduce glucose and fat"
+  ],
+  "concepts": [
+   [
+    "NUTRIC score calculation",
+    2
+   ],
+   [
+    "ICU calorie target 25 kcal/kg",
+    1
+   ],
+   [
+    "Refeeding syndrome: hypophosphataemia",
+    1
+   ],
+   [
+    "Erythromycin: motilin agonist prokinetic",
+    1
+   ],
+   [
+    "Overfeeding: RQ >1 reduce glucose and fat",
+    1
+   ],
+   [
+    "Pancreatic insufficiency: MCT feeding",
+    1
+   ],
+   [
+    "Nitrogen balance interpretation",
+    1
+   ],
+   [
+    "Burn periop nutrition: postpyloric feeding",
+    1
+   ],
+   [
+    "ICU calorie goal 25-30 kcal/kg",
+    1
+   ],
+   [
+    "Early EN to goal in high nutrition risk",
+    1
+   ],
+   [
+    "Indirect calorimetry measures VO2 and VCO2",
+    1
+   ],
+   [
+    "EPaNIC: delay PN to day 8",
+    1
+   ],
+   [
+    "EN timing: within 24-48 h",
+    1
+   ],
+   [
+    "ICU gut dysmotility: NO/VIP suppress MMC",
+    1
+   ],
+   [
+    "Indirect calorimetry: VO2 and VCO2",
+    1
+   ],
+   [
+    "PN-associated cholestasis",
+    1
+   ],
+   [
+    "EN delayed: high-output fistula",
+    1
+   ],
+   [
+    "Indirect calorimetry: high FiO2 unreliable",
+    1
+   ],
+   [
+    "BCAA supplementation: nitrogen balance",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "CLD",
+  "real": 2,
+  "lib": 22,
+  "asks": 28,
+  "gt": 2,
+  "res": {
+   "naven": {
+    "r": 1,
+    "rg": 1
+   },
+   "ht": {
+    "r": 2
+   }
+  },
+  "wrong": [],
+  "concepts": [
+   [
+    "Child-Pugh class calculation",
+    1
+   ],
+   [
+    "Cirrhosis: impaired hepatic lactate clearance",
+    1
+   ],
+   [
+    "Cirrhosis coagulopathy: factor II low, V normal means vitamin K deficiency",
+    1
+   ],
+   [
+    "Cirrhosis: levetiracetam safest antiepileptic",
+    1
+   ],
+   [
+    "Long-term albumin: ANSWER trial survival",
+    1
+   ],
+   [
+    "Cirrhosis: platelet transfusion before endoscopy",
+    1
+   ],
+   [
+    "Cirrhosis: oxazepam preferred benzodiazepine",
+    1
+   ],
+   [
+    "Cirrhosis hyponatraemia: ODS risk with rapid correction",
+    1
+   ],
+   [
+    "TEG low MA: platelet transfusion",
+    1
+   ],
+   [
+    "Non-acute decompensation (NAD)",
+    1
+   ],
+   [
+    "Infection triggers ACLF",
+    1
+   ],
+   [
+    "Refractory ascites: LVP with albumin",
+    1
+   ],
+   [
+    "ACLF: start broad-spectrum antibiotics",
+    1
+   ],
+   [
+    "MELD 25: transplant consideration",
+    1
+   ],
+   [
+    "Decompensated HBV cirrhosis: antiviral therapy",
+    1
+   ],
+   [
+    "Alcoholic cirrhosis decompensation",
+    1
+   ],
+   [
+    "Ascites and cirrhosis: relationship",
+    1
+   ],
+   [
+    "CLD severity: PT INR best marker",
+    1
+   ],
+   [
+    "Cirrhosis: low factor II normal V suggests vitamin K deficiency",
+    1
+   ],
+   [
+    "Cirrhosis: factor VIII elevated",
+    1
+   ],
+   [
+    "Peritoneal fluid circulation: diaphragmatic pump",
+    1
+   ],
+   [
+    "Low SAAG ascites: pancreatic",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "PANC",
+  "real": 1,
+  "lib": 46,
+  "asks": 57,
+  "gt": 7,
+  "res": {
+   "naven": {
+    "rg": 2,
+    "r": 5
+   },
+   "ht": {
+    "r": 2
+   }
+  },
+  "wrong": [],
+  "concepts": [
+   [
+    "Pancreatitis: APACHE II severity",
+    2
+   ],
+   [
+    "Pancreatitis: BUN rise marks hypovolaemia",
+    1
+   ],
+   [
+    "Infected necrosis: carbapenem antibiotic",
+    1
+   ],
+   [
+    "Severe pancreatitis: early aggressive fluids",
+    1
+   ],
+   [
+    "BISAP score components",
+    1
+   ],
+   [
+    "Modified Marshall: persistent organ failure",
+    1
+   ],
+   [
+    "Hypertriglyceridaemic pancreatitis: lactescent serum",
+    1
+   ],
+   [
+    "Severe pancreatitis: enteral nutrition despite ileus",
+    1
+   ],
+   [
+    "Pancreatitis MODS: hepatic and coagulation failure predicts mortality",
+    1
+   ],
+   [
+    "Severe pancreatitis: enteral nutrition preferred",
+    1
+   ],
+   [
+    "Pancreatitis: Atlanta severe persistent organ failure",
+    1
+   ],
+   [
+    "Pancreatitis: lipase >3x, no imaging needed",
+    1
+   ],
+   [
+    "BISAP components",
+    1
+   ],
+   [
+    "Pancreatitis: CECT after 72 h for necrosis",
+    1
+   ],
+   [
+    "Chronic pancreatitis: exocrine insufficiency test",
+    1
+   ],
+   [
+    "PANTER trial: step-up approach",
+    1
+   ],
+   [
+    "Hereditary pancreatitis: PRSS1",
+    1
+   ],
+   [
+    "Sentinel loop sign in pancreatitis",
+    1
+   ],
+   [
+    "Idiopathic recurrent pancreatitis: MRCP",
+    1
+   ],
+   [
+    "Disconnected pancreatic duct: pancreatectomy",
+    1
+   ],
+   [
+    "TENSION trial: endoscopic step-up",
+    1
+   ],
+   [
+    "Chronic pancreatitis: EUS most sensitive",
+    1
+   ],
+   [
+    "Chronic pancreatitis: intractable pain surgery",
+    1
+   ],
+   [
+    "Autoimmune pancreatitis: steroid trial",
+    1
+   ],
+   [
+    "Recurrent acute pancreatitis to chronic pancreatitis",
+    1
+   ],
+   [
+    "Pancreatic necrosis on CECT",
+    1
+   ],
+   [
+    "Chronic pancreatitis: ductal stricture ERCP stenting",
+    1
+   ],
+   [
+    "Pancreatic pseudocyst diagnosis",
+    1
+   ],
+   [
+    "CT severity index scoring",
+    1
+   ],
+   [
+    "Pancreatic duct disruption: stenting",
+    1
+   ],
+   [
+    "Severe pancreatitis: fluid-refractory shock monitoring",
+    1
+   ],
+   [
+    "Acute pancreatitis diagnosis on CT",
+    1
+   ],
+   [
+    "Severe acute pancreatitis: encephalopathy",
+    1
+   ],
+   [
+    "Severe pancreatitis: early enteral nutrition",
+    1
+   ],
+   [
+    "Recurrent idiopathic pancreatitis: EUS",
+    1
+   ],
+   [
+    "Acute pancreatitis: causes",
+    1
+   ],
+   [
+    "Pancreatitis: early fluid Ringer lactate",
+    1
+   ],
+   [
+    "Atlanta: severe pancreatitis persistent organ failure",
+    1
+   ],
+   [
+    "BISAP 4: high mortality risk",
+    1
+   ],
+   [
+    "Necrotizing pancreatitis: nasojejunal feeding CCK mechanism",
+    1
+   ],
+   [
+    "Lexipafant: PAF antagonist trial",
+    1
+   ],
+   [
+    "Pancreatitis: Grey Turner sign",
+    1
+   ],
+   [
+    "Acute pancreatitis: lipase best marker",
+    1
+   ],
+   [
+    "Recurrent pancreatitis: CFTR nonclassical CF",
+    1
+   ],
+   [
+    "Pancreatitis with hypotension: central line, fluids",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "HE",
+  "real": 1,
+  "lib": 23,
+  "asks": 33,
+  "gt": 3,
+  "res": {
+   "naven": {
+    "w": 1,
+    "r": 2
+   },
+   "ht": {
+    "r": 2
+   }
+  },
+  "wrong": [
+   "NAVEN All India Mock 3 (2026) Q45 [w] picked C: Wernicke encephalopathy | key A: Hyperammonemic encephalopathy | Hyperammonaemic encephalopathy: triphasic waves"
+  ],
+  "concepts": [
+   [
+    "HE: lactulose first",
+    2
+   ],
+   [
+    "HE improvement: clinical resolution not ammonia",
+    1
+   ],
+   [
+    "HE: lactulose first-line",
+    1
+   ],
+   [
+    "Hyperammonaemic encephalopathy: triphasic waves",
+    1
+   ],
+   [
+    "HE precipitants: GI bleed",
+    1
+   ],
+   [
+    "West Haven grade 2",
+    1
+   ],
+   [
+    "HE precipitant: hyponatraemia/diuretics",
+    1
+   ],
+   [
+    "HE: ammonia crosses BBB, astrocyte injury",
+    1
+   ],
+   [
+    "HE: zinc deficiency, urea cycle",
+    1
+   ],
+   [
+    "HE: neomycin nephrotoxicity ototoxicity",
+    1
+   ],
+   [
+    "Rifaximin prevents recurrent HE (Bass 2010)",
+    1
+   ],
+   [
+    "HE: triphasic waves on EEG",
+    1
+   ],
+   [
+    "HE: non-focal neurological exam",
+    1
+   ],
+   [
+    "HE: portosystemic shunting mechanism",
+    1
+   ],
+   [
+    "HE precipitants in cirrhosis: diuretics, hyponatraemia",
+    1
+   ],
+   [
+    "West Haven stage 2",
+    1
+   ],
+   [
+    "West Haven stage 3",
+    1
+   ],
+   [
+    "HE management: fluid restriction not indicated",
+    1
+   ],
+   [
+    "TIPS increases HE risk",
+    1
+   ],
+   [
+    "HE: manganese globus pallidus T1",
+    1
+   ],
+   [
+    "West Haven grade 2: asterixis, disorientation",
+    1
+   ],
+   [
+    "HE: ammonia to glutamine in astrocytes",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "ACS",
+  "real": 1,
+  "lib": 20,
+  "asks": 26,
+  "gt": 1,
+  "res": {
+   "naven": {
+    "r": 1
+   },
+   "ht": {}
+  },
+  "wrong": [],
+  "concepts": [
+   [
+    "ACS: decompressive laparotomy",
+    2
+   ],
+   [
+    "IAH: percutaneous catheter drainage",
+    2
+   ],
+   [
+    "IAH definition: IAP >=12 mmHg",
+    1
+   ],
+   [
+    "ACS: raised IAP causes oliguria",
+    1
+   ],
+   [
+    "ACS: raised gastric PrCO2 means gut ischaemia",
+    1
+   ],
+   [
+    "ACS: IAP with new organ dysfunction",
+    1
+   ],
+   [
+    "Burn resuscitation: abdominal compartment syndrome",
+    1
+   ],
+   [
+    "ACS: WSACS definition",
+    1
+   ],
+   [
+    "ACS: bladder pressure >20 with organ failure, decompress",
+    1
+   ],
+   [
+    "ACS: IAP >20 with organ dysfunction",
+    1
+   ],
+   [
+    "IAH: measure bladder pressure",
+    1
+   ],
+   [
+    "APP <60 mmHg compromised",
+    1
+   ],
+   [
+    "IAH: neuromuscular blockade",
+    1
+   ],
+   [
+    "IAH: reduce PEEP, ventilator management",
+    1
+   ],
+   [
+    "Bladder pressure: measure at end-expiration",
+    1
+   ],
+   [
+    "Raised IAP: physiological effects",
+    1
+   ],
+   [
+    "IAH: IAP >12 mmHg",
+    1
+   ],
+   [
+    "ACS: rising PrCO2 indicates gut ischaemia",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "ALF",
+  "real": 0,
+  "lib": 25,
+  "asks": 43,
+  "gt": 4,
+  "res": {
+   "naven": {
+    "rg": 1,
+    "r": 1
+   },
+   "ht": {
+    "r": 2,
+    "rg": 1
+   }
+  },
+  "wrong": [],
+  "concepts": [
+   [
+    "ALF: isoniazid idiosyncratic DILI",
+    2
+   ],
+   [
+    "Hyperacute ALF: pattern",
+    2
+   ],
+   [
+    "ALF paracetamol: N-acetylcysteine",
+    1
+   ],
+   [
+    "King's College: paracetamol INR >6.5",
+    1
+   ],
+   [
+    "King's College criteria: non-paracetamol",
+    1
+   ],
+   [
+    "NAC in late paracetamol ALF: microcirculation",
+    1
+   ],
+   [
+    "ALF paracetamol: cerebral oedema stage",
+    1
+   ],
+   [
+    "King's College: paracetamol criteria",
+    1
+   ],
+   [
+    "King's College: paracetamol pH <7.3",
+    1
+   ],
+   [
+    "ALF: O'Grady hyperacute etiology",
+    1
+   ],
+   [
+    "ALF: empiric NAC when cause unknown",
+    1
+   ],
+   [
+    "ALF: autoimmune hepatitis antibodies",
+    1
+   ],
+   [
+    "ALF cause: Amanita amatoxin",
+    1
+   ],
+   [
+    "ALF cause: HBV reactivation",
+    1
+   ],
+   [
+    "King's College Criteria",
+    1
+   ],
+   [
+    "Autoimmune ALF: steroid non-response, transplant",
+    1
+   ],
+   [
+    "ALF: diagnosis",
+    1
+   ],
+   [
+    "King's College: arterial pH <7.3 paracetamol",
+    1
+   ],
+   [
+    "ALF CRRT: monitor phosphate",
+    1
+   ],
+   [
+    "ALF intubation: avoid hypoventilation, ICP",
+    1
+   ],
+   [
+    "Paracetamol ALF: lactic acidosis",
+    1
+   ],
+   [
+    "King's College: paracetamol ALF emergency transplant",
+    1
+   ],
+   [
+    "Paracetamol ALF: MELD for risk",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "VAR",
+  "real": 0,
+  "lib": 21,
+  "asks": 35,
+  "gt": 5,
+  "res": {
+   "naven": {
+    "w": 1,
+    "r": 2
+   },
+   "ht": {
+    "r": 4
+   }
+  },
+  "wrong": [
+   "NAVEN All India Mock 3 (2026) Q6 [w] picked B: Start high-dose PPIs | key A: Early TIPS within 24–48 hours | Variceal bleed: rescue TIPS if refractory"
+  ],
+  "concepts": [
+   [
+    "Variceal bleed: restrictive transfusion",
+    2
+   ],
+   [
+    "TIPS: hepatic encephalopathy complication",
+    2
+   ],
+   [
+    "Variceal bleed: restrictive transfusion Hgb <7",
+    2
+   ],
+   [
+    "Variceal bleed: pre-emptive TIPS",
+    2
+   ],
+   [
+    "Variceal bleed: intubate for altered sensorium",
+    1
+   ],
+   [
+    "Variceal bleed: endoscopic band ligation first-line",
+    1
+   ],
+   [
+    "Variceal bleed: rescue TIPS if refractory",
+    1
+   ],
+   [
+    "Variceal bleed: balloon tamponade after failed banding",
+    1
+   ],
+   [
+    "Variceal secondary prophylaxis: NSBB when banding unsuitable",
+    1
+   ],
+   [
+    "Balloon tamponade: tracheal misplacement complication",
+    1
+   ],
+   [
+    "Variceal bleed with encephalopathy: prophylactic intubation",
+    1
+   ],
+   [
+    "Variceal bleed: octreotide",
+    1
+   ],
+   [
+    "Variceal bleed: diagnosis",
+    1
+   ],
+   [
+    "Variceal bleed: avoid over-transfusion",
+    1
+   ],
+   [
+    "Variceal bleed: balloon tamponade for refractory bleeding",
+    1
+   ],
+   [
+    "Variceal bleed: octreotide before endoscopy",
+    1
+   ],
+   [
+    "Variceal bleed: endoscopic variceal ligation",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "HRS",
+  "real": 0,
+  "lib": 12,
+  "asks": 26,
+  "gt": 3,
+  "res": {
+   "naven": {
+    "r": 1,
+    "w": 1
+   },
+   "ht": {
+    "r": 2,
+    "w": 1
+   }
+  },
+  "wrong": [
+   "NAVEN All India Mock 3 (2026) Q4 [w] picked C: No parenchymal kidney disease | key B: Serum creatinine improves with albumin | HRS-AKI diagnostic criteria",
+   "HT All India Mock 3 (2026) Q4 [w] picked C: No parenchymal kidney disease | key B: Serum creatinine improves with albumin | HRS-AKI diagnostic criteria"
+  ],
+  "concepts": [
+   [
+    "HRS-AKI: terlipressin after albumin failure",
+    1
+   ],
+   [
+    "HRS-AKI diagnostic criteria",
+    1
+   ],
+   [
+    "HRS-AKI: ICA classification, no stage 2 requirement",
+    1
+   ],
+   [
+    "HRS-AKI: criteria, no response to albumin",
+    1
+   ],
+   [
+    "CONFIRM trial: terlipressin respiratory failure",
+    1
+   ],
+   [
+    "HRS: non-response to vasoconstrictors predicts poor prognosis",
+    1
+   ],
+   [
+    "HRS: splanchnic vasodilation, renal vasoconstriction",
+    1
+   ],
+   [
+    "MELD: creatinine predicts HRS",
+    1
+   ],
+   [
+    "HRS: high renal resistive index",
+    1
+   ],
+   [
+    "AKI in cirrhosis: first step remove risk factors",
+    1
+   ],
+   [
+    "HRS: albumin plus terlipressin",
+    1
+   ],
+   [
+    "HRS-AKI: pathogenic mechanisms",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "UGIB",
+  "real": 0,
+  "lib": 16,
+  "asks": 22,
+  "gt": 1,
+  "res": {
+   "naven": {
+    "r": 1
+   },
+   "ht": {}
+  },
+  "wrong": [],
+  "concepts": [
+   [
+    "Warfarin GI bleed: PCC reversal",
+    2
+   ],
+   [
+    "UGIB: disproportionate BUN rise",
+    1
+   ],
+   [
+    "Peptic ulcer bleed: intragastric pH >6",
+    1
+   ],
+   [
+    "TRIGGER trial: transfusion threshold",
+    1
+   ],
+   [
+    "Forrest IIb adherent clot: endoscopic clot removal",
+    1
+   ],
+   [
+    "UGIB: restrictive transfusion Hb 7",
+    1
+   ],
+   [
+    "UGIB on DAPT after recent stent: continue",
+    1
+   ],
+   [
+    "UGIB: platelet transfusion threshold 50,000",
+    1
+   ],
+   [
+    "Massive hematemesis: first priority IV access",
+    1
+   ],
+   [
+    "UGIB: IV PPI raises gastric pH",
+    1
+   ],
+   [
+    "Forrest IIA: visible vessel, high risk",
+    1
+   ],
+   [
+    "UGIB: AIMS65 predicts mortality",
+    1
+   ],
+   [
+    "UGIB: pre-endoscopy IV PPI",
+    1
+   ],
+   [
+    "Dieulafoy lesion: pulsatile arterial vessel",
+    1
+   ],
+   [
+    "GAVE: antral stripes in cirrhosis",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "LGIB",
+  "real": 0,
+  "lib": 13,
+  "asks": 21,
+  "gt": 5,
+  "res": {
+   "naven": {
+    "r": 2,
+    "rg": 3
+   },
+   "ht": {
+    "rg": 1,
+    "r": 2,
+    "w": 1
+   }
+  },
+  "wrong": [
+   "HT GT7 Q56 [w] picked D: Capsule endoscopy | key A: Radionuclide scan | LGIB: tagged RBC scan for slow bleed"
+  ],
+  "concepts": [
+   [
+    "Obscure GI bleed: capsule endoscopy",
+    2
+   ],
+   [
+    "Tagged RBC scan: minimum bleed rate",
+    1
+   ],
+   [
+    "Small bowel angiodysplasia: recurrent maroon stools",
+    1
+   ],
+   [
+    "LGIB: tagged RBC scan for slow bleed",
+    1
+   ],
+   [
+    "Diverticular bleed: endoscopic clipping",
+    1
+   ],
+   [
+    "Small bowel angiodysplasia: somatostatin analogue",
+    1
+   ],
+   [
+    "Unstable GI bleed: mesenteric angiography",
+    1
+   ],
+   [
+    "Unstable hematochezia: angiographic embolization",
+    1
+   ],
+   [
+    "CTA extravasation: angiographic embolization",
+    1
+   ],
+   [
+    "Radiation proctitis: endoscopic appearance",
+    1
+   ],
+   [
+    "Diverticular bleed: CT angiography next",
+    1
+   ],
+   [
+    "Localised vascular ectasia: segmental resection",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "HPS",
+  "real": 0,
+  "lib": 9,
+  "asks": 18,
+  "gt": 4,
+  "res": {
+   "naven": {
+    "rg": 1,
+    "w": 1,
+    "r": 1
+   },
+   "ht": {
+    "w": 1,
+    "wg": 1
+   }
+  },
+  "wrong": [
+   "HT All India Mock 3 (2026) Q8 [w] picked A: Orthodeoxia | key B: Platypnea | HPS: platypnoea-orthodeoxia",
+   "HT GT9 Q121 [wg] picked -: (no pick recorded) | key B: 60-80 mmHg | HPS severity by PaO2",
+   "NAVEN All India Mock 2 (2026) Q100 [w] picked A: Intrapulmonary vascular dilatation | key D: Pulmonary arterial remodelling | PoPH: pulmonary vascular remodelling"
+  ],
+  "concepts": [
+   [
+    "HPS: platypnoea-orthodeoxia",
+    2
+   ],
+   [
+    "HPS: intrapulmonary shunt hypoxaemia",
+    1
+   ],
+   [
+    "HPS severity by PaO2",
+    1
+   ],
+   [
+    "PoPH vs HPS: PA pressure on RHC",
+    1
+   ],
+   [
+    "HPS: delayed contrast in left atrium on echo",
+    1
+   ],
+   [
+    "PoPH: pulmonary vascular remodelling",
+    1
+   ],
+   [
+    "HPS: intrapulmonary vasodilation",
+    1
+   ],
+   [
+    "HPS: platypnoea-orthodeoxia diagnosis",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "LTX",
+  "real": 0,
+  "lib": 8,
+  "asks": 13,
+  "gt": 1,
+  "res": {
+   "naven": {
+    "r": 1
+   },
+   "ht": {}
+  },
+  "wrong": [],
+  "concepts": [
+   [
+    "Budd-Chiari: myeloproliferative disorder ALF",
+    1
+   ],
+   [
+    "Liver transplant vasoplegia: angiotensin II",
+    1
+   ],
+   [
+    "Post-transplant encephalopathy: tacrolimus toxicity",
+    1
+   ],
+   [
+    "Liver transplant: sirolimus for CNI nephrotoxicity",
+    1
+   ],
+   [
+    "Hepatic SOS/VOD: defibrotide",
+    1
+   ],
+   [
+    "Hepatic artery thrombosis post-transplant",
+    1
+   ],
+   [
+    "Zieve syndrome: supportive therapy",
+    1
+   ],
+   [
+    "Isolated unconjugated hyperbilirubinaemia causes",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "COL",
+  "real": 0,
+  "lib": 7,
+  "asks": 13,
+  "gt": 2,
+  "res": {
+   "naven": {
+    "b": 1,
+    "w": 1
+   },
+   "ht": {
+    "wg": 1
+   }
+  },
+  "wrong": [
+   "NAVEN GT7 Q53 [b] picked -: (no pick recorded) | key B: Extensive friable ulceration | Toxic megacolon: extensive ulceration endoscopy",
+   "HT GT7 Q53 [wg] picked A: Superficial aphthous ulcers | key B: Extensive friable ulceration | Toxic megacolon: extensive ulceration endoscopy",
+   "NAVEN All India Mock 2 (2026) Q66 [w] picked C: Bloody diarrhea persists | key A: Transverse colon >12 cm | Fulminant UC: absolute indication for surgery"
+  ],
+  "concepts": [
+   [
+    "Ogilvie: cecal dilatation without obstruction",
+    1
+   ],
+   [
+    "Toxic megacolon: extensive ulceration endoscopy",
+    1
+   ],
+   [
+    "Ogilvie: neostigmine parasympathetic mechanism",
+    1
+   ],
+   [
+    "Ogilvie: cecal diameter >12 cm perforation risk",
+    1
+   ],
+   [
+    "Fulminant UC: absolute indication for surgery",
+    1
+   ],
+   [
+    "Toxic megacolon in UC: perforation mortality",
+    1
+   ],
+   [
+    "Severe colitis: pneumatosis intestinalis on imaging",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "MES",
+  "real": 0,
+  "lib": 7,
+  "asks": 12,
+  "gt": 0,
+  "res": {
+   "naven": {},
+   "ht": {}
+  },
+  "wrong": [],
+  "concepts": [
+   [
+    "Mesenteric ischaemia: CT angiography",
+    1
+   ],
+   [
+    "Portal venous gas in AMI: high mortality",
+    1
+   ],
+   [
+    "Acute mesenteric ischaemia: pain out of proportion",
+    1
+   ],
+   [
+    "NOMI risk factors",
+    1
+   ],
+   [
+    "Ischaemic colitis: conservative management",
+    1
+   ],
+   [
+    "NOMI in septic shock on vasopressors",
+    1
+   ],
+   [
+    "Ischaemic colitis: splenic flexure ulcers",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "SBP",
+  "real": 0,
+  "lib": 10,
+  "asks": 11,
+  "gt": 1,
+  "res": {
+   "naven": {
+    "r": 1
+   },
+   "ht": {}
+  },
+  "wrong": [],
+  "concepts": [
+   [
+    "SBP: ascitic PMN >250",
+    3
+   ],
+   [
+    "SBP: ceftriaxone empirical treatment",
+    1
+   ],
+   [
+    "SBP: albumin 1.5 g/kg",
+    1
+   ],
+   [
+    "SBP: shock in cirrhotic with ascites",
+    1
+   ],
+   [
+    "SBP: cefotaxime",
+    1
+   ],
+   [
+    "SBP: diagnosis",
+    1
+   ],
+   [
+    "SBP: empirical cefotaxime",
+    1
+   ],
+   [
+    "SBP: E. coli commonest organism",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "ERCP",
+  "real": 0,
+  "lib": 4,
+  "asks": 6,
+  "gt": 2,
+  "res": {
+   "naven": {
+    "r": 1,
+    "w": 1
+   },
+   "ht": {}
+  },
+  "wrong": [
+   "NAVEN All India Mock 2 (2026) Q9 [w] picked B: Monoclonal anti-TNF-alpha antibodies | key D: Non-steroidal anti-inflammatory drugs | Post-ERCP pancreatitis: rectal NSAID"
+  ],
+  "concepts": [
+   [
+    "Post-ERCP pancreatitis diagnosis",
+    1
+   ],
+   [
+    "Post-ERCP pancreatitis: prophylaxis",
+    1
+   ],
+   [
+    "Post-ERCP pancreatitis: mechanism",
+    1
+   ],
+   [
+    "Post-ERCP pancreatitis: rectal NSAID",
+    1
+   ]
+  ]
+ },
+ {
+  "t": "SUP",
+  "real": 0,
+  "lib": 2,
+  "asks": 4,
+  "gt": 0,
+  "res": {
+   "naven": {},
+   "ht": {}
+  },
+  "wrong": [],
+  "concepts": [
+   [
+    "SUP: PPI pneumonia risk",
+    1
+   ],
+   [
+    "SUP in spinal cord injury: high-dose steroids",
+    1
+   ]
+  ]
+ }
+]

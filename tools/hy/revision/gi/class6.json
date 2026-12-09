@@ -1,0 +1,458 @@
+{
+"c0557": {
+"in": true,
+"topic": "SBP",
+"concept": "SBP: shock in cirrhotic with ascites",
+"shape": "diagnose"
+},
+"c0560": {
+"in": true,
+"topic": "ACS",
+"concept": "ACS: IAP >20 with organ dysfunction",
+"shape": "diagnose"
+},
+"c0561": {
+"in": true,
+"topic": "ACS",
+"concept": "IAH: measure bladder pressure",
+"shape": "next-step"
+},
+"c0562": {
+"in": true,
+"topic": "ACS",
+"concept": "APP <60 mmHg compromised",
+"shape": "numbers"
+},
+"c0563": {
+"in": true,
+"topic": "ACS",
+"concept": "IAH: neuromuscular blockade",
+"shape": "next-step"
+},
+"c0564": {
+"in": true,
+"topic": "ACS",
+"concept": "IAH: percutaneous catheter drainage",
+"shape": "fact"
+},
+"c0565": {
+"in": true,
+"topic": "ACS",
+"concept": "IAH: reduce PEEP, ventilator management",
+"shape": "next-step"
+},
+"c0566": {
+"in": true,
+"topic": "ACS",
+"concept": "ACS: decompressive laparotomy",
+"shape": "next-step"
+},
+"c0567": {
+"in": true,
+"topic": "ACS",
+"concept": "Bladder pressure: measure at end-expiration",
+"shape": "fact"
+},
+"c0568": {
+"in": true,
+"topic": "ACS",
+"concept": "IAH: percutaneous catheter drainage",
+"shape": "next-step"
+},
+"c0569": {
+"in": true,
+"topic": "SURG",
+"concept": "Caustic ingestion with airway burns: intubation",
+"shape": "next-step"
+},
+"c0570": {
+"in": true,
+"topic": "ERCP",
+"concept": "Post-ERCP pancreatitis: prophylaxis",
+"shape": "fact"
+},
+"c0573": {
+"in": true,
+"topic": "COL",
+"concept": "Fulminant UC: absolute indication for surgery",
+"shape": "fact"
+},
+"c0575": {
+"in": true,
+"topic": "PANC",
+"concept": "Recurrent idiopathic pancreatitis: EUS",
+"shape": "next-step"
+},
+"c0583": {
+"in": true,
+"topic": "LTX",
+"concept": "Hepatic artery thrombosis post-transplant",
+"shape": "diagnose"
+},
+"c0584": {
+"in": true,
+"topic": "HPS",
+"concept": "PoPH: pulmonary vascular remodelling",
+"shape": "mechanism"
+},
+"c0585": {
+"in": true,
+"topic": "HPS",
+"concept": "HPS: intrapulmonary vasodilation",
+"shape": "mechanism"
+},
+"c0600": {
+"in": true,
+"topic": "UGIB",
+"concept": "TRIGGER trial: transfusion threshold",
+"shape": "trial"
+},
+"c0602": {
+"in": true,
+"topic": "SBP",
+"concept": "SBP: cefotaxime",
+"shape": "next-step"
+},
+"c0609": {
+"in": true,
+"topic": "SURG",
+"concept": "Bile peritonitis after liver biopsy",
+"shape": "diagnose"
+},
+"c0610": {
+"in": true,
+"topic": "HE",
+"concept": "HE: lactulose first",
+"shape": "next-step"
+},
+"c0612": {
+"in": true,
+"topic": "SURG",
+"concept": "Caustic injury: oesophageal perforation mediastinitis",
+"shape": "diagnose"
+},
+"c0618": {
+"in": true,
+"topic": "SURG",
+"concept": "Biliary colic vs cholecystitis",
+"shape": "diagnose"
+},
+"c0644": {
+"in": true,
+"topic": "HE",
+"concept": "West Haven stage 3",
+"shape": "fact"
+},
+"c0645": {
+"in": true,
+"topic": "NUT",
+"concept": "PN-associated cholestasis",
+"shape": "diagnose"
+},
+"c0649": {
+"in": true,
+"topic": "NUT",
+"concept": "EN delayed: high-output fistula",
+"shape": "fact"
+},
+"c0651": {
+"in": true,
+"topic": "CLD",
+"concept": "ACLF: start broad-spectrum antibiotics",
+"shape": "next-step"
+},
+"c0652": {
+"in": true,
+"topic": "HRS",
+"concept": "HRS: albumin plus terlipressin",
+"shape": "next-step"
+},
+"c0653": {
+"in": true,
+"topic": "ALF",
+"concept": "King's College Criteria",
+"shape": "fact"
+},
+"c0654": {
+"in": true,
+"topic": "HE",
+"concept": "HE management: fluid restriction not indicated",
+"shape": "except"
+},
+"c0655": {
+"in": true,
+"topic": "ALF",
+"concept": "Autoimmune ALF: steroid non-response, transplant",
+"shape": "next-step"
+},
+"c0656": {
+"in": true,
+"topic": "HE",
+"concept": "HE: lactulose first",
+"shape": "next-step"
+},
+"c0657": {
+"in": true,
+"topic": "VAR",
+"concept": "Variceal bleed: octreotide",
+"shape": "next-step"
+},
+"c0658": {
+"in": true,
+"topic": "CLD",
+"concept": "MELD 25: transplant consideration",
+"shape": "fact"
+},
+"c0659": {
+"in": true,
+"topic": "CLD",
+"concept": "Decompensated HBV cirrhosis: antiviral therapy",
+"shape": "next-step"
+},
+"c0660": {
+"in": true,
+"topic": "ALF",
+"concept": "ALF: diagnosis",
+"shape": "diagnose"
+},
+"c0661": {
+"in": true,
+"topic": "CLD",
+"concept": "Alcoholic cirrhosis decompensation",
+"shape": "diagnose"
+},
+"c0662": {
+"in": true,
+"topic": "VAR",
+"concept": "Variceal bleed: diagnosis",
+"shape": "diagnose"
+},
+"c0663": {
+"in": true,
+"topic": "SBP",
+"concept": "SBP: diagnosis",
+"shape": "diagnose"
+},
+"c0664": {
+"in": true,
+"topic": "HE",
+"concept": "TIPS increases HE risk",
+"shape": "fact"
+},
+"c0665": {
+"in": true,
+"topic": "HE",
+"concept": "HE: manganese globus pallidus T1",
+"shape": "fact"
+},
+"c0555": {
+"in": false
+},
+"c0556": {
+"in": false
+},
+"c0558": {
+"in": false
+},
+"c0559": {
+"in": false
+},
+"c0571": {
+"in": false
+},
+"c0572": {
+"in": false
+},
+"c0574": {
+"in": false
+},
+"c0576": {
+"in": false
+},
+"c0577": {
+"in": false
+},
+"c0578": {
+"in": false
+},
+"c0579": {
+"in": false
+},
+"c0580": {
+"in": false
+},
+"c0581": {
+"in": false
+},
+"c0582": {
+"in": false
+},
+"c0586": {
+"in": false
+},
+"c0587": {
+"in": false
+},
+"c0588": {
+"in": false
+},
+"c0589": {
+"in": false
+},
+"c0590": {
+"in": false
+},
+"c0591": {
+"in": false
+},
+"c0592": {
+"in": false
+},
+"c0593": {
+"in": false
+},
+"c0594": {
+"in": false
+},
+"c0595": {
+"in": false
+},
+"c0596": {
+"in": false
+},
+"c0597": {
+"in": false
+},
+"c0598": {
+"in": false
+},
+"c0599": {
+"in": false
+},
+"c0601": {
+"in": false
+},
+"c0603": {
+"in": false
+},
+"c0604": {
+"in": false
+},
+"c0605": {
+"in": false
+},
+"c0606": {
+"in": false
+},
+"c0607": {
+"in": false
+},
+"c0608": {
+"in": false
+},
+"c0611": {
+"in": false
+},
+"c0613": {
+"in": false
+},
+"c0614": {
+"in": false
+},
+"c0615": {
+"in": false
+},
+"c0616": {
+"in": false
+},
+"c0617": {
+"in": false
+},
+"c0619": {
+"in": false
+},
+"c0620": {
+"in": false
+},
+"c0621": {
+"in": false
+},
+"c0622": {
+"in": false
+},
+"c0623": {
+"in": false
+},
+"c0624": {
+"in": false
+},
+"c0625": {
+"in": false
+},
+"c0626": {
+"in": false
+},
+"c0627": {
+"in": false
+},
+"c0628": {
+"in": false
+},
+"c0629": {
+"in": false
+},
+"c0630": {
+"in": false
+},
+"c0631": {
+"in": false
+},
+"c0632": {
+"in": false
+},
+"c0633": {
+"in": false
+},
+"c0634": {
+"in": false
+},
+"c0635": {
+"in": false
+},
+"c0636": {
+"in": false
+},
+"c0637": {
+"in": false
+},
+"c0638": {
+"in": false
+},
+"c0639": {
+"in": false
+},
+"c0640": {
+"in": false
+},
+"c0641": {
+"in": false
+},
+"c0642": {
+"in": false
+},
+"c0643": {
+"in": false
+},
+"c0646": {
+"in": false
+},
+"c0647": {
+"in": false
+},
+"c0648": {
+"in": false
+},
+"c0650": {
+"in": false
+}
+}

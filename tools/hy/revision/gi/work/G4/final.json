@@ -1,0 +1,236 @@
+{
+ "section": {
+  "code": "G4",
+  "title": "The pancreas",
+  "short": "Pancreas",
+  "foundation": "Acute pancreatitis is the pancreas digesting itself and leaking inflammation into the whole body. Severity is decided by how long organs fail, so the first week is supportive care done gently, and necrosis is handled late and by the least invasive step that works.",
+  "why_here": "The real paper asked for lipase as the marker; the library tests Atlanta grading, the scores, fluids and feeding, and the step-up trials.\nNaven lost the post-ERCP drug question (picked anti-TNF) and guessed lactescent serum and feeding through ileus.",
+  "inside": [
+   "Diagnosing acute pancreatitis",
+   "Grading its severity",
+   "Fluids, feeding and antibiotics in the first week",
+   "Necrosis, infection and the step-up approach",
+   "Post-ERCP pancreatitis and cholangitis"
+  ],
+  "facts_line": "1 real NEET item · 50 library questions · 3 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Acute pancreatitis: diagnosis and severity",
+   "cards": [
+    {
+     "id": "G4-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Diagnosing acute pancreatitis",
+     "count": 5,
+     "anchor": "Diagnosis is two of three proofs that the pancreas is digesting itself (the pain, the leaked enzyme, the picture), and the picture is only worth taking when the first two disagree or when necrosis has had 72 hours to show.",
+     "q": "How is acute pancreatitis diagnosed, and what causes it?\na The criteria and how many are needed\nb The best enzyme marker\nc When imaging is needed, and which\nd The main causes (4)\ne The bedside and X-ray signs",
+     "a": "a The diagnosis needs **2 of 3** criteria: typical epigastric pain radiating to the back, lipase or amylase above **3 times** the upper limit of normal, and typical imaging. The pain often eases on leaning forward.\nb **Serum lipase is the marker for acute pancreatitis (real NEET 2024).** It is more specific than amylase and stays raised for longer.\nc When pain and enzymes already meet two criteria, no CT is needed to make the diagnosis. When asked for the next step **in diagnosis**, pick **no further imaging**. The ultrasound that guidance gives every patient looks for the **cause** (gallstones), not the diagnosis, so it is the answer only when the cause is the question. Contrast-enhanced CT is kept for an unclear diagnosis, or for necrosis and collections after **72 hours**.\nd The main causes are:\n- gallstones, the commonest\n- alcohol\n- triglycerides above **1,000 mg/dL**, with milky (lactescent) serum\n- ERCP (endoscopic retrograde cholangiopancreatography)\nHypercalcaemia and some drugs also cause it; hyperthyroidism does not.\ne Grey Turner sign is bluish discolouration of the **flanks**, and Cullen sign is the same around the umbilicus; both mark retroperitoneal bleeding in severe disease. A sentinel loop on X-ray is a dilated jejunal loop in the left upper quadrant from local ileus.",
+     "why": "Lipase beats amylase because it comes almost only from the pancreas and is cleared more slowly, so it stays high after amylase has returned to normal.",
+     "trap": {
+      "text": "With typical pain and lipase 5 times normal, ordering a contrast CT feels thorough, but the diagnosis is already made; no CT is needed at this point.",
+      "from": "DocT Pancreatitis module (DT1335118) · only 41% of the cohort correct"
+     },
+     "plus": false
+    },
+    {
+     "id": "G4-02",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Grading its severity",
+     "count": 7,
+     "anchor": "Severity is decided by whether organs fail and for how long, so every score either counts failing organs early (Marshall, BISAP, APACHE II, BUN) or needs time before it can be read (Ranson at 48 hours, CT for necrosis after 72 hours).",
+     "q": "How is the severity of acute pancreatitis graded and predicted?\na The revised Atlanta grades\nb The organ-failure score\nc The five-item bedside score\nd The 48-hour score\ne The general ICU score\nf The CT score\ng The single lab sign of volume loss",
+     "a": {
+      "cols": [
+       "",
+       "What it uses",
+       "Severe or high risk",
+       "Note"
+      ],
+      "same": "Each one predicts or defines severe disease, and severe means organ failure that lasts beyond 48 hours.",
+      "rows": [
+       [
+        "a Revised Atlanta",
+        "Organ failure and complications",
+        "Severe: organ failure over **48 h**",
+        "Mild: none. Moderately severe: organ failure under 48 h, or a local or systemic complication"
+       ],
+       [
+        "b Modified Marshall",
+        "Lungs, kidney, circulation, 0-4 each",
+        "**2** or more in any one system",
+        "PaO2/FiO2 300 or less, creatinine 1.9 mg/dL or more, SBP under 90 despite fluid"
+       ],
+       [
+        "c BISAP",
+        "BUN over 25, confusion, SIRS, age over 60, pleural effusion",
+        "**3** or more: high death risk",
+        "No CRP, calcium, LDH or haematocrit"
+       ],
+       [
+        "d Ranson",
+        "11 signs, admission and 48 h",
+        "**3** or more",
+        "Needs 48 h"
+       ],
+       [
+        "e APACHE II",
+        "Physiology, age, chronic health",
+        "**8** or more",
+        "18 or 25 means severe, high death risk"
+       ],
+       [
+        "f CT severity index",
+        "Inflammation 0-4 plus necrosis 0, 2, 4, 6",
+        "**7-10** of 10",
+        "CT after 72 h"
+       ],
+       [
+        "g BUN",
+        "Urea trend",
+        "Rising in first 24-48 h",
+        "Marks volume loss and higher death"
+       ]
+      ]
+     },
+     "why": "A rising BUN in pancreatitis is prerenal: fluid leaks into the retroperitoneum and capillaries, so a urea that climbs despite fluids marks ongoing loss and predicts death.",
+     "trap": null,
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Treatment, necrosis and ERCP",
+   "cards": [
+    {
+     "id": "G4-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Fluids, feeding and antibiotics in the first week",
+     "count": 5,
+     "anchor": "The first week is about supporting the patient without feeding the fire: enough fluid but not a flood, food into the gut early, and no antibiotics until infection is real.",
+     "q": "How are fluids, feeding and antibiotics handled in the first week of acute pancreatitis?\na The fluid and its rate\nb Shock that does not respond to fluid\nc When and how to feed\nd The feeding tube route\ne Prophylactic antibiotics",
+     "a": "a Give **moderate, goal-directed** Ringer's lactate, not aggressive saline. In WATERFALL the moderate arm gave **1.5 mL/kg/h**, with a **10 mL/kg** bolus only if hypovolaemic. Aggressive fluid (**20 mL/kg** bolus, then **3 mL/kg/h**) caused more fluid overload (**20.5%** versus **6.3%**) without benefit. DocT keys \"early aggressive crystalloid\" and \"3 mL/kg/h\"; current guidance (ACG 2024, which words it as \"moderately aggressive\" with extra boluses only for hypovolaemia) follows the moderate WATERFALL rate.\nb When blood pressure and urine output stay low despite fluid, place a **central line** for vasopressors and central venous monitoring.\nc Start oral feeding within **24-48 hours** in mild disease, with a low-fat solid diet. In severe disease start enteral feeding within **24-72 hours**. Bowel rest and routine parenteral nutrition do harm. Ileus or gastric atony is not a reason to wait; feed beyond the pylorus instead.\nd Nasogastric feeding is as safe as nasojejunal, so either route is right. A nasojejunal tube beyond the third part of the duodenum is chosen for gastric intolerance; the old reason was to avoid cholecystokinin-driven pancreatic secretion.\ne Give **no prophylactic antibiotics**, even with extensive necrosis. Give them only for proven or strongly suspected infection (see G4-04).",
+     "why": "Early gut feeding keeps the mucosal barrier intact, so fewer gut bacteria cross into the necrosis, which is why it beats bowel rest and parenteral nutrition.",
+     "trap": {
+      "text": "Gastric atony and absent bowel sounds tempt waiting for flatus, bowel rest or central parenteral nutrition. With no mechanical obstruction the answer is post-pyloric enteral feeding now.",
+      "from": "DocT GT7 Q58 (TS460942) · Naven right but guessed, HT right · key A"
+     },
+     "plus": false
+    },
+    {
+     "id": "G4-04",
+     "type": "ladder",
+     "verb": "RECALL ALL",
+     "title": "Necrosis, infection and the step-up approach",
+     "count": 7,
+     "anchor": "Necrosis is treated by waiting and then doing the least that works: antibiotics first, then drainage once the wall has formed, and cutting only if drainage fails.",
+     "q": "How is necrotising pancreatitis managed as it evolves over weeks?\na Recognising necrosis and suspecting infection\nb The first antibiotic\nc When to intervene\nd The step-up approach and its trial\ne The endoscopic versus surgical trial\nf A leaking pancreatic duct\ng A disconnected pancreatic duct",
+     "a": {
+      "steps": [
+       "a Necrosis is pancreas that does not enhance on contrast CT; suspect infection when gas appears in it or the patient worsens after **7-10 days**.",
+       "b Start a **carbapenem** such as meropenem, which reaches necrosis; with prior ESBL Klebsiella, MERINO could not show piperacillin-tazobactam to be as good as meropenem (more deaths at 30 days).",
+       "c Delay drainage for about **4 weeks**, until the collection is walled-off necrosis; POINTER found no benefit from draining immediately.",
+       "d PANTER: drain first (percutaneous or endoscopic) and do minimally invasive necrosectomy only if needed; this cut major complications or death against open necrosectomy, and about a third needed drainage alone.",
+       "e TENSION: the endoscopic step-up matched the surgical step-up for major complications or death, with fewer pancreatic fistulas and a shorter stay.",
+       "f An amylase-rich, high-output drain means a duct leak; bridge it with a pancreatic duct stent at ERCP.",
+       "g A disconnected duct with a lasting fistula needs long-term transmural stents or distal pancreatectomy, which is DocT's answer."
+      ]
+     },
+     "why": "Waiting about four weeks lets a firm wall form around the necrosis, so drainage or debridement is safer and bleeds less than in the early, ill-defined phase.",
+     "trap": null,
+     "plus": false
+    },
+    {
+     "id": "G4-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Post-ERCP pancreatitis and cholangitis",
+     "count": 6,
+     "anchor": "ERCP injures the pancreas by pushing pressure and instruments into its duct, so prevention works on the duct and inflammation locally (stent, rectal NSAID, fluid), and the bile duct is drained urgently only when it is infected.",
+     "q": "How is post-ERCP pancreatitis recognised and prevented, and when is ERCP urgent?\na The definition\nb The mechanism\nc The risk factors\nd The one proven drug class\ne The other preventive measures\nf When to drain the bile duct",
+     "a": "a It is new or worse abdominal pain with lipase or amylase above **3 times** normal at **24 hours** after ERCP, needing admission. Pain and raised amylase hours after ERCP is pancreatitis until proven otherwise.\nb Cannulation and contrast injection cause mechanical and pressure injury to the papilla and duct. DocT's answer is \"contrast toxicity\"; current guidance is pressure and trauma from duct injection.\nc Patient risks are female sex, previous pancreatitis, sphincter of Oddi dysfunction and a normal bilirubin. Procedure risks are difficult cannulation, pancreatic duct injection or guidewire passes, and precut sphincterotomy.\nd **Rectal NSAIDs, indomethacin or diclofenac 100 mg just before or after ERCP, are the only drug class proven to prevent it.** Interleukin-10, platelet-activating factor blockade, steroids and antibiotics failed in trials, and anti-TNF antibodies have no human proof. Lexipafant is the platelet-activating factor antagonist that failed to prevent organ failure in severe pancreatitis.\ne Aggressive Ringer's lactate around the procedure (**3 mL/kg/h** during, a **20 mL/kg** bolus after, then **3 mL/kg/h** for **8 hours**) also protects if there is no overload risk; ESGE uses it when NSAIDs are contraindicated. This rate is for prevention only; treatment is on G4-03. Place a pancreatic duct stent in high-risk patients.\nf Drain urgently after resuscitation in severe cholangitis or septic shock, and within **24 hours** in gallstone pancreatitis with cholangitis. Without cholangitis, routine early ERCP gives no benefit.",
+     "why": "NSAIDs work because they block phospholipase A2 and prostaglandins at the start of the cascade, whereas single-mediator blockers act too late and too narrowly.",
+     "trap": {
+      "text": "Monoclonal anti-TNF-alpha antibodies sound like modern anti-inflammatory protection, but anti-TNF has no human proof, and interleukin-10 and platelet-activating factor antagonists failed in trials. Non-steroidal anti-inflammatory drugs (option D) are the only proven class.",
+      "from": "DocT All India Mock 2 (2026) Q9 · Naven (6 Dec) picked B, wrong and sure"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS445825": "G4-01",
+  "DT1335118": "G4-01",
+  "DT1335120": "G4-01",
+  "DT1335124": "G4-01",
+  "TS426646": "G4-01",
+  "TS460910": "G4-01",
+  "TS334192": "G4-01",
+  "TS480509": "G4-01",
+  "TS340649": "G4-02",
+  "TS386058": "G4-02",
+  "TS386060": "G4-02",
+  "A010": "G4-02",
+  "DT1335119": "G4-02",
+  "DT1335136": "G4-02",
+  "TS326443": "G4-02",
+  "TS326532": "G4-02",
+  "DT1334711": "G4-02",
+  "DT1334717": "G4-02",
+  "TS386114": "G4-03",
+  "TS460942": "G4-03",
+  "TS270422": "G4-03",
+  "TS411712": "G4-03",
+  "TS300883": "G4-03",
+  "TS326407": "G4-03",
+  "TS480563": "G4-03",
+  "DT1334682": "G4-03",
+  "DT1334732": "G4-04",
+  "DT1335122": "G4-04",
+  "DT1335126": "G4-04",
+  "DT1335127": "G4-04",
+  "DT1335133": "G4-04",
+  "DT1335137": "G4-04",
+  "DT1335129": "G4-05",
+  "B010": "G4-05",
+  "TS326530": "G4-05",
+  "TS480541": "G4-05",
+  "TS480540": "G4-05",
+  "TS317943": "cut",
+  "DT1335121": "cut",
+  "DT1335123": "cut",
+  "DT1335125": "cut",
+  "B018": "cut",
+  "DT1335128": "cut",
+  "DT1335130": "cut",
+  "DT1335131": "cut",
+  "DT1335132": "cut",
+  "DT1335134": "cut",
+  "DT1335135": "cut",
+  "TS436485": "cut",
+  "DT1335312": "cut"
+ },
+ "real_coverage": {
+  "2024-M5-Q11": "G4-01"
+ },
+ "cut": [
+  "TS317943: In pancreatitis with multiorgan failure, DocT keys hepatic plus coagulation failure as the most lethal pair; the firmer rule is that more organs failing for longer predicts death.",
+  "DT1335121: The secretin stimulation test is the most sensitive test for exocrine insufficiency in chronic pancreatitis; faecal elastase is the simpler screening test.",
+  "DT1335123: Recurrent pancreatitis with early calcification and an affected parent points to hereditary pancreatitis from a PRSS1 (cationic trypsinogen) mutation.",
+  "DT1335125: In idiopathic recurrent pancreatitis with a normal ultrasound, MRCP maps the pancreaticobiliary tree non-invasively.",
+  "B018: When microlithiasis or pancreas divisum is suspected after normal ultrasound and CT, endoscopic ultrasound is the best test.",
+  "DT1335128: Endoscopic ultrasound is the most sensitive test for early chronic pancreatitis when CT is inconclusive.",
+  "DT1335130: Intractable pain despite medical therapy is the main indication for surgery in chronic pancreatitis.",
+  "DT1335131: Painless jaundice, a diffusely enlarged pancreas and a raised IgG4 mean autoimmune pancreatitis, treated with a steroid trial.",
+  "DT1335132: Repeated attacks of acute pancreatitis can progress to chronic pancreatitis.",
+  "DT1335134: A dominant pancreatic duct stricture in chronic pancreatitis with pain is treated first by ERCP with duct stenting.",
+  "DT1335135: A well-walled, fluid-only collection beside the pancreas after acute pancreatitis is a pseudocyst; strictly, the term applies after 4 weeks.",
+  "TS436485: Recurrent idiopathic pancreatitis with CFTR variants and no lung disease is non-classical (atypical) cystic fibrosis.",
+  "DT1335312: Pancreatic encephalopathy, with confusion and myoclonus, is a complication of severe acute pancreatitis rather than of mild or chronic disease."
+ ],
+ "notes": "Keys overruled or reworded: TS386114 (DocT 'early aggressive IV crystalloid'; current ACG/AGA 2024 and WATERFALL: moderate goal-directed Ringer's lactate; the option is still the best of those offered). TS326407 ('3 mL/kg/h RL' is WATERFALL's aggressive rate; kept as the best option but taught as moderate). DT1335118 (DocT 'no imaging'; guidance still requires ultrasound for gallstones, only CT is unnecessary). TS326530 (DocT 'contrast toxicity'; mechanism is mechanical/hydrostatic duct injury). DT1335127 (TENSION: equal major complications or death, fewer fistulas and shorter stay; not simply 'fewer complications'). DT1335126 (distal pancreatectomy accepted; long-term transmural stents added as the endoscopic option). TS317943 cut with a hedged line because the 'hepatic plus coagulation' key is weakly supported. TS411712 is from DocT's '2025 Recall' paper, not the real exam. DT1335136 CTSI key (6) depends on an image I cannot see; card teaches the scale only. DT1335135 key 'pseudocyst' at 3 weeks noted in the cut line (strictly an acute fluid collection before 4 weeks). WATERFALL fluid overload figures (20.5% vs 6.3%) from the NEJM 2022 paper; PEP rates from ESGE (100 mg rectal NSAID; 3 mL/kg/h, 20 mL/kg bolus, 3 mL/kg/h for 8 h)."
+}

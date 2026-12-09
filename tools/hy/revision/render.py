@@ -91,13 +91,21 @@ SHADES = {
     # revision transplant = olive (kept apart from yellow, green, blue, red, brown, orange and GI slate); number + name always printed.
     'X0': ('#4F5B1E', '#8C9A48', '#EFF2E0'),   # cover: dark olive
     'X1': ('#5E6B22', '#9AA852', '#F1F4E2'),   # transplant in one place: olive
+    # revision GI & liver = slate greys, kept near-neutral so they never read as resp blue or any violet; number + name always printed.
+    'G0': ('#33383C', '#6B7378', '#E9EBEC'),   # cover: charcoal slate
+    'G1': ('#3E4549', '#7C858A', '#ECEEEF'),   # acute liver failure: slate
+    'G2': ('#4B5154', '#8A9195', '#EFF0F0'),   # cirrhosis & HE: graphite
+    'G3': ('#2F3437', '#687075', '#E8EAEB'),   # portal hypertension complications: dark slate
+    'G4': ('#575D60', '#979EA1', '#F1F2F2'),   # pancreas: pewter
+    'G5': ('#444A4D', '#838B8F', '#EDEEEF'),   # nutrition: iron grey
+    'G6': ('#3A3F42', '#757D81', '#EBECED'),   # bleeding & the abdomen: gunmetal
 }
 def shade(code):
     c = str(code)
     return [HexColor(x) for x in SHADES.get(c, SHADES.get(c[0] + '1', SHADES['N1']))]
 
-SUBJ = {'N': 'neuro', 'I': 'infection', 'R': 'resp & MV', 'C': 'cardiac', 'K': 'renal & CRRT', 'T': 'toxicology', 'X': 'transplant'}
-KIND = {'N': 'high yield', 'I': 'high yield', 'R': 'revision', 'C': 'revision', 'K': 'revision', 'T': 'revision', 'X': 'revision'}
+SUBJ = {'N': 'neuro', 'I': 'infection', 'R': 'resp & MV', 'C': 'cardiac', 'K': 'renal & CRRT', 'T': 'toxicology', 'X': 'transplant', 'G': 'GI & liver'}
+KIND = {'N': 'high yield', 'I': 'high yield', 'R': 'revision', 'C': 'revision', 'K': 'revision', 'T': 'revision', 'X': 'revision', 'G': 'revision'}
 
 def md(s):
     s = html.escape(str(s), quote=False)
@@ -274,7 +282,7 @@ def q_page(c, card, sec, i, tot, deckname):
     c.setFillColor(T); c.setFont('PopB', 92); c.drawString(M - 4, H - 190, 'Q')
     flows = [P(card['title'], 17, 'Pop', INK, 1.3, space=10)]
     if card.get('anchor'):
-        flows.append(Box('the way to hold it' if str(sec['code'])[0] in 'CK' else 'the anchor', [P(card['anchor'], 10.6, 'DV', INK, 1.4)], T, INK, pad=9))
+        flows.append(Box('the way to hold it' if str(sec['code'])[0] in 'CKG' else 'the anchor', [P(card['anchor'], 10.6, 'DV', INK, 1.4)], T, INK, pad=9))
         flows.append(Spacer(1, 10))
     qlines = [l for l in str(card.get('q') or '').split('\n') if l.strip()]
     for ln in qlines:
@@ -293,9 +301,10 @@ def _extras(card, size):
     fl = []
     if card.get('why'):
         fl += [Spacer(1, 8), Box('why it works', [P(card['why'], size - 0.4, 'DV', WHY_INK)], WHY_BG, WHY_INK)]
-    tr = card.get('trap')
-    if tr and tr.get('text'):
-        fl += [Spacer(1, 8), Box('\u26a0 exam trap', [P(tr['text'], size - 0.4, 'DV', TRAP_INK)], TRAP_BG, TRAP_INK, bar=TRAP_BAR, foot=tr.get('from'))]
+    trs = card.get('trap')
+    for tr in (trs if isinstance(trs, list) else [trs]):
+        if tr and tr.get('text'):
+            fl += [Spacer(1, 8), Box('\u26a0 exam trap', [P(tr['text'], size - 0.4, 'DV', TRAP_INK)], TRAP_BG, TRAP_INK, bar=TRAP_BAR, foot=tr.get('from'))]
     return fl
 
 def _hook(c, hook_h):
@@ -318,7 +327,7 @@ def a_page(c, card, sec, i, tot, deckname):
     hook_h = 62
     top = H - 84; bottom = 34 + hook_h + 10
     sizes = [11.2, 10.6, 10, 9.4, 8.8, 8.2, 7.6]
-    two = str(sec['code'])[0] in 'CK'
+    two = str(sec['code'])[0] in 'CKG'
     best = None
     for size in sizes:
         flows = [P(card['title'], 13.5, 'PopB', INK, 1.25, space=8)] + answer_flows(card, sec, size) + _extras(card, size)
@@ -364,7 +373,8 @@ def cover(c, deck):
     S, Mid, T = shade(deck.get('cover_code', 'N0'))
     c.setFillColor(S); c.rect(0, 0, W, H, fill=1, stroke=0)
     c.setFillColor(Mid); c.circle(W - 10, H - 160, 120, fill=1, stroke=0)
-    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced(('revision  ·  ' if str(deck.get('cover_code', 'N0'))[0] in 'RCKTX' else 'hy rapid-fire  ·  ') + SUBJ.get(str(deck.get('cover_code', 'N0'))[0], 'neuro')))
+SUBJ = {'N': 'neuro', 'I': 'infection', 'R': 'resp & MV', 'C': 'cardiac', 'K': 'renal & CRRT', 'T': 'toxicology', 'X': 'transplant', 'G': 'GI & liver'}
+KIND = {'N': 'high yield', 'I': 'high yield', 'R': 'revision', 'C': 'revision', 'K': 'revision', 'T': 'revision', 'X': 'revision', 'G': 'revision'}
     flows = [P(deck['title'], 26, 'PopB', white, 1.15, space=10), P(deck.get('lead', ''), 10.2, 'Pop', white, 1.45, space=16)]
     for k, s in enumerate(deck.get('sections', []), 1):
         flows.append(R(f'<font name="PopB">{k}</font>&nbsp;&nbsp;&nbsp;<b>{md(s[0])}</b><br/><font size="8">{md(s[1])}</font>', 10.6, 'Pop', white, 1.3, space=8))

@@ -1,0 +1,12 @@
+# Revision · GI, liver and pancreas — the fixed cluster card list (31 cards, 6 sections)
+
+G1 Acute liver failure — G1-01 What acute liver failure is and what causes it · G1-02 King's College criteria and the transplant decision · G1-03 Keeping the brain and the body alive
+G2 Cirrhosis, ACLF and encephalopathy — G2-01 Grading the cirrhotic: Child-Pugh, MELD and ACLF · G2-02 Clotting in cirrhosis · G2-03 Drugs, sodium and ascites in cirrhosis · G2-04 Hepatic encephalopathy: grade, trigger, mechanism · G2-05 Treating hepatic encephalopathy
+G3 The complications of portal hypertension — G3-01 HRS-AKI: the criteria · G3-02 HRS-AKI: why it happens and how it is treated · G3-03 Spontaneous bacterial peritonitis · G3-04 Variceal bleed: the first 24 hours · G3-05 Variceal bleed: TIPS, balloon and beyond · G3-06 Hepatopulmonary syndrome: recognising and grading it · G3-07 Hepatopulmonary syndrome and portopulmonary hypertension side by side
+G4 The pancreas — G4-01 Diagnosing acute pancreatitis · G4-02 Grading its severity · G4-03 Fluids, feeding and antibiotics in the first week · G4-04 Necrosis, infection and the step-up approach · G4-05 Post-ERCP pancreatitis and cholangitis
+G5 ICU nutrition — G5-01 When to feed and how much · G5-02 Who is at risk, and measuring what they burn · G5-03 Refeeding syndrome and feeding problems
+G6 Bleeding and the abdomen — G6-01 Non-variceal upper GI bleed and stress ulcer prophylaxis · G6-02 Lower GI bleed: finding the source · G6-03 Intra-abdominal pressure: measuring and defining it · G6-04 Abdominal compartment syndrome: what to do · G6-05 Obstruction and perforation · G6-06 Caustic ingestion · G6-07 The gallbladder and the second look · G6-08 Fulminant colitis, toxic megacolon and Ogilvie
+
+Cut list only (one line each, no card): chronic and rare pancreatitis (G4), liver transplant and other liver (G1), mesenteric ischaemia (G6).
+
+Cross-references so a fact is taught once: albumin dosing for large-volume paracentesis on G2-03 (G3-03 and G3-02 point at it) · TIPS raising encephalopathy on G2-05 (G3-05 points at it) · the HRS-AKI criteria on G3-01 only · rifaximin on G2-05 only · bladder-pressure technique on G6-03 only (G6-04 points at it) · Ringer's lactate rate on G4-03 only · NUTRIC on G5-02 only · enteral feeding in pancreatitis on G4-03 (G5-01 points at it) · ammonia and cerebral oedema in ALF on G1-03, HE mechanism on G2-04 (each points at the other).

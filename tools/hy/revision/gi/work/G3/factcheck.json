@@ -1,0 +1,90 @@
+{
+ "verdict": "pass with fixes: 1 error (in the cut list), no wrong number on any card; 2 outdated, 5 unclear, 1 style",
+ "fixes": [
+  {
+   "card": "SECTION",
+   "field": "cut",
+   "find": "Of the MELD components, creatinine tracks the onset of hepatorenal syndrome most closely, which is why creatinine carries the most weight in MELD.",
+   "replace": "Of the MELD components (bilirubin, INR, creatinine, with sodium in MELD-Na), creatinine tracks the onset of hepatorenal syndrome most closely, because it is the only one that measures the kidney.",
+   "severity": "error",
+   "source": "MELD formula (Kamath 2001; UNOS): 9.57 x ln creatinine + 3.78 x ln bilirubin + 11.2 x ln INR + 6.43",
+   "reason": "INR has the largest coefficient in MELD (11.2), not creatinine (9.57), so 'creatinine carries the most weight' is false. The keyed answer (creatinine) stands; only the invented justification is removed."
+  },
+  {
+   "card": "G3-01",
+   "field": "a",
+   "find": "**If creatinine improves with albumin, it was prerenal AKI, not HRS.**",
+   "replace": "**If creatinine improves with albumin, it was prerenal AKI, not HRS.** The 2024 ADQI-ICA update shortens this to no improvement within **24 hours** of adequate volume; the mocks still use 2 days.",
+   "severity": "outdated",
+   "source": "Nadim et al., ADQI-ICA joint consensus, J Hepatol 2024 https://pmc.ncbi.nlm.nih.gov/articles/PMC11193657 ; ICA 2019 (Angeli, J Hepatol 2019) for the 2-day rule",
+   "reason": "The 2024 consensus recommends against requiring 48 h of albumin and uses no improvement within 24 h of adequate volume resuscitation. All DocT stems and the lead's task use ICA 2019 (2 days), so the card keeps that as the main line and adds one sentence so an option saying 24 hours is not thrown out as wrong. New length about 1,130 characters."
+  },
+  {
+   "card": "G3-02",
+   "field": "a",
+   "find": "**improves HRS reversal but increases respiratory failure**, mostly from fluid overload.",
+   "replace": "**improves HRS reversal but increases respiratory failure**, mostly from fluid overload, with **no survival benefit**.",
+   "severity": "unclear",
+   "source": "Wong et al., CONFIRM, NEJM 2021 (verified reversal 32% vs 17%; 90-day death 51% vs 45%); Terlivaz label https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a35b86c-f451-4fac-8499-43019e4da354",
+   "reason": "DT1335084 (cohort 54%) offers 'terlipressin leads to reduced mortality' as a distractor; the card should say outright that CONFIRM showed no mortality benefit."
+  },
+  {
+   "card": "G3-02",
+   "field": "a",
+   "find": "creatinine of **5 mg/dL** or more",
+   "replace": "creatinine over **5 mg/dL**",
+   "severity": "style",
+   "source": "Terlivaz prescribing information: 'Patients with a serum creatinine >5 mg/dL are unlikely to experience benefit'; do not start with SpO2 <90%",
+   "reason": "Label wording is over 5 mg/dL, not 5 or more. The SpO2 under 90% line was checked against the label and is correct."
+  },
+  {
+   "card": "G3-04",
+   "field": "a",
+   "find": "aiming for **7 to 9 g/dL**, even with coronary disease.",
+   "replace": "aiming for **7 to 8 g/dL** (Baveno VII; older guidance says 7 to 9), even with stable coronary disease.",
+   "severity": "outdated",
+   "source": "Baveno VII (de Franchis et al., J Hepatol 2022) https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/ statement 6.2 (target 7-8 g/dL; consider cardiovascular disorders, age, haemodynamics, ongoing bleeding). EASL 2018 and Villanueva NEJM 2013 used 7-9 g/dL.",
+   "reason": "Baveno VII, the brief's reference for portal hypertension, gives a target of 7-8 g/dL; 7-9 is the EASL 2018 / trial range. 'Even with coronary disease' is too absolute: the trial excluded acute coronary syndrome and Baveno VII tells you to weigh cardiovascular disease. TS262519 (stable post-CABG, key Hb <7) is still decided."
+  },
+  {
+   "card": "G3-05",
+   "field": "a",
+   "find": "Then treat it as failure: a second endoscopy and **rescue TIPS**.",
+   "replace": "Then treat it as failure, the same as row a: a second endoscopy and **rescue TIPS** (rescue and salvage mean the same).",
+   "severity": "unclear",
+   "source": "Baveno VII (de Franchis et al., J Hepatol 2022) https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/ statements 6.14 and 6.30 (five-day failure = no control of bleeding OR rebleeding within 5 days; failure is managed by salvage PTFE-covered TIPS)",
+   "reason": "Baveno VII has one category, five-day treatment failure, and one remedy, salvage (rescue) TIPS. The card's rows a and d and its anchor read as if salvage TIPS and rescue TIPS were two different procedures, which could cost a mark if an option says 'rescue TIPS' for uncontrolled bleeding."
+  },
+  {
+   "card": "G3-05",
+   "field": "anchor",
+   "find": "salvage when drugs and bands fail, pre-emptive when the bleed is controlled but the liver is poor, rescue when it rebleeds early,",
+   "replace": "salvage (rescue) when drugs and bands fail or the bleed returns within 5 days, pre-emptive when the bleed is controlled but the liver is poor,",
+   "severity": "unclear",
+   "source": "Baveno VII (de Franchis et al., J Hepatol 2022) https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/ statements 6.14, 6.27, 6.30",
+   "reason": "Same point as row d: the anchor should not teach salvage and rescue as separate kinds of TIPS."
+  },
+  {
+   "card": "G3-06",
+   "field": "a",
+   "find": "bubbles reach the **left atrium after 3 or more heartbeats**, which means an intrapulmonary shunt. Bubbles within 3 beats mean an intracardiac shunt.",
+   "replace": "bubbles reach the **left atrium after 3 or more heartbeats (usually beats 3 to 6)**, which means an intrapulmonary shunt. Bubbles in fewer than 3 beats mean an intracardiac shunt.",
+   "severity": "unclear",
+   "source": "ILTS practice guidelines for HPS and PoPH (Krowka et al., Transplantation 2016): microbubbles in the left heart 3 or more cardiac cycles after the right heart; ERS task force 2004 (4 to 6 cycles)",
+   "reason": "DT1335089 (cohort 72%) keys 'after 3-6 cardiac cycles' against the distractor 'after 5 beats'; '3 or more' alone does not separate them. Also 'after 3 or more' and 'within 3' overlapped at beat 3."
+  },
+  {
+   "card": "G3-07",
+   "field": "a",
+   "find": "**mPAP >20, PVR >2 Wood units (older >3), PAWP 15 or less**",
+   "replace": "**mPAP >20, PVR >2 Wood units, PAWP 15 or less** (older texts: mPAP 25 or more, PVR >3)",
+   "severity": "unclear",
+   "source": "ESC/ERS 2022 pulmonary hypertension guideline (pre-capillary PH: mPAP >20 mmHg, PAWP <=15 mmHg, PVR >2 WU); ILTS 2016 (mPAP >=25, PVR >3 WU / 240 dyn)",
+   "reason": "DocT's own explanation for DT1335085 uses the older mPAP >25 mmHg. The cell gave the older value for PVR only, so an option built on mPAP 25 would look wrong."
+  }
+ ],
+ "ok_cards": [
+  "G3-03"
+ ],
+ "notes": "Verified by web against Baveno VII full text (vasoactive drug 2-5 days; ceftriaxone 1 g/24 h; endoscopy within 12 h; intubate for altered consciousness or active haematemesis; FFP not recommended; PPIs stopped after endoscopy; pre-emptive TIPS within 72 h, ideally under 24 h, for Child C under 14 or Child B over 7 with active bleeding; TIPS may be futile at Child-Pugh 14 or more; five-day failure managed by salvage TIPS; SEMS as effective as and safer than balloon), the ESGE 2022 variceal guideline (same numbers, ceftriaxone up to 7 days), the Terlivaz label and CONFIRM, and the 2024 ADQI-ICA HRS consensus. The lead's fact-check on G3-05 (PPIs have no role; the stem is salvage TIPS; pre-emptive TIPS is for controlled bleeds within 72 h) is correct. The writer's overrule of DT1335113 (key C 'TIPS first line'; correct is EVL plus NSBB) is correct and matches DocT's own explanation. Accepted from established knowledge without a fresh fetch (I am confident of these): ICA 2019 HRS-AKI criteria and structural thresholds (500 mg/day, 50 RBC/hpf); HRS-AKD under 3 months and HRS-CKD 3 months or more; SBP albumin 1.5 and 1 g/kg with the creatinine 1 / bilirubin 4 subgroup (Sort 1999); Runyon criteria for secondary peritonitis; HPS A-a gradient 15/20, orthodeoxia 5% or 4 mmHg, the four PaO2 grades, MELD exception under 60 mmHg; PoPH transplant thresholds 35 and 45 mmHg (ILTS 2016). Left unchanged on purpose: (1) G3-05 row e 'beta-blocker plus nitrate when banding is unsuitable' is the DocT key (A012) and Baveno VI/AASLD teaching; Baveno VII now says simply to continue the beta-blocker alone. Not changed because the MCQ offers no beta-blocker-alone option. (2) Balloon tamponade 'no more than 24 hours' is from Baveno VI/AASLD; Baveno VII gives no time limit but does not contradict it. (3) G3-05 row b 'after intubation' followed by 'balloon is in the trachea' (TS411801, from DocT's 2025 Recall paper, correctly NOT labelled real NEET) is DocT's key and is kept. (4) G3-01 part d carries one unasked line (urine sodium under 10 fits HRS but is not a criterion); it serves DT1335081 and is correct, so left. (5) The 2024 ADQI-ICA consensus also drops proteinuria as an absolute exclusion and the term HRS-NAKI; the mocks test ICA 2019, so only the 24-hour point is added. Checks passed: real_neet.json is empty and no card claims a real NEET item; all four SECTION traps are present with the right paper, question, person, option and key, and G3-06 is a list of two; the two extra traps cite real low-cohort questions (TS270377 20%, DT1335098 59%) with no invented option splits; all answers are under 1,400 characters before and after fixes; counts match the lettered parts; anchors are logic sentences with no mnemonics; cross-references to G2-03 and G2-05 match CLUSTERS.md; all 52 questions are mapped (50 card, 2 cut, 0 out of scope); facts_line matches losses.md (7). Coverage spot-check of 21 questions (LB603621, TS304964, DT1335081, TS384998, DT1335084, DT1335086, TS334156, DT1335090, TS300924, TS270377, DT1334816, DT1335147, TS262519, TS411801, A012, DT1335106, DT1335113, DT1335089, TS426650, DT1335085, B050): each mapped card decides the keyed or correctly overruled answer; DT1335089 only after the G3-06 fix."
+}

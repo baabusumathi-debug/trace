@@ -1,0 +1,93 @@
+{
+ "verdict": "pass with fixes: 1 error (cut line), 5 unclear, 3 style; no wrong number found on any card",
+ "fixes": [
+  {
+   "card": "SECTION",
+   "field": "cut",
+   "find": "TS262493: Refractory diabetic gastroparesis with recurrent vomiting can be palliated by a percutaneous venting gastrostomy.",
+   "replace": "TS262493: DocT's answer for gastroparesis in a diabetic newly on clonidine is a venting gastrostomy, but its explanation belongs to another question; current guidance is to stop the offending drug, give small low-fat meals and control glucose first, then a prokinetic, and keeps venting gastrostomy for refractory cases.",
+   "severity": "error",
+   "source": "ACG Clinical Guideline: Gastroparesis 2022 (pubmed.ncbi.nlm.nih.gov/35926490); questions.json TS262493 (explanation text is about Barrett oesophagus screening; cohort 7%)",
+   "reason": "The cut line presented an unverifiable DocT key as fact. The stem is a first presentation (weeks of occasional vomiting, glucose 350, clonidine just started), not refractory disease, and the stored explanation is for a different question, so the key cannot be trusted. Written as DocT's answer versus guidance."
+  },
+  {
+   "card": "G6-02",
+   "field": "a",
+   "find": "DocT keys that say arteriography first are older practice.",
+   "replace": "DocT keys CT angiography when it is offered; when it is not among the options, choose **mesenteric arteriography** with embolisation, never the red-cell scan or capsule.",
+   "severity": "unclear",
+   "source": "ACG 2023 lower GI bleeding guideline (AAFP summary aafp.org/afp/2024/0300/practice-guidelines-acute-lower-gi-bleeding); questions.json TS347013, DT1335105, DT1335114",
+   "reason": "TS347013 (asked twice, including the PYQ-based paper) and DT1335105 key arteriography for the unstable bleeder and do not offer CT angiography; DT1335114 keys CT angiography when both are offered. Calling the arteriography keys 'older practice' gives no rule for the option sets actually seen; the reworded line decides all three questions."
+  },
+  {
+   "card": "G6-04",
+   "field": "a",
+   "find": "f Ventilate with low tidal volumes and the **lowest tolerable PEEP**, accepting high airway pressures as the diaphragm is pushed up.",
+   "replace": "f Ventilate with low tidal volumes. DocT's answer is the **lowest tolerable PEEP**, because high PEEP adds to chest pressure and cuts venous return; reviews instead match PEEP to the abdominal pressure. Raising tidal volume or chasing a high plateau pressure is wrong.",
+   "severity": "unclear",
+   "source": "Regli et al., Ann Intensive Care 2019 (pmc.ncbi.nlm.nih.gov/articles/PMC6484068): PEEP set to best compliance / about half of IAP, tidal volume 6-8 mL/kg; WSACS 2013 makes no ventilation recommendation; questions.json DT1335397",
+   "reason": "Lowest tolerable PEEP is a DocT key, not guidance (WSACS 2013 says nothing on PEEP and the main review advises PEEP matched to IAP), so it must be labelled as DocT's answer. 'Accepting high airway pressures' also echoed the wrong option D of DT1335397 (permissive hypercapnia with high plateau pressure)."
+  },
+  {
+   "card": "G6-04",
+   "field": "a",
+   "find": "A perforation needs laparotomy at once. Escharotomy does not treat burns compartment syndrome, which comes from fluid inside the abdomen.",
+   "replace": "A perforation needs source-control laparotomy at once, although one DocT key (pressure 26 with free air) prefers 'decompressive laparotomy after failure of conservative measures' to 'immediate laparotomy'. After massive burn resuscitation the pressure comes from fluid inside the abdomen, so the answer is laparotomy, not escharotomy, which only releases a tight trunk eschar.",
+   "severity": "unclear",
+   "source": "questions.json TS426647 (key C, asked 3 times) vs DT1335399 (key B); WSACS 2013 (pmc.ncbi.nlm.nih.gov/articles/PMC3680657): decompressive laparotomy for overt ACS, removal of abdominal eschars listed under wall compliance; TS262535",
+   "reason": "The card silently contradicted the keyed answer of TS426647 (three asks), which is mapped to this card; DocT's two perforation questions are keyed in opposite directions and the reader must know it. The escharotomy sentence was too absolute: WSACS lists release of abdominal eschars as a compliance measure, but it is not the answer for secondary compartment syndrome after resuscitation."
+  },
+  {
+   "card": "G6-01",
+   "field": "a",
+   "find": "A PPI or H2 blocker is fine; PPIs carry more pneumonia risk.",
+   "replace": "Ventilation alone is no longer a firm indication (older lists count over 48 hours). A PPI or H2 blocker is fine; DocT's answer for most pneumonia risk is the PPI, though REVISE found no rise.",
+   "severity": "unclear",
+   "source": "SCCM/ASHP 2024 guideline (sccm.org/clinical-resources/guidelines/guidelines/sccm-ashp-guideline-prevention-of-ugib): coagulopathy, shock, chronic liver disease; no firm evidence for ventilation alone; PPI or H2RA first line. REVISE, NEJM 2024 (ACP summary gastroenterology.acponline.org/archives/2024/10/25/9.htm): bleeding 1.0% vs 3.5%, mortality 29.1% vs 30.9%, no increase in ventilator pneumonia",
+   "reason": "Mechanical ventilation over 48 hours is the classic exam risk factor and the card was silent on it; the 2024 guideline no longer accepts it alone. The pneumonia line is a DocT key (TS304993) that REVISE did not confirm, so it is labelled as DocT's answer rather than stated as fact. REVISE figures on the card verified."
+  },
+  {
+   "card": "G6-07",
+   "field": "a",
+   "find": "with mortality up to **30-50%**",
+   "replace": "with mortality up to **50%**",
+   "severity": "style",
+   "source": "questions.json TS334116 (option B: mortality up to 50%; explanation 10-50%)",
+   "reason": "'Up to 30-50%' is not a readable figure; the tested statement is 'up to 50%'."
+  },
+  {
+   "card": "G6-02",
+   "field": "q",
+   "find": "g When surgery is needed",
+   "replace": "g Surgery, and the rectum after radiotherapy",
+   "severity": "style",
+   "source": "BRIEF.md: every item in the answer must be asked on the front",
+   "reason": "Step g answers radiation proctitis (DT1335110), which the front did not ask for."
+  },
+  {
+   "card": "SECTION",
+   "field": "cut",
+   "find": "toxic megacolon complicates about 5% of severe ulcerative colitis attacks.",
+   "replace": "toxic megacolon complicates about 5% of ulcerative colitis attacks (15% is the wrong option).",
+   "severity": "unclear",
+   "source": "questions.json TS334208 explanation (Harrison's: occurs in about 5% of attacks; perforation mortality about 15%)",
+   "reason": "The source figure is 5% of attacks, not of severe attacks, and the distractor in the question is 15% of attacks."
+  },
+  {
+   "card": "SECTION",
+   "field": "cut",
+   "find": "bloody stools in septic shock on high-dose noradrenaline suggest",
+   "replace": "bloody stools in septic shock after high-dose noradrenaline suggest",
+   "severity": "style",
+   "source": "questions.json TS334132 stem (noradrenaline weaned off 12 hours earlier)",
+   "reason": "The stem's patient is already off the vasopressor; non-occlusive ischaemia can declare itself after the low-flow period."
+  }
+ ],
+ "ok_cards": [
+  "G6-03",
+  "G6-05",
+  "G6-06",
+  "G6-08"
+ ],
+ "notes": "Checked every card, trap, cut line and coverage entry against questions.json, losses.md and real_neet.json. Real-NEET floor holds: all 4 items are bolded (G6-05 a and b, G6-03 a, G6-07 d) and no DocT '2025 Recall' item is called real. All five traps match paper, question, person, option and result. Every answer is under 1,700 characters after the fixes (G6-01 rises to about 1,665, the longest). No mnemonics; counts match lettered parts. Verified by web: REVISE 1.0% vs 3.5% bleeding and 29.1% vs 30.9% 90-day mortality; SCCM/ASHP 2024 risk factors; WSACS 2013 definitions (normal 5-7, IAH 12 or more, grades, ACS above 20 with new organ dysfunction, 25 mL, end-expiration, supine, mid-axillary line), neuromuscular blockade, percutaneous drainage, neostigmine, early or same-stay fascial closure; ACG 2023 lower GI bleed (CT angiography then embolisation, Hb 7 and 8 with cardiovascular disease); toxic megacolon above 5.5-6 cm, steroid review at day 3, rescue judged by day 7, sigmoidoscopy not colonoscopy (lead's G6-08 wording stands; the 24-72 hour limit is standard ACG/textbook teaching and was not found in the ECCO-based review fetched). Not verified from a primary page (sites blocked) but consistent with what I know of ESGE 2021: Glasgow-Blatchford 0-1, endoscopy within 24 h, 80 mg then 8 mg/h for 72 h, no tranexamic acid, aspirin continued. Left as is, for the lead to know: (1) WSACS 2013 makes no recommendation on abdominal perfusion pressure, so 'above 60' on G6-03 e and G6-04 e is the DocT key and the 2006 target; (2) head of bed 30 degrees comes from the WSACS risk-factor list (above 30 degrees), not from a 2013 recommendation; (3) the 4-6 hourly re-measurement is from the WSACS algorithm figure, which I could not open; (4) AIMS65 was derived for in-hospital mortality, DocT says 30-day; (5) DT1335393 (next step = measure bladder pressure) is mapped to G6-03 but the 'when to measure' line sits on G6-04 a; (6) TS424510 keys immediate decompressive laparotomy for pancreatitis with 24 mmHg, where WSACS would try percutaneous drainage first, and the card's ladder is the correct teaching; (7) draft notes say the stent line follows ESGE, and the card text does."
+}

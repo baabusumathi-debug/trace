@@ -1,0 +1,34 @@
+{
+ "verdict": "pass with minor fixes: no wrong threshold, score item or trial result found; 3 wording fixes so that two keyed questions and the EASL sodium ceiling are decided on the card",
+ "fixes": [
+  {
+   "card": "G1-03",
+   "field": "a",
+   "find": "EASL's general target is 140 to 150.",
+   "replace": "that range is the AASLD one, and EASL 2017 aims lower at 140 to 150 and avoids exceeding **150**.",
+   "severity": "unclear",
+   "source": "EASL 2017 ALF guideline (J Hepatol 2017;66:1047), https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf (text: hypertonic saline targeted to sodium 140-145; recommendation: correct hyponatraemia to 140-150; sodium above 150 mmol/L 'may be associated with cell damage and should be avoided'; 145-155 appears only as the Murphy 2004 trial protocol). 145-155 as prophylaxis in highest-risk patients is the AASLD 2011 position paper.",
+   "reason": "The card presented 145-155 beside an 'EASL general target' without saying whose number 145-155 is, and omitted that EASL explicitly says to avoid sodium above 150. An MCQ offering 145-155 (AASLD, the lead's wording) is still answered by the bolded line; an option built on EASL (140-150, not above 150) is now also answered."
+  },
+  {
+   "card": "G1-02",
+   "field": "a",
+   "find": "Same; DocT keys MELD as the risk score, see notes",
+   "replace": "Same; DocT keys **MELD** only when King's College is not offered (options APACHE II, MELD, SOFA, Child-Pugh)",
+   "severity": "unclear",
+   "source": "questions.json DT1334719 (key B MELD, cohort 45%) and DT1335065 (key C King's College over MELD); EASL 2017 ALF Table: King's College and Clichy criteria for emergency transplant selection",
+   "reason": "'See notes' points at the draft's notes field, which is not printed on the card, so the reader could not tell when to pick MELD. DT1334719 is a 45%-cohort question and the card must decide it: MELD is the keyed answer only because King's College is absent from its options."
+  },
+  {
+   "card": "G1-01",
+   "field": "a",
+   "find": "Anti-smooth muscle antibody marks type 1 and anti-LKM1 marks type 2.",
+   "replace": "Anti-smooth muscle antibody marks type 1 and anti-LKM1 marks type 2; DocT keys **anti-LKM1** as the more specific of the two.",
+   "severity": "unclear",
+   "source": "questions.json TS426648 (asked 3 times: GT 6, Group GT 4, Transplantation & Liver Failure; key C anti-LKM1; options ASMA, AMA, anti-LKM1, anti-centromere). EASL 2015 autoimmune hepatitis guideline: anti-SLA/LP is the most disease-specific antibody; ASMA at low titre is non-specific; anti-LKM1 defines type 2.",
+   "reason": "The question is asked three times and asks which antibody is 'most specific'; the card taught the type split but did not decide between anti-smooth muscle and anti-LKM1, so coverage of TS426648 was only implied. The key is defensible among the four options (anti-SLA is not offered), so the card should state it."
+  }
+ ],
+ "ok_cards": [],
+ "notes": "Checked against the EASL 2017 ALF guideline text (fetched 9 Dec 2026). Confirmed: definition (INR 1.5 or more, encephalopathy, no prior liver disease, 26 weeks); O'Grady bands 0-7 days, 8-28 days, 5-12 weeks from jaundice to encephalopathy; King's College paracetamol arm (pH <7.3 after resuscitation and >24 h from ingestion, lactate >3 mmol/L, or INR >6.5 + creatinine >300 umol/L + grade 3-4 encephalopathy) and non-paracetamol arm (INR >6.5, or 3 of 5: age <10 or >40, unfavourable aetiology, jaundice-to-encephalopathy >7 days, INR >3.5, bilirubin >300 umol/L = 17.5 mg/dL); Clichy (grade 3-4 encephalopathy with factor V <20% under 30 years or <30% over 30); autoimmune ALF listed if no improvement on steroids within 7 days; ammonia 150-200 umol/L not falling with treatment; PaCO2 4.5-5.5 kPa with propofol; NAC benefit in non-paracetamol ALF limited to grade 1-2 coma (Lee, Gastroenterology 2009, from memory, confident). Not changed but worth knowing: (1) PaCO2 4.5-5.5 kPa is printed as 34-41 mmHg in the EASL text and 34-42 in the EASL slide deck; the card's 34-42 stands. (2) Glucose 'about 140 mg/dL' matches EASL Table 9 ('glycaemic target +/- 140 mg/dl'), but the EASL text also cites 150-180 mg/dL as the critical-care target; no question tests the number, so left. (3) The 145-155 mmol/L sodium figure (lead's wording in SECTION.md) is AASLD 2011, not EASL; I could not open the AASLD PDF in this pass and rely on memory for the attribution, which I hold with high confidence; EASL's own numbers were read from the guideline. (4) G1-02 has two rows both lettered 'e' (count 5, 6 rows); the front's part e asks both halves, so left as is. (5) G1-02 trap is a 57%-cohort distractor with no recorded attempt and no option split is claimed; acceptable under the brief, 'from' is honest about that. (6) G1-01 trap 'from' matches losses.md and results (Mock 3 2026 Q113, Naven picked C right-guessed 1 Dec, HT right-guessed 6 Dec). Real-NEET floor: real_neet.json is empty and no card or section field claims a real item. SECTION.md names no trap. Lengths before/after fixes all under 1,700 (G1-01 1468 to 1521, G1-02 1314 to about 1365, G1-03 1359 to about 1415). All 9 cut lines carry their answer; all 8 LTX questions are in the cut list with no card. No mnemonics or acronyms; anchors are single logic sentences. CLUSTERS cross-reference (ammonia and cerebral oedema on G1-03, mechanism on G2-04) is honoured. Coverage spot-check (20 questions: TS340677, TS340729, TS386115, TS384776, LB603458, TS304971, TS305014, A005, TS262567, TS347010, TS347032, DT1335065, DT1335069, DT1335075, TS326409, TS369130, TS369155, DT1335434, TS426648, DT1334719): the mapped card decides the key in 18; TS426648 and DT1334719 were only implied and are fixed above. Keys reviewed: DT1334719 (MELD) correctly qualified by the writer; TS317877 cut line follows the key (cerebral oedema) with honest staging; TS411660 sirolimus key accepted (mTOR inhibitor as calcineurin-sparing switch; mycophenolate not offered)."
+}

@@ -1,0 +1,178 @@
+{
+ "section": {
+  "code": "G2",
+  "title": "Cirrhosis, ACLF and encephalopathy",
+  "short": "Cirrhosis and HE",
+  "foundation": "In cirrhosis the liver loses both its making and its clearing, and portal blood bypasses it. Scores count what is left of liver function and how many organs have failed; clotting, drug choice and sodium follow from what the liver can no longer make or clear; encephalopathy is the brain meeting the ammonia that the shunted liver let through.",
+  "why_here": "The real paper asked the marker shared by Child-Pugh and MELD (INR), rifaximin for recurrent encephalopathy, and osmotic demyelination after 3% saline.\nNaven lost a sure mark picking Wernicke over hyperammonaemic encephalopathy, and guessed the factor II and V pattern.",
+  "inside": [
+   "Grading the cirrhotic: Child-Pugh, MELD, ACLF",
+   "Clotting in cirrhosis",
+   "Drugs, sodium and ascites in cirrhosis",
+   "Hepatic encephalopathy: grade, trigger, mechanism",
+   "Treating hepatic encephalopathy"
+  ],
+  "facts_line": "3 real NEET items · 45 library questions · 2 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Grading and the cirrhotic body",
+   "cards": [
+    {
+     "id": "G2-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Grading the cirrhotic: Child-Pugh, MELD, ACLF",
+     "count": 6,
+     "anchor": "Every score asks the same two things, how much liver function is left and how many other organs have failed, so build from liver markers (Child-Pugh, MELD) to organ failure (ACLF).",
+     "q": "How do you grade how sick a cirrhotic is?\na The marker shared by Child-Pugh and MELD\nb Child-Pugh: parts and classes\nc MELD and MELD-Na: parts and the transplant threshold\nd ACLF: what it is and the six organ failures\ne ACLF grades, death rates and the commonest trigger\nf Non-acute decompensation",
+     "a": "a **PT-INR is the marker shared by Child-Pugh and MELD**, so it is the best single lab marker of severity in chronic liver disease. Bilirubin is in both; SGOT, SGPT and ALP are in neither.\nb Child-Pugh scores bilirubin, albumin, INR, ascites and encephalopathy at **1-3** points each. Class A is **5-6**, B is **7-9** and C is **10-15** points.\nc MELD uses bilirubin, INR and creatinine; MELD-Na adds sodium, and MELD 3.0 adds albumin and female sex. It predicts **90-day** death: refer for transplant at **15** or more, and **25** or more is high risk.\nd Acute-on-chronic liver failure (ACLF, EASL-CLIF) is acute decompensation of cirrhosis with organ failure. The six failures are:\n- liver: bilirubin **12 mg/dL** or more\n- kidney: creatinine **2 mg/dL** or more, or dialysis\n- brain: encephalopathy grade **3-4**\n- clotting: INR **2.5** or more\n- circulation: vasopressors needed\n- lungs: PaO2/FiO2 **200** or less\ne Grade 1 is a single kidney failure, or one other failure with creatinine **1.5-1.9** or mild encephalopathy. Grade 2 is two failures and grade 3 is three or more; 28-day death is about **22%, 32% and 77%**. **Infection** is the commonest trigger, so start broad-spectrum antibiotics early.\nf Non-acute decompensation is slowly building ascites or mild encephalopathy that does not need admission. It is not ACLF and carries a better outlook.",
+     "why": "INR is in both scores because a falling output of clotting factors is the most direct, quickly changing readout of hepatocyte synthesis.",
+     "trap": {
+      "text": "Mild encephalopathy and slowly progressive ascites not needing admission tempts 'acute decompensation' or 'ACLF'. With no admission and no organ failure, the answer is non-acute decompensation.",
+      "from": "DocT All India Mock 2 (2025) and Critical Care Group Grand Test 1 · TS346995, cohort 24% right"
+     },
+     "plus": false
+    },
+    {
+     "id": "G2-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Clotting in cirrhosis",
+     "count": 5,
+     "anchor": "The sick liver makes less of both the clotting factors and the natural anticoagulants, so the balance holds while the INR, which sees only one side, looks alarming.",
+     "q": "Why does the cirrhotic both bleed and clot, and how do you read the tests?\na The overall balance\nb The factor that rises\nc The pattern that means vitamin K deficiency\nd A low TEG maximum amplitude\ne Blood products before procedures",
+     "a": "a Haemostasis is **rebalanced**: the liver makes fewer clotting factors but also fewer natural anticoagulants (protein C, antithrombin). The INR sees only the clotting side, so it does not predict bleeding, and these patients still form clots (portal vein thrombosis, venous thromboembolism).\nb **Factor VIII** rises, with von Willebrand factor, because endothelium outside the hepatocyte makes it.\nc **Low factor II with normal factor V means vitamin K deficiency.** Factor V is made by hepatocytes without vitamin K, so it falls only when synthesis fails; a low factor V means true liver failure. Give vitamin K **10 mg** IV.\nd A low thromboelastography (TEG) **maximum amplitude** means a weak clot from too few platelets, so give **platelets**. A long R time calls for plasma, a low alpha angle for cryoprecipitate, and high lysis for tranexamic acid.\ne Do **not** give routine plasma or platelets before endoscopy, banding or paracentesis just to correct a number (AGA 2021). Keep them for active bleeding or a high-risk procedure with severe derangement. DocT's answer is platelets before endoscopy at **42,000**; current guidance is to proceed without correction.",
+     "why": "Factor V needs no vitamin K, so a normal factor V proves the liver can still make protein and points the low factor II at missing vitamin K.",
+     "trap": {
+      "text": "Low factor II with normal factor V tempts 'advanced hepatic failure'. Failure would lower factor V too; a normal factor V with low factor II means vitamin K deficiency.",
+      "from": "DocT GT7 Q90 · Naven right but guessed (key A vitamin K deficiency); repeated as DocT GT5 TS436192"
+     },
+     "plus": false
+    },
+    {
+     "id": "G2-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Drugs, sodium and ascites in cirrhosis",
+     "count": 7,
+     "anchor": "The failing liver cannot clear drugs or lactate and the dilated splanchnic bed steals volume, so choose drugs the liver need not handle and protect the circulation whenever fluid or sodium shifts.",
+     "q": "How do drugs, sodium and ascites behave in the cirrhotic?\na The benzodiazepine to use\nb The antiepileptic to use\nc What a persistent high lactate means\nd Correcting low sodium\ne Albumin with large-volume paracentesis\nf Refractory ascites and long-term albumin\ng Reading the SAAG",
+     "a": "a Use **oxazepam or lorazepam**, which need only glucuronidation and leave no active metabolites; avoid diazepam.\nb Use **levetiracetam**, which the kidney clears; avoid valproate (liver injury, high ammonia), phenytoin and carbamazepine.\nc The liver clears most lactate, so clearance is **reduced** and lactate can stay high after perfusion is restored.\nd **A cirrhotic given 3% saline who then develops dysarthria and dysphagia has osmotic demyelination. Liver disease is high risk, so raise sodium no faster than 8 mmol/L per 24 h** (aim **4-6**). For chronic hypervolaemic sodium below **125**, restrict fluid to **1-1.5 L** a day and stop diuretics; keep hypertonic saline for severe symptoms.\ne When more than **5 L** is drained, give **8 g albumin per litre removed** to prevent circulatory dysfunction.\nf Refractory ascites fails, or cannot tolerate, spironolactone **400 mg** with furosemide **160 mg** and salt restriction. Treat with serial paracentesis plus albumin, then TIPS or transplant. In the ANSWER trial, long-term albumin (**40 g** weekly) improved survival in uncomplicated ascites.\ng A serum-ascites albumin gradient of **1.1 g/dL** or more means portal hypertension (cirrhosis, heart failure, Budd-Chiari). Below **1.1** points to peritoneum or pancreas (cancer, tuberculosis, pancreatic ascites).",
+     "why": "Liver disease brings malnutrition and low potassium, so brain cells have fewer osmolytes to rebuild and demyelinate at a lower correction rate than in other patients.",
+     "trap": {
+      "text": "For low-SAAG ascites, Budd-Chiari, heart failure and cirrhosis tempt because all cause ascites, but all three are portal hypertension with SAAG 1.1 or more. Pancreatic ascites is the low-SAAG one.",
+      "from": "DocT Acute Abdomen & Peritoneum · DT1335146, cohort 30% right"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Hepatic encephalopathy",
+   "cards": [
+    {
+     "id": "G2-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Hepatic encephalopathy: grade, trigger, mechanism",
+     "count": 5,
+     "anchor": "Gut ammonia bypasses the shunted liver, astrocytes turn it into swelling glutamine, and anything that adds nitrogen or sedates the brain (bleeding, infection, low sodium, constipation, sedatives) tips the patient down the grades.",
+     "q": "How do you grade hepatic encephalopathy, find its trigger and explain it?\na The four West Haven grades\nb The common triggers (4)\nc How ammonia injures the brain\nd What the MRI shows\ne The EEG, and ammonia with a normal liver",
+     "a": "a West Haven grades go by level of consciousness, and the examination stays **non-focal**:\n- grade 1: awake, short attention, poor sums, sleep reversal\n- grade 2: lethargic, disoriented to time, odd behaviour, **asterixis**\n- grade 3: **somnolent but rousable** to voice, grossly disoriented\n- grade 4: coma\nb Look for a trigger in every episode:\n- GI bleeding and infection\n- diuretics with low sodium or potassium\n- constipation or missed lactulose\n- sedatives and opioids\nc Portosystemic shunting lets gut ammonia reach the brain. It crosses the blood-brain barrier and astrocytes turn it into **glutamine**, which swells them and makes free radicals. Zinc deficiency slows the urea cycle and worsens it. Ammonia is not needed for diagnosis and does not track severity, but a normal level argues for another cause.\nd Bilateral **T1 hyperintensity of the globus pallidus** is **manganese** that the shunted liver fails to clear.\ne **Frontally predominant triphasic waves** mean a metabolic, typically **hyperammonaemic**, encephalopathy. Ammonia can be high with **normal liver enzymes** after gastric bypass or gastroplasty, ureterosigmoidostomy, urea-cycle defects or valproate.",
+     "why": "Triphasic waves mark a toxic-metabolic brain, so in a confused patient with normal liver enzymes they point to ammonia from outside the liver rather than to a vitamin deficiency.",
+     "trap": {
+      "text": "Confusion five months after gastroplasty, with normal liver enzymes and frontally predominant triphasic waves, tempts Wernicke encephalopathy. Wernicke gives confusion, eye signs and ataxia without triphasic waves; the answer is hyperammonaemic encephalopathy.",
+      "from": "DocT All India Mock 3 (2026) Q45 · Naven (1 Dec) picked C Wernicke encephalopathy, wrong and sure; key A hyperammonaemic encephalopathy"
+     },
+     "plus": false
+    },
+    {
+     "id": "G2-05",
+     "type": "ladder",
+     "verb": "RECALL ALL",
+     "title": "Treating hepatic encephalopathy",
+     "count": 7,
+     "anchor": "Remove the trigger, then cut ammonia production in the gut step by step, feed the muscle that also clears ammonia, and never open a new shunt lightly.",
+     "q": "How do you treat hepatic encephalopathy, step by step?\na The first move\nb The first-line drug and its target\nc What to add for recurrence\nd Second-line drugs and the one to avoid\ne Protein intake\nf How to judge response\ng What TIPS does to it",
+     "a": {
+      "steps": [
+       "a Find and treat the trigger first (bleeding, infection, low sodium or potassium, constipation, sedatives), because this alone settles most episodes.",
+       "b Start **lactulose** first-line, titrated to **2-3 soft stools** a day; it acidifies the colon and traps ammonia as ammonium. Rifaximin is not the first drug.",
+       "c **Cirrhosis on lactulose with recurrent encephalopathy: add rifaximin** (**550 mg** twice daily). Bass, NEJM **2010**, roughly halved recurrence and admissions.",
+       "d For non-responders add L-ornithine L-aspartate, which pushes ammonia into urea and glutamine. Avoid neomycin, which is **nephrotoxic and ototoxic**.",
+       "e Do **not** restrict protein: give **1.2-1.5 g/kg** a day with a late-evening snack, because muscle also clears ammonia.",
+       "f Judge response clinically, by **resolution of asterixis and disorientation**, not by the ammonia level.",
+       "g **TIPS raises the risk of encephalopathy** because portal blood bypasses the liver. Recurrent encephalopathy argues against TIPS, and lactulose remains safe after it."
+      ]
+     },
+     "why": "Ammonia levels swing with sampling and do not track the grade, so the bedside mental state is the only reliable measure of response.",
+     "trap": {
+      "text": "For the first episode, rifaximin tempts because it is the newer drug. Lactulose is first; rifaximin is added when encephalopathy recurs on lactulose.",
+      "from": "DocT GT6 and Transplantation & Liver Failure · TS322273; DocT GT2 TS386112"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS386110": "G2-05",
+  "TS386112": "G2-05",
+  "TS386066": "G2-01",
+  "LB603366": "G2-04",
+  "TS460969": "G2-03",
+  "TS461041": "G2-02",
+  "DT1335011": "G2-03",
+  "TS304940": "G2-03",
+  "TS304968": "G2-04",
+  "DT1335172": "G2-02",
+  "TS262584": "G2-03",
+  "TS408600": "G2-03",
+  "TS411649": "G2-02",
+  "DT1335082": "G2-04",
+  "DT1335091": "G2-04",
+  "DT1335093": "G2-04",
+  "DT1335094": "G2-04",
+  "DT1335095": "G2-05",
+  "DT1335096": "G2-05",
+  "DT1335097": "G2-04",
+  "DT1335296": "G2-04",
+  "DT1335302": "G2-04",
+  "DT1335311": "G2-04",
+  "TS346995": "G2-01",
+  "TS347087": "G2-01",
+  "TS300850": "G2-03",
+  "TS470199": "G2-04",
+  "TS322273": "G2-05",
+  "TS298323": "G2-04",
+  "DT1335063": "G2-01",
+  "DT1335066": "G2-03",
+  "DT1335070": "G2-05",
+  "DT1335072": "G2-01",
+  "DT1335074": "cut",
+  "DT1335076": "cut",
+  "DT1335079": "G2-05",
+  "DT1335080": "G2-04",
+  "TS334175": "cut",
+  "TS334203": "G2-04",
+  "TS480577": "G2-04",
+  "TS445820": "G2-01",
+  "TS436192": "G2-02",
+  "TS436211": "G2-02",
+  "DT1335145": "cut",
+  "DT1335146": "G2-03"
+ },
+ "real_coverage": {
+  "2024-M5-Q12": "G2-01",
+  "2025-M5-Q1": "G2-05",
+  "2025-M5-Q2": "G2-03"
+ },
+ "cut": [
+  "DT1335074: In decompensated hepatitis B cirrhosis, start entecavir or tenofovir at once whatever the viral load, and refer for transplant assessment once MELD is 15 or more.",
+  "DT1335076: Ascites, jaundice, confusion, a long PT and low albumin in a heavy drinker is decompensated alcohol-related cirrhosis.",
+  "TS334175: Ascites is the commonest complication of cirrhosis, cirrhosis is the commonest cause of ascites (about 80%), and new ascites predicts poor survival; all three statements are true.",
+  "DT1335145: Peritoneal fluid enters the diaphragmatic lymphatic stomata when the diaphragm relaxes in expiration, and is pumped on to the thoracic duct when it contracts."
+ ],
+ "notes": "Keys overruled: (1) DT1335172 (platelets 42,000, INR 1.6 before elective endoscopy): DocT key A platelet transfusion; AGA 2021 clinical practice update and AASLD 2024 coagulation guidance advise against routine prophylactic platelets or plasma for stable cirrhotics having endoscopy or banding, so the card says proceed without correction (option C). (2) DT1335311 key 'all of the above' includes a high-fat meal; a fatty meal is not a recognised precipitant (high protein load historically, GI bleed and sedatives are), so the card lists only accepted triggers and does not teach the fatty meal. Keys flagged but kept: DT1335082 and TS334203 key grade 2 for 'disoriented to time and place, slurred speech, asterixis' in an awake patient; strict ISHEN/AASLD-EASL 2014 operational criteria put disorientation to place in grade 3, so the card grades by consciousness (awake and lethargic = 2, somnolent but rousable = 3), which matches every DocT key here. TS408600 has duplicate options B and C (both osmotic demyelination); fact unaffected. DT1335066 key fluid restriction for chronic hypervolaemic Na 120 matches AASLD 2021/EASL 2018 (despite its classification label). Numbers checked: AASLD high-risk correction 4-6, not over 8 mmol/L per 24 h; fluid restriction 1-1.5 L below 125; AGA against routine products; EASL-CLIF grades and infection as commonest precipitant (Moreau/Arroyo NEJM 2020). ACLF 28-day mortality 22/32/77% is from CANONIC (Moreau 2013), quoted from memory. Cross-references honoured: albumin for paracentesis on G2-03, TIPS and HE and rifaximin on G2-05, HE mechanism on G2-04 (ALF cerebral oedema lives on G1-03). G2-01 changed from compare to qa because ACLF has no matching rows for Child-Pugh and MELD."
+}

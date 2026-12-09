@@ -1,0 +1,592 @@
+[
+{
+"id": "TS340723",
+"ids": [
+"TS340723",
+"LB603600",
+"TS490613",
+"TS478862"
+],
+"source": [
+"All India Mock 3 (2026) -Critical Care Group",
+"Critical Care Group GT",
+"NEET-SS Critical Care Group GT 8",
+"NEET-SS Critical Care Group Grand Test 9"
+],
+"stem": "A 68-year-old man with septic shock has an APACHE II score of 25, SOFA score 9, and two comorbidities. He was admitted to the ICU 2 days after hospitalization. What is his NUTRIC score?",
+"options": [
+"A) 5",
+"B) 6",
+"C) 7",
+"D) 8"
+],
+"key": "B",
+"cohort_pct": 63,
+"classification": {
+"topic": "NUT",
+"concept": "NUTRIC score calculation",
+"shape": "numbers"
+},
+"explanation": "The NUTRIC (Nutrition Risk in the Critically Ill) score identifies ICU patients who would benefit most from aggressive nutritional support.\nIt integrates age, APACHE II, SOFA, comorbidities, and delay in ICU admission to assess nutritional risk.\nCalculation for this patient:\nAge 50-75 years = 1 point\nAPACHE II score 20-28 = 2 points\nSOFA score 6-10 = 1 point\n>2 comorbidities = 1 point\nICU admission >1 day after hospitalization = 1 point\nTotal = 6 points → High nutritional risk (≥5).\nA high NUTRIC score indicates patients who are most likely to benefit from early and aggressive nutritional therapy, reducing mortality and ICU stay.\n\nExplanation of other options:\n\n5 (Option A): Underestimates total score, ignoring the contribution of comorbidities or admission delay.\n\n7 (Option C): Would require a higher APACHE II (>28) or SOFA >10.\n\n8 (Option D): Requires age >75 and multiple severe derangements; not applicable here.\n\nKey Takeaways:\n\nNUTRIC ≥5 = High nutritional risk → Initiate early intensive nutrition support.\nCombines disease severity (APACHE, SOFA) and baseline risk factors (age, comorbidities, admission delay).\nGuides clinicians to prioritize nutrition therapy in critically ill ",
+"results": [
+{
+"who": "HT",
+"paper": "DocT GT9",
+"q": 4,
+"r": "b",
+"picked": null,
+"when": null
+},
+{
+"who": "Naven",
+"paper": "DocT All India Mock 3 (2026)",
+"q": 27,
+"r": "b",
+"picked": null,
+"when": "1 Dec"
+},
+{
+"who": "HT",
+"paper": "DocT All India Mock 3 (2026)",
+"q": 27,
+"r": "b",
+"picked": null,
+"when": "6 Dec"
+}
+]
+},
+{
+"id": "TS384977",
+"ids": [
+"TS384977"
+],
+"source": [
+"NEET-SS Critical Care Group Grand Test 2"
+],
+"stem": "A 60 kg male is admitted in the ICU for acute exacerbation of COPD. Patient is currently on invasive mechanical ventilation having his 2nd day in your ICU. What are the calories that should be given to this patient?",
+"options": [
+"A) 1500 Kcal",
+"B) 1800 Kcal",
+"C) 1050 Kcal",
+"D) 1200 Kcal"
+],
+"key": "C",
+"cohort_pct": 0,
+"classification": {
+"topic": "NUT",
+"concept": "ICU calorie target 25 kcal/kg",
+"shape": "numbers"
+},
+"explanation": "Resting Energy expenditure(Kcal/day)= Body weight X 25\n\n60X25 = 1500 Kcal/day\n\nIf predictive equations are used to estimate REE, then no more than 70% of the REE should be provided for the first 7 days of nutrition support. Therefore, 70% of 1500 Kcal is 1050 Kcal.\n\nRelated important points and concepts (if needed and/or relevant):\n\nSome form of nutrition support should be provided within 24–48 hours of ICU admission\n\nHowever, the most recent guidelines recommend that nutrition support should begin at REE levels that are less than the measured or estimated REE. The basis for this recommendation is evidence that endogenous nutritional adjustments (e.g., increased gluconeogenesis) are operative in the early stages of acute illness, and adding a normal nutritional intake to these adjustments results in overfeeding (which can result in hyperglycemia and lipogenesis). In patients who are malnourished at the outset, avoiding aggressive early nutrition will also reduce the risk of the refeeding syndrome.\n\nKey Takeaways: Resting Energy expenditure(Kcal/day)= Body weight X 25",
+"results": []
+},
+{
+"id": "TS384980",
+"ids": [
+"TS384980"
+],
+"source": [
+"NEET-SS Critical Care Group Grand Test 2"
+],
+"stem": "A 52-year-old chronic alcoholic is admitted with severe pancreatitis. He has had minimal oral intake for 8 days. Enteral nutrition is started. After 48 hours, he develops generalized muscle weakness, difficulty in weaning from the ventilator, and confusion. ECG shows a prolonged QT interval. Which of the following electrolyte abnormalities is primarily responsible for his respiratory muscle weakness?",
+"options": [
+"A) Hyponatremia",
+"B) Hypokalemia",
+"C) Hypomagnesemia",
+"D) Hypophosphatemia"
+],
+"key": "D",
+"cohort_pct": 0,
+"classification": {
+"topic": "NUT",
+"concept": "Refeeding syndrome: hypophosphataemia",
+"shape": "fact"
+},
+"explanation": "The clinical manifestations are a consequence of the electrolyte and vitamin deficiencies, and include generalized weakness (from hypophosphatemia), mental status changes and lactic acidosis (from thiamine deficiency), tachyarrhythmias (from hypokalemia and hypomagnesemia), and pulmonary edema (from sodium retention)\n\nRelated important points and concepts (if needed and/or relevant):\n\nThe refeeding syndrome is characterized by hypophosphatemia, hypokalaemia, hypomagnesemia, thiamine deficiency, and renal sodium retention. Many of the electrolyte abnormalities, along with the thiamine deficiency, are attributed to the introduction of a glucose load in patients with borderline or depleted stores of potassium, phosphate, magnesium, and thiamine. The sodium retention could be the result of hypoalbuminemia from malnutrition.\n\nKey Takeaways:\n\nBefore nutrition support is started, electrolyte abnormalities should be corrected, and thiamine should be started. Nutrition support should be started at 40–50% of the estimated nutritional needs (or 10–15 kcal/kg per day), or glucose infusions can be started at 150 grams daily. The nutrition regimen is then slowly advanced over the next 4–7 days, ",
+"results": []
+},
+{
+"id": "LB603633",
+"ids": [
+"LB603633",
+"TS490646"
+],
+"source": [
+"All India Mock 3 (2026) -Critical Care Group",
+"Critical Care Group GT"
+],
+"stem": "A ventilated ICU patient receiving enteral feeds develops persistent high gastric residuals despite metoclopramide. Which mechanism best explains erythromycin’s prokinetic effect?",
+"options": [
+"A)\n\nDopamine receptor blockade",
+"B) Motilin receptor stimulation",
+"C) Muscarinic receptor antagonism",
+"D) Serotonin depletion"
+],
+"key": "B",
+"cohort_pct": 84,
+"classification": {
+"topic": "NUT",
+"concept": "Erythromycin: motilin agonist prokinetic",
+"shape": "mechanism"
+},
+"explanation": "Erythromycin has important prokinetic properties because it acts as a motilin receptor agonist in the gastrointestinal tract.\n\nBy stimulating motilin receptors in the stomach and proximal small intestine, erythromycin enhances migrating motor complexes and promotes gastric emptying.\n\nThis effect can reduce high gastric residual volumes and improve tolerance of enteral nutrition in critically ill ventilated patients. Its prokinetic action is independent of its antimicrobial effects and is often used when agents such as metoclopramide are insufficient.\n\nDopamine receptor blockade is the primary mechanism of metoclopramide rather than erythromycin.\n\nExplanation of other options:\nA. Dopamine receptor blockade: Mechanism of metoclopramide activity.Enhances coordinated gastric motility indirectly. Not responsible for erythromycin action.\n\nC. Muscarinic receptor antagonism:\nWould impair gastrointestinal motility. Not a prokinetic mechanism. Could worsen gastric emptying delay.\n\nD. Serotonin depletion:\nNo role in erythromycin pharmacology. Would not stimulate gastric contractions Not linked to motility enhancement.\n\nKey takeaway:\nErythromycin improves gastric emptying primarily through mot",
+"results": [
+{
+"who": "Naven",
+"paper": "DocT All India Mock 3 (2026)",
+"q": 15,
+"r": "r",
+"picked": "B",
+"when": "1 Dec"
+},
+{
+"who": "HT",
+"paper": "DocT All India Mock 3 (2026)",
+"q": 15,
+"r": "r",
+"picked": null,
+"when": "6 Dec"
+}
+]
+},
+{
+"id": "TS460944",
+"ids": [
+"TS460944"
+],
+"source": [
+"NEET-SS Critical Care Group Grand Test 7"
+],
+"stem": "A ventilated COPD patient develops worsening hypercapnia during Parenteral Nutrition despite unchanged pulmonary mechanics. Indirect calorimetry shows a respiratory quotient of 1.08. Which nutritional intervention is most appropriate?",
+"options": [
+"A) Increase protein delivery",
+"B) Reduce glucose and fat",
+"C) Replace glucose with lipids",
+"D) Add branched-chain amino acids"
+],
+"key": "B",
+"cohort_pct": 0,
+"classification": {
+"topic": "NUT",
+"concept": "Overfeeding: RQ >1 reduce glucose and fat",
+"shape": "next-step"
+},
+"explanation": "Respiratory quotient is calculated as carbon dioxide production divided by oxygen consumption.\nA normal mixed-substrate steady-state RQ is approximately 0.80.\nAn RQ greater than 1 generally indicates excess caloric delivery and lipogenesis.\nOverfeeding increases carbon dioxide production and ventilatory demand.\nThis can aggravate hypercapnia and delay liberation from mechanical ventilation.\nBoth glucose and fat contribute to excessive total caloric administration.\nTotal energy delivery should therefore be reduced and reassessed by calorimetry.\n\nExplanation of other options:\n\nA. Increase protein delivery:\nAdditional protein does not correct total caloric overfeeding.\nExcess protein can contribute to prerenal azotemia and nitrogen burden.\nProtein dosing should instead be guided by clinical status and nitrogen balance.\n\nC. Replace glucose with lipids:\nSubstrate replacement alone may leave the total caloric excess unchanged.\nExcess lipid delivery can cause hypertriglyceridemia and immune dysfunction.\nThe principal intervention is reduction of overall calories.\n\nD. Add branched-chain amino acids:\nBCAAs may improve nitrogen balance in selected circumstances.\nThey have not demonstrated co",
+"results": [
+{
+"who": "Naven",
+"paper": "DocT GT7",
+"q": 59,
+"r": "wg",
+"picked": "C",
+"when": null
+},
+{
+"who": "HT",
+"paper": "DocT GT7",
+"q": 59,
+"r": "r",
+"picked": null,
+"when": null
+}
+]
+},
+{
+"id": "TS454479",
+"ids": [
+"TS454479"
+],
+"source": [
+"NEET-SS Critical Care Group Grand Test 6"
+],
+"stem": "A 59-year-old woman with chronic pancreatitis and cirrhosis requires enteral nutrition. She develops steatorrhea despite adequate pancreatic enzyme replacement. Which lipid formulation is most likely to improve intestinal fat absorption?",
+"options": [
+"A)\n\nPure long-chain triglycerides",
+"B)\n\nHigh omega-6 emulsion",
+"C)\n\nMedium-chain triglycerides",
+"D)\n\nHigh total fat intake"
+],
+"key": "C",
+"cohort_pct": 0,
+"classification": {
+"topic": "NUT",
+"concept": "Pancreatic insufficiency: MCT feeding",
+"shape": "fact"
+},
+"explanation": "Medium-chain triglycerides (MCTs) are more water-soluble than long-chain triglycerides and are absorbed with minimal dependence on pancreatic lipase and bile salts.\n\nConsequently, they are particularly beneficial in patients with pancreatic insufficiency, malabsorption syndromes, and chronic liver disease, where conventional fat absorption is impaired.\n\nMCTs are commonly administered together with LCTs to provide essential fatty acids while improving caloric delivery. Their superior absorption makes them the preferred lipid source in patients with impaired digestive capacity.\n\nExplanation of other options:\n\nOption A. Pure long-chain triglycerides\nLCT absorption requires adequate bile salts and pancreatic lipase. These prerequisites are deficient in pancreatic insufficiency and chronic liver disease, resulting in poor absorption.\n\nOption B. High omega-6 emulsion\nOmega-6 fatty acids are necessary to prevent essential fatty acid deficiency, but excessive administration offers no advantage for malabsorption and may increase inflammatory and infectious complications.\n\nOption D. High total fat intake\nProviding excessive fat (>15–20% of daily calories) may impair reticuloendothelial funct",
+"results": []
+},
+{
+"id": "TS270420",
+"ids": [
+"TS270420"
+],
+"source": [
+"NEET SS Critical Care Group Group GT 2(Open for All)"
+],
+"stem": "A patient's calculated nitrogen balance is 4 g/d. What change to the patient's nutrition would you make?",
+"options": [
+"A) Increase protein intake",
+"B) Decrease protein intake",
+"C) No change needs to be made to the protein content",
+"D) Begin 25% albumin every 8 hours"
+],
+"key": "C",
+"cohort_pct": 28,
+"classification": {
+"topic": "NUT",
+"concept": "Nitrogen balance interpretation",
+"shape": "numbers"
+},
+"explanation": "Calculating the nitrogen balance requires a 24-hour urine collection and can be derived using the following formula: (total protein intake [g/d]/6.25) − (urinary urea nitrogen − 4). A standard goal for nitrogen balance is (+) 4 to 6 g/d.\n\nReference\n\nDickerson RN. Using nitrogen balance in clinical practice. Hosp Pharm. 2005;40(12):1081-1085.",
+"results": []
+},
+{
+"id": "TS262494",
+"ids": [
+"TS262494"
+],
+"source": [
+"NEET SS Critical Care Group Group GT 1(Open for All)"
+],
+"stem": "A 22-year-old female who has sustained a 50% total body surface area burn in a house fire is intubated in the ICU. She is scheduled for serial debridements in the OR. The best management for perioperative nutrition includes:",
+"options": [
+"A) Begin TPN to ensure adequate nutrition despite intermittent NPO periods",
+"B) Place a postpyloric feeding tube to allow continuation of tube feeds intraoperatively",
+"C) Stop tube feeds 8 hours before the OR start time",
+"D) Stop tube feeds at midnight before the OR"
+],
+"key": "B",
+"cohort_pct": 17,
+"classification": {
+"topic": "NUT",
+"concept": "Burn periop nutrition: postpyloric feeding",
+"shape": "next-step"
+},
+"explanation": "A metaanalysis in 2003 did not find a decreased risk for aspiration with prolonged NPO. Protein-calorie malnutrition has been linked to worse outcomes with respect to ventilator-free days, ICU and hospital LOS, wound healing, and mortality. Continuing tube feeds despite trips to the OR is the best choice for nutrition management in this scenario. There is no indication to initiate TPN at this time.",
+"results": []
+},
+{
+"id": "TS262495",
+"ids": [
+"TS262495"
+],
+"source": [
+"NEET SS Critical Care Group Group GT 1(Open for All)"
+],
+"stem": "A 39-year-old 80-kg trauma patient is intubated and sedated in the ICU. You are planning to start enteral nutrition. What is his daily calorie goal that you need to meet with tube feeding?",
+"options": [
+"A) 2100 kcal/d",
+"B) 1800 kcal/d",
+"C) 2600 kcal/d",
+"D) 1500 kcal/d"
+],
+"key": "A",
+"cohort_pct": 32,
+"classification": {
+"topic": "NUT",
+"concept": "ICU calorie goal 25-30 kcal/kg",
+"shape": "numbers"
+},
+"explanation": "The American Society of Enteral and Parenteral Nutrition recommends the usage of a simple formula to predict calorie needs when indirect calorimetry is not available. Using 25 to 30 kcal/kg/d with the patient's dry or usual body weight allows easy calculation of an appropriate calorie range.\n\nReference:\n\nMcClave SA, Taylor BE, Martindale RG, et al. Guidelines for the provision and assessment of nutrition support therapy in the adult critically ill patient. JPEN J Parenter Enteral Nutr. 2016;40:159-211.",
+"results": []
+},
+{
+"id": "TS262496",
+"ids": [
+"TS262496"
+],
+"source": [
+"NEET SS Critical Care Group Group GT 1(Open for All)"
+],
+"stem": "55.Which of the following patients should have enteral nutrition advanced to goal within the first 24 to 48 hours of hospitalization instead of waiting up to 1 week before instituting enteral nutrition?",
+"options": [
+"A) 24-year-old with history of type I diabetes mellitus now post multitrauma motorcycle crash",
+"B) 39-year-old G1P1 with ROSC after arrest due to postpartum hemorrhage",
+"C) 76-year-old with a history of COPD and hypertension with urosepsis and renal failure",
+"D) 85-year-old with a history of a lung nodule now post right lower lobe lobectomy"
+],
+"key": "C",
+"cohort_pct": 26,
+"classification": {
+"topic": "NUT",
+"concept": "Early EN to goal in high nutrition risk",
+"shape": "fact"
+},
+"explanation": "The American Society of Enteral and Parenteral Nutrition recommends that patients with a NUTRIC score ≥5 should be rapidly advanced to goal enteral nutrition within the first 24 to 48 hours. NUTRIC scores are based on age, comorbidi ties, APACHE score, SOFA score, and days from hospital to ICU admission (IL-6 level can also be included if available).",
+"results": []
+},
+{
+"id": "TS262498",
+"ids": [
+"TS262498"
+],
+"source": [
+"NEET SS Critical Care Group Group GT 1(Open for All)"
+],
+"stem": "Indirect calorimetry determines energy expenditure by measuring:",
+"options": [
+"A) The O2 consumption and CO2 production over 24 hours",
+"B) The O2 consumption via measurements from a pulmonary artery catheter",
+"C) The O2 consumption and CO2 production at rest",
+"D) The heat released by the body and steam released via the skin and respiration"
+],
+"key": "C",
+"cohort_pct": 44,
+"classification": {
+"topic": "NUT",
+"concept": "Indirect calorimetry measures VO2 and VCO2",
+"shape": "fact"
+},
+"explanation": "Indirect calorimetry takes minutes to perform and measures diluted concentrations of O2 and CO2 of a patient breathing at rest. A pulmonary artery catheter and arterial line can be used to estimate O2 consumption, but this has been shown to underestimate the absolute number when compared to the gold standard of respiratory indirect calorimetry. Measuring the heat and steam released by the body is how direct calorimetry is performed and presents a significant cost challenge.",
+"results": []
+},
+{
+"id": "TS424328",
+"ids": [
+"TS424328"
+],
+"source": [
+"NEET-SS Critical Care Group Grand Test 4"
+],
+"stem": "A 58-year-old male BMI: 26Kg/m2 is admitted to the ICU with fecal peritonitis and septic shock. He underwent an emergency laparotomy and remains on moderate doses of Norepinephrine (0.2mcg/kg/min). On ICU Day 3, he has failed a trial of Enteral Nutrition (EN) According to EPaNIC trial and the acute phase of illness, what is the most appropriate next step?",
+"options": [
+"A) Start total Parenteral Nutrition (PN) immediately to avoid a cumulative caloric deficit, as he is in a hypermetabolic state.",
+"B) Delay the initiation of PN until Day 8 of the ICU stay, while continuing to attempt trophic EN.",
+"C) Start supplemental PN to reach 100% of the calculated caloric target (25kcal/kg/day) by Day 4.",
+"D) Place a post-pyloric feeding tube immediately and initiate high-protein ( > 2.0g/kg/day) enteral feeding."
+],
+"key": "B",
+"cohort_pct": 0,
+"classification": {
+"topic": "NUT",
+"concept": "EPaNIC: delay PN to day 8",
+"shape": "trial"
+},
+"explanation": "For a patient who was previously well-nourished (BMI 26), EPaNIC supports Late PN. Withholding PN for the first week allows the body’s natural autophagy (the cellular \"cleanup\" process) to occur.\n\nAutophagy is suppressed by early feeding, particularly by early parenteral amino acids. Trophic EN (low-volume feeding) can be continued to maintain gut integrity, but full caloric replacement via PN should be delayed until Day 8.\n\nExplanation of other options:\n\nOption A: Historically, clinicians believed that \"starvation\" in the ICU led to poor outcomes. However, the EPaNIC trial (large-scale RCT) demonstrated that Early PN (initiated within 48 hours) was associated with a higher rate of ICU-acquired infections, longer duration of mechanical ventilation, and longer ICU stays compared to late PN. The body in the acute phase of sepsis is already mobilizing endogenous glucose; adding exogenous calories can lead to hyperglycemia and suppression of autophagy.\n\nOption C: Supplemental PN (using PN to \"top up\" what is missing from EN) was the specific intervention in EPaNIC. The study showed that trying to reach 100% of the caloric target early via the parenteral route was harmful. In the first ",
+"results": []
+},
+{
+"id": "TS346958",
+"ids": [
+"TS346958"
+],
+"source": [
+"All India Mock 2 (2025) - Critical Care Group"
+],
+"stem": "A 68-year-old man with septic shock has an APACHE II score of 25, SOFA score of 9, and two comorbidities. He was admitted to the ICU 2 days after hospitalisation. What is his NUTRIC score?",
+"options": [
+"A) 5",
+"B) 6",
+"C) 7",
+"D) 8"
+],
+"key": "B",
+"cohort_pct": 59,
+"classification": {
+"topic": "NUT",
+"concept": "NUTRIC score calculation",
+"shape": "numbers"
+},
+"explanation": "NUTRIC score components (without IL-6):\n\nTotal NUTRIC Score = 1 + 2 + 1 + 1 + 1 = 6\n\nA score ≥5 indicates high nutritional risk, requiring early, proactive nutrition therapy.\n\nNUTRIC score",
+"results": []
+},
+{
+"id": "TS300851",
+"ids": [
+"TS300851",
+"TS298229",
+"TS369208",
+"TS310840"
+],
+"source": [
+"Critical Care Group Grand Test - 1",
+"NEET-SS Critical Care GT 2",
+"NEET-SS Critical Care GT 4",
+"NEET-SS Critical Care Group Grand Test 1"
+],
+"stem": "A 40-year-old male has been admitted to the ICU after a traumatic brain injury. He is stable, has a soft abdomen, and has been on vasopressors briefly for hypotension but is now off them. It's been 24 hours since ICU admission. When should enteral nutrition ideally be started?",
+"options": [
+"A) After 5 days of ICU admission",
+"B) Within 24-48 hours of ICU admission",
+"C) Only when patient is extubated",
+"D) Only when bowel sounds are heard"
+],
+"key": "B",
+"cohort_pct": 100,
+"classification": {
+"topic": "NUT",
+"concept": "EN timing: within 24-48 h",
+"shape": "fact"
+},
+"explanation": "Early enteral nutrition (EN) should be initiated within 24-48 hours in critically ill patients if there are no contraindications (e.g., bowel ischemia, obstruction). Early EN supports gut function and reduces infection risk.\n\nExplanation of other options:\n\nA. Waiting 5 days delays benefits of early EN.\n\nC. Patients can receive EN while intubated.\n\nD. Bowel sounds are not required to start feeding.\n\nKey takeaways:\n\nStart EN within 24-48 hours in ICU if possible.\nIntubation is not a contraindication to enteral feeding.",
+"results": []
+},
+{
+"id": "TS300908",
+"ids": [
+"TS300908"
+],
+"source": [
+"NEET-SS Critical Care GT 2"
+],
+"stem": "A 72-year-old man with a history of coronary artery disease is admitted to the ICU after open abdominal aortic aneurysm (AAA) repair. On postoperative day 2, he remains intubated and on moderate-dose vasopressors. He has abdominal distension and has not passed stool or gas. A nasogastric tube is in place and draining bilious fluid. Gastric residuals are persistently high. You suspect gastrointestinal dysmotility.\nWhich of the following best explains the mechanism of impaired intestinal motility in this patient?",
+"options": [
+"A) Activation of cholecystokinin receptors promotes bowel atony",
+"B) Increased nitric oxide and VIP release suppress migrating motor complexes",
+"C) Increased parasympathetic tone reduces peristalsis",
+"D) Whey-based formulas slow down intestinal transit compared to casein"
+],
+"key": "B",
+"cohort_pct": 69,
+"classification": {
+"topic": "NUT",
+"concept": "ICU gut dysmotility: NO/VIP suppress MMC",
+"shape": "mechanism"
+},
+"explanation": "In critical illness, especially after surgery or during sepsis, intestinal dysmotility is often due to suppression of migrating motor complexes (MMCs), which are rhythmic contractions that propel contents through the small bowel.\nMediators such as nitric oxide (NO) and vasoactive intestinal peptide (VIP) are elevated in sepsis and critical illness and inhibit MMCs, contributing to ileus.\nPostoperative bowel manipulation, pain/nociception, inflammation (IL-2, IL-6), electrolyte imbalances, and opioid use all worsen dysmotility.\n\nExplanation of other options:\n\nA. Activation of cholecystokinin receptors promotes bowel atony: Cholecystokinin (CCK) actually stimulates digestive enzyme secretion and promotes intestinal motility, not atony.\n\nC. Increased parasympathetic tone reduces peristalsis: The parasympathetic nervous system enhances peristalsis. It's the sympathetic nervous system that inhibits motility.\n\nD. Whey-based formulas slow down intestinal transit compared to casein: Whey protein empties faster than casein and does not delay gastric or intestinal transit.\n\nKey takeaways:\n\nGastric and small bowel dysmotility in critical illness is multifactorial:\n\nNeurohormonal suppression (",
+"results": []
+},
+{
+"id": "TS470193",
+"ids": [
+"TS470193"
+],
+"source": [
+"NEET-SS Critical Care Group Grand Test 8"
+],
+"stem": "An ICU team uses indirect calorimetry to estimate the energy expenditure of a critically ill patient and individualize nutritional support. Which measurement pair forms the physiological basis of this method?",
+"options": [
+"A) PaO₂ and PaCO₂",
+"B) Minute ventilation and tidal volume",
+"C) Oxygen consumption and CO₂ production",
+"D) SpO₂ and respiratory rate"
+],
+"key": "C",
+"cohort_pct": 0,
+"classification": {
+"topic": "NUT",
+"concept": "Indirect calorimetry: VO2 and VCO2",
+"shape": "fact"
+},
+"explanation": "Indirect calorimetry estimates energy expenditure by measuring oxygen consumption (V O_2) and carbon dioxide production (V CO_2).\nThe method is based on the principle that energy is derived from oxidation of carbohydrates, fats, and proteins.\nThe ratio of CO₂ produced to O₂ consumed is the respiratory quotient.\nThis ratio varies with the fuel being oxidized and provides information relevant to metabolic assessment.\nOpen-circuit gas-exchange monitors, also called metabolic monitors or metabolic carts, commonly measure inspired and expired gas concentrations together with respiratory gas volume or flow.\nThese measurements allow clinicians to estimate energy expenditure and can inform individualized nutritional support.\n\nExplanation of other options:\n\nA. PaO₂ and PaCO₂ — These arterial blood gas variables assess oxygenation and ventilation but are not the primary measurement pair used to estimate energy expenditure by indirect calorimetry.\n\nB. Minute ventilation and tidal volume — These describe ventilatory mechanics. They do not, by themselves, quantify oxygen consumption and carbon dioxide production.\n\nD. SpO₂ and respiratory rate — These are useful bedside monitoring variables but ",
+"results": [
+{
+"who": "Naven",
+"paper": "DocT GT8",
+"q": 5,
+"r": "rg",
+"picked": null,
+"when": null
+},
+{
+"who": "HT",
+"paper": "DocT GT8",
+"q": 5,
+"r": "rg",
+"picked": null,
+"when": null
+}
+]
+},
+{
+"id": "TS298328",
+"ids": [
+"TS298328"
+],
+"source": [
+"Critical Care Group Grand Test - 1"
+],
+"stem": "A 63-year-old man is in the ICU recovering from severe intra-abdominal sepsis. He is receiving total parenteral nutrition (TPN) due to a prolonged ileus. On day 7 of admission, he develops progressive jaundice. He is hemodynamically stable and afebrile. Labs show elevated total and direct bilirubin, with normal transaminases and alkaline phosphatase. There is no evidence of biliary obstruction or hemolysis. Which of the following is the most likely cause of his jaundice?",
+"options": [
+"A) Drug-induced hepatocellular necrosis",
+"B) Gilbert syndrome",
+"C) Cholestasis from total parenteral nutrition",
+"D) Acute hemolysis"
+],
+"key": "C",
+"cohort_pct": 85,
+"classification": {
+"topic": "NUT",
+"concept": "PN-associated cholestasis",
+"shape": "diagnose"
+},
+"explanation": "The patient's elevated direct bilirubin with normal liver enzymes, lack of biliary obstruction, and recent TPN use strongly point to this etiology.\n\nExplanation of other options:\n\nDrug-induced hepatocellular necrosis(Option A): Typically presents with markedly elevated AST/ALT, not isolated hyperbilirubinemia.\n\nGilbert syndrome(Option B): Causes unconjugated hyperbilirubinemia, usually mild and seen in younger individuals during stress or fasting-not consistent with this patient's ICU course or lab pattern.\n\nAcute hemolysis(Option D): Would cause indirect (unconjugated) hyperbilirubinemia and usually includes anemia, increased LDH, and low haptoglobin.\n\nKey takeaways:\n\nJaundice in critically ill patients can result from extrahepatic obstruction, increased bilirubin production, or impaired excretion.\nTPN-associated cholestasis is a common cause of intrahepatic direct hyperbilirubinemia in ICU settings.\nAlways assess bilirubin fractions (direct vs indirect) to localize the pathology: prehepatic, intrahepatic, or posthepatic",
+"results": []
+},
+{
+"id": "TS298365",
+"ids": [
+"TS298365"
+],
+"source": [
+"Critical Care Group Grand Test - 1"
+],
+"stem": "In which of the following situations is enteral nutrition delayed?",
+"options": [
+"A) Patient is on vasopressors",
+"B) Lactate level of 2mm/L",
+"C) High output fistula that cannot be bypassed",
+"D) Hemodynamically stable patients without any inotropic support"
+],
+"key": "C",
+"cohort_pct": 72,
+"classification": {
+"topic": "NUT",
+"concept": "EN delayed: high-output fistula",
+"shape": "fact"
+},
+"explanation": "Delay early enteral nutrition in case of high-output fistula that cannot be bypassed as Enteral feeding will be spilled into the peritoneal space or increase the fistula production.\n\nExplanation of other options\n\nPatient is on vasopressors (Option A): Retrospective data show that early EN in patients on vaso pressor treatment is safe and improves outcome. Many critically ill patients are at risk of splanchnic hypoperfusion caused by circulatory redistribution. It is essential to provide adequate fluid therapy before commencing EN. There is no definition of hemodynamic stability associated with safe enteral feeding.\n\nLactate level of 2mm/L (Option B): Patients should have stable blood pressures with- out the need to increase vasopressors, with acceptable central venous oxygen saturation (ScVO2) and/or plasma lactate levels or other indicators of adequate blood flow for enteral nutrition\n\nHemodynamically stable patients without any inotropic support (Option D) : No contraindications to enteral feeding.",
+"results": []
+},
+{
+"id": "TS436663",
+"ids": [
+"TS436663"
+],
+"source": [
+"NEET-SS Critical Care Group Grand Test 5"
+],
+"stem": "A mechanically ventilated patient undergoes indirect calorimetry. The measured respiratory quotient (RQ) is 1.55 despite clinical stability and adequate calibration. Which factor most likely explains an unreliable result?",
+"options": [
+"A) FiO₂ 0.40",
+"B) Measurement duration adequate",
+"C) FiO₂ 0.90",
+"D) Normal nutritional intake"
+],
+"key": "C",
+"cohort_pct": 0,
+"classification": {
+"topic": "NUT",
+"concept": "Indirect calorimetry: high FiO2 unreliable",
+"shape": "fact"
+},
+"explanation": "High inspired oxygen concentrations are a well-recognized source of error during indirect calorimetry. The AARC guideline identifies FiO₂ values greater than 0.60 as a major limitation because accurate measurement of oxygen consumption becomes increasingly difficult.\n\nSmall measurement errors in oxygen concentration can produce large inaccuracies in calculated VO₂ and respiratory quotient values. An RQ of 1.55 exceeds the normal physiological range and should raise concern regarding measurement validity.\nBefore interpreting such results, technical factors must be reviewed carefully. Excessively high FiO₂ is among the most important causes of erroneous metabolic calculations. Therefore, FiO₂ 0.90 is the most likely explanation.\n\nExplanation of other options:\n\nFiO₂ 0.40 (Option A): An FiO₂ of 0.40 is generally compatible with accurate indirect calorimetry measurements. It is below the threshold commonly associated with significant measurement error.\nMeasurement duration adequate (Option B): Adequate measurement duration improves reliability rather than causing spurious results. Insufficient measurement time would be a concern, not adequate duration.\nNormal nutritional intake (Option ",
+"results": []
+},
+{
+"id": "TS435841",
+"ids": [
+"TS435841"
+],
+"source": [
+"NEET-SS Critical Care Group Grand Test 5"
+],
+"stem": "A 58-year-old ICU patient with severe protein-calorie malnutrition receives a nutrition regimen containing leucine, isoleucine, and valine along with other essential amino acids at 0.8 g/kg/day. Which effect is most consistently demonstrated?",
+"options": [
+"A) Improved nitrogen balance",
+"B) Reduced encephalopathy",
+"C) Lower ICU mortality",
+"D) Shorter ventilation duration"
+],
+"key": "A",
+"cohort_pct": 0,
+"classification": {
+"topic": "NUT",
+"concept": "BCAA supplementation: nitrogen balance",
+"shape": "fact"
+},
+"explanation": "Branched-chain amino acids (BCAAs)—leucine, isoleucine, and valine—are essential amino acids required for protein synthesis.\n\nWhen administered with other essential amino acids at doses of approximately 0.5–1.2 g/kg/day, studies have demonstrated improvement in nitrogen balance. This reflects enhanced protein utilization and reduced net protein catabolism.\nHowever, improved nitrogen balance is a surrogate metabolic endpoint rather than a proven clinical outcome. Evidence has not consistently shown improvements in mortality, ICU length of stay, or other major patient-centered outcomes.\nTherefore, the most reproducible effect is improvement in nitrogen balance.\n\nExplanation of other options:\n\nReduced encephalopathy (Option B):\nBCAA supplementation has not demonstrated benefit in patients with active hepatic encephalopathy. Clinical improvement in encephalopathy is not a consistently observed outcome. Therefore, this is not the best answer.\n\nLower ICU mortality (Option C):\nAvailable evidence has not established a mortality benefit from BCAA supplementation. Improved biochemical parameters do not necessarily translate into survival advantages. Thus, mortality reduction remains unproven",
+"results": []
+}
+]
