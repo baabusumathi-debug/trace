@@ -1,0 +1,2226 @@
+{
+ "deck": {
+  "title": "Infection High Yield · Core",
+  "short": "HY Infection Core",
+  "cover_code": "I0",
+  "lead": "The 40 cards from the full 153-card deck that the evidence points to: every card a real NEET-SS item landed on, then the cards the GTs and mocks asked most and where you lost or guessed marks. Card text is unchanged from the fact-checked deck; card numbers match the full deck, so a gap in numbering means a card was left out.",
+  "sections": [
+   [
+    "Bugs and drugs",
+    "5 core cards"
+   ],
+   [
+    "Resistance: from enzyme to drug",
+    "3 core cards"
+   ],
+   [
+    "What the ICU gives the patient",
+    "11 core cards"
+   ],
+   [
+    "Pneumonia from outside",
+    "4 core cards"
+   ],
+   [
+    "Fungi",
+    "7 core cards"
+   ],
+   [
+    "The immunocompromised host",
+    "7 core cards"
+   ],
+   [
+    "Infections by site, and tropical fevers",
+    "3 core cards"
+   ]
+  ],
+  "how": [
+   "Read the question, answer it in your head, then swipe for the answer.",
+   "This is the core cut: the foundation cards are left out, so use the full deck to rebuild a topic from the start.",
+   "The dashed box on each answer is yours for your own hook."
+  ]
+ },
+ "sections": [
+  {
+   "section": {
+    "code": "I1",
+    "title": "Bugs and drugs",
+    "why_here": "Infection was about 1 in 8 questions on the real NEET-SS in December 2025, and three real NEET-SS items (two in 2024, one in 2025) came from this section: stewardship components, moxifloxacin needing no renal dose change, and stopping antibiotics on day 3. In recent GTs you answered about 68% of infection questions correctly but knew only about 25%; the rest were guesses. Naven picked levofloxacin over ciprofloxacin for Pseudomonas; HT missed ceftriaxone haemolysis and stopping vancomycin after a negative MRSA screen. This section builds the bugs, the drug targets and the dosing logic once, so every later infection section can stand on them.",
+    "inside": [
+     "How it kills sets the dose: dosing the critically ill",
+     "Stewardship: start, narrow, stop",
+     "Look-alikes"
+    ],
+    "facts_line": "5 core cards (of 25) · 45 DocT questions (36 library, 9 GT) · 3 real NEET-SS items (2024–25) · 25 cards"
+   },
+   "blocks": [
+    {
+     "title": "How it kills sets the dose: dosing the critically ill",
+     "cards": [
+      {
+       "id": "BD-13",
+       "type": "compare",
+       "verb": "DISCRIMINATE",
+       "title": "Who needs a renal dose change",
+       "q": "Class by class, which antibiotics need no dose change in renal failure and which must be reduced?",
+       "a": {
+        "cols": [
+         "",
+         "No renal dose change",
+         "Reduce in renal failure"
+        ],
+        "same": "Rule: drugs cleared by **liver or bile** need no change. Hydrophilic drugs passed unchanged in urine do.",
+        "rows": [
+         [
+          "Fluoroquinolones",
+          "**Moxifloxacin**",
+          "Ciprofloxacin, levofloxacin"
+         ],
+         [
+          "Cephalosporins",
+          "**Ceftriaxone**",
+          "**Cefazolin**, ceftazidime, cefepime"
+         ],
+         [
+          "Other β-lactams",
+          "Cloxacillin, nafcillin",
+          "Piperacillin-tazobactam, meropenem, imipenem"
+         ],
+         [
+          "Gram-positive drugs",
+          "**Linezolid**",
+          "Vancomycin, teicoplanin, daptomycin"
+         ],
+         [
+          "Ribosome drugs",
+          "**Doxycycline, azithromycin, clindamycin**, tigecycline",
+          "Aminoglycosides"
+         ],
+         [
+          "Others",
+          "**Metronidazole, rifampicin**, polymyxin B",
+          "Colistin, TMP-SMX"
+         ]
+        ]
+       },
+       "why": "Ceftriaxone leaves through bile as well as urine. Moxifloxacin is cleared by the liver. Most β-lactams are filtered unchanged by the kidney.",
+       "trap": {
+        "text": "Real NEET 2024: the antibiotic needing no renal dose change was **moxifloxacin**. DocT asks the mirror: which needs adjusting in stage 5 kidney disease among linezolid, moxifloxacin, ceftriaxone and cefazolin? **Cefazolin.**",
+        "from": "NEET-SS 2024 · DocT Group GT 2 (Open for All) · 24% right"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Stewardship: start, narrow, stop",
+     "cards": [
+      {
+       "id": "BD-19",
+       "type": "foundation",
+       "verb": "BUILD",
+       "title": "Stewardship: why and what for",
+       "q": "Antimicrobial stewardship.\na What is it?\nb Why does every antibiotic day carry a cost?\nc What are its three goals?\nd What is not a goal?",
+       "a": [
+        "a A coordinated hospital programme that gets each patient the **right drug, dose, route and duration**, and measures it.",
+        "b Each dose also hits the patient's own gut and skin bacteria. Susceptible ones die; **resistant ones take over** and spread. Toxicity and C. difficile add to the cost.",
+        "c **Better patient outcomes. Less antimicrobial resistance. Lower overall healthcare costs.**",
+        "d **Lower costs for the individual patient.** It may follow, but it is not a defined goal."
+       ],
+       "click": "Stewardship is the narrowest drug that works, dosed properly, for the shortest time that cures.",
+       "why": null,
+       "trap": null,
+       "plus": false
+      },
+      {
+       "id": "BD-22",
+       "type": "ifthen",
+       "verb": "DECIDE",
+       "title": "Day 3: narrow or stop",
+       "q": "De-escalation: the antibiotic review at 48–72 hours. What do you do in each situation?",
+       "a": {
+        "rows": [
+         [
+          "Cultures negative, **procalcitonin low**, patient stable",
+          "**Stop antibiotics.** Not \"complete 7 days\", not add an antifungal, not escalate."
+         ],
+         [
+          "Organism grown and susceptible",
+          "**Narrowest active drug.** Susceptible Klebsiella in blood: ceftriaxone, not cefepime, piperacillin-tazobactam or imipenem."
+         ],
+         [
+          "**MRSA nasal screen negative**, no MRSA grown",
+          "**Stop vancomycin.** A negative screen rules out MRSA pneumonia in about 96% (about 95% in ventilator pneumonia)."
+         ],
+         [
+          "Pseudomonas susceptible to the β-lactam in use",
+          "**That β-lactam alone.** Drop the second drug. Do not switch to ciprofloxacin alone."
+         ],
+         [
+          "Using procalcitonin",
+          "**To stop, never to start.** Stop below 0.5 ng/mL or after a fall of 80% or more from its peak, if the patient is improving."
+         ],
+         [
+          "Do not narrow yet",
+          "Patient worsening, source not controlled, or cultures taken after antibiotics."
+         ]
+        ]
+       },
+       "why": "Each extra antibiotic day selects resistance and adds toxicity without benefit. Vancomycin without MRSA only adds kidney injury.",
+       "trap": {
+        "text": "Day 3, Pseudomonas susceptible to piperacillin-tazobactam, MRSA screen negative: **stop vancomycin, continue piperacillin-tazobactam alone**. Wrong: both for 7–10 days, ciprofloxacin alone, or stopping everything. Real NEET 2025: negative cultures and procalcitonin, stop.",
+        "from": "DocT GT9 Q112 · cohort % not available · HT got it wrong · NEET-SS 2025"
+       },
+       "plus": false
+      },
+      {
+       "id": "BD-23",
+       "type": "qa",
+       "verb": "DECIDE",
+       "title": "How long to treat",
+       "q": "Antibiotic duration.\na Ventilator-associated pneumonia\nb Uncomplicated Gram-negative bacteraemia\nc Abdominal infection after source control\nd Staph. aureus bacteraemia, uncomplicated\ne What makes it uncomplicated\nf Staph. aureus bacteraemia, complicated",
+       "a": [
+        "a **7 days.**",
+        "b **7 days** (BALANCE 2025, all bloodstream infections except Staph. aureus: 7 days as good as 14).",
+        "c **About 4 days** (STOP-IT).",
+        "d **At least 14 days IV, counted from the first negative blood culture.**",
+        "e Line removed, cultures clear within 2–3 days, fever gone by 72 hours, **no endocarditis on transoesophageal echo**, no implant, no distant focus.",
+        "f **4–6 weeks.** For MSSA use cefazolin or cloxacillin, not vancomycin."
+       ],
+       "why": "Short courses cure as well once the source is controlled. Staph. aureus is the exception: it seeds valves and bone silently.",
+       "trap": {
+        "text": "Catheter MSSA bacteraemia, line out, negative transoesophageal echo: minimum **2 weeks**, not 5 days or 6 weeks. With pneumonia in a chemotherapy patient DocT keys **≥14 days**: 7 days suits pneumonia alone, not bacteraemia. Fourteen days is the floor; a deep focus or immunosuppression usually means longer.",
+        "from": "DocT Critical Care Group GT · 62% right · DocT 2025 Recall paper · cohort % not available"
+       },
+       "plus": true
+      }
+     ]
+    },
+    {
+     "title": "Look-alikes",
+     "cards": [
+      {
+       "id": "BD-25",
+       "type": "compare",
+       "verb": "DISCRIMINATE",
+       "title": "Imipenem vs meropenem vs ertapenem",
+       "q": "Compare the three carbapenems: seizure risk, non-fermenter cover, dosing, partner drug and the valproate interaction.",
+       "a": {
+        "cols": [
+         "",
+         "Imipenem-cilastatin",
+         "Meropenem",
+         "Ertapenem"
+        ],
+        "same": "The broadest β-lactams. All miss MRSA, atypicals and Stenotrophomonas. All need a renal dose change.",
+        "rows": [
+         [
+          "Seizure risk",
+          "**Highest**",
+          "**Lowest**: the carbapenem for meningitis",
+          "Low"
+         ],
+         [
+          "Pseudomonas, Acinetobacter",
+          "Yes",
+          "Yes",
+          "**No**"
+         ],
+         [
+          "Dosing",
+          "6-hourly",
+          "8-hourly; suits extended infusion",
+          "**Once daily**; highly protein-bound"
+         ],
+         [
+          "Partner",
+          "Cilastatin stops the kidney breaking imipenem down",
+          "None",
+          "None"
+         ],
+         [
+          "Valproate",
+          "Levels fall",
+          "Levels fall",
+          "Levels fall"
+         ]
+        ]
+       },
+       "why": "Imipenem binds GABA receptors most strongly. Ertapenem's long half-life comes at the price of non-fermenter cover.",
+       "trap": {
+        "text": "\"Which antibiotic increases seizure risk\": **imipenem-cilastatin**, against azithromycin, doxycycline and vancomycin. Cilastatin protects imipenem from the kidney; it does not protect the brain.",
+        "from": "DocT Group GT 8 · 87% right · DocT GT 4 · 86% right"
+       },
+       "plus": true
+      }
+     ]
+    }
+   ],
+   "coverage": {
+    "I1-L001": "BD-16",
+    "I1-L002": "BD-03",
+    "I1-L003": "BD-03",
+    "I1-L004": "BD-23",
+    "I1-L005": "BD-24",
+    "I1-L006": "BD-10",
+    "I1-L007": "BD-10",
+    "I1-L008": "BD-20",
+    "I1-L009": "BD-12",
+    "I1-L010": "BD-22",
+    "I1-L011": "BD-13",
+    "I1-L012": "BD-16",
+    "I1-L013": "BD-21",
+    "I1-L014": "BD-18",
+    "I1-L015": "BD-11",
+    "I1-L016": "BD-12",
+    "I1-L017": "BD-17",
+    "I1-L018": "BD-18",
+    "I1-L019": "BD-08",
+    "I1-L020": "BD-18",
+    "I1-L021": "BD-17",
+    "I1-L022": "BD-18",
+    "I1-L023": "BD-22",
+    "I1-L024": "BD-23",
+    "I1-L025": "BD-14",
+    "I1-L026": "BD-14",
+    "I1-L027": "BD-11",
+    "I1-L028": "BD-10",
+    "I1-L029": "BD-15",
+    "I1-L030": "BD-16",
+    "I1-L031": "BD-14",
+    "I1-L032": "BD-15",
+    "I1-L033": "BD-19",
+    "I1-L034": "BD-12",
+    "I1-L035": "BD-05",
+    "I1-L036": "BD-18",
+    "I1-G001": "BD-15",
+    "I1-G002": "BD-24",
+    "I1-G003": "BD-17",
+    "I1-G004": "BD-16",
+    "I1-G005": "BD-10",
+    "I1-G006": "BD-22",
+    "I1-G007": "BD-11",
+    "I1-G008": "BD-14",
+    "I1-G009": "BD-14"
+   },
+   "cut": [
+    "Separate vancomycin dosing card: folded into BD-08 (AUC 400–600), BD-09 (load 20–35 mg/kg) and BD-12 (levels on CRRT). No question needs trough values or the Bayesian method.",
+    "Separate 'why toxicities happen' foundation for block 4: folded into the click of BD-03 and the why lines of BD-14 to BD-18, to hold the card count.",
+    "Separate penicillin ladder and cephalosporin-generation cards: merged into one β-lactam ladder (BD-04). Dropped from it: co-amoxiclav as its own step, 2nd-generation cephalosporins, the newer inhibitor combinations and cefiderocol (I2).",
+    "MIC and antibiogram detail from CCM07 (MIC-01 to MIC-22: test methods, breakpoints, CLSI vs EUCAST, breakpoint quotient, ECOFF, SDD, indicator drugs): no I1 question asks it; only the MIC definition is kept (BD-07). Reading a culture report fits I2.",
+    "Adult doses and toxicity percentages of resistant-bug drugs (CCM06 MDR-24 to MDR-26) and polymyxin B vs colistin handling: I2.",
+    "Syndrome durations beyond the five in BD-23 (CCM06 MDR-27: complicated UTI, catheter UTI, line infection) and line-removal rules: I3.",
+    "Full list of drugs that lower platelets (HAEM02 PLT-03): only linezolid (marrow) is kept; vancomycin and piperacillin immune thrombocytopenia left out because no I1 question asks it.",
+    "Stewardship extras from the old page and CCM07 (WHO AWaRe groups, IV-to-oral switch criteria, CDC three prescribing rules as a separate card, six prescribing irrationalities, rapid diagnostic panels): one line each at most in BD-20 and BD-21; no question needs more.",
+    "Trial detail for prolonged infusion beyond BLING III and the pooled risk ratio (cure rates, NNT), and β-lactam level-monitoring trials: not asked.",
+    "Old page's full coverage grid (drug × bug ticks), intrinsic resistance of Klebsiella to ampicillin, and all its tricks and chants: grid replaced by BD-04 to BD-06; tricks dropped as instructed.",
+    "Ceftriaxone biliary sludge, quinolone aortic aneurysm, daptomycin eosinophilic pneumonia, linezolid lactic acidosis and neuropathy, teicoplanin: minor fingerprints with no question behind them."
+   ],
+   "notes": "OUT OF SCOPE: none. All 45 questions are I1 and each maps to a card. The two MSSA-duration questions (L004, L024) are covered in BD-23 (plus) because the brief allows it when a question in this file needs it; the full line-infection rules stay in I3.\n\nBANK KEYS OVERRULED OR QUALIFIED:\n1. I1-L009 (overruled, BD-12 trap). DocT keys A, 'the loading dose of vancomycin needs to be decreased in chronic renal failure', and prints an unrelated morphine explanation. The statement is false (loading dose depends on Vd; IDSA/ASHP 2020 vancomycin consensus). The DocT concept label itself reads 'loading dose unchanged in CKD'. Options C (tobramycin reduced) and D (cisatracurium unchanged) are both true, so the item was probably an EXCEPT stem. Card teaches the rule and names the bank key.\n2. I1-L019 (qualified, BD-08). Key A stands. DocT's explanation lists vancomycin, linezolid and macrolides as time-dependent; current guidance treats vancomycin as AUC-driven (AUC 400–600). The card gives a 'bank label' row so both wordings are recognised.\n3. I1-L028 / I1-G005 (qualified, BD-10). Stem clearance is 120 mL/min, below the ARC cut-off of 130; DocT's explanation still calls it augmented clearance and quotes a 100% fT > 4×MIC target. Key (extended or continuous infusion) is right on time-dependence alone; the card teaches the cut-off as over 130 and the target as 100% of the interval above MIC.\n4. I1-L024 (qualified, BD-23). DocT keys '≥14 days' for MSSA bacteraemia with pneumonia in a chemotherapy patient. By current practice a deep focus plus immunosuppression is complicated (usually 4–6 weeks); '≥14 days' is still the only acceptable option, and the card says 7 days is the wrong option.\n5. I1-L018 (qualified, BD-18). Key stands. DocT says DRESS begins 5–10 days after the drug; the usual latency is 2–8 weeks. The card gives no latency, so the stem is still recognised.\n6. I1-G002 / I1-L005 (BD-24). Key stands (ciprofloxacin). DocT calls delafloxacin an MRSA drug with no Pseudomonas cover; it has some in-vitro Pseudomonas activity but is not the answer. Card says 'sold for MRSA'.\n7. I1-L021 and I1-L020: explanations are garbled (L021 mentions amiodarone that is not in the stem; L020 calls Gram-negatives Gram-positive). Keys stand.\n8. I1-L010: the susceptibility table is missing from the data. Card teaches the keyed principle (narrowest active agent; ceftriaxone over cefepime, piperacillin-tazobactam, imipenem) in BD-22.\n\nGUIDELINE CHOICES: Naven's old page cites 'SSC 2026' and 'IDSA 2026'. As the brief directs, the cards use Surviving Sepsis 2021 wording, BLING III 2024 and the 2024 pooled analysis (RR 0.86), and the 2020 vancomycin consensus. Stewardship core strategies follow IDSA/SHEA 2016 (preauthorisation; prospective audit and feedback; against cycling). The 'Is not' column in BD-20 lists standard distractors; the real NEET 2024 options are not in real_neet.json, so none is presented as the recalled answer. MRSA nasal screen negative predictive value is given as 'over 95%' (pooled figure about 96–98%, lower in VAP). Amikacin 25–30 mg/kg and peak above 60 mg/L follow the DocT/Vincent figures and the septic-shock literature. Gentamicin in native-valve staphylococcal endocarditis: not recommended (AHA 2015; ESC 2015 onward).\n\nTRAP 'from' LINES: GT9 items carry 'cohort % not available'. 'DocT 2025 Recall paper' is labelled as a DocT paper. Real NEET is cited only for the three real_neet.json items (BD-13, BD-20, BD-22). No option splits are stated.\n\nPLUS CARDS: BD-06, BD-18, BD-23, BD-25 (21 core + 4 plus). BD-18 is plus but carries five single-count library questions (L014, L018, L020, L022, L036). The section runs over the 16–18 budget because all 45 questions are in scope and the brief asks for foundations that I2–I7 reuse.\n\nORDER NOTE: the MRSA-drug comparison (BD-14) sits in the fingerprints block rather than in look-alikes, because it is where vancomycin, linezolid and daptomycin toxicities are first built. | Replay fix: I1-L007 line added to BD-10c (ceftolozane-tazobactam VAP dose 3 g q8h, ASPECT-NP)."
+  },
+  {
+   "section": {
+    "code": "I2",
+    "title": "Resistance: from enzyme to drug",
+    "why_here": "The real NEET-SS asked resistance three times in two years: MRSA with low platelets → vancomycin, because linezolid lowers platelets (2024); DTR Pseudomonas, colistin-sensitive → cefiderocol (2025); MRSA drug of choice → vancomycin (2025). DocT asks it as \"which enzyme, which drug\": NDM → ceftazidime-avibactam + aztreonam twice, CRAB → cefiderocol twice, β-lactamase as the Gram-negative mechanism three times. In GT9 HT left the VanA question blank and guessed the NDM and CRAB drugs; Naven got CRAB right on 1 Dec. This section builds how bugs resist, then the enzyme table, so each drug choice becomes a lookup and not a guess.",
+    "inside": [
+     "The hard non-fermenters",
+     "Resistant Gram-positives",
+     "Look-alikes"
+    ],
+    "facts_line": "3 core cards (of 19) · 21 DocT questions (15 library, 6 GT) · 3 real NEET-SS items (2024–25) · 19 cards"
+   },
+   "blocks": [
+    {
+     "title": "The hard non-fermenters",
+     "cards": [
+      {
+       "id": "RS-12",
+       "type": "qa",
+       "verb": "DECIDE",
+       "title": "DTR Pseudomonas",
+       "q": "DTR Pseudomonas.\na Definition\nb First-choice drugs\nc The pneumonia dose\nd Place of cefiderocol\ne Place of colistin\nf Pseudomonas with a zinc enzyme",
+       "a": [
+        "a Resistant to **all** of: piperacillin-tazobactam, ceftazidime, cefepime, aztreonam, meropenem, imipenem, ciprofloxacin and levofloxacin.",
+        "b **Ceftolozane-tazobactam, ceftazidime-avibactam or imipenem-relebactam**, one drug, once it tests active. Ceftolozane is a cephalosporin that resists Pseudomonas AmpC and pumps.",
+        "c Ceftolozane-tazobactam **3 g 8-hourly** (I1). IDSA 2026 favours it over ceftazidime-avibactam for pneumonia.",
+        "d **Next in line** when those three are resistant or unavailable. **Ahead of colistin** whenever both are offered.",
+        "e **Last resort**, even when it tests susceptible: kidney injury, poor lung levels, unreliable testing. Still usable for bladder infection.",
+        "f **Cefiderocol.** No inhibitor blocks zinc."
+       ],
+       "why": "Pseudomonas resists by porin, pump and AmpC (RS-10). Ceftolozane resists those; cefiderocol enters through the iron channels instead.",
+       "trap": {
+        "text": "Real NEET 2025: DTR Pseudomonas, reported **colistin-sensitive**: the answer was **cefiderocol**. A susceptible colistin result does not make colistin the drug; a new β-lactam is chosen first.",
+        "from": "NEET-SS 2025"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Resistant Gram-positives",
+     "cards": [
+      {
+       "id": "RS-16",
+       "type": "ifthen",
+       "verb": "ROUTE",
+       "title": "MRSA: which drug when",
+       "q": "MRSA: which drug in each situation?",
+       "a": {
+        "rows": [
+         [
+          "Serious MRSA infection, nothing else stated",
+          "**Vancomycin**: the drug of choice. Teicoplanin is the alternative glycopeptide."
+         ],
+         [
+          "**Pneumonia**",
+          "Vancomycin or **linezolid**. **Never daptomycin.**"
+         ],
+         [
+          "**Low platelets**",
+          "**Vancomycin.** Linezolid lowers platelets further."
+         ],
+         [
+          "Bacteraemia or endocarditis with vancomycin failing, or MIC 2 or more",
+          "**High-dose daptomycin.** If the lungs are also infected: linezolid or ceftaroline."
+         ],
+         [
+          "Kidney injury; or the patient takes an SSRI",
+          "Kidney: linezolid (lung) or daptomycin (blood). SSRI: avoid linezolid."
+         ],
+         [
+          "MRSA not found; MSSA grown",
+          "Stop the MRSA drug. MSSA: **cefazolin or cloxacillin**, which kill faster than vancomycin."
+         ]
+        ]
+       },
+       "why": "All these drugs avoid PBP2a (RS-15). Their fingerprints (I1) choose between them: linezolid hits marrow, daptomycin is inactivated by surfactant, vancomycin hits the kidney.",
+       "trap": {
+        "text": "Real NEET 2024: MRSA with thrombocytopenia: **vancomycin**, because linezolid lowers platelets. Real NEET 2025: MRSA drug of choice: **vancomycin**. DocT's version offers ceftriaxone, amoxicillin-clavulanate and piperacillin-tazobactam: all β-lactams, none binds PBP2a.",
+        "from": "NEET-SS 2024 · NEET-SS 2025 · DocT 2025 Recall paper · cohort % not available"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Look-alikes",
+     "cards": [
+      {
+       "id": "RS-19",
+       "type": "compare",
+       "verb": "DISCRIMINATE",
+       "title": "VanA vs VanB vs VanC",
+       "q": "Compare the three vancomycin-resistance types of Enterococcus: vancomycin, teicoplanin, wall change, gene and species.",
+       "a": {
+        "cols": [
+         "",
+         "VanA",
+         "VanB",
+         "VanC"
+        ],
+        "same": "All rebuild the D-Ala-D-Ala end, so vancomycin grips poorly.",
+        "rows": [
+         [
+          "Vancomycin",
+          "**High-level resistance** (MIC 64 or more)",
+          "Resistant; level varies",
+          "Low-level resistance"
+         ],
+         [
+          "Teicoplanin",
+          "**Resistant**",
+          "**Susceptible**",
+          "Susceptible"
+         ],
+         [
+          "New wall end",
+          "D-Ala-D-Lac",
+          "D-Ala-D-Lac",
+          "D-Ala-D-Ser"
+         ],
+         [
+          "Gene",
+          "**Plasmid; transferable**",
+          "Chromosome or plasmid; transferable",
+          "Chromosome; **not transferable**"
+         ],
+         [
+          "Species",
+          "E. faecium, E. faecalis",
+          "E. faecium, E. faecalis",
+          "E. gallinarum, E. casseliflavus: born with it"
+         ]
+        ]
+       },
+       "why": "Vancomycin switches on the VanB genes but teicoplanin does not, so teicoplanin still works. Both drugs switch on VanA.",
+       "trap": {
+        "text": "Enterococcus faecium, vancomycin MIC above 64, teicoplanin resistant: **VanA**. VanB leaves teicoplanin active. VanC is low-level and not transferable. VISA is a Staph. aureus wall change, not an Enterococcus gene.",
+        "from": "DocT GT9 Q127 · cohort % not available · HT left it blank · DocT All India Mock 1 (2025) · 41% right"
+       },
+       "plus": false
+      }
+     ]
+    }
+   ],
+   "coverage": {
+    "I2-L001": "RS-19",
+    "I2-L002": "RS-04",
+    "I2-L003": "RS-13",
+    "I2-L004": "RS-05",
+    "I2-L005": "RS-13",
+    "I2-L006": "RS-07",
+    "I2-L007": "RS-16",
+    "I2-L008": "RS-08",
+    "I2-L009": "RS-09",
+    "I2-L010": "RS-14",
+    "I2-L011": "RS-01 (trap on RS-03)",
+    "I2-L012": "RS-05",
+    "I2-L013": "RS-17",
+    "I2-L014": "RS-01 (trap on RS-03)",
+    "I2-L015": "RS-01 (trap on RS-03)",
+    "I2-G001": "RS-13",
+    "I2-G002": "RS-08",
+    "I2-G003": "RS-19",
+    "I2-G004": "RS-13",
+    "I2-G005": "RS-05",
+    "I2-G006": "RS-01"
+   },
+   "cut": [
+    "Minor enzyme names (TEM, SHV, CTX-M, GES, GIM, OXA-23/-51 by number) and the Enterobacterales family tree (CCM06 MDR-03, MDR-05): not asked. VIM and IMP appear once, in RS-09, because the L009 explanation names them.",
+    "Epidemiology numbers (CCM06 MDR-01, MDR-02: carbapenem-resistance rates; ICMR figures from the old page) and the NDM-1 history (2009, Swedish traveller, EDTA inhibition; MDR-07): not asked.",
+    "Carbapenemase detection (CCM06 MDR-10: phenotypic vs PCR, Carba NP), reading a culture report in six steps, rapid panels (MALDI-TOF, BioFire) and colistin testing by broth microdilution from the old page: no question here; a lab-methods card would be the first to add if a later section needs it.",
+    "MIC breakpoints (CCM06 MDR-14 aztreonam, MDR-20 Acinetobacter) and the CCM07 MIC material that I1 deferred: no I2 question needs them.",
+    "CRE with no carbapenemase (ertapenem resistant, meropenem susceptible → extended-infusion meropenem): the mechanism is in RS-04; the drug rule was dropped from RS-06 to keep the polymyxin last-resort row.",
+    "Dose and toxicity tables for every reserve drug (CCM06 MDR-24 to MDR-26, MDR-29 to MDR-32): kept only the doses a stem could ask (ceftazidime-avibactam + aztreonam, cefiderocol, sulbactam 9 g/day, ceftolozane-tazobactam 3 g). Dropped: eravacycline, plazomicin (appears only as a wrong option, explained in the RS-13 trap), minocycline and tigecycline doses, colistin and polymyxin B loading doses and the colistin-vs-polymyxin B handling.",
+    "Trial detail beyond the headline: MERINO size, ATTACK design (kept deaths and kidney injury only), CREDIBLE-CR overall figures, APEKS-NP, observational data for ceftazidime-avibactam + aztreonam, resistance-emergence rates on each KPC drug.",
+    "DTR Pseudomonas by urinary site (CCM06 MDR-18: single-dose aminoglycoside for cystitis): only 'colistin still usable for bladder infection' is kept.",
+    "CRAB sterile vs non-sterile site algorithm with devices (CCM06 MDR-21): reduced to the colonisation row in RS-13; device rules belong to I3. NDM-CRAB and post-transplant branches from the old page: not asked.",
+    "Durations of therapy (CCM06 MDR-27): I1 BD-23 and I3.",
+    "Full IDSA/ATS VAP MDR risk list with empirical regimens (and CCM D04B CAP-38 Pseudomonas/MRSA empirical pairs): RS-05 keeps the risk factors; the regimens belong to I3/I4.",
+    "Separate vancomycin vs linezolid vs daptomycin compare table: I1 BD-14 already is that table. RS-16 gives the by-situation map and points back to it.",
+    "MRSA extras: community vs hospital strains, oral drugs for skin infection (TMP-SMX, clindamycin, doxycycline), decolonisation, vancomycin trough vs AUC (I1 BD-08): not asked.",
+    "VRE extras: VanD/E/G types, quinupristin-dalfopristin, oritavancin, VRE screening and isolation: not asked.",
+    "All tricks, chants and mnemonics on the old page (and its 'IDSA 2026' ordering of drugs): dropped as instructed."
+   ],
+   "notes": "OUT OF SCOPE: none. All 21 questions (15 library, 6 GT) map to an I2 card. L011, L014 and L015 are answered by the foundation RS-01; their trap sits on RS-03 because foundations carry no trap.\n\nBANK KEYS OVERRULED: none.\n\nBANK KEYS KEPT BUT QUALIFIED:\n1. I2-L005 / G001 / G004 (RS-13). Key cefiderocol stands: of the four options only cefiderocol has CRAB activity. DocT's takeaway calls it 'the drug of choice for CRAB'. IDSA 2024 prefers sulbactam-durlobactam + a carbapenem, then high-dose ampicillin-sulbactam + a second agent, and keeps cefiderocol for refractory cases inside a combination (CREDIBLE-CR: 50% vs 18% deaths in the Acinetobacter subgroup). The card teaches the current order and names the bank key. The stem's 'resistant to ceftazidime-avibactam and meropenem-vaborbactam' is no real information: neither has CRAB activity anyway.\n2. Real NEET 2025 'DTR Pseudomonas, colistin-sensitive → cefiderocol' (RS-12). IDSA 2024 lists ceftolozane-tazobactam, ceftazidime-avibactam and imipenem-relebactam first and cefiderocol as the alternative. The recall gives no options; the card teaches the three first, cefiderocol next, and 'cefiderocol ahead of colistin whenever both are offered', which fits the recalled answer.\n3. I2-L010 (RS-14). Key 'Carbapenems, TMP-SMX' stands. Standard texts put TMP-SMX first and meropenem, ceftazidime or minocycline as alternatives; levofloxacin is also an accepted alternative, so option C is weaker rather than false. DocT's explanation ('belongs to Pseudomonas group') is loose. Colistin and aminoglycoside are wrong for intrinsic resistance.\n4. I2-L003 (RS-13). Key colistin-based combination stands for empirical VAP with shock, prior meropenem and high CRAB prevalence (DocT cites the IJCCM 2024 antibiotic guideline; IDSA/ATS 2016 also allows a polymyxin where it is the only active class). IDSA 2024 covers targeted therapy, where colistin is a partner, not the backbone. Both are on the card as separate rows.\n5. I2-L002 (RS-04). Key stands. DocT says porin loss is 'not the primary mechanism in Enterobacteriaceae'. True for Klebsiella, but ESBL or AmpC plus porin loss is the second recognised CRE mechanism (also in CCM06 MDR-09), so the card teaches both.\n6. Stenotrophomonas (RS-14, no question in this set). The brief asks for TMP-SMX. IDSA 2024 advises two agents (TMP-SMX, minocycline, levofloxacin, cefiderocol) or ceftazidime-avibactam + aztreonam for moderate to severe infection. Card: TMP-SMX first, add a second drug when severe.\n7. I2-L013 (RS-17). Key daptomycin stands. The stem's patient was admitted with pneumonia, but the infection treated is the bacteraemia; the card states daptomycin for blood and high dose (8–12 mg/kg).\n8. I2-L001 / G003: stem writes the MIC as 'mg/mL'; the unit is mg/L. I2-L007: the explanation letters its options A, C, D; key C stands.\n9. I2-L009 (RS-09): avibactam binding is covalent but reversible and without hydrolysis; the card says 'reversibly, not cut'.\n\nSOURCE CARDS CORRECTED WHILE REUSING (CCM06): MDR-08 labels AmpC as '(ESBL)' and MDR-11 lists AmpC pathogens as E. coli, A. baumannii, Klebsiella with piperacillin-tazobactam among drugs it resists; the card uses the IDSA AmpC organisms (E. cloacae, K. aerogenes, C. freundii). MDR-12 places OXA-48 in Acinetobacter; CRAB carries OXA-23/-24/-51 types, so RS-10 says 'its own OXA carbapenemases (not OXA-48)'. MDR-17 defines DTR by five drug groups; RS-12 uses the eight-drug definition (Kadri 2018, IDSA). MDR-18 says cefiderocol drops out outside the urinary tract; IDSA 2024 keeps it as the alternative there. MDR-22 allows polymyxin B alone for mild CRAB; RS-13 says no single drug for severe infection and does not teach monotherapy.\n\nGUIDELINE CHOICES: IDSA 2024 guidance throughout, as the brief directs. Naven's old page cites an 'IDSA 2026' update (fixed aztreonam-avibactam preferred for NDM, meropenem-vaborbactam ranked first for KPC, cefiderocol alone for Stenotrophomonas). I could not verify it and did not use its ordering; the only trace is one line in RS-08 that a single aztreonam-avibactam product exists (approved EU 2024, US 2025). MERINO figures: 23/187 (12.3%) vs 7/191 (3.7%). ATTACK: 19% vs 32% mortality, 13% vs 38% nephrotoxicity. MDR/XDR/PDR follow Magiorakos 2012 (MDR: non-susceptible to at least one agent in three or more categories).\n\nTERMS BUILT FOR LATER SECTIONS, with the card that builds each: β-lactamase, inhibitor, serine vs zinc/metallo (MBL), aztreonam (RS-02); ESBL, AmpC, carbapenemase, KPC, NDM, OXA-48 (RS-03); MRSA, VRE, CRE, CRAB, MDR, XDR, PDR, DTR (RS-04); cefiderocol (glossed in RS-06, built in RS-11); ceftolozane-tazobactam and DTR Pseudomonas (RS-12); sulbactam (RS-10) and sulbactam-durlobactam (RS-13); D-Ala-D-Ala, mecA/PBP2a, van genes, VISA, VRSA (RS-15). Colonisation is used in RS-05 and RS-13 in its plain sense (I1 BD-20 uses it too); I3 should define it formally.\n\nFORM NOTES: foundations RS-01, RS-02, RS-10, RS-15 open blocks 1, 3 and 4; block 2 leans on RS-02/RS-03 and block 5 on all of them. Traps appear only where a real question shows one; RS-06 and RS-11 have none. No option splits are claimed. Cohort 0 or null is written 'cohort % not available'. Plus cards: RS-09 (single trial question) and RS-14 (B. cepacia, 88% right, one question). 19 cards against a 12–14 budget: the overage is the four foundations plus the three look-alike/route cards the brief names; first candidates to fold if the count must drop are RS-09 (into RS-18 as a trap) and RS-04 (into RS-03's 'same' line). | Fact-check (4 Dec): IDSA 2026 AMR update (Aug 2026) applied where summaries covered it (Stenotrophomonas → cefiderocol preferred; NDM aztreonam-avibactam slightly preferred; ceftolozane-tazobactam favoured for DTR Pseudomonas pneumonia); Ambler letters added to RS-03."
+  },
+  {
+   "section": {
+    "code": "I3",
+    "title": "What the ICU gives the patient",
+    "why_here": "This is the highest-yield infection section: the real NEET-SS asked 10 of its 30 infection items here. 2024: soap and water for C. difficile; chlorhexidine-alcohol for skin. 2025: the 2022 VAP bundle, the C. difficile drug of choice, coagulase-negative staphylococci in line infection, the subclavian site, meropenem for susceptible Pseudomonas VAP, no post-exposure prophylaxis after a hepatitis C needlestick, electronic hand-hygiene monitoring and MSSA bacteraemia for at least 14 days. In GT8 you both picked \"limiting antibiotics\" when the answer was routine chlorhexidine mouthwash. HT missed the Pseudomonas line-infection duration in GT9. Most of the rest (MSSA duration, antibiotic lock, subglottic drainage, fulminant C. difficile, biofilm) you got right by guessing. The section builds how a device becomes an infection, then the rules for lines, the ventilator, the catheter, C. difficile and hands, and ends with the three pairs that cost marks.",
+    "inside": [
+     "Lines: CLABSI",
+     "The ventilator: VAP",
+     "Catheters and candiduria",
+     "C. difficile",
+     "Hands and needles",
+     "Look-alikes"
+    ],
+    "facts_line": "11 core cards (of 27) · 73 DocT questions (63 library, 10 GT) · 10 real NEET-SS items (2024–25) · 27 cards"
+   },
+   "blocks": [
+    {
+     "title": "Lines: CLABSI",
+     "cards": [
+      {
+       "id": "IU-04",
+       "type": "compare",
+       "verb": "COMPARE",
+       "title": "Line site: subclavian, jugular, femoral",
+       "q": "Compare the three central line sites: infection, thrombosis, mechanical risk, and when each is chosen or avoided.",
+       "a": {
+        "cols": [
+         "",
+         "Subclavian",
+         "Internal jugular",
+         "Femoral"
+        ],
+        "same": "All reach a central vein. Infection risk follows the bug count on the skin over the site.",
+        "rows": [
+         [
+          "Infection",
+          "**Lowest**",
+          "Middle",
+          "**Highest**"
+         ],
+         [
+          "Thrombosis",
+          "**Lowest** (about 2%)",
+          "Middle",
+          "**Highest** (about 20%)"
+         ],
+         [
+          "Mechanical risk",
+          "**Pneumothorax** most; bleeding cannot be compressed",
+          "Carotid puncture; rare with ultrasound",
+          "Arterial puncture; compressible"
+         ],
+         [
+          "Choose it",
+          "ICU line when infection risk decides",
+          "**Dialysis catheter** (right side first); coagulopathy",
+          "Emergency; no other site"
+         ],
+         [
+          "Avoid it",
+          "Dialysis or kidney failure: it **narrows the vein** and ruins a future fistula",
+          "Tracheostomy secretions nearby",
+          "Obese adults; whenever another site is possible"
+         ]
+        ]
+       },
+       "why": "The chest wall is dry and flat with few bugs. The neck lies near oral secretions. The groin is moist and near stool. Skin bugs take the extraluminal route (IU-02).",
+       "trap": {
+        "text": "Real NEET 2025: least infection = **subclavian**. DocT's 'except' stem: the measure that does not improve outcomes is **use of the femoral site**. For an ICU dialysis catheter DocT accepts routine internal jugular placement.",
+        "from": "NEET-SS 2025 · DocT 2025 Recall paper · cohort % not available · DocT Procedures, Techniques & POCUS · 88% right · DocT Group GT 7 · 75% right"
+       },
+       "plus": false
+      },
+      {
+       "id": "IU-05",
+       "type": "compare",
+       "verb": "COMPARE",
+       "title": "Skin antiseptic before a line",
+       "q": "Compare the three skin antiseptics used before central line insertion: speed, lasting effect, effect of blood, verdict and cautions.",
+       "a": {
+        "cols": [
+         "",
+         "Chlorhexidine in alcohol",
+         "Povidone-iodine",
+         "Chlorhexidine in water"
+        ],
+        "same": "All kill skin bugs before the needle passes. First choice: **chlorhexidine above 0.5% in alcohol** (usually 2% in 70% alcohol).",
+        "rows": [
+         [
+          "Speed of kill",
+          "**Fast**: the alcohol",
+          "Slow: needs 2 minutes of contact",
+          "Slow"
+         ],
+         [
+          "Lasting effect",
+          "**Hours**: chlorhexidine binds the skin",
+          "None",
+          "Hours"
+         ],
+         [
+          "Blood or pus on the skin",
+          "Still works",
+          "**Inactivated**",
+          "Still works"
+         ],
+         [
+          "Verdict",
+          "**Best**: about half the line infections seen with povidone-iodine",
+          "Only when chlorhexidine cannot be used",
+          "Mucosa or broken skin, where alcohol cannot go"
+         ],
+         [
+          "Cautions",
+          "Let it **dry fully**; avoid under 2 months of age; never on eye, ear or meninges",
+          "Iodine allergy",
+          "—"
+         ]
+        ]
+       },
+       "why": "Alcohol kills the skin bugs at once. Chlorhexidine keeps killing those that regrow under the dressing, where the extraluminal route starts (IU-02).",
+       "trap": {
+        "text": "Real NEET 2024: best skin antiseptic = **chlorhexidine-alcohol**. DocT's 'except' stem: the wrong statement is **povidone-iodine skin preparation before an elective central line**.",
+        "from": "NEET-SS 2024 · DocT 2025 Recall paper · cohort % not available"
+       },
+       "plus": false
+      },
+      {
+       "id": "IU-07",
+       "type": "qa",
+       "verb": "MAP",
+       "title": "Which bugs infect lines",
+       "q": "Line infection organisms.\na Order of frequency\nb Why does the first one lead?\nc That bug in a blood culture: infection or contaminant?\nd Who gets Candida and Gram-negatives?\ne Indian ICU data",
+       "a": [
+        "a **Coagulase-negative staphylococci (CoNS)**, mainly Staph. epidermidis, first. Then **Staph. aureus**, enterococci, Candida and Gram-negative rods.",
+        "b CoNS lives on everyone's skin and makes thick slime on plastic. Away from a device it is weak.",
+        "c **Same CoNS in two or more separate sets**: true infection. **One bottle only**: a skin contaminant from the draw.",
+        "d **Candida**: parenteral nutrition, long broad antibiotics, femoral lines. **Gram-negatives**: femoral lines, neutropenia, long ICU stay.",
+        "e Indian ICU surveillance often finds Klebsiella and Acinetobacter ahead. The exam answer stays CoNS."
+       ],
+       "why": "Skin is the source of most line infections (IU-02), so the commonest skin bug is the commonest cause.",
+       "trap": {
+        "text": "Real NEET 2025: commonest CLABSI organism = **CoNS**, not Staph. aureus. DocT also writes it as **MRSE**, methicillin-resistant Staph. epidermidis: most hospital CoNS resist methicillin, so vancomycin is the empirical drug.",
+        "from": "NEET-SS 2025 · DocT 2025 Recall paper · cohort % not available"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "The ventilator: VAP",
+     "cards": [
+      {
+       "id": "IU-15",
+       "type": "ifthen",
+       "verb": "DECIDE",
+       "title": "Culture back: narrow, then stop",
+       "q": "VAP after the culture returns: which drug, and for how long?",
+       "a": {
+        "rows": [
+         [
+          "Pseudomonas **susceptible** to a β-lactam, patient not in shock",
+          "**That β-lactam alone.** Drop the second drug."
+         ],
+         [
+          "Susceptible to meropenem, amikacin and colistin",
+          "**Meropenem alone.** Colistin stays in reserve: kidney injury, poor lung levels. An aminoglycoside alone never treats pneumonia."
+         ],
+         [
+          "Still in septic shock",
+          "Keep two active drugs until the shock resolves."
+         ],
+         [
+          "MRSA not grown, nasal screen negative",
+          "**Stop vancomycin**: MRSA is unlikely (I1 BD-22)."
+         ],
+         [
+          "Duration",
+          "**7 days**, Pseudomonas included (IDSA/ATS 2016). Stop on clinical response; procalcitonin may help. Not CPIS."
+         ],
+         [
+          "Pseudomonas VAP with only **partial improvement on day 7**",
+          "DocT keys **extend beyond 7 days**. A slow response is the accepted reason to pass 7."
+         ]
+        ]
+       },
+       "why": "Once the bug and its susceptibility are known, a second drug adds toxicity, not cure. Non-fermenters relapse more than other bugs after short courses.",
+       "trap": {
+        "text": "Real NEET 2025: susceptible Pseudomonas VAP → **meropenem**, colistin kept in reserve. In DocT's recall the other lures are amikacin and meropenem + amikacin. In DocT's day-7 stem the lures are tigecycline (poor in VAP) and ceftriaxone (no Pseudomonas cover).",
+        "from": "NEET-SS 2025 · DocT 2025 Recall paper · cohort % not available · DocT GT 5 · 89% right"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Catheters and candiduria",
+     "cards": [
+      {
+       "id": "IU-18",
+       "type": "ifthen",
+       "verb": "DECIDE",
+       "title": "Urinary catheter: bacteria, Candida, and when to treat",
+       "q": "A catheterised ICU patient grows bacteria or Candida in the urine. What do you do in each situation?",
+       "a": {
+        "rows": [
+         [
+          "Bacteria in urine, **no symptoms**",
+          "**Colonisation.** No treatment, no routine cultures. Exceptions: pregnancy, urological surgery."
+         ],
+         [
+          "Fever with no other source, or flank or suprapubic pain; urine grows 10³ CFU/mL or more",
+          "**Catheter-associated urinary infection.** Change a catheter older than 2 weeks. Culture from the new one. Treat **7 days**; 10–14 if slow."
+         ],
+         [
+          "**Candida in urine**, no symptoms",
+          "Colonisation in nearly all. **Remove or change the catheter; no antifungal.**"
+         ],
+         [
+          "Candiduria treated anyway",
+          "Neutropenia, very low birth weight, or a urological procedure ahead."
+         ],
+         [
+          "Symptomatic Candida cystitis",
+          "**Fluconazole** for 14 days. Echinocandins reach urine poorly."
+         ],
+         [
+          "Prevention",
+          "Insert only for an indication; closed drainage; bag below the bladder; **remove early**. No prophylactic antibiotics; no routine changes."
+         ]
+        ]
+       },
+       "why": "Biofilm coats every catheter within days (IU-01), so growth in the urine is expected. Only symptoms mark infection.",
+       "trap": null,
+       "plus": true
+      }
+     ]
+    },
+    {
+     "title": "C. difficile",
+     "cards": [
+      {
+       "id": "IU-21",
+       "type": "ifthen",
+       "verb": "ROUTE",
+       "title": "C. difficile: treatment by episode and severity",
+       "q": "C. difficile infection: which treatment in each situation? Last row: what the scope shows in toxic megacolon.",
+       "a": {
+        "rows": [
+         [
+          "Every case",
+          "**Stop the causing antibiotic** if possible. No antimotility drugs."
+         ],
+         [
+          "First episode, non-severe or severe",
+          "**Oral fidaxomicin** 200 mg twice daily, or **oral vancomycin** 125 mg four times daily, for **10 days**. Metronidazole only for non-severe disease when neither is available."
+         ],
+         [
+          "**Fulminant**",
+          "**Vancomycin 500 mg four times daily by mouth or gastric tube + IV metronidazole.** With ileus add **rectal vancomycin**. Early surgeon: colectomy, or loop ileostomy with lavage."
+         ],
+         [
+          "First recurrence (within 8 weeks)",
+          "**Fidaxomicin**, or tapered and pulsed vancomycin. **Bezlotoxumab**, an antibody to toxin B, can be added (its maker stopped supply in 2025)."
+         ],
+         [
+          "Second or later recurrence",
+          "The same, or **faecal microbiota transplant**."
+         ],
+         [
+          "Toxic megacolon, scoped for bleeding",
+          "**Extensive friable ulceration.** Scope only if essential: perforation risk."
+         ]
+        ]
+       },
+       "why": "The bug and its toxin sit in the colon lumen (IU-19), so the drug must be there. Fidaxomicin spares normal flora, so relapse is rarer: about 15% vs 25%.",
+       "trap": {
+        "text": "Real NEET 2025 asked the drug of choice with **IV fidaxomicin** as a lure; DocT's recall keys **oral vancomycin**. IV fidaxomicin does not exist; IV vancomycin never reaches the colon. Had oral fidaxomicin been offered, IDSA 2021 prefers it. Fulminant with ileus: oral vancomycin alone, fidaxomicin alone and IV metronidazole alone are all wrong.",
+        "from": "NEET-SS 2025 · DocT 2025 Recall paper · cohort % not available · DocT GT7 Q55 · cohort % not available · both of you guessed it"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Hands and needles",
+     "cards": [
+      {
+       "id": "IU-22",
+       "type": "qa",
+       "verb": "DECIDE",
+       "title": "Hand hygiene and how it is measured",
+       "q": "Hand hygiene.\na When: the WHO five moments\nb Rub or wash?\nc Direct observation\nd Electronic monitoring\ne Product use",
+       "a": [
+        "a **Before** touching a patient and before a clean or aseptic task. **After** body-fluid exposure, after touching a patient or the surroundings.",
+        "b **Alcohol rub**, 20–30 seconds: faster, so staff comply. **Soap and water**, 40–60 seconds: soiled hands and **spores** (C. difficile).",
+        "c The WHO **gold standard**. It samples few moments, and staff behave better when watched (the **Hawthorne effect**).",
+        "d Sensors on dispensers and badges count events **all day with no observer** and can prompt staff. They cannot judge technique.",
+        "e Rub volume used per 1,000 patient-days: cheap, indirect."
+       ],
+       "why": "Staff hands carry hospital bugs from one patient to the next (IU-03). Cleaning them is the single most effective barrier to cross-infection.",
+       "trap": {
+        "text": "Real NEET 2025 asked electronic hand-hygiene monitoring. DocT: Pseudomonas VAP with no prior colonisation means cross-contamination; the answer is **strict hand hygiene**, not routine decolonisation, antibiotic prophylaxis or weekly sterilisation.",
+        "from": "NEET-SS 2025 · DocT GT 5 · 94% right"
+       },
+       "plus": false
+      },
+      {
+       "id": "IU-23",
+       "type": "compare",
+       "verb": "COMPARE",
+       "title": "Needlestick: HIV, hepatitis B, hepatitis C",
+       "q": "Needlestick from an infected source: compare HIV, hepatitis B and hepatitis C for risk, post-exposure prophylaxis (PEP), timing and follow-up.",
+       "a": {
+        "cols": [
+         "",
+         "HIV",
+         "Hepatitis B",
+         "Hepatitis C"
+        ],
+        "same": "First aid for all: wash with soap and water; do not squeeze. Report at once. Test the source.",
+        "rows": [
+         [
+          "Risk per needlestick",
+          "About **0.3%**",
+          "Up to **30%** if unvaccinated",
+          "**1.8%** in older data; **0.2%** in recent series"
+         ],
+         [
+          "PEP",
+          "**Three antiretrovirals for 28 days**: tenofovir + emtricitabine or lamivudine + dolutegravir",
+          "Responder to vaccine (anti-HBs 10 mIU/mL or more): **nothing**. Unvaccinated: **HBIG (hepatitis B immunoglobulin) + vaccine**. Non-responder after two vaccine courses: HBIG twice, a month apart",
+          "**None**: no vaccine, no immunoglobulin, no antiviral PEP"
+         ],
+         [
+          "Timing",
+          "**Within hours**; no use after 72 hours. Stop if the source tests negative",
+          "HBIG within 24 hours; up to 7 days",
+          "—"
+         ],
+         [
+          "Follow-up",
+          "HIV test at baseline, 6 weeks and 12 weeks; older schedules add 6 months",
+          "Anti-HBs after the vaccine course",
+          "**HCV RNA at 3–6 weeks**; antibody at 4–6 months. Early infection is cured by antivirals"
+         ]
+        ]
+       },
+       "why": "PEP exists where a drug or antibody can stop the virus before it settles. For HCV none is proven, and early infection is curable, so follow-up testing replaces PEP.",
+       "trap": {
+        "text": "Real NEET 2025: HCV needlestick → **no PEP**; follow-up testing only.",
+        "from": "NEET-SS 2025"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Look-alikes",
+     "cards": [
+      {
+       "id": "IU-25",
+       "type": "compare",
+       "verb": "DISCRIMINATE",
+       "title": "VAP bundle: what 2022 dropped and what it kept",
+       "q": "VAP prevention bundle: compare the older bundles with the SHEA 2022 update, measure by measure.",
+       "a": {
+        "cols": [
+         "",
+         "Older bundles",
+         "SHEA 2022"
+        ],
+        "same": "Both aim at less aspiration and fewer ventilator days. **Limiting antibiotics** and avoiding intubation were never dropped.",
+        "rows": [
+         [
+          "Head of bed 30–45°",
+          "Yes",
+          "**Essential**"
+         ],
+         [
+          "Daily sedation hold + breathing trial",
+          "Yes",
+          "**Essential**, with light sedation and early mobilisation"
+         ],
+         [
+          "Mouth care",
+          "**Chlorhexidine** rinse",
+          "**Toothbrushing, without chlorhexidine**"
+         ],
+         [
+          "Stress ulcer and clot prophylaxis",
+          "Listed as bundle items",
+          "**Not VAP measures**: no effect on VAP"
+         ],
+         [
+          "Subglottic drainage",
+          "Basic practice in 2014",
+          "**Additional**: VAP falls; deaths and ventilator days do not"
+         ],
+         [
+          "Never in either",
+          "Routine circuit changes; prophylactic broad antibiotics; supine position",
+          "Also not recommended: probiotics, silver-coated or special-cuff tubes, automated cuff-pressure control"
+         ]
+        ]
+       },
+       "why": "Chlorhexidine lowered counted VAPs, but pooled trials hinted at more deaths, perhaps from aspirated antiseptic. Toothbrushing lowers VAP without that signal.",
+       "trap": {
+        "text": "'Not routinely recommended for VAP prevention': **routine chlorhexidine oral care**. Limiting antibiotic exposure is still accepted. Older stems list chlorhexidine as correct; there the wrong option is a worse one: routine circuit changes, supine position or prophylactic antibiotics.",
+        "from": "DocT GT8 Q143 · cohort % not available · both of you picked limiting antibiotics · DocT Critical Care Group Grand Test 1 · 85% right"
+       },
+       "plus": false
+      },
+      {
+       "id": "IU-26",
+       "type": "compare",
+       "verb": "DISCRIMINATE",
+       "title": "CLABSI vs CRBSI vs colonisation vs contamination",
+       "q": "A patient with a central line has a positive culture. Compare the five readings: what each means, how the cultures look, and what you do.",
+       "a": {
+        "cols": [
+         "",
+         "Means",
+         "Cultures",
+         "Action"
+        ],
+        "same": "All start with a positive culture in a patient who has a central line.",
+        "rows": [
+         [
+          "**CLABSI**",
+          "A **surveillance** label: bloodstream infection, line in over 2 days, no other source found",
+          "Blood positive; no proof the line is the source",
+          "Count it. It **overestimates** true line infection"
+         ],
+         [
+          "**CRBSI**",
+          "A **clinical** diagnosis: the line is the proven source",
+          "Same bug from line and vein; line bottle **2 hours or more earlier**",
+          "Treat; remove or salvage (IU-09)"
+         ],
+         [
+          "**Colonised line**",
+          "Bugs on the line, patient not infected by them",
+          "Tip or line culture positive; **peripheral blood negative**",
+          "No antibiotics"
+         ],
+         [
+          "**Contamination**",
+          "A skin bug entered the bottle at the draw",
+          "CoNS in **one bottle** of several",
+          "Ignore; repeat if unsure"
+         ],
+         [
+          "**Another source**",
+          "Bacteraemia from urine, abdomen or lung",
+          "Both bottles flag **together**, or peripheral first",
+          "Treat that source"
+         ]
+        ]
+       },
+       "why": "The line bottle leads only when the line carries the biofilm (IU-08). Equal timing means the blood itself is the common source.",
+       "trap": {
+        "text": "Staph. epidermidis in both bottles, the line bottle 8 hours ahead. Wrong options: 'line colonised, source elsewhere' and 'both contaminants'. Paired growth rules out contamination; the time gap rules out another source.",
+        "from": "DocT Group Grand Test 4 · cohort % not available · DocT GT9 Q117 · cohort % not available · HT right"
+       },
+       "plus": false
+      },
+      {
+       "id": "IU-27",
+       "type": "compare",
+       "verb": "DISCRIMINATE",
+       "title": "C. difficile: right route, right hands",
+       "q": "C. difficile: for each drug and each control measure, what works and what fails?",
+       "a": {
+        "cols": [
+         "",
+         "Works",
+         "Fails"
+        ],
+        "same": "C. difficile makes toxin in the colon lumen and leaves as spores. The drug must reach the lumen; hands and surfaces must lose the spores.",
+        "rows": [
+         [
+          "Vancomycin",
+          "**Oral**, gastric tube or rectal: not absorbed, stays in the colon",
+          "**IV**: does not enter the colon"
+         ],
+         [
+          "Fidaxomicin",
+          "**Oral** only",
+          "**IV: no such preparation**"
+         ],
+         [
+          "Metronidazole",
+          "**IV** reaches the colon through bile and the inflamed wall: the IV partner in fulminant disease",
+          "Alone, in severe or fulminant disease"
+         ],
+         [
+          "Hands",
+          "**Soap and water**: washes spores off",
+          "**Alcohol rub**: spores survive"
+         ],
+         [
+          "Room",
+          "Single room, gloves and gown until 48 hours after diarrhoea stops; **chlorine** cleaning",
+          "Ordinary detergent"
+         ],
+         [
+          "Prevention",
+          "Fewer antibiotics (stewardship, I1)",
+          "Probiotics; routinely stopping acid suppression"
+         ]
+        ]
+       },
+       "why": "Oral vancomycin works because it is not absorbed. Alcohol kills growing bacteria but not a dormant spore (IU-19).",
+       "trap": {
+        "text": "Real NEET 2024: C. difficile control = **soap-and-water handwashing**. Real NEET 2025: drug of choice, with **IV fidaxomicin** as the lure; DocT's recall adds IV vancomycin. DocT: alcohol gel is ineffective against **C. difficile**; it does kill staphylococci, streptococci and enterococci.",
+        "from": "NEET-SS 2024 · NEET-SS 2025 · DocT Group GT 7 · 80% right"
+       },
+       "plus": false
+      }
+     ]
+    }
+   ],
+   "coverage": {
+    "I3-L001": "IU-16",
+    "I3-L002": "IU-10",
+    "I3-L003": "IU-25",
+    "I3-L004": "IU-06",
+    "I3-L005": "IU-14",
+    "I3-L006": "IU-09",
+    "I3-L007": "IU-16",
+    "I3-L008": "IU-09",
+    "I3-L009": "IU-21",
+    "I3-L010": "IU-03",
+    "I3-L011": "IU-15",
+    "I3-L012": "IU-02",
+    "I3-L013": "IU-19",
+    "I3-L014": "IU-12",
+    "I3-L015": "IU-22",
+    "I3-L016": "IU-14",
+    "I3-L017": "IU-09",
+    "I3-L018": "IU-24",
+    "I3-L019": "IU-15 (rule built on BD-22, I1)",
+    "I3-L020": "IU-14 (first step also on IU-13)",
+    "I3-L021": "IU-19",
+    "I3-L022": "IU-17",
+    "I3-L023": "out of scope (GI, not infection: the stem and key are ischaemic colitis; the concept label 'fulminant C. difficile' is wrong)",
+    "I3-L024": "IU-21",
+    "I3-L025": "IU-21",
+    "I3-L026": "IU-07",
+    "I3-L027": "IU-04",
+    "I3-L028": "IU-25",
+    "I3-L029": "IU-15",
+    "I3-L030": "IU-05",
+    "I3-L031": "IU-04",
+    "I3-L032": "IU-06",
+    "I3-L033": "IU-08",
+    "I3-L034": "IU-17",
+    "I3-L035": "IU-25",
+    "I3-L036": "IU-16",
+    "I3-L037": "BD-22 (I1); restated on IU-15",
+    "I3-L038": "IU-11",
+    "I3-L039": "IU-12",
+    "I3-L040": "IU-03",
+    "I3-L041": "IU-14",
+    "I3-L042": "IU-17",
+    "I3-L043": "IU-19",
+    "I3-L044": "IU-16",
+    "I3-L045": "IU-08",
+    "I3-L046": "IU-25",
+    "I3-L047": "IU-04",
+    "I3-L048": "IU-08",
+    "I3-L049": "IU-25",
+    "I3-L050": "IU-11",
+    "I3-L051": "IU-14",
+    "I3-L052": "IU-06",
+    "I3-L053": "IU-27 (also IU-22)",
+    "I3-L054": "IU-17",
+    "I3-L055": "IU-16",
+    "I3-L056": "IU-01",
+    "I3-L057": "IU-19",
+    "I3-L058": "IU-15",
+    "I3-L059": "IU-14",
+    "I3-L060": "IU-17",
+    "I3-L061": "IU-03",
+    "I3-L062": "IU-14",
+    "I3-L063": "IU-24",
+    "I3-G001": "IU-11",
+    "I3-G002": "IU-09",
+    "I3-G003": "IU-16",
+    "I3-G004": "IU-08",
+    "I3-G005": "IU-10",
+    "I3-G006": "IU-09",
+    "I3-G007": "IU-21",
+    "I3-G008": "IU-01",
+    "I3-G009": "IU-08",
+    "I3-G010": "IU-25"
+   },
+   "cut": [
+    "Epidemiology numbers for CLABSI and VAP (rates per 1,000 days, attributable mortality, extra length of stay): no question asks them.",
+    "CPIS scoring table item by item: the score is not recommended; only its name, purpose and ~65% accuracy are kept (IU-13).",
+    "BAL vs protected brush sensitivity/specificity and the pros and cons of bronchoscopy: one line of thresholds kept (IU-13).",
+    "Exit-site vs tunnel infection (2 cm rule), phlebitis vs septic thrombophlebitis definitions, infection severity coding scale: not asked; 'tunnel infection → remove' kept as one row (IU-09).",
+    "Skin-prep scrub and dry times, port-cap change intervals, maximal-barrier item list beyond one bracket: procedural detail, not asked.",
+    "Antibiotic lock recipes and concentrations; ethanol locks.",
+    "Coated catheter types (minocycline-rifampin, chlorhexidine-silver) and evidence grades: kept as one 'if rates stay high' row (IU-06).",
+    "Host and catheter risk-factor lists for CRBSI (TPN, multilumen, emergency insertion): partly folded into IU-07d; the rest not asked.",
+    "VAP non-modifiable risk factors, oropharyngeal flora shift detail, host-defence list: covered by the mechanism on IU-12.",
+    "Silver-coated tube trial numbers; kinetic beds; prone position; closed suction; early tracheostomy; post-pyloric feeding: 2022 'additional/not recommended' items never asked; silver and special cuffs named once on IU-25.",
+    "Inhaled colistin and treatment of carbapenem-resistant VAP: belongs to I2 (RS-12, RS-13).",
+    "HAP in non-ventilated patients as a separate entity: treated with the same rules; not split out.",
+    "C. difficile history timeline, case definitions by onset (3 days / 28 days / 12 weeks), toxin gene names (tcdA/tcdB/tcdC), LAMP, cell cytotoxicity assay and toxigenic culture: not asked.",
+    "Jalan's criteria and CT signs of toxic megacolon (accordion, target, thumbprinting); surgical trigger list: belongs to the GI deck; megacolon defined in one line (IU-20f).",
+    "Bezlotoxumab dose and half-life; FMT routes and contraindications; extended-pulsed fidaxomicin schedule.",
+    "CAUTI bundle detail, catheter alternatives (condom, intermittent), and the candiduria vs candidaemia pair: the pair is reserved for I5; one plus card kept (IU-18).",
+    "Standard precautions, PPE donning order, hand-rub technique steps.",
+    "HIV PEP alternative regimens, mucosal exposure risk (0.09%), source-unknown algorithms; HBV schedule for a partly vaccinated worker.",
+    "Pneumococcal vaccine sequencing after splenectomy and antibiotic prophylaxis for asplenia: host-defence topic, only timing kept (IU-24).",
+    "Febrile neutropenia empirical timing (existing card D05C IC-54): belongs to the immunocompromised-host section."
+   ],
+   "notes": "I2: /home/claude/hyinf/I2/final.json was present before this draft was finished and was read (diffed against the I2 draft read earlier); references to RS-05, RS-12, RS-13 and RS-16 match the final text.\n\nOUT OF SCOPE (1): I3-L023. Labelled 'Fulminant C. difficile with ileus: management' but the stem (COPD, blood-tinged diarrhoea, colonic wall thickening) and DocT's explanation are ischaemic colitis, key D (NG decompression, IV antibiotics, urgent colonoscopy). It is a GI question, not an infection question.\nI3-L018 (post-splenectomy vaccine timing) and I3-L063 (meningococcal contact prophylaxis) are tagged IPC in this set, so they are covered on one plus card (IU-24) and not sent elsewhere. If a later section (CNS infection, immunocompromised host) also builds them, IU-24 rows 4–6 can be dropped.\n\nIN-SCOPE QUESTIONS NOT COVERED: none.\n\nBANK KEYS OVERRULED: none outright.\n\nBANK KEYS KEPT BUT QUALIFIED:\n1. I3-L011 / L058 (Pseudomonas VAP, partial improvement at day 7 → 'extend beyond 7 days'). IDSA/ATS 2016 recommends 7 days for all VAP including non-fermenters, and allows longer courses for slow clinical response. IU-15 teaches 7 days as the rule and names the DocT key as the slow-response exception. DocT's takeaway '10–14 days for Pseudomonas' is not taught as a rule (neuro NM-15 already keys 14-day options wrong).\n2. I3-L002 / G005 (Pseudomonas CRBSI → 7 days). IDSA 2009 says 7–14 days; newer bacteraemia trials support 7 (I1 BD-23b). IU-10 gives 7 days and shows the IDSA range.\n3. I3-L038 (β-lactam allergy, Gram-positive cocci in clusters → linezolid + fluoroquinolone). Key stands only because the vancomycin option was paired with ceftriaxone. IDSA 2009 advises against empirical linezolid for CRBSI; vancomycin or daptomycin is standard (I2 RS-16). IU-11 teaches vancomycin and names the DocT key in the trap.\n4. I3-L050 (MRSA CLABSI on haemodialysis → linezolid). DocT's reason is 'no renal dose change' (true, I1 BD-13). For MRSA bacteraemia vancomycin dosed by levels, or daptomycin, remains standard; linezolid only halts growth. The 'AVERT trial' cited in the stem is not a trial of this question. Named in the IU-11 trap.\n5. I3-L005 (day-4 VAP in septic shock → piperacillin-tazobactam alone). Key stands among the options (all others contain colistin). IDSA/ATS 2016 counts septic shock at VAP onset as an MDR risk factor and would add a second antipseudomonal drug and MRSA cover; no such option exists. IU-14 teaches the IDSA rows and the 'no colistin without carbapenem-resistance risk' rule (IJCCM 2024, cited by DocT).\n6. I3-L001 / L055 (condensate → heat-moisture exchanger). Key kept. Trials show no consistent VAP difference between HME and heated humidifiers, and SHEA 2022 states no preference; the card presents HME as the answer to condensate, not as a proven VAP measure.\n7. I3-G003 / L036 (Vincent: subglottic drainage 'most strongly supported') vs I3-G010 / L049 (Oh: subglottic drainage tubes 'cannot routinely be recommended'). Resolved with SHEA 2022: an 'additional' practice that halves VAP without changing deaths or ventilator days (IU-16, IU-25). Both keys remain answerable.\n8. I3-L028 and L046: DocT's explanations still list chlorhexidine oral care, stress ulcer and DVT prophylaxis as bundle components (the old IHI bundle). Keys stand (daily sedation interruption; routine circuit changes). IU-25 teaches the 2022 list and tells the reader how to answer old-style stems.\n9. I3-L035 (chlorhexidine 'reduces VAP but possible mortality increase') and I3-L049 / G010 ('no longer routinely recommended'): consistent with SHEA 2022; taught on IU-25.\n10. I3-L003: INICC bundle quotes cuff pressure 'about 20 cmH2O (minimal occlusive)'; the card teaches the 20–30 range.\n11. I3-L025: DocT keys oral vancomycin; IDSA/SHEA 2021 prefers oral fidaxomicin. No oral fidaxomicin option exists, so the key stands; IU-21 says so. The explanation's option letters are scrambled.\n12. I3-L030: option D ('CLABSI needs removal and at least 2 weeks of parenteral antibiotics') is treated as true by DocT; it is loose (CoNS 5–7 days). The keyed false statement (povidone-iodine) is unaffected.\n13. I3-L043: key D (A and B). Option C (clindamycin resistance) is not NAP1's signature; its marker is fluoroquinolone resistance (IU-19e).\n14. I3-L045 uses a catheter:peripheral colony ratio above 3:1 (IDSA 2009); I3-G009 / L048 (Oh) quote above 5. Both numbers are on IU-08c with their sources.\n15. I3-L017: TEE is also indicated in Staph. aureus bacteraemia, but line removal comes first; IU-09 trap and IU-11 give both.\n16. I3-L060: '48-hour β-lactam after coma intubation'. Key kept; evidence is the older cefuroxime trial, ANTHARTIC (2 days co-amoxiclav after cardiac arrest) and PROPHY-VAP 2023 (single-dose ceftriaxone in brain injury). Taught as '48 hours or less'.\n17. I3-L018: DocT's explanation gives PPSV23 first then PCV13 eight weeks later, which is the reverse of CDC sequencing (conjugate first). The key (wait at least 2 weeks) is unaffected; IU-24 does not teach the sequence.\n18. I3-L009: stem is toxic megacolon in general (the source chapter is inflammatory bowel disease); key 'extensive friable ulceration' kept as one row on IU-21.\n19. I3-L051 cites a 'PACT trial' that has no bearing on the answer; key (meropenem + linezolid) stands.\n\nSOURCE CARDS CORRECTED WHILE REUSING:\nCCM02 CLABSI-09 ranks Enterobacteriaceae above CoNS; the real NEET 2025 answer and standard texts put CoNS first (IU-07). CLABSI-28 says 'no recommendation' for chlorhexidine sponge dressings; SHEA 2022 makes chlorhexidine dressings essential (IU-06). CLABSI-22 allows salvage for Staph. aureus and Gram-negatives in tunnelled lines; IU-09 teaches always-remove for Staph. aureus and Pseudomonas (IDSA 2009; salvage only when no access exists). CLABSI-17 gives vancomycin for all Staph. aureus; MSSA gets cefazolin or cloxacillin (IU-10, IU-11). CLABSI-16 CoNS '4–7 days' → 5–7 days (IDSA). CCM03 VAP-12 uses a 96-hour early/late cut-off; IU-12 uses day 5 (IDSA/ATS). VAP-32/33 teach the IHI bundle with chlorhexidine, stress ulcer and DVT prophylaxis; replaced by SHEA 2022 (IU-25). VAP-38 gives IV cefuroxime in SDD; the classic and SuDDICU regimen uses cefotaxime or ceftriaxone (IU-17). CCM11 CDI-21 lists vancomycin before fidaxomicin; IDSA 2021 prefers fidaxomicin (IU-21).\n\nOTHER CHOICES:\n- 27 cards against a budget of 18–20, as the brief allows: 23 core + 4 plus (IU-13, IU-18, IU-20, IU-24). No in-scope question depends on a plus card alone except L018 and L063 (IU-24); L020 is answered by IU-14 row 1 and L013/L021/L043/L057 by the foundation IU-19.\n- Foundations carry no trap, so the microaspiration and amylase traps (L012, L014, L039) sit on IU-02 and the C. difficile risk traps on IU-20.\n- The real NEET 2025 'electronic hand-hygiene monitoring' item has no recalled stem or options; IU-22 teaches what each monitoring method can and cannot do and does not guess the keyed option.\n- Bezlotoxumab: its maker stopped supply in 2025; kept as one clause because IDSA 2021 and the banks still name it.\n- HCV needlestick risk is given as the classic 1.8% (CDC 2020 quotes about 0.2% in recent series); HIV PEP regimen follows current WHO/CDC practice (dolutegravir-based) rather than the 2013 raltegravir regimen.\n- 'I5' is cited once (echinocandin, IU-10) on the brief's statement that candidaemia is built there.\n"
+  },
+  {
+   "section": {
+    "code": "I4",
+    "title": "Pneumonia from outside",
+    "why_here": "The real NEET-SS 2025 asked CAP three times: improved with negative cultures → stop at 5 days; severe CAP → β-lactam + macrolide; and the CURB-65 parts, where heart rate is not one. DocT repeats the severe-CAP regimen three times, and aspiration pneumonia vs pneumonitis, the Pseudomonas-risk regimen, early oseltamivir and influenza myocarditis twice each. The cohort lost marks here: supine aspiration segments (21% right), the Pseudomonas-risk regimen (32–44%), the severe-CAP regimen (33%) and chest CT for non-resolving CAP (38%). Naven got influenza myocarditis right on 1 Dec only by guessing. This section shows how severity picks the bed and the regimen, then gives the rules for influenza and aspiration, and ends with the three sets that get mixed up.",
+    "inside": [
+     "Severity decides everything",
+     "The regimen: start, rethink, stop",
+     "Influenza and viral pneumonia"
+    ],
+    "facts_line": "4 core cards (of 15) · 22 DocT questions (20 library, 2 GT) · 3 real NEET-SS items (2025) · 15 cards"
+   },
+   "blocks": [
+    {
+     "title": "Severity decides everything",
+     "cards": [
+      {
+       "id": "PN-02",
+       "type": "qa",
+       "verb": "MAP",
+       "title": "CURB-65",
+       "q": "CURB-65.\na The five parts and their cut-offs\nb What is not in it\nc Score → place of care\nd 30-day deaths by score\ne Its weakness",
+       "a": [
+        "a **Confusion**, new. **Urea** over 7 mmol/L (BUN, blood urea nitrogen, over 19 mg/dL; blood urea over about 42 mg/dL). **Respiratory rate** 30 or more. **Blood pressure**: systolic under 90 or diastolic 60 or less. Age **65** or more. One point each.",
+        "b **Heart rate**, temperature, oxygen saturation, white count, X-ray, comorbidities.",
+        "c **0–1**: home. **2**: admit. **3–5**: severe; assess for ICU, above all at 4–5.",
+        "d About 1.5% at 0–1, 9% at 2, 22% at 3–5.",
+        "e It ignores oxygenation and comorbidity: a hypoxic young patient can score 0."
+       ],
+       "why": "Each part is an organ failing under the infection: brain, kidney, lung, circulation. Age stands for lost reserve.",
+       "trap": {
+        "text": "Real NEET 2025 asked which is not a component: **heart rate**. Pulse belongs to another score, the Pneumonia Severity Index (PSI; PN-13). DocT's sum: confused, rate 32, BP 88/56, urea 52 mg/dL, age 68 = **5**. A low systolic and a low diastolic together still score one point.",
+        "from": "NEET-SS 2025 · DocT Group Grand Test 2 · cohort % not available"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "The regimen: start, rethink, stop",
+     "cards": [
+      {
+       "id": "PN-05",
+       "type": "ifthen",
+       "verb": "ROUTE",
+       "title": "Empirical regimen: no resistance risk",
+       "q": "CAP in hospital with no MRSA or Pseudomonas risk: which empirical regimen in each situation? (Respiratory quinolone = levofloxacin or moxifloxacin, the two that cover pneumococcus; I1 BD-24.)",
+       "a": {
+        "rows": [
+         [
+          "Ward, **non-severe**",
+          "β-lactam + macrolide, **or** a respiratory quinolone alone."
+         ],
+         [
+          "**Severe** (ICU)",
+          "**β-lactam + macrolide**: ceftriaxone + azithromycin. Second choice: β-lactam + respiratory quinolone. **Never one drug.**"
+         ],
+         [
+          "Severe, and the Gram stain shows **Gram-positive diplococci**",
+          "The same pair. Seeing pneumococcus does not exclude Legionella beside it."
+         ],
+         [
+          "Options pair piperacillin-tazobactam or meropenem with vancomycin or linezolid",
+          "**Too broad** without a risk factor (PN-15). With no macrolide or quinolone they also miss the atypicals."
+         ],
+         [
+          "Penicillin allergy, **mild** (rash)",
+          "**Ceftriaxone + macrolide.** Co-amoxiclav is a penicillin."
+         ],
+         [
+          "Penicillin **anaphylaxis**",
+          "Respiratory quinolone + aztreonam."
+         ]
+        ]
+       },
+       "why": "No β-lactam reaches the atypicals (I1 BD-05), and Legionella rises in the ICU (PN-01). The macrolide covers them; the pair is linked to fewer deaths than a β-lactam alone.",
+       "trap": {
+        "text": "Severe CAP with shock, sputum showing Gram-positive cocci **in clusters**: DocT keys **ceftriaxone + azithromycin**. The lures are cefepime + vancomycin and piperacillin-tazobactam + levofloxacin. The key keeps the backbone; at the bedside clusters would add an MRSA drug to it, never replace it. Real NEET 2025: severe CAP → **β-lactam + macrolide**.",
+        "from": "DocT GT 6 · 33% right · NEET-SS 2025 · DocT 2025 Recall paper · cohort % not available"
+       },
+       "plus": false
+      },
+      {
+       "id": "PN-07",
+       "type": "qa",
+       "verb": "DECIDE",
+       "title": "How long, and when to stop",
+       "q": "CAP: duration of antibiotics.\na Minimum course\nb Clinical stability\nc Improved by day 5, cultures negative\nd Longer courses\ne Procalcitonin\nf Follow-up X-ray",
+       "a": [
+        "a **5 days**, and the patient must be clinically stable. ATS 2025: stable non-severe CAP may stop at 3–5 days; **severe CAP stays at 5 or more**.",
+        "b Temperature 37.8°C or less, heart rate 100 or less, respiratory rate 24 or less, systolic 90 or more, saturation 90% or more on air, eating, clear-headed.",
+        "c **Stop at 5 days.** Not 7, 10 or 14.",
+        "d **7 days** for MRSA or Pseudomonas. Longer for empyema, abscess, meningitis, endocarditis, Staph. aureus in the blood (I3), or a first regimen that missed the bug.",
+        "e Used **to stop early, never to decide on starting** (I1 BD-22).",
+        "f Not needed in a patient who is improving. The film clears weeks after the patient."
+       ],
+       "why": "The antibiotic's work ends when the bugs are dead; the inflammation then settles alone. Extra days only select resistance (I1 BD-19).",
+       "trap": {
+        "text": "Real NEET 2025: CAP improved, cultures negative → **stop at 5 days**. DocT's nursing-home stem keys a range, **5 to 10 days**: at least 5 for ICU-level CAP, then tailored to the response.",
+        "from": "NEET-SS 2025 · DocT Group GT 2 (Open for All) · 44% right"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Influenza and viral pneumonia",
+     "cards": [
+      {
+       "id": "PN-10",
+       "type": "ifthen",
+       "verb": "DECIDE",
+       "title": "Influenza: whom to treat, what the stem hides",
+       "q": "Influenza in the ICU: what is the rule in each situation?",
+       "a": {
+        "rows": [
+         [
+          "**Hospitalised, severe or worsening**",
+          "**Oseltamivir 75 mg twice daily at once, whatever the symptom duration.** The 48-hour limit applies only to well outpatients."
+         ],
+         [
+          "**High-risk** patient, even if mild",
+          "Treat. Age 65 or over; pregnancy and **up to 2 weeks after delivery**; immunosuppression (TNF blockers, HIV); chronic lung, heart, kidney or **liver** disease; diabetes; nursing-home resident."
+         ],
+         [
+          "Rapid antigen test negative, or **avian influenza** (H5N1) suspected",
+          "**Start anyway.** Rapid tests miss up to half. PCR confirms."
+         ],
+         [
+          "Flu, then **hypotension, raised troponin, low ejection fraction, clear lungs**",
+          "**Influenza myocarditis**: cardiogenic shock. Not acute coronary syndrome."
+         ],
+         [
+          "Flu improving, then fever again with a **new or cavitating infiltrate**",
+          "**Bacterial superinfection**: Staph. aureus (MRSA included) or pneumococcus. Add MRSA cover."
+         ],
+         [
+          "Steroids; double-dose oseltamivir",
+          "**No steroids** (PN-08). A double dose adds nothing; the critically ill get a longer course."
+         ]
+        ]
+       },
+       "why": "The drug works while the virus replicates (PN-09). The very sick and the immunosuppressed replicate for longer, so they gain even when treatment starts late.",
+       "trap": {
+        "text": "Confirmed influenza, hypotension, troponin rise, low ejection fraction, **no infiltrates**: **influenza myocarditis**; acute coronary syndrome is the lure. 'Who should receive antivirals': the TNF-blocker patient and the cirrhotic, **not the woman 6 weeks postpartum**.",
+        "from": "DocT Group GT 1 Dec Q92 · 93% right · Naven guessed it · DocT Group GT 2 (Open for All) · 69% right"
+       },
+       "plus": false
+      }
+     ]
+    }
+   ],
+   "coverage": {
+    "I4-L001": "PN-09",
+    "I4-L002": "PN-10",
+    "I4-L003": "PN-02",
+    "I4-L004": "PN-13",
+    "I4-L005": "PN-10",
+    "I4-L006": "PN-15",
+    "I4-L007": "PN-10",
+    "I4-L008": "PN-14",
+    "I4-L009": "PN-06",
+    "I4-L010": "PN-05",
+    "I4-L011": "PN-05",
+    "I4-L012": "PN-12",
+    "I4-L013": "PN-06",
+    "I4-L014": "PN-12",
+    "I4-L015": "PN-04",
+    "I4-L016": "PN-05",
+    "I4-L017": "PN-15",
+    "I4-L018": "PN-12",
+    "I4-L019": "PN-05",
+    "I4-L020": "PN-12",
+    "I4-G001": "PN-10",
+    "I4-G002": "PN-09"
+   },
+   "cut": [
+    "Outpatient CAP regimens (amoxicillin, doxycycline, macrolide; comorbidity regimens): not ICU, no question.",
+    "PSI point values per item and the class I–V mortality table (0.1% to about 27%): no question needs the numbers; PN-13 keeps what it is built from and what it decides.",
+    "SMART-COP score (predicts need for respiratory or vasopressor support; severe at 5 or more): never asked in this library; a fourth score would blur the three-way pair.",
+    "CRB-65, the Abbreviated Mental Test cut-off (8 or less) and the Indian guideline wording for admission (CURB-65 over 1).",
+    "Procalcitonin admission thresholds (0.1 / 0.25 / 0.5 µg/L) and the CRP cut-off of 40 mg/L: procalcitonin's role is already in I1 BD-22.",
+    "Lung ultrasound vs chest X-ray accuracy (0.95 vs 0.77 sensitivity) and the ATS 2025 acceptance of ultrasound: no question here.",
+    "Urinary antigen pros and cons; PCR for Mycoplasma and Chlamydia; extrapulmonary signs of atypicals (bullous myringitis, haemolysis).",
+    "Indian (ICS/NCCP) advice against empirical fluoroquinolones because they mask tuberculosis: only the 'send sputum for tuberculosis' line is kept in PN-06.",
+    "The older Pseudomonas triple option (β-lactam + aminoglycoside + azithromycin) and levofloxacin 750 mg dosing: one regimen per cell kept in PN-15.",
+    "ESICM/ERS 2023 steroid wording (methylprednisolone 0.5 mg/kg 12-hourly for 5 days if shock) and the CAPE COD secondary numbers (intubation 18% vs 29.5%).",
+    "Empyema and lung abscess management (pleural pH under 7.2, drainage, fibrinolytics): the brief says only if asked; no question asks.",
+    "Oseltamivir prophylaxis dosing, zanamivir doses, baloxavir, amantadine resistance, peramivir use when the gut fails.",
+    "COVID-19 antivirals and vaccines, pneumococcal and influenza vaccines, G-CSF: no question in this file; only ACE2 entry was asked (PN-09).",
+    "Mendelson thresholds for pneumonitis (pH under 2.5, volume over 0.3 mL/kg) and the exception of treating at once when gastric contents are colonised (bowel obstruction, acid suppression).",
+    "CAP epidemiology (incidence, Shimla pathogen series, European ICU percentages), HCAP's three-part definition, BTS definition of CAP, predisposing factors list.",
+    "Other exposure pairs (rabbit–tularaemia, south-west USA–Coccidioides, rodents–hantavirus, bioterror agents): PN-04 holds the six most likely."
+   ],
+   "notes": "I3/final.json was not present when writing began (I3/draft.json was read first); it appeared about 12 minutes later and was diffed against the draft: no change touches anything this section relies on, and the cards cited (IU-11, IU-12, IU-15) are unchanged. OUT OF SCOPE: none; all 22 questions are in scope and mapped. NO BANK KEY OVERRULED. KEYS QUALIFIED: (1) I4-L016 (PN-05 trap): key C ceftriaxone + azithromycin stands. DocT's stem shows Gram-positive cocci in clusters (staphylococci; I3 IU-11) with shock, yet no option adds an MRSA drug to the standard pair. The card teaches the key as 'keep the backbone' and says that at the bedside clusters would add vancomycin or linezolid, not replace the pair. The PROWESS mention in the stem is irrelevant and ignored. (2) I4-L006 (PN-15 trap): key D cefepime + levofloxacin stands, but DocT's reason (nursing-home residence = Pseudomonas risk, two antipseudomonal drugs) is the 2007/HCAP logic. ATS/IDSA 2019 triggers are prior respiratory isolation or hospitalisation with parenteral antibiotics in the last 90 days; this patient's admission was 4 months ago. D is still the only option that gives severe CAP two drugs (β-lactam + respiratory quinolone), so the card teaches the key and names both readings. Duration 5–10 days is in PN-07. (3) I4-L017 (PN-15 trap): key B cefepime + amikacin stands and agrees with I3 IU-15 (two active drugs while in septic shock) and I1 BD-22 (single β-lactam once susceptible and stable). Stem is truncated in the file; DocT's explanation cites an 'AVERT trial' that does not bear on the answer; not repeated. (4) I4-L003 (PN-02): key 5 stands. DocT converts 'urea 52 mg/dL' with the BUN factor (18.5 mmol/L); as blood urea it is 8.7 mmol/L. Either way it is over 7. The card gives all three units. DocT's note sends 4–5 to ICU; BTS calls 3–5 severe; both are in PN-02/PN-13. (5) I4-L002 (PN-10): key C stands. Its wording 'standard or higher doses' is accepted; CDC/IDSA find no benefit from double dose, stated in PN-10. (6) I4-L018 (PN-12): key B stands. The stem says 'pneumonitis' but all four statements are about aspiration pneumonia; DocT gives no reasoning beyond the ACE-inhibitor fact. Statements C and D are taught as true in PN-14 (Course row). (7) I4-L012 (PN-12): key A stands; DocT's explanation mentions bilateral infiltrates that the stem does not give. (8) I4-L009 (PN-06): key D stands; the stem's point is that a normal D-dimer argues against embolism, so treat the pneumonia. CURRENT-GUIDANCE POINTS a checker should confirm: ATS 2025 CAP update (3–5 days allowed for stable non-severe CAP, 5 or more for severe; steroids suggested in severe, recommended against in non-severe, not in influenza); SCCM 2024 strong recommendation for steroids in severe bacterial CAP; CAPE COD 6.2% vs 11.9%; CURB-65 mortality bands (1.5% / 9% / 22%) are from the BTS derivation study and differ from the Marrow card CAP-31 (1.2%, 5.3%, 12.2%, up to 33%), which lists per-score figures from another table. PLUS CARDS: PN-04 (exposure pairs, one question) and PN-08 (steroids, no question; only a wrong option in I4-L002). 13 core cards, 2 plus; over the 8–10 budget because all 22 questions are in scope and the brief asks for three look-alike tables. TRAPS: 'from' uses the source name and cohort %; cohort 0 or null is written 'cohort % not available'. No option splits are stated; lures are named only as the wrong options in the stem. PN-03 has no trap because no question tests the criteria directly. TERMS RELIED ON FROM EARLIER SECTIONS: atypicals and born-resistant gaps (I1 BD-02, BD-05), fluoroquinolone table (BD-24), day-3 review, MRSA nasal screen and procalcitonin (BD-22), daptomycin and surfactant (BD-14, not restated), MDR risk factors (I2 RS-05), two active drugs in shock (I3 IU-15), staphylococci in clusters (I3 IU-11), 48-hour definitions (I3 IU-12)."
+  },
+  {
+   "section": {
+    "code": "I5",
+    "title": "Fungi",
+    "why_here": "The real NEET-SS asked fungi five times in two years. 2024: black nasal septum → mucormycosis; air-crescent sign → aspergilloma. 2025: PJP on CT → bilateral ground-glass; the drug for each fungal pneumonia (voriconazole, liposomal amphotericin, TMP-SMX); pulmonary cryptococcosis. DocT repeats four points: invasive aspergillosis → voriconazole (6 times), mucor → debridement + liposomal amphotericin (4), PJP → TMP-SMX (3; 41% right on 1 Dec) and candiduria → change the catheter first (3; 49% right). Naven picked clindamycin-primaquine for PJP, caspofungin for a renal fungus ball and the Candida sequence for disseminated endemic mycosis, and missed albumin as a β-D-glucan false positive. HT missed voriconazole in transplant aspergillosis and left the β-D-glucan question blank. Most of the rest was guessed. The section builds yeast versus mould and the three drug classes once, then gives each fungus its rules, and ends with the four pairs that cost marks.",
+    "inside": [
+     "Candida",
+     "Aspergillus and Mucor",
+     "PJP and Cryptococcus",
+     "Look-alikes"
+    ],
+    "facts_line": "7 core cards (of 22) · 47 DocT questions (36 library, 11 GT) · 5 real NEET-SS items (2024–25) · 22 cards"
+   },
+   "blocks": [
+    {
+     "title": "Candida",
+     "cards": [
+      {
+       "id": "FG-07",
+       "type": "ifthen",
+       "verb": "ROUTE",
+       "title": "Candida by site",
+       "q": "Candida outside the blood: what is done at each site, and how does hepatosplenic disease show?",
+       "a": {
+        "rows": [
+         [
+          "Urine, **no symptoms**",
+          "Colonisation: **remove or change the catheter, no antifungal** (I3 IU-18). Treat only in neutropenia, very low birth weight, or before a urological procedure."
+         ],
+         [
+          "Urine, **symptomatic** cystitis or pyelonephritis",
+          "**Fluconazole** for 14 days. Echinocandins, voriconazole and posaconazole do not reach urine."
+         ],
+         [
+          "**Fungus ball** in the renal pelvis or bladder",
+          "**Fluconazole**, whatever the colony count, plus surgical removal of the ball."
+         ],
+         [
+          "Fluconazole-resistant species in urine",
+          "Amphotericin B deoxycholate (non-liposomal) or flucytosine, an oral antifungal: both reach urine."
+         ],
+         [
+          "Oesophagus, worse on fluconazole",
+          "IDSA 2016: voriconazole or itraconazole solution; the alternative is an **echinocandin**, which DocT keys."
+         ],
+         [
+          "**Liver and spleen** (hepatosplenic candidiasis)",
+          "Leukaemia: fever and raised alkaline phosphatase **as neutrophils recover**; many small target lesions; blood cultures negative. Liposomal amphotericin or an echinocandin for weeks, then fluconazole for months."
+         ]
+        ]
+       },
+       "why": "Fluconazole is excreted active in urine; echinocandins are large and stay out of it (FG-03). The drug must reach the site.",
+       "trap": {
+        "text": "Fungus ball in the collecting system, 10⁴ CFU/mL: **fluconazole**, not caspofungin, catheter removal alone or observation. Asymptomatic C. glabrata over 10⁵, susceptible to every drug: **replace the catheter**, give nothing. Fever and cloudy urine in a stable ventilated patient: DocT still keys **remove or replace the catheter, no antifungal unless systemic infection**.",
+        "from": "DocT GT7 Q18 · cohort % not available · Naven picked caspofungin, HT guessed it · DocT Group GT 2 (Open for All) · 49% right · DocT 2025 Recall paper · cohort % not available"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Aspergillus and Mucor",
+     "cards": [
+      {
+       "id": "FG-10",
+       "type": "compare",
+       "verb": "DISCRIMINATE",
+       "title": "Halo, air crescent, reverse halo",
+       "q": "Compare the three CT signs of mould infection in the lung: appearance, what it is, timing, what it points to and the action.",
+       "a": {
+        "cols": [
+         "",
+         "Halo sign",
+         "Air-crescent sign",
+         "Reverse halo sign"
+        ],
+        "same": "All are pictures of a mould infarct in the lung (FG-09). Host and timing tell them apart.",
+        "rows": [
+         [
+          "Looks like",
+          "Solid nodule with a **ground-glass rim**",
+          "A **crescent of air** around a ball inside a cavity",
+          "**Ground-glass centre** with a solid rim"
+         ],
+         [
+          "It is",
+          "Bleeding around an infarct",
+          "Dead core shrinking away from living lung",
+          "Infarct with a denser edge"
+         ],
+         [
+          "When",
+          "**Early**: first week, still neutropenic",
+          "**Late**: 2–3 weeks, as neutrophils return",
+          "Early"
+         ],
+         [
+          "Points to",
+          "**Invasive aspergillosis**",
+          "Recovering invasive aspergillosis, **or an aspergilloma** (fungus ball in an old cavity)",
+          "**Mucormycosis** in a neutropenic patient"
+         ],
+         [
+          "Act",
+          "**Voriconazole now**; do not wait for biopsy",
+          "Invasive: continue voriconazole. Aspergilloma: FG-11",
+          "Biopsy; liposomal amphotericin"
+         ]
+        ]
+       },
+       "why": "Neutrophils digest the dead core, so the air crescent appears with recovery. Nodules can enlarge in the first week of correct treatment.",
+       "trap": {
+        "text": "Real NEET 2024: air-crescent sign → **aspergilloma**. DocT puts the same sign in a febrile neutropenic leukaemia patient: there it is **invasive aspergillosis → voriconazole**, not anidulafungin or amphotericin deoxycholate. Halo sign: **invasive aspergillosis**, not tuberculosis; the pathogen in prolonged neutropenia is Aspergillus fumigatus.",
+        "from": "NEET-SS 2024 · DocT Infections (Part 1) · 63% right · DocT 2025 Recall paper · cohort % not available · DocT Critical Care Group GT · 81% right"
+       },
+       "plus": false
+      },
+      {
+       "id": "FG-12",
+       "type": "qa",
+       "verb": "DECIDE",
+       "title": "Invasive aspergillosis: proof and drug",
+       "q": "Invasive aspergillosis.\na Microscopy and culture\nb Galactomannan\nc First-line drug and its trial\nd Equal alternative\ne Other options\nf Worsening on voriconazole\ng Duration",
+       "a": [
+        "a **Thin, septate hyphae branching at acute angles.** Culture grows in under a third.",
+        "b A wall sugar shed by growing Aspergillus. Serum works in neutropenia; **lavage fluid (BAL) is better**, above all without neutropenia (FG-18).",
+        "c **Voriconazole**, started on suspicion. Herbrecht 2002: better response and survival (71% vs 58%) than amphotericin B deoxycholate.",
+        "d **Isavuconazole**: non-inferior to voriconazole, fewer side effects (SECURE 2016).",
+        "e **Liposomal amphotericin** when azoles cannot be used. Echinocandins are salvage, never first line. Fluconazole has no activity.",
+        "f Check the **voriconazole level**; then **add an echinocandin** or change to liposomal amphotericin.",
+        "g At least **6–12 weeks**."
+       ],
+       "why": "Voriconazole kills Aspergillus; an echinocandin only slows it (FG-04). Amphotericin deoxycholate works but injures the kidney.",
+       "trap": {
+        "text": "Stem cell transplant with a halo sign: **voriconazole**; not caspofungin, not high-dose amphotericin deoxycholate. Trial pairing: **voriconazole–Herbrecht**; SECURE belongs to isavuconazole. Offered both voriconazole and liposomal amphotericin: voriconazole. Worsening on voriconazole: DocT keys **add an echinocandin**, not a switch to isavuconazole.",
+        "from": "DocT GT9 Q18 · cohort % not available · HT got it wrong · DocT Infections (Part 2) · 64% right · DocT Antimicrobials · 72% right · DocT Infections (Part 2) · 67% right"
+       },
+       "plus": false
+      },
+      {
+       "id": "FG-13",
+       "type": "qa",
+       "verb": "DECIDE",
+       "title": "Mucormycosis",
+       "q": "Mucormycosis.\na Hosts\nb Why diabetic ketoacidosis?\nc Clinical forms\nd Proof\ne Treatment\nf Step-down\ng What never works",
+       "a": [
+        "a **Diabetic ketoacidosis (DKA)**, poorly controlled diabetes, steroids, neutropenia, transplant, **iron overload, deferoxamine**, burns. It also breaks through **voriconazole prophylaxis**.",
+        "b Acid frees iron from its carrier protein, and Mucor feeds on **iron**. Acid and high glucose disable neutrophils. Deferoxamine hands its iron to the fungus.",
+        "c **Rhino-orbito-cerebral**: facial pain, **black eschar on septum or palate**, proptosis. Lung (reverse halo). Skin: a dark, fast-growing nodule.",
+        "d **Biopsy: broad, ribbon-like hyphae with few septa, branching at right angles.** Galactomannan and β-D-glucan are **negative**.",
+        "e **Urgent, repeated surgical debridement + liposomal amphotericin 5–10 mg/kg/day.** Reverse the cause: treat DKA, cut steroids, stop deferoxamine.",
+        "f **Isavuconazole or posaconazole** once stable.",
+        "g **Voriconazole, fluconazole, echinocandins.**"
+       ],
+       "why": "Mucor clots vessels faster than any other mould (FG-09). Drug cannot reach dead tissue: surgery removes it and amphotericin treats the living edge.",
+       "trap": {
+        "text": "Real NEET 2024: black nasal septum → **mucormycosis**. DKA with nasal eschar: **debridement + liposomal amphotericin**; \"debridement + voriconazole\" and \"insulin + amphotericin + voriconazole\" are the lures. Transplant skin nodule with broad aseptate hyphae: same answer. Neutropenia, non-enhancing brain lesions, **galactomannan negative**: DocT keys **mucormycosis**, clue angioinvasion and necrosis.",
+        "from": "NEET-SS 2024 · DocT Group GT 2 (Open for All) · 64% right · DocT Infections (Part 1) · 56% right · DocT Infections (Part 1) · 29% right"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "PJP and Cryptococcus",
+     "cards": [
+      {
+       "id": "FG-14",
+       "type": "foundation",
+       "verb": "BUILD",
+       "title": "PJP: the fungus antifungals miss",
+       "q": "Pneumocystis jirovecii pneumonia (PJP; older name PCP).\na What is odd about this fungus?\nb Who gets it?\nc What does it do to the lung?\nd What do the patient, the LDH and the imaging show?\ne How is it proven?",
+       "a": [
+        "a It has **no ergosterol**: azoles and amphotericin do nothing. It **cannot be cultured**. Echinocandins hit only its cyst form and fail alone. It is killed through its **folate pathway**.",
+        "b **T-cell failure**: HIV with **CD4 under 200**, prednisolone 20 mg or more daily for a month, transplant, leukaemia treatment.",
+        "c It coats the alveoli and a protein-rich foam fills them. Oxygen cannot cross: a wide **alveolar–arterial (A–a) oxygen gradient**.",
+        "d **Dry cough and breathlessness on exertion** for weeks (days without HIV); oxygen falls on walking; few chest signs. **LDH raised.** Chest X-ray can be normal early. CT: **bilateral ground-glass**, mostly around the hila; thin-walled cysts that can cause **pneumothorax**; **no effusion**.",
+        "e **Immunofluorescence stain or PCR on lavage fluid or induced sputum.** Serum **β-D-glucan** (FG-18) is nearly always raised."
+       ],
+       "click": "PJP is a fungus treated with an antibiotic, because it lacks the ergosterol that antifungals need.",
+       "why": null,
+       "trap": null,
+       "plus": false
+      },
+      {
+       "id": "FG-16",
+       "type": "qa",
+       "verb": "MAP",
+       "title": "Pulmonary cryptococcosis",
+       "q": "Pulmonary cryptococcosis.\na Organism and source\nb Host\nc Imaging\nd Tests\ne The step never to skip\nf Treatment: mild to moderate, lung only\ng Treatment: severe, spread or brain disease",
+       "a": [
+        "a An **encapsulated yeast** inhaled from soil and **pigeon droppings**. C. neoformans; C. gattii also infects normal hosts.",
+        "b Mostly T-cell failure: **HIV with CD4 under 100**, transplant, steroids. Often silent in a normal host.",
+        "c Normal host: **one or a few nodules or a mass, often beside the pleura**; it mimics cancer. Immunosuppressed: diffuse infiltrates, nodes, effusion.",
+        "d **Cryptococcal antigen** in serum. Biopsy or lavage: budding yeast with a thick capsule. **β-D-glucan is usually negative.**",
+        "e **Lumbar puncture** in every immunosuppressed patient, and whenever serum antigen is positive.",
+        "f **Fluconazole 400 mg daily for 6–12 months.**",
+        "g **Liposomal amphotericin + flucytosine**, then fluconazole: the meningitis regimen (neuro deck). **Echinocandins have no activity.**"
+       ],
+       "why": "Cryptococcus enters by the lung but prefers the brain, so the lung finding triggers a search for meningitis. Its wall has little β-1,3-glucan (FG-03).",
+       "trap": {
+        "text": "Real NEET 2025 asked pulmonary cryptococcosis; the recall holds no stem. The testable axes are these: nodules in an immunosuppressed or pigeon-exposed host, serum antigen, lumbar puncture, and fluconazole for lung-only disease.",
+        "from": "NEET-SS 2025"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Look-alikes",
+     "cards": [
+      {
+       "id": "FG-21",
+       "type": "compare",
+       "verb": "ROUTE",
+       "title": "Each fungus: opening drug, then the finish",
+       "q": "For each severe fungal infection, give the opening treatment, the step-down and the drug that never works.",
+       "a": {
+        "cols": [
+         "",
+         "Opens with",
+         "Then",
+         "Never"
+        ],
+        "same": "Every severe fungal infection has an opening drug and a long finish.",
+        "rows": [
+         [
+          "Candidaemia",
+          "**Echinocandin**",
+          "Fluconazole; 14 days after clearance",
+          "—"
+         ],
+         [
+          "Invasive aspergillosis",
+          "**Voriconazole** (or isavuconazole)",
+          "The same drug by mouth, 6–12 weeks",
+          "Fluconazole"
+         ],
+         [
+          "Mucormycosis",
+          "**Surgery + liposomal amphotericin**",
+          "Isavuconazole or posaconazole",
+          "Voriconazole, echinocandin"
+         ],
+         [
+          "PJP",
+          "**TMP-SMX**, with steroids if hypoxic",
+          "The same, 21 days",
+          "Any antifungal"
+         ],
+         [
+          "Severe cryptococcosis",
+          "**Liposomal amphotericin + flucytosine**",
+          "Fluconazole",
+          "Echinocandin"
+         ],
+         [
+          "Severe histoplasmosis or blastomycosis",
+          "**Liposomal amphotericin**",
+          "**Itraconazole**, 12 months",
+          "Echinocandin, fluconazole"
+         ]
+        ]
+       },
+       "why": "Amphotericin opens wherever echinocandins have no activity: Mucor, Cryptococcus, endemic fungi. Candida is the one fungus the echinocandin opens for.",
+       "trap": {
+        "text": "Real NEET 2025 asked fungal pneumonia treatment with **voriconazole, liposomal amphotericin and TMP-SMX** as the answers in play: Aspergillus, Mucor and Pneumocystis in that order. DocT's disseminated endemic stem: amphotericin then an azole, not echinocandin then fluconazole.",
+        "from": "NEET-SS 2025 · DocT GT8 Q144 · cohort % not available · Naven picked the Candida sequence"
+       },
+       "plus": false
+      }
+     ]
+    }
+   ],
+   "coverage": {
+    "I5-L001": "FG-12",
+    "I5-L002": "FG-06",
+    "I5-L003": "FG-13",
+    "I5-L004": "FG-12",
+    "I5-L005": "FG-04",
+    "I5-L006": "FG-10",
+    "I5-L007": "FG-20 (also FG-07)",
+    "I5-L008": "FG-07",
+    "I5-L009": "FG-05",
+    "I5-L010": "FG-13 (also FG-22)",
+    "I5-L011": "FG-07 (also I3 IU-18)",
+    "I5-L012": "FG-12",
+    "I5-L013": "FG-05",
+    "I5-L014": "FG-18",
+    "I5-L015": "FG-13",
+    "I5-L016": "FG-11 (also FG-10, FG-12)",
+    "I5-L017": "FG-02",
+    "I5-L018": "FG-13",
+    "I5-L019": "FG-10 (also FG-12)",
+    "I5-L020": "FG-07",
+    "I5-L021": "FG-22 (also FG-13)",
+    "I5-L022": "FG-13",
+    "I5-L023": "FG-10",
+    "I5-L024": "FG-12",
+    "I5-L025": "FG-07 (also I3 IU-18)",
+    "I5-L026": "FG-20 (also FG-07, I3 IU-18)",
+    "I5-L027": "FG-12 (also FG-10)",
+    "I5-L028": "FG-08",
+    "I5-L029": "FG-05",
+    "I5-L030": "FG-17 (also FG-21)",
+    "I5-L031": "FG-18",
+    "I5-L032": "FG-12",
+    "I5-L033": "FG-06 (also FG-07)",
+    "I5-L034": "FG-13",
+    "I5-L035": "FG-18 (also FG-05)",
+    "I5-L036": "FG-20 (also FG-07)",
+    "I5-G001": "FG-15 (also FG-19)",
+    "I5-G002": "out of scope (I6: cerebral toxoplasmosis treatment in advanced HIV; the concept label 'Neutropenia with halo sign: Aspergillus' is wrong)",
+    "I5-G003": "FG-20 (also FG-07)",
+    "I5-G004": "FG-15 (also FG-14)",
+    "I5-G005": "FG-12",
+    "I5-G006": "FG-20 (also FG-07, I3 IU-18)",
+    "I5-G007": "FG-07 (also FG-20)",
+    "I5-G008": "FG-15",
+    "I5-G009": "FG-05",
+    "I5-G010": "FG-17 (also FG-21)",
+    "I5-G011": "FG-18"
+   },
+   "cut": [
+    "PJP prophylaxis (who, which drug, when to stop): belongs to I6 per the brief; not taught here.",
+    "CNS cryptococcosis (induction doses, opening pressure, timing of antiretrovirals): neuro deck; FG-16 only points to it.",
+    "Toxoplasmosis (I5-G002): I6.",
+    "ABPA diagnostic criteria and chronic necrotising aspergillosis: not asked; ABPA kept to one row of FG-11 (plus card).",
+    "EORTC/MSGERC proven / probable / possible definitions and galactomannan index cut-offs (0.5 / 1.0): no question tests them.",
+    "PJP severity grading table (mild / moderate / severe by A–a gradient) and LDH sensitivity/specificity figures from D05B IC-22/23: only the steroid threshold is tested, kept in FG-15.",
+    "Symptom frequencies of PJP and the disseminated-aspergillosis organ list (D05B IC-20, IC-35): low yield.",
+    "Tiered ICU risk-factor table for aspergillosis (D05B IC-33) and COVID-associated aspergillosis incidence figures (IC-34): folded into one row of FG-11.",
+    "Empirical antifungal timing in febrile neutropenia (day 4–7 rule, D05C IC-58): febrile neutropenia is I6.",
+    "Coccidioidomycosis, Talaromyces, sporotrichosis, Fusarium, Scedosporium: appear only as distractors.",
+    "Flucytosine pharmacology, amphotericin premedication and salt loading, echinocandin doses other than caspofungin, voriconazole loading dose and target level.",
+    "Candida endocarditis, endophthalmitis regimens and antifungal prophylaxis in surgical ICU: not asked.",
+    "Fungal peritonitis and SDD antifungal component: SDD is I3 IU-17."
+   ],
+   "notes": "FINISHED SECTIONS READ: N1 final_nmd_trim.json, I1/final.json, I2/final.json, I3/final.json (present, no waiting needed). I4/final.json does not exist yet (only I4/draft.json); nothing here depends on I4.\n\nCONSISTENCY WITH I3: FG-06/07/20 keep I3 IU-09/IU-10/IU-18 as written (always remove the line for Candida; echinocandin; 14 days from first negative culture; eye exam; asymptomatic candiduria = catheter change, no drug; symptomatic cystitis = fluconazole 14 days). DocT's explanations for I5-L008/L036 say 5–7 days for uncomplicated Candida UTI (Irwin & Rippe); the deck keeps the IDSA 2016 figure of 14 days already taught in I3. No question tests the duration.\n\nOUT OF SCOPE (1): I5-G002. Labelled 'Neutropenia with halo sign: Aspergillus' but the stem is cerebral toxoplasmosis in a severely immunocompromised patient, key pyrimethamine-sulfadiazine-leucovorin. It is an immunocompromised-host question (I6).\n\nIN-SCOPE QUESTIONS NOT COVERED: none.\n\nBANK KEY OVERRULED (1):\n1. I5-L005 ('incorrect about voriconazole', key A 'oral voriconazole is preferred in renal dysfunction'). DocT's own explanation says IV voriconazole should be avoided when clearance is under 50 because the SBECD carrier accumulates, so statement A is TRUE and the key is wrong. Options B (IV preferred), C (first line for Mucor) and D (fungicidal against Candida) are all false; the item has no single correct answer. FG-04 teaches the facts and names the bank key.\n\nBANK KEYS KEPT BUT QUALIFIED (4):\n2. I5-L033 (liver abscesses with yeast, then candidaemia; key 'discontinue bacterial antibiotics and initiate liposomal amphotericin', 24% right, over 'switch to caspofungin and continue drainage'). IDSA 2016: echinocandin is first line for candidaemia; lipid amphotericin is the alternative; for chronic disseminated (hepatosplenic) candidiasis either is accepted. The 'SCARF trial' named in the stem could not be matched to a real trial. FG-06 teaches echinocandin first and says the key rewards stopping the unneeded antibacterials.\n3. I5-L028 (C. auris lower UTI → anidulafungin, 82%). Echinocandins reach urine poorly, which conflicts with the urine rule in FG-07/FG-20. Kept: C. auris is about 90% fluconazole-resistant and about 30% amphotericin-resistant, and CDC/ESCMID-ECMM put an echinocandin first for C. auris infection. FG-08 states that resistance outranks the urine rule here.\n4. I5-L020 (fluconazole-refractory oesophageal candidiasis → echinocandin, 78%). IDSA 2016 lists itraconazole solution or voriconazole first and an echinocandin as an alternative. Kept, with the IDSA option named in FG-07; in a neutropenic patient with possible azole cross-resistance the echinocandin is defensible.\n5. I5-L004 (aspergillosis worsening on voriconazole → add an echinocandin, 67%). IDSA 2016 salvage: check the voriconazole level, change class (liposomal amphotericin) or add an echinocandin. The key is the best of the options given; FG-12 lists all three steps.\n\nOTHER POINTS FOR THE CHECKER:\n- I5-L018 (neutropenia, non-enhancing white-matter lesions, galactomannan negative → mucormycosis, 29%) is a soft key (PML is a fair differential), but the teachable rule is sound: mould picture with negative galactomannan and β-D-glucan points to Mucor. Taught as 'DocT keys'.\n- I5-L025: the patient has fever, leucocytosis and cloudy urine yet DocT keys catheter removal with no antifungal 'unless systemic infection'. Taught in the FG-07 trap as DocT's key; it agrees with I3 IU-18 that only urinary symptoms or a systemic focus mark infection.\n- I5-L013 uses 'pre-emptive' for treatment triggered by a colonisation index; FG-05d defines the four words to match. Candida score cut-off is given as 3 or more (León: above 2.5).\n- Real NEET 2025 'pulmonary cryptococcosis' and 'fungal pneumonia treatment' have no recalled stems; FG-16 and FG-21 say so and do not invent one.\n- Trial figures used: Herbrecht 2002 survival 71% vs 58% at 12 weeks; SECURE 2016 isavuconazole non-inferior to voriconazole. Mucor dose 5–10 mg/kg/day is ECMM/ESCMID 2019. PJP steroid thresholds and regimen are NIH/CDC/IDSA adult OI guidelines. C. auris resistance figures are CDC's approximate US figures (fluconazole ~90%, amphotericin ~30%, echinocandin <5%).\n- Plus cards (2): FG-08 (Candida species and C. auris), FG-11 (Aspergillus by host). 22 cards against a budget of 14–16: every look-alike pair asked for has its own card and each of the five real NEET items has a home; cutting further would leave in-scope questions unanswerable or merge tables past the density cap.\n- 'Cohort % not available' is written wherever cohort_pct was 0 or null."
+  },
+  {
+   "section": {
+    "code": "I6",
+    "title": "The immunocompromised host",
+    "why_here": "The real NEET-SS asked this section six times in two years. 2024: commonest opportunistic infection after liver transplant → CMV; absolute contraindication to lung transplant → active infection. 2025: febrile neutropenia still febrile at day 4 → add an echinocandin; why cultures go before antibiotics; CD4-based prophylaxis; commonest cause of respiratory failure in the oncology ICU → pneumonia. DocT repeats CMV pneumonitis → ganciclovir (3 times) and persistent febrile neutropenia → antifungal (2). The cohort lost most on antiretrovirals when the gut route is lost (3% right), the β-D-glucan false positive in HIV respiratory failure (21%) and CMV pneumonitis with a negative blood PCR (38%). Naven guessed cerebral toxoplasmosis on 1 Dec. Both of you got chronic granulomatous disease right only by guessing, and both missed eculizumab. The section builds the four defences once, so the missing one names the bug. Then febrile neutropenia, transplant and HIV get their rules. It ends with the hosts and the CMV drugs that get mixed up.",
+    "inside": [
+     "Which defence is missing",
+     "Febrile neutropenia",
+     "Transplant and CMV",
+     "HIV in the ICU"
+    ],
+    "facts_line": "7 core cards (of 18) · 32 DocT questions (30 library, 2 GT) · 6 real NEET-SS items (2024–25) · 18 cards"
+   },
+   "blocks": [
+    {
+     "title": "Which defence is missing",
+     "cards": [
+      {
+       "id": "IM-04",
+       "type": "qa",
+       "verb": "MAP",
+       "title": "Respiratory failure in the oncology ICU",
+       "q": "Acute respiratory failure in a cancer or other immunocompromised patient.\na Commonest cause\nb Infectious versus non-infectious share\nc Which infections\nd How the cause is sought\ne Who does worst",
+       "a": [
+        "a **Pneumonia.** Bacterial pneumonia leads.",
+        "b **Infectious about 60%; non-infectious about 25%**: heart failure, drug or radiation lung injury, tumour spread, alveolar haemorrhage. No cause is found in about 15%.",
+        "c Bacterial about one third of all cases; fungal about 7%; viruses. **Two infections together are common.**",
+        "d **Non-invasive tests first**: sputum, nasal viral PCR, urine antigens, serum galactomannan and β-D-glucan, **early CT**, echo. Bronchoscopy with lavage if still unclear and the oxygen need allows it.",
+        "e Those with **no cause found**. Reducing immunosuppression matters as much as the antimicrobial."
+       ],
+       "why": "The missing defence (IM-02) and the CT pattern together name most causes before any culture returns.",
+       "trap": {
+        "text": "Real NEET 2025: commonest cause of respiratory failure in the oncology ICU → **pneumonia**. The recall holds no options. The non-infectious causes in line b are the natural rivals.",
+        "from": "NEET-SS 2025"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Febrile neutropenia",
+     "cards": [
+      {
+       "id": "IM-05",
+       "type": "foundation",
+       "verb": "BUILD",
+       "title": "Febrile neutropenia: silent and fast",
+       "q": "Febrile neutropenia.\na Definition\nb Counting and grading the neutrophils\nc Why is it an emergency?\nd Why may fever be the only sign?\ne Which bugs?",
+       "a": [
+        "a **Fever**: one oral temperature of **38.3°C** or more, or **38.0°C** or more for 1 hour. **Neutropenia**: absolute neutrophil count (ANC) **under 500/µL**, or expected to fall below 500 within 48 hours.",
+        "b ANC = white count × (neutrophils % + band forms %) ÷ 100. Under 500 is severe; **under 100 profound**; over **7 days** prolonged.",
+        "c Chemotherapy also strips the gut lining. Gut Gram-negatives enter the blood with nothing to stop them: shock within hours.",
+        "d Pus, redness, swelling and the X-ray shadow are all made by neutrophils. Without them infection is silent: **fever alone**.",
+        "e Cultures grow a bug in only about a quarter. **Gram-negative rods** (E. coli, Klebsiella, **Pseudomonas**) kill fastest and lead in Indian series. Skin staphylococci lead in Western series. **Candida and Aspergillus** come after a week or more."
+       ],
+       "click": "No neutrophils means no signs and no brake, so fever alone is treated as sepsis within the hour.",
+       "why": null,
+       "trap": null,
+       "plus": false
+      },
+      {
+       "id": "IM-06",
+       "type": "ladder",
+       "verb": "TRACE",
+       "title": "Febrile neutropenia: first hour to day 7",
+       "q": "High-risk febrile neutropenia: list the steps from the first hour to day 7, and when antibiotics stop.",
+       "a": {
+        "steps": [
+         "**Blood cultures before antibiotics**: one set from the central line, one from a vein. Purpose: name the bug and its susceptibility, to **target and later narrow** therapy. They never delay the dose.",
+         "**First dose within 1 hour: one antipseudomonal β-lactam, alone.** Piperacillin-tazobactam, cefepime or meropenem; cefoperazone-sulbactam in Indian guidance.",
+         "No vancomycin, second Gram-negative drug or antifungal on day 1 without a trigger (IM-07).",
+         "Review at 48–72 hours. Culture positive: target it. Still febrile but stable: **keep the same drug**. Fever alone is no reason to change antibiotics.",
+         "**Still febrile at day 4–7**, neutropenia set to continue: CT of chest and sinuses, galactomannan, and **add an empirical antifungal**: an **echinocandin** (caspofungin) or liposomal amphotericin.",
+         "CT shows a halo sign: the antifungal is **voriconazole** (I5 FG-10).",
+         "Stop when afebrile for 48 hours and ANC is over 500. European guidance stops earlier in a stable patient."
+        ]
+       },
+       "why": "There are no signs to wait for (IM-05). After 4–7 days of antibiotics, a lasting fever is more likely a fungus than a missed bacterium.",
+       "trap": {
+        "text": "Real NEET 2025: unresponsive at day 4 → **add an echinocandin**. It also asked why cultures go before antibiotics; DocT's recall keys **to guide targeted therapy and de-escalation**, not to delay treatment, confirm fever or decide ICU admission. DocT's day-4 item: **add antifungal therapy**; not observe, not an antiviral, not stopping antibiotics. Fever at 72 hours with nodules and a halo sign: **voriconazole**, not caspofungin and not bronchoscopy first.",
+        "from": "NEET-SS 2025 (two items) · DocT 2025 Recall paper · cohort % not available · DocT Infections (Part 1) · 71% right"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Transplant and CMV",
+     "cards": [
+      {
+       "id": "IM-08",
+       "type": "ladder",
+       "verb": "TRACE",
+       "title": "Infection after transplant: the timeline",
+       "q": "Infection after solid-organ transplant: trace the three periods in order, then the stem cell transplant clock.",
+       "a": {
+        "steps": [
+         "**Under 1 month: surgical and hospital bugs.** Wound, leaking anastomosis, line, VAP, C. difficile; MRSA, VRE, resistant Gram-negatives, Candida. Opportunists are not yet expected.",
+         "**1–6 months: opportunists.** T-cell suppression is at its peak. **CMV is the commonest**; then PJP, Aspergillus, Nocardia, Listeria, Toxoplasma, TB.",
+         "Prophylaxis (valganciclovir against CMV, TMP-SMX against PJP) pushes these later: they appear when it stops.",
+         "**Over 6 months: community bugs**: pneumococcus, urinary infection, influenza. Opportunists return whenever rejection is treated with more immunosuppression.",
+         "**Stem cell transplant.** Before the new marrow works (2–4 weeks): neutropenia, so bacteria, Candida, Aspergillus. From then to day 100: **CMV**, PJP, Aspergillus. After day 100: encapsulated bacteria, zoster.",
+         "**Graft-versus-host disease (GVHD)**, donor immune cells attacking the patient, is treated with steroids and restarts the opportunist clock."
+        ]
+       },
+       "why": "Transplant drugs take weeks to empty the T-cell defence and are heaviest in months 1–6 (IM-02). Before that the patient is a surgical ICU patient.",
+       "trap": {
+        "text": "Real NEET 2024: commonest opportunistic infection after liver transplant → **CMV**. Bacterial infections are commoner overall; CMV leads the opportunists. DocT sets CMV pneumonitis at **day 5** after kidney transplant, earlier than CMV is expected. Answer by the findings (inclusions and CMV PCR on lavage): **ganciclovir**, not aciclovir or foscarnet.",
+        "from": "NEET-SS 2024 · DocT Antimicrobials · 92% right"
+       },
+       "plus": false
+      },
+      {
+       "id": "IM-11",
+       "type": "qa",
+       "verb": "DECIDE",
+       "title": "Lung transplant: absolute contraindications",
+       "q": "Lung transplant candidates (ISHLT 2021).\na Absolute contraindications: infection\nb Absolute contraindications: other\nc HIV\nd Risk factors that are not absolute",
+       "a": [
+        "a **Active infection**: septic shock; active infection outside the lung or disseminated; **active tuberculosis**; **HIV with a detectable viral load**.",
+        "b Cancer with a high risk of recurrence; **GFR under 40** unless a combined transplant; heart attack or stroke within 30 days; cirrhosis with portal hypertension; acute liver or kidney failure; no potential for rehabilitation; repeated non-adherence; **active smoking, vaping or drug use**.",
+        "c **Controlled HIV** (undetectable virus, CD4 over 200) is accepted in experienced centres. Uncontrolled HIV is absolute.",
+        "d Age over 70; BMI 35 or more, or under 16; Burkholderia cenocepacia or Mycobacterium abscessus in the airway; hepatitis B or C with detectable virus; mechanical ventilation or ECMO before transplant."
+       ],
+       "why": "After transplant the T cells are suppressed on purpose (IM-08). Any infection still active will then spread unopposed.",
+       "trap": {
+        "text": "Real NEET 2024: absolute contraindication to lung transplant → **active infection**, with HIV in the stem. HIV alone is no longer absolute; **uncontrolled** infection is. The recall holds no options.",
+        "from": "NEET-SS 2024"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "HIV in the ICU",
+     "cards": [
+      {
+       "id": "IM-12",
+       "type": "ifthen",
+       "verb": "ROUTE",
+       "title": "CD4 count → infection → prophylaxis",
+       "q": "HIV: which opportunistic infection appears below each CD4 count (cells/µL), and what primary prophylaxis is given? (ART = antiretroviral therapy, the three-drug combination that suppresses HIV and lets the CD4 count recover.)",
+       "a": {
+        "rows": [
+         [
+          "Any count",
+          "TB, pneumococcal pneumonia, zoster. TB preventive therapy once active TB is excluded."
+         ],
+         [
+          "**Under 200**, or oral candidiasis at any count",
+          "**PJP.** **TMP-SMX, one double-strength tablet daily.** Stop when CD4 stays over 200 for 3 months on ART."
+         ],
+         [
+          "**Under 100 and Toxoplasma IgG positive**",
+          "**Cerebral toxoplasmosis.** The same daily TMP-SMX covers it. Stop when CD4 stays over 200 for 3 months."
+         ],
+         [
+          "Under 100",
+          "**Cryptococcus.** No routine drug; screen serum cryptococcal antigen and treat if positive."
+         ],
+         [
+          "**Under 50**: MAC (Mycobacterium avium complex)",
+          "Azithromycin weekly was the rule. **No longer given if ART starts at once.**"
+         ],
+         [
+          "Under 50: CMV retinitis; PML (progressive multifocal leukoencephalopathy, a JC virus brain infection)",
+          "No primary prophylaxis. ART is the prevention."
+         ]
+        ]
+       },
+       "why": "Each bug needs a different depth of T-cell loss (IM-01). One TMP-SMX tablet covers both PJP and Toxoplasma because both depend on folate.",
+       "trap": {
+        "text": "Real NEET 2025 asked CD4-based prophylaxis; the recall holds no options. DocT: HIV patient with **CD4 273**, an option adds azithromycin and TMP-SMX prophylaxis: wrong, because the count is above 200.",
+        "from": "NEET-SS 2025 · DocT Group GT 2 (Open for All) · 3% right"
+       },
+       "plus": false
+      },
+      {
+       "id": "IM-14",
+       "type": "qa",
+       "verb": "DECIDE",
+       "title": "Cerebral toxoplasmosis",
+       "q": "Cerebral toxoplasmosis.\na Organism and how disease arises\nb Host\nc Picture and imaging\nd How the diagnosis is made\ne First-line treatment\nf Why leucovorin?\ng Alternatives\nh No better in 2 weeks",
+       "a": [
+        "a **Toxoplasma gondii**, a parasite from cat faeces and undercooked meat. It lies dormant as cysts in the brain; disease is **reactivation**.",
+        "b T-cell failure: **HIV with CD4 under 100**, Toxoplasma **IgG positive**, no TMP-SMX prophylaxis.",
+        "c Headache, fever, focal weakness, **seizures**. **Multiple ring-enhancing lesions** with oedema, often in the basal ganglia.",
+        "d The picture plus positive IgG. **Treat and re-scan**; no biopsy first.",
+        "e **Pyrimethamine + sulfadiazine + leucovorin** for at least **6 weeks**, then a lower maintenance dose until CD4 recovers.",
+        "f Pyrimethamine blocks folate use in the parasite and in our marrow. Leucovorin (folinic acid) rescues only the marrow.",
+        "g **High-dose TMP-SMX**; or pyrimethamine + **clindamycin** in sulfonamide allergy.",
+        "h **Brain biopsy**: think lymphoma."
+       ],
+       "why": "Like Pneumocystis, Toxoplasma depends on its folate pathway. Two folate blockers at different steps kill it (I1 BD-03).",
+       "trap": {
+        "text": "Severely immunocompromised, seizures, multiple ring-enhancing lesions, Toxoplasma serology positive: **pyrimethamine-sulfadiazine-leucovorin**. Amphotericin + flucytosine and fluconazole are the cryptococcal regimen (I5 FG-16). Rifampicin + isoniazid treats TB.",
+        "from": "DocT Group GT 1 Dec Q73 · 77% right · Naven guessed it"
+       },
+       "plus": false
+      }
+     ]
+    }
+   ],
+   "coverage": {
+    "I6-L001": "IM-18 (also IM-10)",
+    "I6-L002": "IM-07 (also IM-06)",
+    "I6-L003": "FG-15 (I5) (also FG-19)",
+    "I6-L004": "FG-15 (I5)",
+    "I6-L005": "IM-13",
+    "I6-L006": "IM-13 (also IM-12)",
+    "I6-L007": "IM-03 (also FG-18 (I5))",
+    "I6-L008": "FG-15 (I5)",
+    "I6-L009": "IM-03",
+    "I6-L010": "IM-06 (also FG-10 and FG-12 (I5))",
+    "I6-L011": "FG-15 (I5)",
+    "I6-L012": "IM-13",
+    "I6-L013": "IM-17",
+    "I6-L014": "IM-07",
+    "I6-L015": "IM-10",
+    "I6-L016": "IM-03 (also FG-14 (I5))",
+    "I6-L017": "IM-15",
+    "I6-L018": "IM-03 (also FG-14 (I5))",
+    "I6-L019": "IM-05",
+    "I6-L020": "IM-06",
+    "I6-L021": "IM-06",
+    "I6-L022": "FG-14 (I5)",
+    "I6-L023": "IM-10 (also IM-08, IM-17)",
+    "I6-L024": "IM-18 (also IM-15)",
+    "I6-L025": "IM-16",
+    "I6-L026": "IM-16",
+    "I6-L027": "FG-15 (I5)",
+    "I6-L028": "IM-18 (also IM-08, IM-10)",
+    "I6-L029": "FG-15 (I5)",
+    "I6-L030": "IM-15",
+    "I6-G001": "out of scope (neuro deck: the stem in the file is the WFNS grade of subarachnoid haemorrhage, GT 1 Dec Q74; the concept label 'Cerebral toxoplasmosis' belongs to GT 1 Dec Q73, held as I5-G002 and covered by IM-14)",
+    "I6-G002": "IM-16",
+    "I5-G002": "IM-14"
+   },
+   "cut": [
+    "PJP treatment, TMP-SMX dose, steroid thresholds and alternatives: taught in I5 FG-15 and FG-19; the eight PJP treatment and imaging questions here point there.",
+    "Splenectomy vaccines and their timing: I3 IU-24; IM-02 and IM-16 only point to it.",
+    "Ganciclovir leukopenia → G-CSF: I1 BD-18; one cell in IM-18 points to it.",
+    "MASCC and CISNE score items, and the ASCO-IDSA outpatient pathway: only the MASCC cut-off (21) is kept, in IM-07; no question tests the scores.",
+    "History of Gram-positive versus Gram-negative predominance in febrile neutropenia and the AIIMS series figures (D05C IC-49, IC-50): reduced to one line in IM-05.",
+    "Catheter removal rules in neutropenia (D05C IC-60): already in I3 IU-09; granulocyte transfusion and G-CSF doses: not asked.",
+    "Empirical versus pre-emptive (biomarker- and CT-driven) antifungal strategy in neutropenia, and antifungal prophylaxis (posaconazole): no question; IM-06 keeps the day 4–7 rule the real NEET asked.",
+    "Neutropenic enterocolitis: its one question is in I5 (FG-02 trap).",
+    "CMV site frequencies and per-organ incidence table (D05C IC-40, IC-41): reduced to one line in IM-09; cidofovir and maribavir: not asked.",
+    "CMV resistance genetics beyond UL97 (UL54), viral-load thresholds and treatment end-points in detail.",
+    "HSCT non-infectious lung complications (engraftment syndrome, idiopathic pneumonia syndrome, alveolar haemorrhage timing, bronchiolitis obliterans; D05A IC-13): not asked in this file; one line of causes in IM-04.",
+    "HRCT pattern differential table (D05A IC-16): only the PJP, CMV and Aspergillus patterns are kept (IM-03, IM-06).",
+    "Classification of primary and secondary immunodeficiency, lists of drugs by cell line, and reasons the immunocompromised population is growing (D05A IC-04 to IC-08): folded into IM-02.",
+    "Donor-derived infections, BK virus nephropathy, EBV lymphoma (PTLD) and Strongyloides hyperinfection after transplant: not asked.",
+    "Lung transplant referral and listing criteria by disease, and the full ISHLT risk-factor list: only the absolute list and the main risk factors are kept.",
+    "Antiretroviral classes, regimens and side effects; HIV post-exposure prophylaxis (I3 IU-23).",
+    "Alternatives to TMP-SMX for prophylaxis (dapsone, atovaquone, inhaled pentamidine), secondary prophylaxis rules, and CD4 thresholds for candidiasis and zoster.",
+    "Cryptococcal meningitis and TB meningitis management: neuro deck and I5 FG-16; only the ART timing is kept in IM-13.",
+    "Primary CNS lymphoma work-up beyond one line in IM-14; MAC disease treatment; cryptosporidiosis.",
+    "Leukocyte adhesion deficiency, C3 and early classical-pathway deficiency, common variable immunodeficiency: appear only as distractors; one clause on leukocyte adhesion deficiency in the IM-16 trap."
+   ],
+   "notes": "FINISHED SECTIONS READ: N1 final_nmd_trim.json; I1, I2, I3 final.json; I4 draft.json (no final exists); I5 draft.json first, then I5 final.json, which appeared about 4 minutes into writing. The final was diffed against the draft: card ids are unchanged and no edit touches what this section cites (FG-10, FG-11, FG-12, FG-14, FG-15, FG-16, FG-18, FG-19). I5 final removed the word 'mucositis'; it is built here in IM-01.\n\nOUT OF SCOPE (1): I6-G001. The file holds the WFNS subarachnoid grading stem (DocT Group GT 1 Dec Q74, 55% right, Naven blank) under the concept label 'Cerebral toxoplasmosis: pyrimethamine-sulfadiazine'. The real toxoplasmosis question is DocT Group GT 1 Dec Q73, filed as I5-G002 (77% right, Naven right by guessing) and sent here by I5. It is covered by IM-14 and added to coverage as 'I5-G002'. The brief says Naven left toxoplasmosis blank; the data show the blank was Q74 (WFNS) and Q73 was a correct guess, so the IM-14 trap and the divider say 'guessed'.\n\nIN-SCOPE QUESTIONS NOT COVERED: none. Eleven point to I5 cards in whole or part: I6-L003, L004, L008, L011, L022, L027, L029 fully (FG-14, FG-15, FG-19); L007, L010, L016, L018 partly.\n\nBANK KEYS OVERRULED: none.\n\nBANK KEYS KEPT BUT QUALIFIED (7):\n1. I6-L007 (HIV, β-D-glucan over 200, lavage negative; key 'treatment with meropenem', 21%). Kept: of the four options only a β-lactam can plausibly raise the assay; Cryptococcus and Blastomyces make almost no glucan. Qualified in the IM-03 trap: later clinical studies rarely reproduce a β-lactam false positive at treatment doses; I5 FG-18 lists the surer causes (albumin, immunoglobulin, cellulose membranes) and does not list β-lactams. The stem also gives 'T 8.5°C' and 'LDH 100 U/L', which are errors and are ignored.\n2. I6-L009 (after severe influenza → PJP, BAL DFA or PCR; 50%). Kept and taught as 'DocT keys'. The classic opportunist after severe influenza is Aspergillus (I5 FG-11), and secondary bacterial pneumonia is commoner still; DocT's answer rests on the diffuse interstitial infiltrate in the image, which the file does not hold. The IM-03 trap gives the pattern rule (diffuse ground-glass → PJP; nodules → Aspergillus).\n3. I6-L023 (key A: CMV pneumonitis 'requires both a positive serum CMV PCR and histology or positive BAL PCR'). Kept as the best option, but current definitions (Ljungman 2017, CMV Drug Development Forum; ECIL-7) need lung evidence plus a compatible picture and do not require a positive blood PCR. DocT's own I6-L015 has CMV pneumonitis with a negative blood PCR. IM-10 teaches lung evidence as decisive and names the bank wording. Option C of the same item treats 'immunoglobulin has no role' as false; ECIL-7 finds no proven benefit from adding immunoglobulin. IM-10 f gives both.\n4. I6-L014 (ceftazidime-resistant Pseudomonas bacteraemia, neutropenic, multi-organ dysfunction; key meropenem + amikacin over meropenem alone, 64%). Kept: it matches I3 IU-15 (two active drugs while in shock) and I4 PN-15. Definitive combination therapy has no proven survival gain once susceptibility is known; IM-07 says to drop to the β-lactam alone once stable.\n5. I6-L002 (key IV cefoperazone-sulbactam). Kept. It is not an IDSA 2010 or ECIL first-line drug; it is listed in Indian guidance (ISCCM 2024, cited by DocT) and is the only antipseudomonal β-lactam among the options. IM-06 names it as Indian guidance beside piperacillin-tazobactam, cefepime and meropenem.\n6. I6-L013 (key: weekly PCR with pre-emptive ganciclovir, 51%). Kept: the question asks for the preventive strategy. The patient in the stem already has CMV syndrome with a high viral load and himself needs treatment (option B); the IM-17 trap says so. AST 2019 accepts either prophylaxis or pre-emptive therapy in liver recipients.\n7. I6-L028 (CMV pneumonitis 5 days after kidney transplant → ganciclovir, 92%). Key kept; the timing is implausible for CMV (expected after week 3), stated in the IM-08 trap.\n\nOTHER POINTS FOR THE CHECKER:\n- I6-L006 (stop all antiretrovirals together when nil by mouth, 3% right): agrees with DHHS guidance for short interruptions when all drugs have similar half-lives. DocT says no IV antiretrovirals exist; IV zidovudine does, but no IV regimen does, so IM-13 says 'no IV regimen exists'.\n- I6-L011 and I6-L029 key steroids for hypoxic PJP in patients without HIV as mandatory; I5 FG-15 teaches the threshold and notes weaker evidence without HIV. Not restated here.\n- I6-L010: fever at 72 hours (not day 4) with a halo sign → voriconazole; IM-06 step 6 and I5 FG-10/FG-12.\n- Real NEET items with no recalled options (oncology ICU, lung transplant, CD4 prophylaxis, liver transplant CMV): traps state the answer and say the recall holds no options. No option split is invented anywhere.\n- The eculizumab item cited in the IM-16 trap is I7-G018 (DocT GT7 Q16; Naven wrong by guessing, HT wrong); its twin GT8 Q19 is I7-G025 and I6-L026. They sit in I7's file but belong to this section's look-alike pair, as the brief asks. The data hold only right or wrong, so the trap does not say who picked 'absent spleen'.\n- GUIDANCE USED: IDSA 2010 and ECIL-4 (fever definition, monotherapy, vancomycin triggers, day 4–7 antifungal, stopping rules); AST IDCOP 2019 and the 2018 international CMV consensus (prophylaxis versus pre-emptive, durations, foscarnet for UL97 resistance, valganciclovir 900 mg twice daily); Ljungman 2017 CMV disease definitions; ISHLT 2021 (absolute contraindications; controlled HIV listed as a risk factor, detectable viral load absolute); NIH/CDC/IDSA adult HIV opportunistic infection guidelines (PJP under 200, Toxoplasma under 100 with IgG, stop at over 200 for 3 months, no MAC prophylaxis when ART starts at once, ART within 2 weeks of most infections, toxoplasmosis 6 weeks).\n- Figures taken from the Marrow cards and kept approximate: infectious 60% and non-infectious 25% of respiratory failure, bacterial 33%, fungal 7%, undetermined 15%; CMV pneumonitis mortality about 50%; CMV seroprevalence 80–90% in India. PJP deaths 10–20% with HIV and 30–50% without are from standard texts.\n- Plus card (1): IM-15 (retinitis, PML, HIV-associated nephropathy; three questions at 65–100% right). 17 core cards against a budget of 12–14: the six real NEET items, the three look-alike tables the brief names and toxoplasmosis each need a home, and 21 questions need cards of this section.\n- 'Cohort % not available' is written wherever cohort_pct was 0 or null."
+  },
+  {
+   "section": {
+    "code": "I7",
+    "title": "Infections by site, and tropical fevers",
+    "why_here": "The real NEET-SS asked nothing from this section in 2024–25, but DocT asks it constantly: 134 questions. If NEET does ask, it will be an ICU one-liner: which drug, how long, when to operate. Naven lost or guessed most of the endocarditis and soft-tissue questions on 1 Dec: Enterococcus after TAVI, the enterococcal duration, tricuspid signs in injection drug use, Lemierre, dog bite, staphylococcal toxic shock, Babesia. Both of you lost terminal complement deficiency and botulism's incremental response in GT7; those live in I6 and neuro N1. The library's most repeated items are emphysematous pyelonephritis (6), Lemierre (3), dengue fluids (3), necrotising fasciitis → urgent debridement (3) and SBP → third-generation cephalosporin (3). The section sets four questions for every infected patient, answers them site by site, and ends with the six pairs that cost marks.",
+    "inside": [
+     "Skin and soft tissue",
+     "Abdomen and urine",
+     "Look-alikes"
+    ],
+    "facts_line": "3 core cards (of 27) · 134 DocT questions (107 library, 27 GT) · not asked by real NEET-SS 2024–25 · 27 cards"
+   },
+   "blocks": [
+    {
+     "title": "Skin and soft tissue",
+     "cards": [
+      {
+       "id": "SI-10",
+       "type": "ladder",
+       "verb": "TRACE",
+       "title": "Necrotising infection: the first hours",
+       "q": "Suspected necrotising soft-tissue infection with shock: list the steps in order.",
+       "a": {
+        "steps": [
+         "**Resuscitate**: fluids, then vasopressors. Two sets of blood cultures.",
+         "**Antibiotics at once, three parts**: a broad β-lactam (**piperacillin-tazobactam** or meropenem) + **vancomycin** for MRSA + **clindamycin** for toxin.",
+         "**Call the surgeon now.** Diagnosis is clinical and is confirmed at operation.",
+         "**No CT or MRI first** if the picture is clear: imaging delays surgery, and a normal scan does not exclude it.",
+         "**Urgent wide debridement**, within hours. Every hour of delay raises mortality.",
+         "**Return to theatre in 24 hours**, and again until no dead tissue remains.",
+         "Narrow by culture. Group A Streptococcus: **penicillin + clindamycin**; IVIG (pooled antibody infusion) may be added in streptococcal toxic shock.",
+         "Stop antibiotics when debridement is finished and fever has been gone 48–72 hours."
+        ]
+       },
+       "why": "Antibiotics cannot reach dead fascia (SI-08 c). Debridement is the treatment; the drugs protect the living edge and switch off toxin.",
+       "trap": {
+        "text": "Calf with crepitus, woody feel and bullae, in shock; asked the next step: **immediate surgical debridement**. Vancomycin + clindamycin, a tissue biopsy and hyperbaric oxygen are all slower. Cellulitis advancing after 48 hours of ceftriaxone, with pain out of proportion and numbness: **emergency exploration**, not a switch to meropenem and not an MRI. Groin infection with shock: the keyed order was vasopressors, cultures, three-part antibiotics, surgeon; the option that added **CT or MRI** was wrong. Neck infection with crepitus after dental extraction: **meropenem + vancomycin + clindamycin**; the regimens without clindamycin were the lures.",
+        "from": "DocT '2025 Recall' paper (a DocT paper, not the real exam) · cohort % not available · DocT Procedures, Techniques & POCUS · 86% and 65% right · DocT Group GT 2 (Open for All) · 42% right (groin) and 37% right (neck)"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Abdomen and urine",
+     "cards": [
+      {
+       "id": "SI-16",
+       "type": "ifthen",
+       "verb": "ROUTE",
+       "title": "Kidney infection: reading the stem",
+       "q": "Severe urinary infection: what does each finding mean, and what is done?",
+       "a": {
+        "rows": [
+         [
+          "Diabetic, flank pain, sepsis; **gas in the renal parenchyma** on X-ray or CT",
+          "**Emphysematous pyelonephritis.** E. coli or Klebsiella ferment glucose to gas in dying kidney. **CT** maps it. Antibiotics **+ percutaneous drainage**; nephrectomy if that fails."
+         ],
+         [
+          "Gas only in the collecting system",
+          "Emphysematous pyelitis: milder, antibiotics usually suffice. DocT still keys 'emphysematous pyelonephritis'."
+         ],
+         [
+          "Infected, **obstructed** kidney (stone, pus in a dilated system)",
+          "**Drain urgently**: nephrostomy or ureteric stent."
+         ],
+         [
+          "Pyelonephritis **never improving by 72 hours**",
+          "Image for abscess or obstruction."
+         ],
+         [
+          "Improved for 2 days, then fever returns with **no new symptoms or signs**",
+          "**Drug fever** from the β-lactam. An abscess takes days to weeks and brings pain."
+         ],
+         [
+          "Catheterised patient",
+          "**10³ CFU/mL** counts; **change or remove the catheter** (I3 IU-18). Empirical cover: Gram-negatives, no routine vancomycin. Amikacin alone can treat a urinary Pseudomonas (I1 BD-06)."
+         ]
+        ]
+       },
+       "why": "Gas, obstruction and abscess are sources (SI-01 e): the antibiotic works only once they are drained.",
+       "trap": {
+        "text": "Gas in the renal parenchyma of a diabetic: **emphysematous pyelonephritis**, asked six times. Renal abscess, perinephric abscess, pyonephrosis (pus in an obstructed system) and xanthogranulomatous pyelonephritis (a chronic mass with stones) show no gas in the parenchyma. Fever on day 3 of ceftriaxone in an improving patient: **drug fever**, not emerging resistance or abscess.",
+        "from": "DocT Group GT 1 Dec Q89 · 99% right · Naven guessed it · DocT GT7 Q19 · cohort % not available · Naven guessed it, HT right · DocT Group GT 2 (Open for All) · 57% right"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Look-alikes",
+     "cards": [
+      {
+       "id": "SI-25",
+       "type": "compare",
+       "verb": "DISCRIMINATE",
+       "title": "Septic lung emboli: Lemierre vs right-sided staphylococcal infection",
+       "q": "Septic lung emboli from an infected vein or valve: compare Lemierre syndrome with right-sided Staph. aureus infection.",
+       "a": {
+        "cols": [
+         "",
+         "Lemierre syndrome",
+         "Right-sided Staph. aureus infection"
+        ],
+        "same": "Both: fever, pleuritic chest pain and **several lung nodules, some with cavities**. In both, the source is an infected clot upstream of the lungs.",
+        "rows": [
+         [
+          "Bug",
+          "**Fusobacterium necrophorum**: anaerobic Gram-negative rod of the throat",
+          "**Staph. aureus**: skin"
+         ],
+         [
+          "Host",
+          "**Healthy teenager or young adult**",
+          "Injection drug use; central line"
+         ],
+         [
+          "What came first",
+          "**Sore throat** days earlier",
+          "Injection, or a line in place"
+         ],
+         [
+          "Infected clot sits in",
+          "**Internal jugular vein**: tender swelling at the angle of the jaw",
+          "**Tricuspid valve**, or the vein around a line"
+         ],
+         [
+          "Drug",
+          "Piperacillin-tazobactam, a carbapenem, or ceftriaxone + metronidazole",
+          "Cloxacillin or cefazolin; vancomycin for MRSA"
+         ],
+         [
+          "Source control",
+          "Drain neck or lung collections; anticoagulation is debated",
+          "Remove the line (I3 IU-09)"
+         ]
+        ]
+       },
+       "why": "The first illness names the bug (SI-01 b): a sore throat gives a throat anaerobe, a needle or line gives a skin staphylococcus.",
+       "trap": {
+        "text": "Sore throat, then neck swelling, jugular vein thrombosis and septic lung emboli in a 19-year-old: **Fusobacterium necrophorum**. Staph. aureus is the usual cause of septic lung emboli in general, which makes it the lure; here the throat and the jugular vein decide. The library asks this three times.",
+        "from": "DocT Group GT 1 Dec Q91 · 50% right · Naven picked Staph. aureus · DocT GT9 Q130 · cohort % not available · HT guessed it · DocT All India Mock 1 (2025) · 39% right"
+       },
+       "plus": false
+      }
+     ]
+    }
+   ],
+   "coverage": {
+    "I7-L001": "SI-17",
+    "I7-L002": "SI-21",
+    "I7-L003": "SI-25",
+    "I7-L004": "SI-13",
+    "I7-L005": "SI-09",
+    "I7-L006": "SI-15",
+    "I7-L007": "SI-16 (CAUTI rules: I3 IU-18)",
+    "I7-L008": "SI-26",
+    "I7-L009": "SI-26",
+    "I7-L010": "SI-21",
+    "I7-L011": "SI-21",
+    "I7-L012": "SI-03",
+    "I7-L013": "SI-04",
+    "I7-L014": "SI-05",
+    "I7-L015": "SI-05",
+    "I7-L016": "SI-06",
+    "I7-L017": "SI-16",
+    "I7-L018": "SI-27",
+    "I7-L019": "SI-24",
+    "I7-L020": "SI-21",
+    "I7-L021": "out of scope (I4 PN-09)",
+    "I7-L022": "SI-22",
+    "I7-L023": "SI-16",
+    "I7-L024": "SI-07",
+    "I7-L025": "SI-05",
+    "I7-L026": "SI-14",
+    "I7-L027": "SI-10",
+    "I7-L028": "SI-17",
+    "I7-L029": "SI-10",
+    "I7-L030": "SI-03",
+    "I7-L031": "SI-16",
+    "I7-L032": "SI-06",
+    "I7-L033": "SI-21",
+    "I7-L034": "SI-20",
+    "I7-L035": "SI-12",
+    "I7-L036": "SI-18",
+    "I7-L037": "SI-11",
+    "I7-L038": "SI-18",
+    "I7-L039": "SI-08",
+    "I7-L040": "cut (single-ask, non-ICU)",
+    "I7-L041": "SI-18",
+    "I7-L042": "SI-18",
+    "I7-L043": "SI-20",
+    "I7-L044": "SI-19",
+    "I7-L045": "SI-12",
+    "I7-L046": "SI-18",
+    "I7-L047": "SI-14",
+    "I7-L048": "SI-21",
+    "I7-L049": "SI-22",
+    "I7-L050": "SI-12",
+    "I7-L051": "SI-10",
+    "I7-L052": "SI-15",
+    "I7-L053": "cut (single-ask, non-ICU)",
+    "I7-L054": "SI-14",
+    "I7-L055": "SI-22",
+    "I7-L056": "SI-19",
+    "I7-L057": "SI-11",
+    "I7-L058": "SI-11",
+    "I7-L059": "SI-04",
+    "I7-L060": "SI-09",
+    "I7-L061": "SI-21",
+    "I7-L062": "cut (single-ask, non-ICU)",
+    "I7-L063": "SI-15",
+    "I7-L064": "SI-14",
+    "I7-L065": "SI-22",
+    "I7-L066": "cut (single-ask, non-ICU)",
+    "I7-L067": "SI-17",
+    "I7-L068": "SI-11",
+    "I7-L069": "SI-19",
+    "I7-L070": "SI-11",
+    "I7-L071": "SI-10",
+    "I7-L072": "SI-10",
+    "I7-L073": "SI-11",
+    "I7-L074": "SI-11",
+    "I7-L075": "SI-14",
+    "I7-L076": "SI-13",
+    "I7-L077": "SI-11",
+    "I7-L078": "SI-11",
+    "I7-L079": "SI-15",
+    "I7-L080": "SI-15",
+    "I7-L081": "SI-05",
+    "I7-L082": "SI-10",
+    "I7-L083": "SI-16 (also I1 BD-06)",
+    "I7-L084": "SI-14",
+    "I7-L085": "SI-11",
+    "I7-L086": "SI-21",
+    "I7-L087": "SI-06",
+    "I7-L088": "SI-22",
+    "I7-L089": "SI-19",
+    "I7-L090": "SI-13",
+    "I7-L091": "SI-17",
+    "I7-L092": "SI-22",
+    "I7-L093": "SI-15",
+    "I7-L094": "cut (single-ask, non-ICU)",
+    "I7-L095": "SI-16",
+    "I7-L096": "SI-16 (CAUTI rules: I3 IU-18)",
+    "I7-L097": "SI-06",
+    "I7-L098": "SI-16 (CAUTI rules: I3 IU-18)",
+    "I7-L099": "SI-21",
+    "I7-L100": "SI-16",
+    "I7-L101": "SI-15",
+    "I7-L102": "SI-14",
+    "I7-L103": "SI-13",
+    "I7-L104": "SI-04",
+    "I7-L105": "SI-15",
+    "I7-L106": "cut (single-ask, non-ICU)",
+    "I7-L107": "SI-18",
+    "I7-G001": "SI-26",
+    "I7-G002": "SI-26",
+    "I7-G003": "SI-26",
+    "I7-G004": "SI-21",
+    "I7-G005": "SI-21 (stem is the Babesia question; its concept label, asplenia, is taught in I6 IM-16 and I3 IU-24)",
+    "I7-G006": "out of scope (stem in the record is Hunt and Hess grading, neuro; its concept label, Babesia, is taught in SI-21)",
+    "I7-G007": "SI-03",
+    "I7-G008": "SI-04",
+    "I7-G009": "SI-05",
+    "I7-G010": "SI-06",
+    "I7-G011": "SI-16",
+    "I7-G012": "SI-25",
+    "I7-G013": "out of scope (neuro N1)",
+    "I7-G014": "SI-27",
+    "I7-G015": "SI-24",
+    "I7-G016": "SI-22",
+    "I7-G017": "SI-25",
+    "I7-G018": "out of scope (I6 IM-16)",
+    "I7-G019": "SI-16",
+    "I7-G020": "SI-07",
+    "I7-G021": "SI-05",
+    "I7-G022": "out of scope (neuro N1)",
+    "I7-G023": "out of scope (neuro N1)",
+    "I7-G024": "SI-22 (rule in I6 IM-13)",
+    "I7-G025": "out of scope (I6 IM-16)",
+    "I7-G026": "SI-11",
+    "I7-G027": "SI-11"
+   },
+   "cut": [
+    "Smallpox (I7-L040): single ask, eradicated disease. DocT keys 'isolation and vaccinia immunoglobulin'; that key is doubtful (vaccinia immunoglobulin treats vaccine complications; smallpox care is isolation, tecovirimat and vaccinating contacts). Not taught.",
+    "HBV reactivation under immunosuppression (I7-L053): single ask; belongs to liver failure, not infection by site.",
+    "Pharyngitis with a negative rapid streptococcal test → throat culture (I7-L062): outpatient question.",
+    "Non-gonococcal urethritis organisms (I7-L066), common cold → rhinovirus (I7-L094), RSV bronchiolitis → supportive care (I7-L106): single asks, non-ICU.",
+    "Typhoid and melioidosis: never the keyed answer in the library, only distractors. Melioidosis is named once in a trap (SI-11) as a Gram-negative soil bug.",
+    "Leptospirosis and scrub typhus detail from CCM09 (serology, MAT titres, Weil-Felix, mite life cycle, ICMR criteria) and dengue detail from CCM10 (antibody-dependent enhancement, group A/B/C classification, tourniquet test, HLH criteria): no question needs it; one table row each plus the dengue ladder.",
+    "Duke-ISCVID 2023 fine print (typical-organism lists, PET-CT timing, the surgical major criterion) and endocarditis dosing in mg/kg: beyond a one-liner.",
+    "LRINEC point values, Fournier severity index, emphysematous pyelonephritis CT classes, right-sided endocarditis 2-week regimen, HACEK and Coxiella endocarditis: not asked.",
+    "Botulism, meningitis and encephalitis, CAUTI rules, SARS-CoV-2 entry, asplenia and complement deficiency: taught in neuro N1/N2, I3, I4 and I6; pointed to, not re-taught."
+   ],
+   "notes": "27 cards (ceiling 30): 3 foundation, 9 ifthen, 5 qa, 2 ladder, 1 map, 7 compare; 3 plus cards (SI-12, SI-21, SI-22). Endocarditis is written from the questions plus AHA 2015 and ESC 2023 (Duke-ISCVID 2023); there was no source deck. Dengue fluid rates follow Naven's CCM10 cards (Indian national guidance). BANK KEYS QUALIFIED OR OVERRULED. (1) I7-L025 vs I7-G021: same stem (Strep. mitis MIC 0.3, CKD 4), two keys: library keys vancomycin monotherapy (no ceftriaxone-alone option offered), GT7 keys ceftriaxone monotherapy. SI-05 teaches 'take the gentamicin-free regimen; ceftriaxone ranks above vancomycin' (AHA 2015: ceftriaxone alone IIb if ceftriaxone-susceptible; vancomycin for β-lactam intolerance). (2) I7-L105: DocT keys '3 days after source control' for STOP-IT; the trial was 4 ± 1 days. SI-15 teaches about 4 days (consistent with I1 BD-23) and names the key. (3) I7-L057: DocT keys hyperbaric oxygen 'neutralises alpha-toxin'; SI-11 says it stops toxin production and names the key. (4) I7-L059: explanation empty; key 'possible endocarditis'. SI-04 gives the reasoning (E. coli non-typical with a urinary source, so one major + two minor). Counted strictly with a microbiological minor it would reach definite; the card follows the key. (5) I7-L104: DocT keys four blood culture sets; guidelines say three. Named in the SI-04 trap. (6) I7-L095/L100: gas in the renal pelvis keyed as emphysematous pyelonephritis; strictly that is emphysematous pyelitis. SI-16 row 2 says so and names the key. (7) I7-L067 vs I7-L091: L067 keys oesophageal injury → posterior mediastinitis, while L091's explanation places oesophageal perforation in the middle compartment. SI-17 follows the keyed answer (the oesophagus lies in the posterior mediastinum in the classic division). (8) I7-L001: DocT keys MRSA as the commonest post-sternotomy organism; most series say Staph. aureus and CoNS. SI-17 writes 'Staph. aureus (MRSA) and CoNS'. (9) I7-L049: concept label says 'primary pulmonary TB pattern' but the explanation describes upper-lobe cavitary (reactivation) disease; SI-22 f teaches the immunity rule only. (10) I7-L065: explanation empty and option D is garbled; SI-22 teaches the ATS stop/restart rule and reads D as the false statement. (11) I7-L063/L093 key ceftriaxone + metronidazole in a hypotensive patient, while I7-L006 keys piperacillin-tazobactam alone for traumatic perforation with shock; SI-15 keeps both keys and says so in the row. (12) I7-L040 smallpox key is doubtful; cut (see cut list). DATA ISSUES. I7-G005 carries the concept label 'Asplenia' but its stem is the Babesia tetrad question; I7-G006 carries the label 'Babesia' (Naven: blank) but its stem is a Hunt and Hess SAH question. The GT records look shifted by one, so the SI-21 trap cites the library copy (I7-L011, 65%) and no personal result. The brief lists Babesia among Naven's lost items; add 'Naven left it blank' to the SI-21 trap if Q71 is confirmed as the Babesia item. Cohort 0 or missing is written as 'cohort % not available'. Option splits are never stated; Naven's picks are those named in the brief. OUT OF SCOPE: I7-G013, G022, G023 (botulism → neuro N1); I7-G018, G025 (terminal complement → I6 IM-16); I7-L021 (ACE2 → I4 PN-09); I7-G006 (stem mismatch). CAUTI items (L007, L083, L096, L098) are answered in one row of SI-16 that points to I3 IU-18. Waterhouse-Friderichsen (L010, G004) is not in the I6 draft, so it has one row in SI-21 pointing to I6 IM-16 for hosts. I6 was read as draft.json (no final.json yet); its card ids IM-13 and IM-16 are used. Facts worth a fact-check: superantigen 'up to 1 in 5 T cells'; SBP albumin trial figures (kidney failure about 30% → 10%); streptococcal toxic shock blood cultures positive about 60%; artesunate delayed haemolysis timing; Indian empirical tropical-fever cover (doxycycline + ceftriaxone ± artesunate); ESC 2023 surgery timing words (emergency 24 h, urgent within days); TAVI endocarditis → Enterococcus as 'characteristic' (DocT cites Irwin and Rippe)."
+  }
+ ]
+}
