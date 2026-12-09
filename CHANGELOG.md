@@ -4,7 +4,7 @@ Changelog format: 2 (stable entry IDs `T-NNN`, newest first). The rules for read
 
 In progress: none
 
-## State (as of entry T-205)
+## State (as of entry T-205; timer row as of T-216)
 
 This summary helps you orient. It **does not prove** that content is unchanged; only a verified commit or content fingerprint does (`AGENTS.md` §12).
 
@@ -18,10 +18,16 @@ This summary helps you orient. It **does not prove** that content is unchanged; 
 | Meditation | Test build only. Sample scripts are read by the device voice, and **one Journal pilot recording** (`Trace › meditation › …_trace_pilot….mp3`) is loaded through the existing bridge. Real file verified in Naven's Chrome on 31 Oct: found, downloaded (6,381,340 bytes), decoded (531.72 s), and actually played to 0:12. Pause held and resume advanced. Not yet checked: offline playback, and whether the sound was actually heard. Nothing is automated or scheduled, and the producer's capabilities are unverified. |
 | Flow message pilot | Test build only. The route `#/pilot` sends **one** request, `req-<id>.json`, to `Trace › flowmsg` on the first Next after Reveal, and shows **one** plain-text reply from Journal, `res-<id>.json`, within 5 minutes. **One real round trip passed on 31 Oct (T-015)**, as an active-session pilot. Journal's watch was started by hand in chat, so that was **not** unattended automation. Since T-016, the test build also asks bridge v4 to wake Journal's webhook routine. **Two automatic wakes passed on 1 Nov with no chat watch** (request/reply pairs `fm-20261101-160706-k5qi7c` and `fm-20261101-161241-a2n8vw` are in Drive). Each took about 37–61 s from request to reply, nearly all of it on Journal's side. Naven then paused Journal work. **The current `JOURNAL_ENABLED` value is unconfirmed.** |
 | QBank/GT layer | Test 1.3.8 only. `test/data/qbank.json` (version in the file) holds, per card: bank chips (NEET 25 recall · Marrow · DocT · DocT GT), Top-up lines, Crossfire lines and checked corrections; plus 242 Top-up cards in 94 decks and 5 Top-up decks (80 cards: TU-NEURO 24, TU-IE 15, TU-TX 15, TU-AIR 13, TU-SAFE 13). Built by Claude from the DocT QBank, 20 DocT GTs and the Marrow map; every item was approved by Naven on 2 Nov. Source of truth for its content: the CCM project files `claude/QMap_FINAL_*.csv`. |
-| Study timer | **Live** · `timer/` (T-210, same files as `test/timer/`, T-209): shared-laptop wall clock + per-card timer; decks HY Infection (default since T-211), HY Neuro and Revision Resp & MV (T-213), Revision Cardiac (T-215). Standalone page; not part of the app shell or its versions. Live and test keep separate saved sessions. |
+| Study timer | **Live** · `timer/` (T-210, same files as `test/timer/`, T-209): shared-laptop wall clock + per-card timer; decks HY Infection (default since T-211), HY Neuro and Revision Resp & MV (T-213), Revision Cardiac (T-215), Revision Renal & CRRT (T-216). Standalone page; not part of the app shell or its versions. Live and test keep separate saved sessions. |
 | Waiting on Naven | Device check of live 1.4.0 · meditation producer, times and input source · sign-off after the visual pilot |
 
 ---
+
+## T-216 — 2026-12-09 — Claude — live + test — timer (standalone, no app version) + tools
+- New deck preset **Revision Renal & CRRT (32)** in `timer/` and `test/timer/` (same file): sections K1–K6 (6, 9, 4, 5, 5, 3 cards), card IDs K1-01… matching `tools/hy/revision/renal/Renal CRRT Revision.pdf` (98 pages, 13 cut lines; K2-09 and K6-01–03 are "+ plus").
+- Renal revision deck built in `tools/hy/revision/renal/` by the cardiac method: DocT library (3,462 unique questions) keyword-filtered and classified (227 renal, 196 acid-base/electrolyte kept out for their own deck), clusters, writer brief, section drafts, independent fact-checks (60 fixes applied), blind replay 216/218 against keys (both misses are DocT keys the cards overrule and name). IDs renumbered sequentially (`id_renumber.json`).
+- `render.py`: shades of brown K0–K6, revision cover label and "the way to hold it" for renal, and list items may carry embedded `- ` bullet lines (they were run together before).
+- Checked: timer script parses; live and test copies identical; PDF renders without errors.
 
 ## T-215 — 2026-12-07 — Claude — live + test — timer (standalone, no app version) + tools
 - New deck preset **Revision Cardiac (46)** in `timer/` and `test/timer/` (same file): sections C1–C6 (9, 8, 6, 9, 6, 8 cards), card IDs C1-01… matching `tools/hy/revision/cardio/Cardiac Revision.pdf`.

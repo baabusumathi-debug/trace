@@ -1,0 +1,63 @@
+{
+ "verdict": "pass with minor fixes: no medical error found; one counting error in the section summary, one clarity fix, three style fixes",
+ "fixes": [
+  {
+   "card": "SECTION",
+   "field": "section.why_here",
+   "find": "seven more were right only by guessing",
+   "replace": "nine more were right only by guessing",
+   "severity": "error",
+   "source": "questions.json your_result",
+   "reason": "your_result records 9 right guesses, not 7: Naven on LB603418, TS454549, TS480479, TS469431, LB603424, TS454548; HT on LB603424, TS454547, TS425958. The 3 losses are correct."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.facts_line",
+   "find": "7 guessed right",
+   "replace": "9 guessed right",
+   "severity": "error",
+   "source": "questions.json your_result",
+   "reason": "Same recount: 9 'rg' results across 8 questions."
+  },
+  {
+   "card": "K6-02",
+   "field": "a",
+   "find": " DocT quotes 5 to 7 days for simple infection; IDSA guidance advises 2 weeks.",
+   "replace": "",
+   "severity": "style",
+   "source": "BRIEF.md (every back item cued on the front; back aim about 1,300 characters); IDSA 2016 candidiasis guideline",
+   "reason": "Treatment duration has no cue on the front and no question asks it (it appears only inside two DocT explanations). Both figures are quoted correctly (IDSA 2016: fluconazole for 2 weeks), but the sentence is the least-asked detail on a 1,400-character back; removing it brings the back to about 1,320."
+  },
+  {
+   "card": "K6-02",
+   "field": "a",
+   "find": "A plain film may show the gas",
+   "replace": "A plain film may show gas in the kidney or renal pelvis",
+   "severity": "unclear",
+   "source": "questions.json TS326469, TS310896 (key C, emphysematous pyelonephritis, stem 'gas in the renal pelvis')",
+   "reason": "Two mapped questions give gas in the renal pelvis on a plain film with pyonephrosis as a distractor, and key emphysematous pyelonephritis. The card spoke only of parenchymal gas, so it did not plainly decide those stems."
+  },
+  {
+   "card": "K6-01a",
+   "field": "q",
+   "find": "b Treatments for uraemic bleeding (5), and the one to avoid",
+   "replace": "b Treatments for uraemic bleeding (5), the add-on, and the one to avoid",
+   "severity": "style",
+   "source": "BRIEF.md (every item on the back must have a cue on the front); questions.json TS322257",
+   "reason": "The back gives five bulleted treatments plus tranexamic acid as an add-on. Tranexamic acid is needed to decide TS322257 but had no cue, and it made the (5) count ambiguous. Front stays under 350 characters."
+  },
+  {
+   "card": "SECTION",
+   "field": "section.foundation",
+   "find": "or been replaced, so the question is no longer how to protect the filter. It is what",
+   "replace": "or been replaced. The question is no longer how to protect the filter. It is what",
+   "severity": "style",
+   "source": "BRIEF.md (sentences under 25 words)",
+   "reason": "Splits a long opening sentence; meaning unchanged. The last sentence is still long but reads as a plain list."
+  }
+ ],
+ "ok_cards": [
+  "K6-01b"
+ ],
+ "notes": "Medical content checked and accepted on all three cards. K6-01a: normal count/PT/aPTT with prolonged PFA-100; desmopressin 0.3 mcg/kg with effect within about an hour and tachyphylaxis; cryoprecipitate, conjugated oestrogen, haemoglobin about 10 g/dL; LMWH avoided; central vein stenosis versus steal; IDSA 2009 salvage (coagulase-negative staphylococcus, systemic plus lock) versus removal (S. aureus, Pseudomonas, Candida, septic shock, tunnel infection, persistent bacteraemia); aluminium and desferrioxamine. K6-01b: delayed graft function = dialysis within 7 days; graft dysfunction >10% or >=20 micromol/L is DocT's threshold (20 micromol/L is 0.23 mg/dL, 'about 0.2' is fine) and is worded as a definition without a false guideline claim; artery thrombosis no flow, vein thrombosis reversed diastolic flow, days 3 to 7, poor salvage; 'more common than arterial' is correctly attributed to DocT (published rates overlap). Steroids first then antithymocyte globulin matches KDIGO 2009 transplant guidance and still decides the key. Transplant renal artery stenosis 3 months to 2 years with arteriography as keyed; IV ganciclovir for severe CMV disease; uncontrolled cancer and active infection as absolute bars. K6-02: IDSA 2016 candiduria groups and fluconazole (echinocandins, voriconazole, posaconazole do not reach urine); IDSA 2009 CAUTI threshold 10^3 with symptoms; catheter indications match the DocT/CDC list; emphysematous pyelonephritis treatment (antibiotics plus percutaneous drainage, nephrectomy for extensive disease or failure) is current. No keys were overruled by the writer and none needs overruling; the two qualified keys (TS469431, TS270374) are handled correctly. Real NEET: real_neet.json is empty and no card or section field claims a real item; TS411661 comes from DocT's '2025 Recall' and is not labelled real. Traps: K6-01b (TS480478, Mock 2, Naven wg, pick D) and K6-02 (TS454547, GT7, Naven wg, pick C) match your_result exactly; K6-01a is cohort-based (DT1335305, 58%) and claims no option split. Counts 5, 7 and 7 equal the lettered parts; letters match front to back; no arrows; no mnemonics; anchors are logic sentences (the K6-01a and K6-01b anchors are single sentences of about 40 words, left as they are because the brief wants one sentence). Fronts are 315, 320 and 334 characters; backs 1,237, 1,305 and 1,400. Coverage: all 28 questions checked against their mapped card, not only 12; each mapped card decides the keyed answer, and the two cut lines are correct. Coverage keys equal the question ids. Residual point, no fix: TS411787 gives fever and leucocytosis yet keys 'change the catheter, no antifungal'; part c decides it because the only antifungal option keeps the catheter. Old RENAL02 cards were not re-fetched (optional; the writer reports they do not cover this section)."
+}

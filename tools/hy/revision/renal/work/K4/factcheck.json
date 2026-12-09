@@ -1,0 +1,55 @@
+{
+ "verdict": "pass with minor fixes: no factual errors and no outdated guidance found; 2 unclear and 3 style fixes",
+ "fixes": [
+  {
+   "card": "K4-02",
+   "field": "a",
+   "find": "Typical lengths are **15–16 cm** right jugular, **19–20 cm** left jugular and **24–25 cm** femoral.",
+   "replace": "Typical lengths are about **15 cm** right jugular, **20 cm** left jugular and **24 cm** femoral.",
+   "severity": "unclear",
+   "source": "KDIGO 2012 AKI guideline, section 5.4 (vascular access): right internal jugular 12–15 cm, left internal jugular 15–20 cm, femoral 19–24 cm; StatPearls 'Dialysis Catheter' (jugular about 15 cm, femoral at least 20 cm)",
+   "reason": "The draft ranges (15–16, 19–20, 24–25 cm, taken from SECTION.md) sit at or just above the top of the KDIGO ranges; 16 cm and 25 cm fall outside them. Single values of 15, 20 and 24 cm are true under both KDIGO and the textbook figures, so an option written from either source is still recognised. The order (right jugular shortest, femoral longest) is unchanged."
+  },
+  {
+   "card": "K4-02",
+   "field": "a",
+   "find": " Effluent is dialysate plus replacement fluid plus net fluid removed.",
+   "replace": "",
+   "severity": "style",
+   "source": "BRIEF.md length rule (back about 1,300 characters; trim when well over 1,400)",
+   "reason": "The back is 1,465 characters. This definition is the least-asked detail on the card (no library or real question tests it) and the anchor already says dose is what leaves in the effluent bag. Removing it, with the shorter lengths sentence, brings the back to about 1,390 characters."
+  },
+  {
+   "card": "K4-03b",
+   "field": "a",
+   "find": "Then use **unfractionated heparin**. For intermittent haemodialysis, unfractionated or low-molecular-weight heparin is standard.",
+   "replace": "Then use **unfractionated or low-molecular-weight heparin**. KDIGO accepts either, for CRRT and for intermittent haemodialysis.",
+   "severity": "unclear",
+   "source": "KDIGO 2012 AKI 5.3.2.1 (intermittent RRT: unfractionated or low-molecular-weight heparin) and 5.3.2.2 (CRRT with a citrate contraindication: either unfractionated or low-molecular-weight heparin rather than other anticoagulants)",
+   "reason": "The draft wording implies low-molecular-weight heparin is acceptable only for intermittent haemodialysis. KDIGO suggests either heparin for CRRT when citrate is contraindicated, so an option 'low-molecular-weight heparin' would be wrongly rejected."
+  },
+  {
+   "card": "K4-03b",
+   "field": "q",
+   "find": "d HIT with renal failure and a normal liver",
+   "replace": "d HIT with renal failure and a normal liver, and why not the other two",
+   "severity": "style",
+   "source": "BRIEF.md: every item on the back must have a cue on the front",
+   "reason": "Row d also explains why fondaparinux and bivalirudin are wrong, which is exactly what Naven (fondaparinux) and HT (bivalirudin) picked in GT7, but the front gives no cue for it. The front stays under 350 characters (341)."
+  },
+  {
+   "card": "K4-01",
+   "field": "a",
+   "find": "- **SCUF**: fluid removal only",
+   "replace": "- **SCUF** (slow continuous ultrafiltration): fluid removal only",
+   "severity": "style",
+   "source": "BRIEF.md: spell out non-standard abbreviations once; TS462171 options",
+   "reason": "TS462171, which Naven only guessed in GT7, prints the option as 'Slow continuous ultrafiltration' and never uses the abbreviation, so the card should carry the full name once. Back becomes about 1,350 characters."
+  }
+ ],
+ "ok_cards": [
+  "K4-03a",
+  "K4-04"
+ ],
+ "notes": "Checked every number against guidance. Confirmed: delivered dose 20–25 and prescribed 25–30 mL/kg/h (KDIGO 2012); ATN 35 against 20 and RENAL 40 against 25 mL/kg/h with no mortality difference and more hypophosphataemia at the higher dose; pre-dilution clearance loss about 15–20%; filtration fraction below 20–25%; site order right jugular, femoral, left jugular, subclavian (KDIGO 5.4); tip positions; KDIGO citrate preference without bleeding risk (2B); RICH (JAMA 2020: filter life 47 against 26 hours, bleeding 5.1% against 16.9%, 90-day mortality 51.2% against 53.6%, not significant; read from the paper on PubMed Central); three bicarbonate per citrate; post-filter ionised calcium 0.25–0.35 and systemic 1.1–1.2 mmol/L; total to ionised calcium ratio above 2.5; argatroban hepatic, bivalirudin about 20% renal and partly dialysed, fondaparinux renal, dabigatran contraindicated in end-stage renal disease; CytoSorb up to about 55 kDa with no mortality benefit; amino acid loss 10–15 g a day and protein 1.5–1.7 g/kg/day (ESPEN). Catheter lengths could not be confirmed in the draft's exact form online; the KDIGO ranges quoted in the fix are from my knowledge of the guideline text and StatPearls supports about 15 cm jugular and at least 20 cm femoral. Keys: none overruled by the writer and none needs overruling. TS369130 (phosphate) is correctly worded as DocT's answer. Real NEET: the only real claim (2025-M5-Q10, citrate hypocalcaemia after massive transfusion, calcium gluconate) matches real_neet.json and is carried by K4-03a part f. Traps: all five 'from' lines match the question sources and cohorts (DT1335169 41%, DT1335166 46%, TS270367 GT2 41%, DT1335167 54%, DT1335175 66%); the K4-03b trap matches your_result for TS454565 in GT7 (Naven wg pick A fondaparinux, HT w pick D bivalirudin). No invented option split. Counts: every card's count equals its lettered parts (6, 6, 6, 6, 7) and every part is answered in the same order. Anchors are logic sentences, no mnemonics anywhere, no arrows, no sentence of 25 words or more, all fronts under 350 characters. Only K4-02 exceeded 1,400 characters on the back (1,465). Coverage: all 15 questions checked against their mapped card; each card decides the keyed answer (TS340705, DT1335158, DT1335166, DT1335169, TS347069, TS462171 on K4-01; TS270367 on K4-02; DT1335167 on K4-03a; TS454565, TS317935, TS270368, TS305057, TS424519 on K4-03b; DT1335175, TS369130 on K4-04). facts_line and why_here are accurate. Not fixed, for the assembler to decide: SECTION.md lists air embolism and catheter infection among the complications for K4-04, and the card omits both; no question tests them and the card already has seven parts, so I left it. K4-03b row d says argatroban 'is not removed by dialysis', which follows DocT; true removal is small (about 20% with high-flux membranes) and not clinically relevant."
+}

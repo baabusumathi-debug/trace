@@ -155,6 +155,7 @@ td.r,th.r{text-align:right}
     <button id="bDeckNeuro">Load HY Neuro (149)</button>
     <button id="bDeckResp">Load Revision Resp &amp; MV (40)</button>
     <button id="bDeckCard">Load Revision Cardiac (46)</button>
+    <button id="bDeckRenal">Load Revision Renal &amp; CRRT (32)</button>
     <button id="bNewSess2">▶ New session</button>
     <span class="hint" id="deckMsg"></span>
   </div>
@@ -193,7 +194,11 @@ const DECKS = {
   // Revision · Cardiac (7 Dec): card IDs C1-01… match the printed PDF.
   cardiac: { label: 'Revision Cardiac', deck: mkDeck([
     ['C1','1 Arrest and after',9],['C2','2 Rhythm',8],['C3','3 ACS',6],
-    ['C4','4 Pump failure',9],['C5','5 Measuring the circulation',6],['C6','6 Pericardium, aorta, valves',8]]) }
+    ['C4','4 Pump failure',9],['C5','5 Measuring the circulation',6],['C6','6 Pericardium, aorta, valves',8]]) },
+  // Revision · Renal & CRRT (9 Dec): card IDs K1-01… match the printed PDF.
+  renal: { label: 'Revision Renal & CRRT', deck: mkDeck([
+    ['K1','1 Finding AKI',6],['K2','2 Causes the exam names',9],['K3','3 Deciding on dialysis',4],
+    ['K4','4 Running CRRT',5],['K5','5 Drugs and the kidney',5],['K6','6 The kidney patient in the ICU',3]]) }
 };
 const DEFAULT_DECK = DECKS.infection.deck;
 
@@ -536,6 +541,7 @@ $('bDeckInf').onclick = () => { $('deckIn').value = deckText(DECKS.infection.dec
 $('bDeckNeuro').onclick = () => { $('deckIn').value = deckText(DECKS.neuro.deck); saveDeck($('deckIn').value); };
 $('bDeckResp').onclick = () => { $('deckIn').value = deckText(DECKS.resp.deck); saveDeck($('deckIn').value); };
 $('bDeckCard').onclick = () => { $('deckIn').value = deckText(DECKS.cardiac.deck); saveDeck($('deckIn').value); };
+$('bDeckRenal').onclick = () => { $('deckIn').value = deckText(DECKS.renal.deck); saveDeck($('deckIn').value); };
 $('bGo').onclick = () => { jump({s:+$('goSec').value, c:+$('goCard').value || 1}); closeOv(); toast('→ ' + cardId(S.pos)); };
 $('stopIn').addEventListener('change', e => { S.stop = e.target.value; save(); tick(); });
 $('targetIn').addEventListener('change', e => { const v = parseFloat(e.target.value); if (v > 0) { S.target = v; save(); tick(); } else e.target.value = S.target; });

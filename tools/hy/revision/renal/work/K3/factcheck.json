@@ -1,0 +1,82 @@
+{
+ "verdict": "pass with minor fixes: no factual errors, no outdated guidance, no key wrongly overruled; 3 clarity and 5 style fixes",
+ "fixes": [
+  {
+   "card": "K3-02",
+   "field": "a",
+   "find": "one German centre, mostly cardiac surgery, started",
+   "replace": "one German centre, mostly surgical patients (about half after cardiac surgery), started",
+   "severity": "unclear",
+   "source": "Zarbock et al., ELAIN, JAMA 2016 (231 patients; about 95% surgical, about 47% cardiac surgery)",
+   "reason": "Cardiac surgery was just under half of the ELAIN population; 'mostly surgical' is the accurate descriptor an MCQ would use."
+  },
+  {
+   "card": "K3-02",
+   "field": "why",
+   "find": "four to five in ten patients recovered without any RRT",
+   "replace": "about four to five in ten patients never received RRT",
+   "severity": "unclear",
+   "source": "AKIKI 2016 (49% of delayed arm had no RRT); IDEAL-ICU 2018 (38%); STARRT-AKI 2020 (about 38% of standard arm)",
+   "reason": "The trials report patients who never received RRT; some of them died rather than recovered (IDEAL-ICU: 29% recovered spontaneously), so 'recovered' overstates it."
+  },
+  {
+   "card": "K3-03a",
+   "field": "trap.text",
+   "find": "The answer is PIRRT, which gives slow treatment with planned hours off.",
+   "replace": "The stem even says 'most efficient', but IHD is wrong because she is hypotensive. The answer is PIRRT, which gives slow treatment with planned hours off.",
+   "severity": "unclear",
+   "source": "questions.json TS270371 (stem 'MOST efficient modality', key B PIRRT) against real_neet 2024-M5-Q9 and 2025-M5-Q12 (IHD most efficient per hour)",
+   "reason": "The card teaches 'IHD is the most efficient'; without this line the reader would carry that rule into this stem and pick IHD. The writer's note 3 flags the clash but the card does not."
+  },
+  {
+   "card": "K3-01",
+   "field": "q",
+   "find": "d Uraemic complications (3), and how uraemia disturbs the brain",
+   "replace": "d Uraemic complications (3, and one more in chronic kidney disease), and how uraemia disturbs the brain",
+   "severity": "style",
+   "source": "BRIEF.md: every back item cued on the front; questions.json TS322262 (progressive neuropathy keyed)",
+   "reason": "The back gives a fourth item (progressive neuropathy) that the front's count of 3 does not cue; it is needed for TS322262, so cue it rather than cut it. Front stays under 350 characters."
+  },
+  {
+   "card": "K3-02",
+   "field": "q",
+   "find": "g The signs that RRT can stop",
+   "replace": "g The signs that RRT can stop (4), and what diuretics do",
+   "severity": "style",
+   "source": "BRIEF.md: every back item cued on the front; count for a list checked member by member",
+   "reason": "Part g on the back is a four-bullet list plus a diuretic statement (KDIGO 2012: no diuretics to enhance recovery or shorten RRT) with no cue on the front."
+  },
+  {
+   "card": "K3-01",
+   "field": "anchor",
+   "find": "is about to kill the patient and medical treatment has already failed: potassium, acid, water, uraemic toxins or a poison.",
+   "replace": "threatens life and medical treatment has already failed.",
+   "severity": "style",
+   "source": "BRIEF.md: sentences under 25 words; anchor should not list every answer",
+   "reason": "The anchor is 31 words and lists all five answers of the card; the trimmed sentence keeps the logic."
+  },
+  {
+   "card": "K3-03b",
+   "field": "anchor",
+   "find": "Each therapy is defined by what crosses the membrane and how fast: SCUF moves only water, peritoneal dialysis moves solute slowly into fresh fluid, and disequilibrium is what happens when urea leaves blood faster than brain.",
+   "replace": "Each therapy is defined by what crosses the membrane and how fast it crosses.",
+   "severity": "style",
+   "source": "BRIEF.md: sentences under 25 words; anchor should not list every answer",
+   "reason": "The anchor is 37 words and gives away parts a, c and d; the short form keeps the organising idea."
+  },
+  {
+   "card": "K3-01",
+   "field": "a",
+   "find": "A stable ESRD patient with potassium **6 and a normal ECG** waits",
+   "replace": "A stable patient with end-stage renal disease (ESRD), potassium **6 and a normal ECG** waits",
+   "severity": "style",
+   "source": "BRIEF.md: spell out non-standard abbreviations once",
+   "reason": "ESRD is not on the brief's standard list and is never expanded in the section; this is its first use on a back."
+  }
+ ],
+ "ok_cards": [
+  "K3-03b (facts; anchor style only)",
+  "K3-01 (facts; style only)"
+ ],
+ "notes": "All numbers checked and correct: potassium 6.5 / above 6 with ECG change; pH 7.15; magnesium 8 mEq/L = 4 mmol/L; BUN 112 mg/dL = urea 40 mmol/L; calcium effect within minutes for 30 to 60 minutes; ELAIN 39% v 55% at 90 days, stage 2, single centre; AKIKI stage 3 on ventilator or catecholamines, about half of delayed arm no RRT, mortality equal; IDEAL-ICU septic shock, 48 h delay, stopped for futility, no difference; STARRT-AKI about 3,000 patients, RRT dependence 10.4% v 6.0%, more adverse events; AKIKI-2 entry at BUN above 112 or oliguria over 72 h, more-delayed arm to BUN 140, RRT-free days neutral, 60-day mortality 44% v 55% with harm only on adjusted analysis ('pointed to harm' is fair); stopping at urine above 400 to 500 mL/day without and about 2 L/day with diuretics (BEST Kidney 436 mL and 2,330 mL), KDIGO 2012 against diuretics to speed recovery; IHD 3 to 4 h, SLED/PIRRT 8 to 12 h; SCUF up to 8 L/day; ultrapure dialysate below 0.1 CFU/mL and 0.03 EU/mL (cut line). No key is overruled; the four flagged differences in notes are handled correctly (BUN above 100 qualified in the 'DocT lists' form; TS270371 'most efficient' stem keyed PIRRT, now named in the trap). Real-NEET claims match real_neet.json (2024-M5-Q9, 2025-M5-Q12, 2025-M3-Q12); no '2025 Recall' item is called real. Trap sources and cohorts match questions.json (TS270369 Group GT 2 43%; TS270371 Group GT 2 35%; TS347066 All India Mock 2 35%); K3-02 trap is labelled as a classic error with no library source; no option split is invented; the only your_result entry (TS460859, both right and sure) agrees with facts_line and why_here. Counts equal lettered parts (7, 7, 6, 5). No mnemonics, no arrows. Coverage: all 19 questions checked against the mapped card, all decided (TS334142 by its cut line). Back lengths are 1,300 to 1,400 characters on K3-01, K3-02 and K3-03a: over the 1,300 aim but not well over 1,400, so no trim proposed; if one is wanted, drop the 'with more adverse events' clause in K3-02 e and the NMDA clause in K3-01 d first. Old RENAL03 cards in Drive were not re-read (optional); checked from primary trial reports and KDIGO from knowledge, no web lookup done."
+}

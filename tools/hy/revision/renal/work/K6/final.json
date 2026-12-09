@@ -1,0 +1,111 @@
+{
+ "section": {
+  "code": "K6",
+  "title": "The kidney patient in the ICU",
+  "short": "Kidney patient",
+  "foundation": "These patients arrive with a kidney that has already failed or been replaced. The question is no longer how to protect the filter. It is what long-term uraemia, the dialysis access, the graft and the urinary catheter each do to the patient, and whether a finding is damage to tissue or only growth on plastic.",
+  "why_here": "No real NEET item sits here, so this section is lower yield: do it last. Between you, three answers were lost (transplant contraindication, antithymocyte globulin for rejection, fluconazole for a fungal ball) and nine more were right only by guessing.",
+  "inside": [
+   "Uraemic bleeding and dialysis access",
+   "The transplant kidney: early and late failure",
+   "Urinary tract problems in the ICU"
+  ],
+  "facts_line": "0 real NEET items · 28 library questions · 3 answers lost · 9 guessed right"
+ },
+ "blocks": [
+  {
+   "title": "Dialysis patient and transplant kidney",
+   "cards": [
+    {
+     "id": "K6-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Uraemic bleeding and dialysis access",
+     "count": 5,
+     "anchor": "Uraemia leaves the platelet count alone but stops platelets sticking, so the fix is better sticking, not more platelets; an access problem is either a vein narrowed by an old catheter or a biofilm inside the present one.",
+     "q": "A long-term dialysis patient bleeds, swells or declines. What is going on, and what do you do?\na Why uraemic patients bleed, and the test that shows it\nb Treatments for uraemic bleeding (5), the add-on, and the one to avoid\nc A swollen arm on the fistula side\nd An infected dialysis catheter: keep or remove\ne Dialysis dementia",
+     "a": "a Uraemic toxins stop platelets **sticking to the vessel wall**, and anaemia makes it worse. The **platelet count, PT and aPTT are normal**; the **PFA-100 closure time** (and bleeding time) is **prolonged**.\nb These treatments shorten the bleeding time:\n- **desmopressin 0.3 mcg/kg** IV, which works within an hour\n- **dialysis**\n- **cryoprecipitate**\n- **conjugated oestrogen**, slow but lasting\n- **raising haemoglobin to about 10 g/dL**\nTranexamic acid is an add-on. Avoid **low-molecular-weight heparin**, which accumulates.\nc Swelling of the **whole arm** with prominent veins after a new fistula means **central vein stenosis** from an earlier catheter on that side. **Angioplasty** treats it. Steal syndrome gives a cold, painful hand instead.\nd A stable patient with **coagulase-negative staphylococcus** and few access sites can keep the catheter, with systemic antibiotics **plus antibiotic lock therapy**. **Remove** it for Staphylococcus aureus, Pseudomonas, Candida, septic shock, tunnel infection or persistent bacteraemia.\ne Dialysis dementia is **aluminium** poisoning from dialysate water or aluminium binders. It gives speech disturbance, **myoclonus**, seizures and dementia. **Desferrioxamine** removes the aluminium.",
+     "why": "Desmopressin works because it empties the endothelial stores of von Willebrand factor, the glue for platelets; the stores are then empty, which is why a second dose does much less.",
+     "trap": {
+      "text": "A long-term dialysis patient with progressive cognitive decline and myoclonus is keyed as aluminium accumulation, not 'uraemic toxins from inadequate dialysis'. Under-dialysis gives a faster, fluctuating encephalopathy that improves with dialysis; aluminium gives a slow dementia with speech trouble and myoclonus.",
+      "from": "DocT QBank DT1335305 · cohort 58%"
+     },
+     "plus": true
+    },
+    {
+     "id": "K6-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The transplant kidney: early and late failure",
+     "count": 7,
+     "anchor": "Go by the clock: in the first hours and days the threat is a blocked vessel, in the first week a slow-starting or rejected graft, and after months a narrowed artery, drug toxicity or CMV.",
+     "q": "A kidney transplant stops working. What is it at each time point?\na Delayed graft function and graft dysfunction, defined\nb Sudden anuria within hours\nc Pain, haematuria, swollen graft in week one\nd Treatment of acute rejection\ne Hypertension and rising creatinine after months\nf CMV disease\ng Who cannot be transplanted",
+     "a": "a **Delayed graft function** is the **need for dialysis within 7 days** of transplant. **Acute graft dysfunction** is a creatinine rise of **more than 10%** or **20 µmol/L or more** (about 0.2 mg/dL).\nb Sudden anuria in the first hours, with the catheter patent, is **renal artery thrombosis**. Doppler shows **no flow**. It needs urgent re-exploration.\nc This is **renal vein thrombosis**. Doppler shows **reversed arterial flow in diastole**. It peaks on **days 3 to 7**, DocT teaches it as more common than arterial thrombosis, and **thrombectomy rarely saves the graft**.\nd Pulse steroids come first, then **antithymocyte globulin** for severe or steroid-resistant rejection. DocT's answer is antithymocyte globulin, not tacrolimus alone.\ne This is **transplant renal artery stenosis**, usually **3 months to 2 years** after surgery. Doppler ultrasound screens for it, but DocT's answer for the next step is **renal arteriography**. The other late cause is **calcineurin inhibitor toxicity**, which improves when the dose is cut.\nf The drug is **intravenous ganciclovir**. Foscarnet is kept for resistant virus, and aciclovir does not work.\ng **Uncontrolled cancer** and active infection are absolute bars, because immunosuppression speeds both. A low eGFR is the reason for the transplant, not a bar.",
+     "why": "In vein thrombosis blood can enter the graft but cannot leave, so it flows back down the artery in diastole; in artery thrombosis nothing enters, so Doppler shows no flow at all.",
+     "trap": {
+      "text": "For the absolute contraindication to kidney transplant in an ICU patient with untreated stage IV lung cancer, Naven chose 'critical illness state'. The answer is uncontrolled metastatic carcinoma. Critical illness delays a transplant; active cancer rules it out because immunosuppression makes the tumour grow.",
+      "from": "DocT All India Mock 2 (2026) · Naven guessed wrong (picked D)"
+     },
+     "plus": true
+    }
+   ]
+  },
+  {
+   "title": "Urinary tract",
+   "cards": [
+    {
+     "id": "K6-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Urinary tract problems in the ICU",
+     "count": 7,
+     "anchor": "Ask whether the finding is infection of tissue or only growth on plastic: gas in the kidney is tissue being destroyed and needs draining, whereas Candida or bacteria in a catheter bag usually mean the catheter must change.",
+     "q": "Is it infection or colonisation, and what next?\na Emphysematous pyelonephritis: patient, organisms, imaging\nb Its treatment\nc Candida in urine, stable catheterised patient\nd Who gets an antifungal (4)\ne The drug, and the fungal ball\nf Colony count for catheter-associated infection\ng When a urinary catheter is justified, and when not",
+     "a": "a It is a necrotising kidney infection in a **diabetic** patient, caused by gas-forming **E. coli** or **Klebsiella**. A plain film may show gas in the kidney or renal pelvis, but **CT** is the best test because it shows the extent. Pyonephrosis and xanthogranulomatous pyelonephritis show no parenchymal gas.\nb Give intravenous antibiotics **plus percutaneous drainage**; antibiotics alone fail. **Nephrectomy** is kept for extensive disease or failed drainage.\nc It is usually **colonisation**. **Remove or change the catheter** and repeat the culture; do not start an antifungal, whatever the colony count.\nd Four groups are treated:\n- **symptomatic** infection or candidaemia\n- **neutropenia**\n- **before a urological procedure**\n- a **fungal ball** or renal abscess\ne The drug is **fluconazole**, because it is concentrated in urine. **Echinocandins**, voriconazole and posaconazole are not. A fungal ball needs **fluconazole plus drainage or removal**.\nf With a catheter and symptoms, **1,000 colonies per mL (10³) or more** is significant. The 10⁵ rule applies to patients without a catheter.\ng A catheter is justified for:\n- retention, neurogenic bladder or clot haematuria\n- **hourly urine output** in the critically ill\n- immobilised patients\n- sacral wounds, urological surgery, end-of-life comfort\n**Incontinence alone** is not a reason.",
+     "why": "Echinocandins cure candidaemia but are hardly excreted in urine, so in the bladder and collecting system the older drug, fluconazole, is the one that reaches the fungus.",
+     "trap": {
+      "text": "For a catheterised patient with Candida albicans and a fungal ball in the collecting system, Naven chose caspofungin. The answer is fluconazole. A fungal ball always needs treatment, but echinocandins do not reach useful levels in urine.",
+      "from": "DocT GT7 · Naven guessed wrong (picked C)"
+     },
+     "plus": true
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "DT1334737": "K6-02",
+  "LB603418": "K6-01",
+  "TS454549": "K6-01",
+  "TS270374": "K6-02",
+  "TS270375": "K6-02",
+  "TS270376": "K6-02",
+  "TS411661": "K6-02",
+  "DT1335305": "K6-01",
+  "TS322257": "K6-01",
+  "TS322270": "K6-01",
+  "TS334141": "K6-02",
+  "TS480479": "cut",
+  "TS480478": "K6-02",
+  "TS469431": "K6-02",
+  "TS436490": "K6-01",
+  "LB603420": "K6-03",
+  "LB603424": "K6-03",
+  "TS454547": "K6-03",
+  "TS454548": "K6-03",
+  "TS270412": "K6-03",
+  "TS411787": "K6-03",
+  "TS425959": "K6-03",
+  "TS425958": "K6-03",
+  "TS334084": "cut",
+  "TS326469": "K6-03",
+  "TS436470": "K6-03",
+  "TS436468": "K6-03",
+  "TS310896": "K6-03"
+ },
+ "real_coverage": {},
+ "cut": [
+  "TS480479: Leg ischaemia from vascular clamp injury is commoner after simultaneous pancreas-kidney transplant because of underlying diabetic vessel disease.",
+  "TS334084: The renal medulla reaches a maximum interstitial osmolality of about 1,200 mOsm/kg at the papillary tip, against about 290 in the cortex."
+ ],
+ "notes": "SPLIT: K6-01 split into K6-01a (uraemic bleeding, access, dialysis dementia; 6 questions) and K6-01b (transplant kidney; 9 questions) because 15 questions on two unrelated topics would not fit one card in plain sentences. Section is 3 cards, all plus:true. KEYS: none overruled. Flagged, handled without contradicting the key: (1) TS270374 transplant renal artery stenosis: DocT keys arteriography as next step; Doppler ultrasound is the usual screen in practice, card states both. (2) TS469431: DocT keys antithymocyte globulin for acute cellular rejection; standard first line is pulse steroids with ATG for severe/steroid-resistant, card states both and names the key. (3) TS411661: graft dysfunction threshold >10% or >=20 µmol/L is DocT's; many sources use 25%. Kept DocT's. (4) TS334141 (cohort 8%): 'venous thrombosis more common than arterial' and 'days 3-7' are DocT's teaching; worded as such. (5) DT1335305: stem's asterixis fits uraemic encephalopathy better; key is aluminium, trap explains how to tell them apart. (6) Fluconazole duration: DocT 5-7 days, IDSA 2016 2 weeks; both stated. (7) CAUTI count 10^3 is IDSA 2009; CDC surveillance uses 10^5, left off the card. (8) TS454547 fungal ball: key is fluconazole (drainage not offered as an option); card adds drainage per IDSA. CUT: TS480479 (pancreas-kidney leg ischaemia; one right guess by Naven, single ask, no loss) moved to the cut list to keep K6-01b readable. LENGTH: backs are about 1,240, 1,305 and 1,390 characters; K6-02 is slightly over the 1,300 aim. TRAPS: K6-01b uses Naven's wrong pick on TS480478; HT's wrong pick (tacrolimus alone, GT8 TS469431) is handled inside part d instead. K6-01a trap is cohort-based with no pick data, so no option split is claimed. OLD CARDS: RENAL02 was fetched; it holds AKI-16 to AKI-36 (AKI work-up and management) and nothing on this section, so the cards are written from current guidance (IDSA 2009 catheter infection and CAUTI, IDSA 2016 candidiasis, Huang-Tseng approach to emphysematous pyelonephritis) and DocT explanations. Antibiotic choice for emphysematous pyelonephritis left to the infection deck."
+}

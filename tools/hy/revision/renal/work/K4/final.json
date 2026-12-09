@@ -1,0 +1,158 @@
+{
+ "section": {
+  "code": "K4",
+  "title": "Running CRRT",
+  "short": "CRRT",
+  "foundation": "Small solutes diffuse down a gradient into dialysate; middle molecules have to be dragged across in filtered water, which is then replaced. The circuit needs three things to keep doing this: a catheter that gives flow, an anticoagulant that keeps the filter open, and a dose that is actually delivered. Every alarm and every complication is one of those three failing, or the filter removing something you wanted to keep.",
+  "why_here": "The real 2025 paper asked citrate once, as hypocalcaemia after massive transfusion treated with calcium gluconate. You two lost the HIT-on-dialysis question (argatroban) in GT7, and Naven only guessed SCUF for fluid-only removal.",
+  "inside": [
+   "How CRRT clears: mechanisms and four modes",
+   "The prescription: dose, dilution, access",
+   "Citrate anticoagulation and its calcium",
+   "Heparin, HIT and the bleeding patient",
+   "Alarms, clotting and complications on CRRT"
+  ],
+  "facts_line": "1 real NEET item · 15 library questions · 2 questions lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "How it clears and what to prescribe",
+   "cards": [
+    {
+     "id": "K4-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "How CRRT clears: mechanisms and four modes",
+     "count": 6,
+     "anchor": "Small molecules cross by themselves down a gradient, middle molecules must be carried across in a stream of water, and each mode is named for which of the two it uses.",
+     "q": "What moves solute and water across the filter, and which mode uses what?\na Diffusion\nb Convection\nc Ultrafiltration\nd Adsorption and CytoSorb\ne The four CRRT modes (4)\nf The sieving coefficient",
+     "a": "a In diffusion, solute moves **down a concentration gradient** into dialysate that runs **countercurrent** to blood. It clears **small molecules under 500 Da** best: urea, creatinine and potassium.\nb In convection, pressure pushes plasma water across the membrane and the water **drags solute with it** (solvent drag). It clears **middle molecules, 500–5,000 Da and above**, such as cytokines and myoglobin. The lost water is returned as **replacement fluid**.\nc Ultrafiltration is the removal of **water** by a pressure difference across the membrane. It sets the fluid balance.\nd Adsorption is solute **sticking to the membrane** or to a sorbent. **CytoSorb** beads adsorb small to middle-sized hydrophobic molecules such as cytokines, up to about **55 kDa**. It has **no proven mortality benefit**, and DocT teaches starting it within **24 hours** of refractory shock.\ne The four modes are:\n- **SCUF** (slow continuous ultrafiltration): fluid removal only, with no dialysate and no replacement fluid\n- **CVVH**: convection, with replacement fluid\n- **CVVHD**: diffusion, with dialysate\n- **CVVHDF**: both, with dialysate and replacement fluid\nf The sieving coefficient is the solute concentration in the filtrate divided by that in plasma. A value of **1** means the solute passes freely, as urea does, and **0** means none passes, as with albumin.",
+     "why": "A large molecule diffuses too slowly to follow a gradient, so only a flow of water through the pores can carry it across; that is why convection, not diffusion, clears the middle molecules.",
+     "trap": {
+      "text": "For molecules of 1,000–5,000 Da the best mode is CVVH, because it is convective. CVVHD and intermittent haemodialysis are diffusive and are best only for small molecules. Likewise the mode that relies mainly on convection is CVVH, not CVVHDF, which uses both.",
+      "from": "DocT QBank · cohort 41% and 46%"
+     },
+     "plus": false
+    },
+    {
+     "id": "K4-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The prescription: dose, dilution, access",
+     "count": 6,
+     "anchor": "Dose is counted as what leaves in the effluent bag, more of it buys nothing, and both the dilution site and the catheter site are chosen to keep blood flowing through the filter.",
+     "q": "How do you write a CRRT prescription and place the catheter?\na The dose: delivered and prescribed\nb The two dose trials\nc Pre-dilution against post-dilution\nd Filtration fraction\ne Catheter sites in order (4)\nf Catheter tip, length and blood flow",
+     "a": "a The target is a **delivered effluent dose of 20–25 mL/kg/h**. Prescribe **25–30 mL/kg/h**, because downtime means less is delivered than is written.\nb Both trials found that a higher dose gave no survival benefit:\n- **ATN**: intensive against less intensive RRT (35 against 20 mL/kg/h), no difference in mortality or renal recovery\n- **RENAL**: 40 against 25 mL/kg/h, no difference in 90-day mortality\nThe higher dose caused more **hypophosphataemia**.\nc **Pre-dilution** adds replacement fluid before the filter. It thins the blood, so the filter **clots less**, but clearance falls by about **15–20%**. **Post-dilution** is **more efficient** but concentrates the blood, so the filter **clots more**.\nd Filtration fraction is the ultrafiltration rate divided by plasma flow, which is blood flow × (1 − haematocrit). Keep it **below 20–25%** in post-dilution.\ne The order of preference is:\n- **right internal jugular**, a straight path to the superior vena cava\n- **femoral**\n- **left internal jugular**, which has two bends and more catheter dysfunction\n- **subclavian last**, because stenosis spoils a future fistula\nf A jugular tip sits at the **junction of the superior vena cava and right atrium**. A femoral tip sits in the **inferior vena cava**. Typical lengths are about **15 cm** right jugular, **20 cm** left jugular and **24 cm** femoral. Blood flow is about **150–250 mL/min**.",
+     "why": "A patient who stays dialysis-dependent needs an arm fistula, and a subclavian vein narrowed by an earlier catheter blocks the outflow of that whole arm.",
+     "trap": {
+      "text": "The least preferred site for a dialysis catheter is the subclavian vein, not the femoral vein. The femoral vein is the second choice, ahead of the left internal jugular.",
+      "from": "DocT GT2 · cohort 41%"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Keeping the circuit open",
+   "cards": [
+    {
+     "id": "K4-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Citrate anticoagulation and its calcium",
+     "count": 6,
+     "anchor": "Clotting needs ionised calcium, so citrate removes it inside the circuit only, and every problem with citrate is a question of whether the liver can burn it to bicarbonate.",
+     "q": "How does regional citrate anticoagulation work, and how does it go wrong?\na KDIGO's first choice for CRRT, and the trial\nb How citrate stops clotting\nc The two calcium targets\nd Citrate accumulation: who, signs (3), action\ne Too much citrate that is still metabolised\nf Citrate in transfused blood",
+     "a": "a KDIGO prefers **regional citrate** for CRRT whenever there is no contraindication, **even without a bleeding risk**. The **RICH** trial showed longer filter life and less bleeding than heparin, with no difference in mortality.\nb Citrate is infused **before the filter** and **binds ionised calcium**, which the clotting cascade needs. Part of the citrate–calcium complex leaves in the effluent. The liver and muscle turn the rest into **bicarbonate**, three for each citrate.\nc **Post-filter** ionised calcium is kept at **0.25–0.35 mmol/L** by adjusting citrate. **Systemic** ionised calcium is kept normal, about **1.1–1.2 mmol/L**, by a calcium infusion.\nd Citrate accumulates when it is not metabolised, in **liver failure** and in **shock with poor perfusion**. The signs are:\n- a **total to ionised calcium ratio above 2.5**\n- a **falling systemic ionised calcium** despite more calcium\n- a **high anion gap metabolic acidosis**\nReduce or stop citrate and change to another method.\ne A citrate load that the liver does metabolise makes extra bicarbonate, so it causes **metabolic alkalosis**, and the sodium salt can cause hypernatraemia.\nf Stored blood contains citrate, so **massive transfusion** causes **hypocalcaemia** by the same chelation. Treat it with intravenous **calcium gluconate**.",
+     "why": "Bound calcium is still counted in the total but not in the ionised value, so unmetabolised citrate pushes the total-to-ionised ratio up while the patient is functionally hypocalcaemic.",
+     "trap": {
+      "text": "KDIGO's preferred anticoagulant for CRRT with no contraindication is regional citrate, not systemic unfractionated heparin. Citrate is first choice even when the patient has no bleeding risk; heparin is used when citrate is contraindicated.",
+      "from": "DocT QBank · cohort 54%"
+     },
+     "plus": false
+    },
+    {
+     "id": "K4-04",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "Heparin, HIT and the bleeding patient",
+     "count": 6,
+     "anchor": "When citrate is not possible, choose by bleeding risk; when heparin has caused HIT, choose the thrombin inhibitor by the organ that still works, because argatroban leaves by the liver.",
+     "q": "Which anticoagulant for the RRT circuit in each situation?\na Citrate is contraindicated and bleeding risk is low\nb The patient is bleeding and citrate is not available\nc HIT is diagnosed: the first action\nd HIT with renal failure and a normal liver, and why not the other two\ne HIT with liver failure\nf HIT, on dialysis, with active bleeding",
+     "a": {
+      "rows": [
+       [
+        "a If citrate is contraindicated and bleeding risk is low",
+        "Then use **unfractionated or low-molecular-weight heparin**. KDIGO accepts either, for CRRT and for intermittent haemodialysis."
+       ],
+       [
+        "b If the patient is bleeding and citrate is not available",
+        "Then run **without anticoagulation**: use **pre-dilution**, a good blood flow and a low filtration fraction. Expect a shorter filter life. KDIGO still prefers citrate to nothing."
+       ],
+       [
+        "c If heparin-induced thrombocytopenia (HIT) is diagnosed",
+        "Then **stop all heparin**: infusions, flushes, heparin-coated catheters and **low-molecular-weight heparin**, which cross-reacts."
+       ],
+       [
+        "d If HIT with renal failure and a normal liver",
+        "Then give **argatroban**. It is **cleared by the liver**, is not removed by dialysis and needs no renal dose change. **Fondaparinux** is cleared by the kidney and accumulates. **Bivalirudin** is about **20% renally cleared** and partly dialysed, so its effect is less predictable."
+       ],
+       [
+        "e If HIT with liver failure",
+        "Then give **bivalirudin**, which is mostly broken down by plasma enzymes. Argatroban accumulates in liver failure."
+       ],
+       [
+        "f If HIT, on dialysis, with active bleeding",
+        "Then use **regional citrate**, which anticoagulates the circuit only. Dabigatran is contraindicated in end-stage renal disease."
+       ]
+      ]
+     },
+     "why": "Argatroban is metabolised by the liver and bivalirudin by plasma enzymes and the kidney, so each is safe exactly where the other accumulates.",
+     "trap": {
+      "text": "For suspected HIT in a patient with acute renal failure needing dialysis, Naven chose fondaparinux and HT chose bivalirudin. The answer is argatroban, because it is cleared by the liver; fondaparinux is renally cleared and bivalirudin's half-life is prolonged in renal failure.",
+      "from": "DocT GT7 · Naven guessed wrong (A), HT wrong (D)"
+     },
+     "plus": false
+    },
+    {
+     "id": "K4-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Alarms, clotting and complications on CRRT",
+     "count": 7,
+     "anchor": "The pump sucks blood in and pushes it on, so a too-negative pressure is a catheter problem and a rising positive pressure is a blockage downstream; a filter running all day also removes what you wanted to keep.",
+     "q": "How do you read the circuit pressures, and what does continuous filtration cost the patient?\na Access pressure very negative\nb Return pressure high\nc Signs that the filter is clotting\nd Electrolytes lost (3) and the fix\ne Temperature\nf Other losses: drugs, nutrients, blood\ng CRRT for ammonia in acute liver failure",
+     "a": "a A **very negative access (pre-pump) pressure** means the pump cannot draw blood: the catheter is **kinked, clotted or against the vessel wall**, or the patient is hypovolaemic. Reposition the patient or catheter, or swap the lumens.\nb A **high return (venous) pressure** means resistance beyond the filter: a kinked or clotted **return line or lumen**.\nc A **rising transmembrane pressure** together with a **rising pre-filter pressure** means the **filter is clotting**. Return the blood and **change the filter** before it clots completely.\nd CRRT removes **phosphate, potassium and magnesium** continuously. **Hypophosphataemia** is the commonest and causes respiratory muscle weakness. Use **phosphate- and potassium-containing fluids** and replace.\ne Blood cools in the circuit, so CRRT causes **hypothermia** and can **mask a fever**.\nf CRRT also removes:\n- **drugs**, above all antibiotics, which are then under-dosed\n- **amino acids**, about 10–15 g a day, so give protein **1.5–1.7 g/kg/day**\n- **water-soluble vitamins** and trace elements\n- **blood**: each clotted circuit is lost blood, so unexplained anaemia on CRRT is **circuit blood loss**\ng CRRT lowers ammonia in acute liver failure. DocT's answer for the value most critical to monitor is **serum phosphate**; add ionised calcium if citrate is used.",
+     "why": "Dialysis and replacement fluids traditionally contain no phosphate, so a filter running 24 hours a day strips it steadily, and a higher dose strips it faster.",
+     "trap": {
+      "text": "A haemoglobin that drifts down over days on CRRT, with no visible bleeding, negative stool tests and a normal haemolysis screen, is circuit-related blood loss. Erythropoietin deficiency is a chronic problem and does not explain a fall over three days.",
+      "from": "DocT QBank · cohort 66%"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS340705": "K4-01",
+  "DT1335158": "K4-01",
+  "DT1335166": "K4-01",
+  "DT1335169": "K4-01",
+  "TS347069": "K4-01",
+  "TS462171": "K4-01",
+  "TS270367": "K4-02",
+  "DT1335167": "K4-03",
+  "TS454565": "K4-04",
+  "TS317935": "K4-04",
+  "TS270368": "K4-04",
+  "TS305057": "K4-04",
+  "TS424519": "K4-04",
+  "DT1335175": "K4-05",
+  "TS369130": "K4-05"
+ },
+ "real_coverage": {
+  "2025-M5-Q10": "K4-03"
+ },
+ "cut": [],
+ "notes": "SPLIT: K4-03 split into K4-03a (citrate, qa, 6 parts; carries DT1335167 and real 2025-M5-Q10) and K4-03b (heparin, no anticoagulation and HIT, ifthen, 6 rows; carries the five HIT questions including the GT7 loss). One card could not hold citrate mechanics plus the HIT choices in plain sentences. KEYS OVERRULED: none. TS369130 (ALF on CRRT, 'most critical to monitor' = phosphate) is kept as DocT's answer, worded as such, with ionised calcium added for citrate circuits. TS462171: DocT's explanation calls SCUF convective; the card describes it as ultrafiltration with negligible solute clearance, which answers the question the same way. Cohort values of 0 in questions.json (TS454565, TS424519, TS369130, TS462171) were treated as missing and not cited. Trap sources cite cohort only; no option split is stated except Naven's and HT's recorded picks on TS454565. Pressure values are given as directions, not numbers, because alarm limits vary by machine. Old RENAL03/RENAL04 cards were fetched from Drive and used to check numbers (20-25 delivered, 25-30 prescribed, FF below 20-25%, post-filter iCa 0.25-0.35, systemic 1.1-1.2, ratio above 2.5, site order, protein 1.5-1.7 g/kg/day on CRRT). Added from current guidance beyond the inputs: RICH trial line (citrate vs heparin), ATN/RENAL dose arms, catheter tip positions and lengths as in SECTION.md. No cut-list items: every question is answerable from its card."
+}

@@ -1,0 +1,239 @@
+{
+ "section": {
+  "code": "K5",
+  "title": "Drugs and the kidney",
+  "short": "Drugs",
+  "foundation": "A drug leaves the body through the liver, the kidney or the blood itself. When the kidney fails, anything it used to excrete accumulates: the drug, an active metabolite or the vehicle. A filter can only replace the kidney for drugs that are small, unbound and still in the plasma, and the same rule decides which poisons dialysis can remove.",
+  "why_here": "The real 2024 paper asked for the antibiotic that needs no renal dose change (moxifloxacin). You two guessed most of this section: levetiracetam's renal clearance and once-daily enoxaparin were lost, and the lithium, amikacin and beta-lactam infusion questions were right only by guessing.",
+  "inside": [
+   "Dosing rules in AKI and on RRT",
+   "Antimicrobials: which need a renal change",
+   "ICU drugs to adjust or avoid",
+   "What the dialyser can and cannot remove",
+   "When to dialyse a poison: the thresholds"
+  ],
+  "facts_line": "1 real NEET item · 41 library questions · 12 questions lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Dosing rules",
+   "cards": [
+    {
+     "id": "K5-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Dosing rules in AKI and on RRT",
+     "count": 7,
+     "anchor": "The first dose has to fill the space the drug spreads into, and every later dose only replaces what has been cleared, so kidney failure changes the later doses and never the first.",
+     "q": "How do you dose a drug when the kidney, sepsis or a filter changes its handling?\na What sets the loading dose\nb The aminoglycoside dose in septic shock\nc What sets the maintenance dose\nd Augmented renal clearance: definition, patients, fix\ne What makes a drug cross the filter (4)\nf Dosing on CRRT\ng Drugs to dose by measured levels",
+     "a": [
+      "a The loading dose depends on the **volume of distribution**, not on clearance. Give the **full loading dose** in renal failure; a vancomycin load of **25–30 mg/kg** is not reduced.",
+      "b Capillary leak and fluids raise the volume of distribution of water-soluble drugs by **25–50%**, so the dose goes **up**. Give amikacin **25–30 mg/kg once daily** for a peak **8–10 times the MIC**. Poor kidneys lengthen the **interval**, not shrink the dose.",
+      "c The maintenance dose follows **clearance**. **Decreased renal clearance** is the commonest reason a dose is adjusted in the ICU.",
+      "d Augmented renal clearance is a creatinine clearance of **130 mL/min/1.73 m² or more**. It occurs in young patients with trauma, sepsis, burns or brain injury. Beta-lactams kill by **time above the MIC**, so give them as an **extended (3–4 hour) or continuous infusion**.",
+      "e A drug crosses the filter most easily when it has these four:\n- **small** molecular weight\n- **low protein binding** (under 80%)\n- a **small volume of distribution** (under about 1 L/kg)\n- **water** solubility",
+      "f On CRRT, drug clearance follows the **effluent rate**. A dose cut for anuria must be **increased** once CRRT starts, if the drug crosses the filter. Small size and low protein binding decide this, even when the volume of distribution is large.",
+      "g Measure levels for **vancomycin** and **aminoglycosides**. Drug monitoring is the answer when vancomycin is subtherapeutic on CRRT."
+     ],
+     "why": "A loading dose is set by the space the drug must fill, and in sepsis that space is larger, so an anuric septic patient needs a bigger first dose of amikacin, not a smaller one.",
+     "trap": {
+      "text": "An anuric patient in septic shock is started on amikacin. The tempting answer is to decrease the dose because renal clearance is low, or to give it more often. The answer is to increase the dose because the volume of distribution has risen; only the interval is lengthened afterwards.",
+      "from": "DocT Group GT1 · cohort 14%"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Drugs to adjust or avoid",
+   "cards": [
+    {
+     "id": "K5-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Antimicrobials: which need a renal change",
+     "count": 6,
+     "anchor": "A drug the liver or bile clears keeps its dose when the kidney fails; a drug the kidney clears must be cut, and so must anything dissolved in a vehicle that the kidney clears.",
+     "q": "Which antimicrobials keep their dose in renal failure, and which do not?\na Antimicrobials needing no renal change (8)\nb The fluoroquinolones compared\nc Common antibiotics that do need a change\nd MRSA bacteraemia in a patient on haemodialysis\ne Streptococcal endocarditis with stage 4 CKD\nf Voriconazole: the renal rule and three spectrum facts",
+     "a": [
+      "a These eight need **no renal dose change** because they are cleared outside the kidney:\n- **moxifloxacin**\n- **linezolid**\n- **ceftriaxone**\n- **doxycycline**\n- **clindamycin**\n- **azithromycin**\n- **metronidazole**\n- **artesunate**",
+      "b **Moxifloxacin** is cleared by the liver and keeps its dose. **Levofloxacin** and **ciprofloxacin** are cleared by the kidney and are reduced.",
+      "c **Cefazolin** needs adjustment, and so do most other beta-lactams (piperacillin-tazobactam, cefepime, meropenem), vancomycin, aminoglycosides, colistin and fluconazole.",
+      "d DocT's answer is **linezolid at standard dose**, because it needs no adjustment for renal failure or dialysis. Current guidance for MRSA bacteraemia is vancomycin or daptomycin, dosed for dialysis with levels.",
+      "e **Avoid gentamicin** because it is nephrotoxic. For a relatively penicillin-resistant streptococcus (MIC above 0.12 and below 0.5), the usual beta-lactam plus gentamicin is replaced by **vancomycin alone for 4 weeks**.",
+      "f **Intravenous** voriconazole is dissolved in a **cyclodextrin** vehicle that accumulates when creatinine clearance is **under 50 mL/min**, so give it **by mouth**. Voriconazole is first line for aspergillosis, is not used for mucormycosis, and is only fungistatic against Candida."
+     ],
+     "why": "Moxifloxacin is the one fluoroquinolone the liver clears, which is why the real paper used it as the antibiotic that needs no renal dose change.",
+     "trap": {
+      "text": "For relatively resistant streptococcal endocarditis in stage 4 CKD, HT chose ceftriaxone plus gentamicin. That regimen is standard only when the kidneys are healthy; here gentamicin is avoided and the answer is vancomycin alone.",
+      "from": "DocT GT7 · HT guessed wrong (picked C)"
+     },
+     "plus": false
+    },
+    {
+     "id": "K5-03",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "ICU drugs to adjust or avoid",
+     "count": 7,
+     "anchor": "Ask of each drug what the failed kidney can no longer excrete: the drug itself, an active metabolite, or a toxic by-product; then choose the relative that is broken down in blood or liver.",
+     "q": "For each drug group, what goes wrong in renal failure and what do you do instead?\na Opioids\nb Neuromuscular blockers\nc Second-line antiepileptics\nd Enoxaparin\ne Tirofiban and eptifibatide\nf Metformin\ng Nitroprusside",
+     "a": {
+      "cols": [
+       "",
+       "What goes wrong",
+       "What to do"
+      ],
+      "same": "In every row the kidney normally removes something that now accumulates.",
+      "rows": [
+       [
+        "a Opioids",
+        "**Morphine** is the least suitable: its glucuronides (**M6G**, active, and M3G) accumulate and cause sedation and respiratory depression.",
+        "Use **fentanyl** or alfentanil, which the liver clears without active metabolites, or **remifentanil**, which plasma esterases break down."
+       ],
+       [
+        "b Neuromuscular blockers",
+        "Vecuronium, pancuronium and rocuronium depend on kidney or liver and last longer.",
+        "Use **cisatracurium** or **atracurium**. **Hofmann elimination** in plasma (plus ester hydrolysis for atracurium) needs no organ."
+       ],
+       [
+        "c Antiepileptics",
+        "**Levetiracetam** is the one cleared by the **kidney** and accumulates. **Phenytoin** binds albumin less in uraemia, so the **free fraction rises** and a normal total level can be toxic.",
+        "Reduce levetiracetam. Measure a **free phenytoin level**."
+       ],
+       [
+        "d Enoxaparin",
+        "It accumulates and causes bleeding.",
+        "At creatinine clearance **15–30**, give **1 mg/kg once daily**. Check a peak **anti-Xa 4 hours** after the dose. **Under 15**, avoid it and use unfractionated heparin."
+       ],
+       [
+        "e Tirofiban, eptifibatide",
+        "Both accumulate and cause bleeding.",
+        "**Halve** the tirofiban infusion at clearance **under 30**. Halve eptifibatide at clearance **under 50**."
+       ],
+       [
+        "f Metformin",
+        "It accumulates and causes lactic acidosis.",
+        "It is contraindicated at eGFR **under 30**, not under 60."
+       ],
+       [
+        "g Nitroprusside",
+        "**Thiocyanate** is excreted by the kidney and accumulates.",
+        "DocT's answer is **fenoldopam**, which has no toxic metabolite and raises renal blood flow."
+       ]
+      ]
+     },
+     "why": "Enoxaparin is reduced to once daily between 15 and 30 mL/min and is stopped only below 15, so a clearance of 24 means adjust the dose, not avoid the drug.",
+     "trap": {
+      "text": "Asked what is unique to levetiracetam among the second-line antiepileptics at an eGFR of 20, Naven chose hepatic clearance and HT was also wrong. Hepatic clearance describes phenytoin and valproate; levetiracetam is the one cleared by the kidney. In the same way, Naven chose 'enoxaparin is contraindicated' at a clearance of 24, when the answer was once-daily dosing.",
+      "from": "DocT All India Mock 3 · Naven guessed wrong (picked A), HT guessed wrong · cohort 24%; DocT GT7 · Naven guessed wrong (picked C)"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Poisons and the dialyser",
+   "cards": [
+    {
+     "id": "K5-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "What the dialyser can and cannot remove",
+     "count": 6,
+     "anchor": "A dialyser only reaches drug that is free in plasma water, so a poison comes out if it is small, unbound and stays in the blood, and stays in if it hides in tissue or on protein.",
+     "q": "Which poisons does extracorporeal treatment remove, and which not?\na Poisons the dialyser removes (8)\nb Solvent and chelate that also come out\nc Poisons it cannot remove (4) and why\nd The dialysable beta-blockers\ne The machine of choice, and the poison that rebounds\nf Digoxin antibody in renal failure",
+     "a": [
+      "a These eight are dialysable because they are small, water-soluble, little bound at toxic levels (valproate and salicylate saturate their protein binding) and have a small volume of distribution:\n- **lithium**\n- **methanol** and **ethylene glycol**\n- **salicylate**\n- **metformin**\n- **valproate**\n- **theophylline**\n- **phenobarbital**\n- **atenolol** and sotalol",
+      "b **Propylene glycol**, the solvent in pentobarbital and lorazepam infusions, is removed by haemodialysis. In iron poisoning with AKI, dialysis removes the iron–deferoxamine complex (**ferrioxamine**), not iron itself.",
+      "c These four stay in because of a **large volume of distribution**, and most are also highly protein bound:\n- **calcium channel blockers** such as amlodipine\n- **digoxin**\n- **tricyclic antidepressants**\n- fat-soluble beta-blockers such as **propranolol** and metoprolol",
+      "d **Atenolol** is water-soluble, little bound and excreted by the kidney, so haemodialysis works when glucagon and vasopressors fail.",
+      "e **Intermittent haemodialysis** is preferred because it clears fastest. CRRT is used only if haemodialysis is unavailable. Haemofiltration and peritoneal dialysis are too slow. Lithium **rebounds** from tissue afterwards, so repeat the level at about 6 hours.",
+      "f The digoxin–antibody (Fab) complex is excreted by the kidney. In renal failure it lingers and separates, so **free digoxin rebounds** and toxicity returns **days later**."
+     ],
+     "why": "A large volume of distribution means almost all of the drug sits in tissue, so however well the dialyser clears plasma it removes only a tiny share of the body's load.",
+     "trap": {
+      "text": "For severe atenolol overdose that fails glucagon and vasopressors, the tempting answers are high-dose insulin or lipid emulsion, which suit fat-soluble beta-blockers and calcium channel blockers. Atenolol is water-soluble, so the answer is haemodialysis.",
+      "from": "DocT Group GT8 and Group GT3 · cohort 50%"
+     },
+     "plus": false
+    },
+    {
+     "id": "K5-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "When to dialyse a poison: the thresholds",
+     "count": 5,
+     "anchor": "For each dialysable poison the trigger is the same three things: a very high level, a lower level when the kidney cannot excrete it, or organ toxicity (brain, heart, acid) whatever the level.",
+     "q": "When does each poisoning need haemodialysis?\na Lithium: the levels and the clinical signs\nb What raises a stable lithium level, and the mechanism\nc Salicylate: the levels and the clinical signs\nd Metformin lactic acidosis: the cut-offs\ne Toxic alcohols: the blocker and the dialysis triggers",
+     "a": [
+      "a Dialyse lithium when the level is **above 4.0 mmol/L with impaired kidneys**, or **above 5.0 mmol/L** in anyone. Dialyse at any level for **reduced consciousness, seizures or dangerous arrhythmia**.",
+      "b The proximal tubule reabsorbs lithium **with sodium**. Dehydration and sodium loss increase **proximal reabsorption**, so the level climbs on an unchanged dose. **Thiazides**, loop diuretics, **NSAIDs**, **ACE inhibitors** and angiotensin receptor blockers do the same.",
+      "c Dialyse salicylate when the level is **above 100 mg/dL (7.2 mmol/L)**, or **above 90 mg/dL (6.5 mmol/L) with impaired kidneys**. Dialyse at any level for **altered mental state**, new **hypoxia** or pulmonary oedema, or **pH 7.20 or below**. Continue bicarbonate. Tinnitus and nausea are not indications.",
+      "d Dialyse metformin lactic acidosis when **lactate is above 20 mmol/L** or **pH is 7.0 or below**, or when standard treatment fails. **Shock, kidney failure**, liver failure or coma lower the threshold, so a shocked patient in renal failure with a lactate of 7 is dialysed.",
+      "e Give **fomepizole** to block alcohol dehydrogenase. Add haemodialysis for **severe acidosis** (pH under about 7.25 or a high anion gap), **kidney injury**, **visual loss**, coma or a level **above 50 mg/dL** when no blocker is running (EXTRIP allows a higher level once fomepizole is on). With acidosis and kidney injury already present, haemodialysis is the next step, with fomepizole given alongside."
+     ],
+     "why": "A poisoned kidney cannot excrete the drug, so impaired renal function lowers every dialysis threshold: 4.0 instead of 5.0 for lithium and 90 instead of 100 mg/dL for salicylate.",
+     "trap": {
+      "text": "An obtunded man with ethylene glycol 45 mg/dL, pH 7.10, anion gap 28 and creatinine 3.5 is not yet on a blocker. The tempting answer is to start fomepizole alone or to continue fluids and bicarbonate. The acidosis and kidney injury are themselves the indication, so the answer is haemodialysis.",
+      "from": "DocT Group GT8 · cohort 46%"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS317838": "K5-01",
+  "TS270372": "K5-01",
+  "TS262546": "K5-01",
+  "TS262547": "K5-01",
+  "TS262552": "K5-01",
+  "TS425907": "K5-01",
+  "TS425884": "K5-01",
+  "TS298359": "K5-01",
+  "DT1334731": "K5-02",
+  "TS384982": "K5-02",
+  "TS454551": "K5-02",
+  "TS270432": "K5-02",
+  "TS340734": "K5-03",
+  "LB603415": "K5-03",
+  "TS454622": "K5-03",
+  "TS317848": "K5-03",
+  "TS270373": "K5-03",
+  "TS262450": "K5-03",
+  "TS262471": "K5-03",
+  "TS424521": "K5-03",
+  "TS300937": "K5-03",
+  "TS461063": "K5-03",
+  "TS369093": "K5-03",
+  "TS436607": "K5-03",
+  "TS310853": "K5-03",
+  "TS310894": "K5-03",
+  "TS436224": "K5-04",
+  "TS340651": "K5-04",
+  "LB603419": "K5-04",
+  "TS461050": "K5-04",
+  "TS436234": "K5-04",
+  "TS340640": "K5-05",
+  "TS385051": "K5-05",
+  "LB603483": "K5-05",
+  "TS454507": "K5-05",
+  "DT1335594": "K5-05",
+  "TS347097": "K5-05",
+  "TS480380": "K5-05",
+  "TS369096": "K5-05",
+  "DT1335425": "K5-05",
+  "DT1335429": "K5-05"
+ },
+ "real_coverage": {
+  "2024-M4-Q3": "K5-02"
+ },
+ "cut": [
+  "LB603415: In the ESETT trial the levetiracetam load was 60 mg/kg intravenously, to a maximum of 4.5 g.",
+  "TS262471: SGLT2 inhibitors can cause hypovolaemia and AKI; GLP-1 agonists and DPP-4 inhibitors are both linked to acute pancreatitis.",
+  "TS270372: Tobramycin maintenance dosing is reduced in CKD by lengthening the interval, and a propofol induction dose is not significantly reduced.",
+  "TS436607: Fondaparinux is not used as the only anticoagulant during primary PCI."
+ ],
+ "notes": "SPLITS: K5-02 split into K5-02a (antimicrobials, qa, 6 parts, carries the real item 2024-M4-Q3) and K5-02b (other ICU drugs, compare, 7 rows) because 19 questions across ten drug groups could not fit one card in plain sentences. K5-03 split into K5-03a (what is and is not removable, modality, digoxin Fab) and K5-03b (thresholds for lithium, salicylate, metformin, toxic alcohols). The digoxin Fab rebound question TS436224 (cluster K5-02) is answered on K5-03a, beside 'digoxin is not dialysable'. The cut list holds side facts only; all four questions named there stay mapped to their cards in coverage. KEYS OVERRULED: (1) TS270372: DocT key A (vancomycin loading dose must be decreased in renal failure) is wrong and its explanation belongs to a different question (morphine/baclofen). Loading dose is not reduced; the intended correct statement is D (cisatracurium not prolonged, Hofmann elimination). Card K5-01 (part a) states the rule. (2) TS384982 ('incorrect about voriconazole', key A = oral preferred in renal dysfunction): the key is mislabelled, since DocT's own explanation says intravenous voriconazole is avoided and oral preferred; options B, C and D are the false statements. Card K5-02a gives the facts. KEYS KEPT BUT FLAGGED ON THE CARD: DT1334731 (linezolid for MRSA line bacteraemia on haemodialysis; current guidance is vancomycin or daptomycin; the 'AVERT trial' in the stem does not support the key). TS369093/TS310853 (fenoldopam as nitroprusside alternative; stated as DocT's answer). TS436607: DocT/Vincent give tirofiban halved at clearance under 30 and eptifibatide under 50; the current US tirofiban label halves at 60 or below; the card keeps DocT's numbers because that is the discriminating option. Toxic alcohols: card gives the classic level above 50 mg/dL used by DocT; EXTRIP 2023 uses higher level cut-offs when fomepizole is running and stresses anion gap, coma, seizures and AKI; checker may want to align wording with K2-06, which owns toxic alcohols. NUMBERS TO CHECK: 'volume of distribution under about 1 L/kg' and 'protein binding under 80%' are standard teaching figures, not from a library question. EXTRIP thresholds written from guidance (lithium 4.0/5.0 mmol/L; salicylate 7.2/6.5 mmol/L; metformin lactate 20, pH 7.0). OLD CARDS: RENAL04 was fetched from Drive and holds no drug-dosing or poison cards; RENAL02 was not fetched, so this section is written from the DocT explanations and current guidance. TRAPS: K5-01, K5-03a and K5-03b traps come from low-cohort questions with no recorded option split, so the text says 'the tempting answer' and does not claim who picked what. K5-02b trap cites two results; in LB603415 HT's pick is not recorded."
+}

@@ -65,13 +65,21 @@ SHADES = {
     'C4': ('#8A2A1B', '#C9634F', '#F8E6E1'),   # pump failure: rust
     'C5': ('#7E2235', '#C25A6C', '#F6E3E7'),   # measuring: wine
     'C6': ('#B0302E', '#E0706B', '#FCE7E5'),   # pericardium aorta valves: scarlet
+    # revision renal = shades of brown and copper (apart from neuro yellow, infection green, resp blue, cardiac red); number + name always printed.
+    'K0': ('#4E342E', '#8D6E63', '#EFEBE9'),   # cover: dark brown
+    'K1': ('#5D4037', '#A1887F', '#F1ECE9'),   # finding AKI: brown
+    'K2': ('#7B4A1E', '#B9824F', '#F6EDE4'),   # causes: copper
+    'K3': ('#4A3B2A', '#8C7A62', '#EEEAE3'),   # deciding on dialysis: umber
+    'K4': ('#6D4C2F', '#AD8A66', '#F3EDE6'),   # running CRRT: tan brown
+    'K5': ('#5A3A22', '#9C7653', '#F2ECE6'),   # drugs: walnut
+    'K6': ('#6B5444', '#A8917F', '#F2EEEA'),   # kidney patient: taupe
 }
 def shade(code):
     c = str(code)
     return [HexColor(x) for x in SHADES.get(c, SHADES.get(c[0] + '1', SHADES['N1']))]
 
-SUBJ = {'N': 'neuro', 'I': 'infection', 'R': 'resp & MV', 'C': 'cardiac'}
-KIND = {'N': 'high yield', 'I': 'high yield', 'R': 'revision', 'C': 'revision'}
+SUBJ = {'N': 'neuro', 'I': 'infection', 'R': 'resp & MV', 'C': 'cardiac', 'K': 'renal & CRRT'}
+KIND = {'N': 'high yield', 'I': 'high yield', 'R': 'revision', 'C': 'revision', 'K': 'revision'}
 
 def md(s):
     s = html.escape(str(s), quote=False)
@@ -132,6 +140,7 @@ class Box(Flowable):
 
 def lettered(lines, size, ink=INK):
     if isinstance(lines, str): lines = [l for l in lines.split('\n') if l.strip()]
+    lines = [l for ln in lines for l in str(ln).split('\n') if l.strip()]   # list items may carry embedded bullet lines
     out = []
     for ln in lines:
         m = re.match(r'^\s*([a-h])[\.\)]?\s+(.*)$', ln)
@@ -247,7 +256,7 @@ def q_page(c, card, sec, i, tot, deckname):
     c.setFillColor(T); c.setFont('PopB', 92); c.drawString(M - 4, H - 190, 'Q')
     flows = [P(card['title'], 17, 'Pop', INK, 1.3, space=10)]
     if card.get('anchor'):
-        flows.append(Box('the way to hold it' if str(sec['code'])[0] == 'C' else 'the anchor', [P(card['anchor'], 10.6, 'DV', INK, 1.4)], T, INK, pad=9))
+        flows.append(Box('the way to hold it' if str(sec['code'])[0] in 'CK' else 'the anchor', [P(card['anchor'], 10.6, 'DV', INK, 1.4)], T, INK, pad=9))
         flows.append(Spacer(1, 10))
     qlines = [l for l in str(card.get('q') or '').split('\n') if l.strip()]
     for ln in qlines:
@@ -291,7 +300,7 @@ def a_page(c, card, sec, i, tot, deckname):
     hook_h = 62
     top = H - 84; bottom = 34 + hook_h + 10
     sizes = [11.2, 10.6, 10, 9.4, 8.8, 8.2, 7.6]
-    two = str(sec['code'])[0] == 'C'
+    two = str(sec['code'])[0] in 'CK'
     best = None
     for size in sizes:
         flows = [P(card['title'], 13.5, 'PopB', INK, 1.25, space=8)] + answer_flows(card, sec, size) + _extras(card, size)
@@ -337,7 +346,7 @@ def cover(c, deck):
     S, Mid, T = shade(deck.get('cover_code', 'N0'))
     c.setFillColor(S); c.rect(0, 0, W, H, fill=1, stroke=0)
     c.setFillColor(Mid); c.circle(W - 10, H - 160, 120, fill=1, stroke=0)
-    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced(('revision  ·  ' if str(deck.get('cover_code', 'N0'))[0] in 'RC' else 'hy rapid-fire  ·  ') + SUBJ.get(str(deck.get('cover_code', 'N0'))[0], 'neuro')))
+    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced(('revision  ·  ' if str(deck.get('cover_code', 'N0'))[0] in 'RCK' else 'hy rapid-fire  ·  ') + SUBJ.get(str(deck.get('cover_code', 'N0'))[0], 'neuro')))
     flows = [P(deck['title'], 26, 'PopB', white, 1.15, space=10), P(deck.get('lead', ''), 10.2, 'Pop', white, 1.45, space=16)]
     for k, s in enumerate(deck.get('sections', []), 1):
         flows.append(R(f'<font name="PopB">{k}</font>&nbsp;&nbsp;&nbsp;<b>{md(s[0])}</b><br/><font size="8">{md(s[1])}</font>', 10.6, 'Pop', white, 1.3, space=8))

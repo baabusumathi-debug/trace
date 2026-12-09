@@ -1,0 +1,109 @@
+{
+ "verdict": "pass with fixes: 1 error, 1 outdated, 7 unclear, 2 style. Numbers, thresholds, trial results and guideline claims otherwise check out.",
+ "fixes": [
+  {
+   "card": "K2-05a",
+   "field": "a",
+   "find": "They also damage hearing, which limits gentamicin in staphylococcal native-valve endocarditis and oral neomycin.",
+   "replace": "Added gentamicin in staphylococcal native-valve endocarditis mainly **adds kidney injury**, so it is no longer advised. Oral neomycin is limited by both kidney and hearing damage.",
+   "severity": "error",
+   "source": "LB603414 key C (increased nephrotoxicity); Cosgrove CID 2009; AHA 2015 / ESC 2023 endocarditis guidance; DT1335095 key B",
+   "reason": "The card gives hearing damage as the reason gentamicin is limited in staphylococcal native-valve endocarditis. The keyed and guideline reason is nephrotoxicity without benefit; LB603414 even offers an 'ototoxic' distractor, and HT guessed this one wrong."
+  },
+  {
+   "card": "K2-07",
+   "field": "a",
+   "find": "KDIGO asks for 3 months of full supportive care first",
+   "replace": "KDIGO 2021 asked for 3 months of supportive care first, and KDIGO 2025 starts both together",
+   "severity": "outdated",
+   "source": "KDIGO 2025 IgAN/IgAV guideline (practice point: concomitant start of supportive and IgAN-specific therapy)",
+   "reason": "The 3-month run-in before immunosuppression is the 2021 guideline. KDIGO 2025 no longer asks for the wait, which also removes the apparent conflict with DocT's corticosteroid key (TS305083, TS310977)."
+  },
+  {
+   "card": "K2-02",
+   "field": "trap.text",
+   "find": "The options with a 24-hour onset or a peak on day 7–10 are wrong.",
+   "replace": "The options with a 24-hour onset or a peak on day 7–10 are wrong. So is the option with a peak on day 3–5, because it gives an onset of 72–96 hours and recovery in 3 weeks.",
+   "severity": "unclear",
+   "source": "TS334115 option C",
+   "reason": "Part a of the card says many texts give a peak at day 3-5, and option C of this very question offers 'peak on day 3-5'. The trap must rule that option out or the card steers the reader to it."
+  },
+  {
+   "card": "K2-02",
+   "field": "q",
+   "find": "(3)",
+   "replace": "(4)",
+   "severity": "unclear",
+   "source": "count rule in BRIEF.md",
+   "reason": "The back lists four members (N-acetylcysteine, sodium bicarbonate, furosemide alone, prophylactic dialysis), not three."
+  },
+  {
+   "card": "K2-04b",
+   "field": "a",
+   "find": "in each, the decompression option is the answer",
+   "replace": "in each, choose the option that names decompression, not a plain 'immediate laparotomy'",
+   "severity": "unclear",
+   "source": "TS426647 (key C, with B 'Immediate laparotomy' as distractor); DT1335399; TS424510",
+   "reason": "TS426647 offers two laparotomy options, so 'the decompression option' does not separate key C from distractor B unless the wording rule is explicit."
+  },
+  {
+   "card": "K2-03",
+   "field": "a",
+   "find": "Doppler shows a **resistive index above 0.9**",
+   "replace": "Doppler shows a **raised resistive index** (above 0.9 in DocT's stem; normal is below 0.7)",
+   "severity": "unclear",
+   "source": "DT1335090 stem; standard renal Doppler reference (resistive index above 0.7 is abnormal)",
+   "reason": "0.9 is a figure from one DocT stem, not a diagnostic cut-off. Stated as fact it would make a resistive index of 0.8 look normal."
+  },
+  {
+   "card": "K2-01",
+   "field": "a",
+   "find": "current guidance keeps the urine target and does not require alkalinisation",
+   "replace": "current guidance keeps a high urine output target and does not require alkalinisation, though pH above 6.5 is the textbook aim whenever bicarbonate is used",
+   "severity": "unclear",
+   "source": "TS480580 key D; Bosch NEJM 2009; Michelsen 2019 rhabdomyolysis guideline review",
+   "reason": "'Keeps the urine target' does not say which target (200-300 or above 300 mL/h). The pH figure is also the standard number when alkalinisation is chosen, so the reader should know it is the expected MCQ answer."
+  },
+  {
+   "card": "K2-01",
+   "field": "a",
+   "find": "so early hypocalcaemia is treated only if it causes symptoms",
+   "replace": "so early hypocalcaemia is treated only if it causes symptoms or there is severe hyperkalaemia",
+   "severity": "unclear",
+   "source": "Bosch NEJM 2009; standard hyperkalaemia care",
+   "reason": "Calcium is still given for hyperkalaemia with ECG change in rhabdomyolysis; 'only if symptoms' reads as forbidding it."
+  },
+  {
+   "card": "K2-07",
+   "field": "a",
+   "find": "come with little kidney injury",
+   "replace": "come without a trigger, and kidney injury is usually mild",
+   "severity": "unclear",
+   "source": "DT1335181 (stem includes acute kidney injury; key plasma exchange)",
+   "reason": "The mapped TTP question has AKI in its stem, so a row conditioned on 'little kidney injury' could send the reader away from plasma exchange."
+  },
+  {
+   "card": "K2-04a",
+   "field": "q",
+   "find": "f The measurement rules (5)",
+   "replace": "f The measurement rules (5) and the unit",
+   "severity": "style",
+   "source": "BRIEF.md: every back item cued on the front",
+   "reason": "The back ends with the unit and the mmHg to cmH2O conversion (needed for TS262506, whose options mix the two units), which the front does not cue."
+  },
+  {
+   "card": "K2-02",
+   "field": "q",
+   "find": "d The one prevention that works",
+   "replace": "d The one prevention that works, and the AMACING trial",
+   "severity": "style",
+   "source": "BRIEF.md: every back item cued on the front",
+   "reason": "The AMACING line on the back has no cue on the front."
+  }
+ ],
+ "ok_cards": [
+  "K2-05b",
+  "K2-06"
+ ],
+ "notes": "Verified as correct: CK more than 5 times normal and AKI risk above 5,000; urine 200-300 mL/h; Cairo-Bishop values and window (uric acid 8, K 6, phosphate 4.5, calcium 7; 2 or more; 3 days before to 7 after); rasburicase 0.2 mg/kg, 3 L/m2/day, G6PD; WSACS 2013 numbers (normal 5-7, IAH 12, grades, ACS above 20 with new organ dysfunction, APP = MAP - IAP, 25 mL, end-expiration, supine, mid-axillary zero, 1 mmHg = 1.36 cmH2O, filtration gradient MAP - 2 x IAP); ICA 2015 HRS criteria; 2024 ADQI-ICA change (24 h, urine output counted, 48 h albumin no longer required - checked against the consensus paper); CONFIRM 32% v 17%, more respiratory failure, no mortality benefit; SBP albumin 1.5 and 1 g/kg, renal failure 30% to 10%; ACR-NKF 2020 eGFR below 30; PRESERVE and AMACING (eGFR 30-59); ESC statin statement; aminoglycoside 5-7 days; prednisone 1 mg/kg; ADAMTS13 below 10%. Overruled or qualified keys: all nine in the writer's notes are handled correctly; fixes above only sharpen wording for TS480580, TS334115, TS426647 and the IgA item. Real NEET: only 2025-M5-Q13 is called real, on K2-04a, matching real_neet.json. TS411657, TS411660, TS412026 and TS412029 (DocT '2025 Recall') are not called real. Traps: all nine `from` lines match source, cohort and your_result (LB603621 Naven w pick C, HT w; TS480522 Naven wg pick A; TS470201 Naven w pick A; TS469535 Naven wg pick D; cohorts 24, 41, 34, 6). No invented option splits. facts_line '8 questions lost or guessed' is right. Counts: all match lettered parts; only the bracketed (3) on K2-02 e was wrong. Anchors are single logic sentences; no mnemonics, no arrows. Backs are 1,135-1,427 characters of text, none well over 1,400, so no trim proposed; K2-05a is the longest and the gentamicin fix adds about 60 characters - if space is needed drop 'Once-daily dosing lowers the risk.' (no question asks it). Coverage: all 82 questions read against their mapped card (well over the 12 required); every keyed answer is decided by its card, including TS270361, TS322323, DT1335531, TS305005, TS384998, TS270377, TS304964, DT1335395, TS262535, TS369163, TS317973, TS322219, TS305039, TS334194, TS262459, TS385006, TS317839, DT1335493. DT1335638 is decided only by 'antivenom plus renal support', as the writer says. Not changed, for information: APP target of 60 is the long-taught figure but WSACS 2013 made no recommendation on APP as a target; the 2024 ADQI-ICA paper names the non-acute forms HRS-AKD and HRS-CKD without the NAKI label; lithium's adenylate cyclase mechanism and 'hypocalcaemia earliest' are DocT keys kept as keyed; synthetic cannabinoids can cause rhabdomyolysis but the card correctly labels this as DocT's answer."
+}

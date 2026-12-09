@@ -1,0 +1,136 @@
+{
+ "verdict": "pass with minor fixes: no factual errors and no outdated guidance; 6 clarity fixes and 8 style fixes",
+ "fixes": [
+  {
+   "card": "K1-04",
+   "field": "a",
+   "find": "DocT's answer in a vomiting patient with chloride 87 is 0.9% saline; current guidance is a balanced crystalloid.",
+   "replace": "The exception is chloride depletion: after days of vomiting with chloride 87, DocT's answer is 0.9% saline, which is defensible. A raised lactate does not bar Ringer lactate.",
+   "severity": "unclear",
+   "source": "TS334199 (key B, cohort 73%); SSC 2021 and SSC 2026: balanced crystalloids suggested over 0.9% saline (weak recommendation)",
+   "reason": "The draft sets the key against guidance and leaves the reader unsure what to mark. The key is defensible in this stem (4 days of vomiting, Na 130, Cl 87), because the balanced-crystalloid suggestion is a weak, general one and saline replaces chloride; only DocT's stated reason (lactate 6 bars Ringer lactate) is wrong. Say which to pick and which reasoning to reject."
+  },
+  {
+   "card": "K1-04",
+   "field": "a",
+   "find": " It also raises ADH and lowers atrial natriuretic peptide.",
+   "replace": " ",
+   "severity": "style",
+   "source": "BRIEF.md length rule; DT1334956",
+   "reason": "Back is about 1,530 characters. This sentence is the least-asked detail and the trap on the same card already says ADH rises and natriuretic factor falls."
+  },
+  {
+   "card": "K1-04",
+   "field": "a",
+   "find": ", not simple ischaemia, so it can occur with normal or high renal blood flow.",
+   "replace": ", not simple ischaemia.",
+   "severity": "style",
+   "source": "BRIEF.md length and sentence rules; TS300863",
+   "reason": "Trims an unasked clause (no question tests renal blood flow in sepsis) and brings a 27-word sentence under 25 words."
+  },
+  {
+   "card": "K1-03b",
+   "field": "a",
+   "find": ", which is (peak systolic minus end-diastolic velocity) divided by peak systolic velocity. Normal",
+   "replace": ". Normal",
+   "severity": "style",
+   "source": "BRIEF.md length rule; TS270378",
+   "reason": "Back is about 1,480 characters. The resistive index formula appears only in DocT's explanation and no stem asks it; the cut-offs 0.6 and 0.70 stay."
+  },
+  {
+   "card": "K1-03b",
+   "field": "a",
+   "find": "**White cell casts** and urine eosinophils mean acute interstitial nephritis.",
+   "replace": "**White cell casts** point to acute interstitial nephritis or pyelonephritis.",
+   "severity": "unclear",
+   "source": "Standard nephrology texts; Muriithi et al. CJASN 2013 (urine eosinophils neither sensitive nor specific for interstitial nephritis)",
+   "reason": "White cell casts are not specific to interstitial nephritis, and urine eosinophils are an unreliable test that no question in this section asks; 'mean' overstates both."
+  },
+  {
+   "card": "K1-03b",
+   "field": "q",
+   "find": "f Why relief of obstruction causes a diuresis",
+   "replace": "f Why relief of obstruction causes a diuresis, and its definition",
+   "severity": "style",
+   "source": "BRIEF.md: every back item cued on the front",
+   "reason": "The back gives the post-obstructive diuresis definition (200 mL/h for 2 hours or 3 L a day, verified as the standard definition) with no cue on the front."
+  },
+  {
+   "card": "K1-02",
+   "field": "q",
+   "find": "e The tubular injury markers, and the NGAL cut-offs",
+   "replace": "e The injury markers, the NGAL cut-offs, and serum IL-6",
+   "severity": "style",
+   "source": "BRIEF.md: every back item cued on the front; DT1335154",
+   "reason": "Part e of the back ends with the serum IL-6 statement, which the front does not cue, so it is the item that will drop."
+  },
+  {
+   "card": "K1-02",
+   "field": "a",
+   "find": " They do not measure nephron reserve.",
+   "replace": "",
+   "severity": "style",
+   "source": "BRIEF.md length rule; TS300963 (cohort 93%)",
+   "reason": "Back is about 1,420 characters; this is an unasked negative that only mirrors one distractor of a 93%-cohort question."
+  },
+  {
+   "card": "K1-01",
+   "field": "trap.text",
+   "find": "most people choose raised creatinine or oliguria",
+   "replace": "the tempting choices are raised creatinine or oliguria",
+   "severity": "unclear",
+   "source": "TS322342: cohort 24%, no option split recorded",
+   "reason": "The data give only the proportion correct, not which wrong options were chosen, so 'most people choose' is an unsupported option split."
+  },
+  {
+   "card": "K1-01",
+   "field": "why",
+   "find": "even a small creatinine rise raises mortality",
+   "replace": "even a small creatinine rise is linked to higher mortality",
+   "severity": "unclear",
+   "source": "KDIGO 2012 AKI guideline rationale; AKIN 2007",
+   "reason": "The evidence is an association, not causation."
+  },
+  {
+   "card": "K1-01",
+   "field": "a",
+   "find": "creatinine 3 times or above 4 mg/dL",
+   "replace": "creatinine 3 times or 4 mg/dL or more",
+   "severity": "unclear",
+   "source": "RIFLE (ADQI 2004): Failure is creatinine x3 or >=4 mg/dL with an acute rise of >=0.5 mg/dL",
+   "reason": "The RIFLE threshold is inclusive of 4.0, matching part b's wording for KDIGO stage 3."
+  },
+  {
+   "card": "K1-01",
+   "field": "a",
+   "find": "an eGFR below 35 in a patient",
+   "replace": "an eGFR below 35 mL/min/1.73 m² in a patient",
+   "severity": "unclear",
+   "source": "KDIGO 2012 AKI staging table",
+   "reason": "The number has no unit."
+  },
+  {
+   "card": "K1-03a",
+   "field": "q",
+   "find": "b Fractional excretion of sodium\n",
+   "replace": "b Fractional excretion of sodium, and its formula\n",
+   "severity": "style",
+   "source": "BRIEF.md: every back item cued on the front",
+   "reason": "The FENa formula is printed in the lead line of the back but nothing on the front asks for it."
+  },
+  {
+   "card": "K1-05",
+   "field": "q",
+   "find": "passes less than 0.5 mL/kg/h for 6 hours",
+   "replace": "becomes oliguric",
+   "severity": "style",
+   "source": "BRIEF.md: no numbers or answers on the front",
+   "reason": "The stem prints the KDIGO urine criterion, which is an answer on K1-01."
+  }
+ ],
+ "ok_cards": [
+  "K1-03a",
+  "K1-05"
+ ],
+ "notes": "ok_cards lists the cards with nothing beyond one front-wording style fix each; K1-01, K1-02, K1-03b and K1-04 are factually sound but take the clarity or length fixes above. VERIFIED AS CORRECT: KDIGO 2012 definition and all three stages by creatinine and urine output, RRT and eGFR below 35 (under 18 years) as stage 3; RIFLE classes with Loss over 4 weeks and end-stage over 3 months; AKIN 2007 changes; TIMP-2 x IGFBP7 above 0.3 for stage 2-3 within 12 hours; furosemide stress test 1 mg/kg (1.5 if diuretic-exposed), below 200 mL in 2 hours; plasma NGAL 150 and 300 (DocT figures, 150 matches the usual literature cut-off); urine sodium 20/40, FENa 1%/2% and its formula, FEUrea 35%/50%, osmolality above 500, specific gravity 1.018, BUN to creatinine above 20; resistive index normal about 0.6 and abnormal above 0.70; post-obstructive diuresis 200 mL/h for 2 hours or 3 L a day; SEPSISPAM (80-85 mmHg in chronic hypertension: less RRT, more atrial fibrillation); KDIGO positions on dopamine, fenoldopam, natriuretic peptide and diuretics; KDIGO high-risk bundle; starch harm. SSC 2026 (published March 2026) was checked on the web: it keeps an initial MAP of 65 over higher targets, noradrenaline first line, and balanced crystalloids suggested over saline, so part a and b of K1-04 are current, and DocT's '2026 guidelines' citation in TS425866 refers to a real document. KEYS: none needs overruling. TS334199 (saline) is the one to settle: the key stands for that chloride-depleted stem, DocT's lactate reasoning does not; fix 1 rewrites the sentence accordingly, and the writer's `notes` quote of the old sentence will then be stale. Hallmark = raised BUN (Harrison's wording) and PET for retroperitoneal fibrosis activity are correctly kept as DocT's answers with qualification. REAL NEET: both claims in why_here match real_neet.json; no other real-exam claim is made. TRAPS: all four `from` lines match source and cohort (TS322342 GT6 24%; TS340620 GT9 HT guessed right and DT1335154 55%; DT1335153 55%; TS334123 GT7 13% with TS322331 GT6 53%; DT1334956 33%); the only unsupported split wording is 'most people choose' on K1-01. COUNTS: every count equals the lettered parts (6, 7, 7, 6, 7, 6) and bracketed list counts match their bullets. No mnemonics, no arrows. COVERAGE: 32 questions checked against their mapped cards (all except the 3 cut and a few duplicates) and each card decides the keyed answer, including TS270363 (2.4 / 350 / 60 / 15 to 1), TS270378 (ultrasound with Doppler), TS340649 (BUN in pancreatitis, row e of K1-03a) and TS317872 (moved to K1-02 c). TS334069 (aortic bifurcation) is cut although its cohort was 19%; the cut line is correct and the K1-03b trap already carries retroperitoneal fibrosis, so it was left. NOT FIXED, judgement calls: the K1-01 anchor is two joined statements that list the creatinine multiples and the hour steps, which is ordering logic rather than a mnemonic; three sentences are 25-28 words (K1-01 f, K1-05 b and c). LENGTHS after fixes: K1-02 about 1,385, K1-03b about 1,385, K1-04 about 1,480 characters (still the longest; if more must go, drop 'consider haemodynamic monitoring' from the bundle); K1-01 is 1,363. Fronts after fixes stay at or under about 350 characters except K1-04 at 353. The old Drive cards were not consulted."
+}

@@ -1,0 +1,190 @@
+{
+ "section": {
+  "code": "K3",
+  "title": "Deciding on dialysis",
+  "short": "Dialysis decisions",
+  "foundation": "Dialysis replaces what the failed kidney cannot remove: potassium, acid, water, uraemic toxins and some poisons. It starts when one of these threatens life despite medical treatment, not when a number is crossed, and it stops when the kidney makes urine again. The machine is then chosen by how fast the patient's circulation and brain can tolerate solute and water being taken away.",
+  "why_here": "The real paper asked the modality question in both 2024 and 2025 (IHD is the most efficient; CRRT for the unstable patient) and calcium first for potassium 6.5 with ECG changes. You lost nothing here on the one GT appearance; the low-cohort questions are the scheduled ESRD patient, PIRRT for theatre trips and exchange frequency on peritoneal dialysis.",
+  "inside": [
+   "When dialysis is needed now",
+   "Early or late: timing trials and stopping",
+   "IHD, SLED or CRRT",
+   "SCUF, peritoneal dialysis and disequilibrium"
+  ],
+  "facts_line": "3 real NEET items · 19 library questions · 0 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Start and stop",
+   "cards": [
+    {
+     "id": "K3-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "When dialysis is needed now",
+     "count": 7,
+     "anchor": "Dialysis is urgent when something the failed kidney cannot remove is about to kill the patient and medical treatment has already failed: potassium, acid, water, uraemic toxins or a poison.",
+     "q": "When must RRT start now, and when can it wait?\na The potassium trigger\nb The acidosis trigger\nc The fluid trigger\nd Uraemic complications (3), and how uraemia disturbs the brain\ne Magnesium and poisons\nf A high urea alone, and the scheduled ESRD patient\ng The medical bridge for hyperkalaemia",
+     "a": [
+      "a Potassium of **6.5 mmol/L or more**, or **above 6 with ECG changes**, that persists **despite medical treatment** is an urgent indication.",
+      "b A **pH below 7.15** despite treatment is the acidosis trigger. A pH of **7.18** is only a relative indication.",
+      "c **Fluid overload or pulmonary oedema that does not respond to diuretics** is the fluid trigger. Oliguria alone is only relative.",
+      "d The uraemic complications are **pericarditis, encephalopathy and bleeding**; progressive neuropathy is added in chronic kidney disease. Retained toxins such as guanidino compounds **reduce GABA inhibition** and raise NMDA excitation, which gives asterixis, myoclonus and seizures.",
+      "e **Magnesium above 8 mEq/L (4 mmol/L)** with anuria and absent tendon reflexes needs RRT. So does a **dialysable poison** such as methanol, ethylene glycol, lithium or salicylate.",
+      "f A blood urea nitrogen above **112 mg/dL** (urea 40 mmol/L) is a trial trigger, not an emergency. DocT lists a BUN above 100 as absolute, but **potassium with ECG changes outranks it**. A stable ESRD patient with potassium **6 and a normal ECG** waits for the scheduled session.",
+      "g **Calcium gluconate comes first**: it steadies the heart within minutes for 30 to 60 minutes but does not lower potassium. Insulin with glucose and salbutamol only **shift** potassium into cells. Only dialysis **removes** it when the kidney makes no urine."
+     ],
+     "why": "Calcium, insulin and salbutamol only protect the heart or hide potassium inside cells for a few hours. An anuric patient still needs dialysis to take it out of the body.",
+     "trap": {
+      "text": "One question asks which patient is least likely to need urgent RRT. The answer is the stable ESRD patient on scheduled dialysis with potassium 6 and no ECG change. The magnesium above 8 with absent reflexes, the pH of 7.0 and the diuretic-resistant pulmonary oedema are all urgent.",
+      "from": "DocT Group GT 2 · cohort 43%"
+     },
+     "plus": false
+    },
+    {
+     "id": "K3-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Early or late: timing trials and stopping",
+     "count": 7,
+     "anchor": "Many kidneys recover on their own, so early dialysis treats people who never needed it; waiting is safe until a trigger appears, and harmful after it.",
+     "q": "What did each timing trial show, and when can RRT stop?\na The rule the trials leave you with\nb ELAIN\nc AKIKI\nd IDEAL-ICU\ne STARRT-AKI\nf AKIKI-2\ng The signs that RRT can stop",
+     "a": [
+      "a With no urgent indication, **starting early does not save lives**. Watching and waiting is safe **until a trigger appears**, and then RRT should start without further delay.",
+      "b **ELAIN**: one German centre, mostly cardiac surgery, started at KDIGO **stage 2**. Early RRT **lowered 90-day mortality** (39% against 55%). It is the only positive trial.",
+      "c **AKIKI**: stage 3 patients on a ventilator or catecholamines. Mortality was the same, and **about half of the delayed group never needed RRT**.",
+      "d **IDEAL-ICU**: early **septic shock** with AKI, delayed by **48 hours**. There was **no difference** in 90-day mortality, and it was stopped for futility.",
+      "e **STARRT-AKI**: the largest trial, about 3,000 patients. Accelerated RRT gave **no mortality benefit** and **more RRT dependence at 90 days** (10% against 6%), with more adverse events.",
+      "f **AKIKI-2**: patients who had already reached the trigger (BUN above **112 mg/dL** or oliguria over **72 hours**). Waiting further, to a BUN of **140**, gave no extra RRT-free days and **pointed to harm**.",
+      "g RRT can stop when the kidney shows it is working and the trigger is controlled:\n- urine output above **400 to 500 mL a day without diuretics**\n- urine output above about **2 litres a day with diuretics**\n- creatinine **falling** on an unchanged dose\n- potassium, acid and fluid under control\nDiuretics do **not** speed recovery or shorten RRT."
+     ],
+     "why": "In the delayed arms of AKIKI, IDEAL-ICU and STARRT-AKI, four to five in ten patients recovered without any RRT. Early starting therefore only adds catheters and complications.",
+     "trap": {
+      "text": "The classic error is to read AKIKI and AKIKI-2 as the same message. AKIKI says delay until a trigger is safe. AKIKI-2 says that once the trigger is reached, delaying further is harmful.",
+      "from": "Classic borrowed-rule error · no library question on this cluster"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Choosing the machine",
+   "cards": [
+    {
+     "id": "K3-03a",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "IHD, SLED or CRRT",
+     "count": 6,
+     "anchor": "All three clear the same solute over a day, so the fastest per hour makes the biggest shifts and is hardest on blood pressure and brain.",
+     "q": "How do IHD, SLED (PIRRT) and CRRT differ, and does the choice change survival?\na Length of a session\nb Solute clearance per hour\nc Effect on blood pressure\nd Effect on the brain\ne Time off the machine and anticoagulation\nf The patient each is chosen for",
+     "a": {
+      "cols": [
+       "",
+       "IHD",
+       "SLED / PIRRT",
+       "CRRT"
+      ],
+      "same": "Trials show **no difference in mortality or kidney recovery** between continuous and intermittent RRT, so the choice follows the patient's circulation, brain and logistics. PIRRT means prolonged intermittent RRT; SLED, sustained low-efficiency dialysis, is the same thing.",
+      "rows": [
+       [
+        "a Session",
+        "**3 to 4 hours**, daily or alternate days",
+        "**8 to 12 hours**, with lower flows than IHD",
+        "**24 hours** a day"
+       ],
+       [
+        "b Clearance per hour",
+        "**Highest**: the most efficient modality",
+        "In between",
+        "**Lowest** per hour, but equal over the whole day"
+       ],
+       [
+        "c Blood pressure",
+        "Falls most, because fluid is removed fast",
+        "Tolerated better than IHD",
+        "**Most stable**: this is its main advantage"
+       ],
+       [
+        "d Brain",
+        "Fast urea fall can **raise intracranial pressure**",
+        "Smaller risk",
+        "**Safest**, because osmotic shifts are slow"
+       ],
+       [
+        "e Time off and anticoagulation",
+        "Longest time off; **earliest mobilisation**",
+        "**Scheduled hours off** the circuit and off anticoagulation",
+        "No time off; continuous anticoagulation; interruptions lose dose"
+       ],
+       [
+        "f Choose it for",
+        "A stable patient, or when **speed** matters: severe hyperkalaemia, poisoning",
+        "An **unstable patient who needs planned breaks**, such as repeated theatre trips",
+        "**Shock on vasopressors**, raised intracranial pressure, **acute liver failure**, large daily fluid loads"
+       ]
+      ]
+     },
+     "why": "CRRT is the least efficient modality per hour, and that slowness is exactly why it protects blood pressure and the brain; it is chosen for tolerance, never for speed.",
+     "trap": {
+      "text": "A hypotensive trauma patient needs RRT and several trips to theatre. CRRT looks right because she is unstable, but it only works if it runs with few interruptions. The answer is PIRRT, which gives slow treatment with planned hours off.",
+      "from": "DocT Group GT 2 · cohort 35%"
+     },
+     "plus": false
+    },
+    {
+     "id": "K3-03b",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "SCUF, peritoneal dialysis and disequilibrium",
+     "count": 5,
+     "anchor": "Each therapy is defined by what crosses the membrane and how fast: SCUF moves only water, peritoneal dialysis moves solute slowly into fresh fluid, and disequilibrium is what happens when urea leaves blood faster than brain.",
+     "q": "What do SCUF and peritoneal dialysis offer, and what is disequilibrium?\na What SCUF removes, and who it suits\nb Peritoneal dialysis in the ICU: gains and limits\nc How to raise clearance on peritoneal dialysis\nd Dialysis disequilibrium: cause, picture and timing\ne Its prevention and treatment",
+     "a": [
+      "a Slow continuous ultrafiltration (SCUF) removes **water only**, with no dialysate and no replacement fluid, up to about **8 litres a day**. It suits **isolated fluid overload with a fragile circulation**, such as heart failure on an inotrope. It is useless for uraemia or hyperkalaemia.",
+      "b Peritoneal dialysis needs **no vascular access and no anticoagulation** and is gentle on blood pressure. Its limits are:\n- slow, unpredictable clearance\n- raised abdominal pressure that splints the diaphragm\n- peritonitis, protein loss and high glucose\n- not usable after recent abdominal surgery",
+      "c **More frequent exchanges** raise solute clearance, because fresh dialysate restores the gradient. A **longer dwell** means fewer exchanges, and **more dextrose** removes water, not solute.",
+      "d Dialysis lowers blood urea faster than brain urea, so **water moves into the brain** and causes cerebral oedema. It follows a **first session with a very high urea**. Headache, nausea, confusion and **seizures** appear **during or soon after** dialysis. Uraemic encephalopathy comes before dialysis and improves with it.",
+      "e Prevent it with a **short, slow first session**: about 2 hours, low blood flow and a small filter, or use CRRT. Treat it by **stopping dialysis** and giving **mannitol or hypertonic saline**."
+     ],
+     "why": "Solute moves only while the fluid in the abdomen is less concentrated than blood. The gain therefore comes from replacing that fluid often, not from leaving it in longer.",
+     "trap": {
+      "text": "When clearance on peritoneal dialysis is poor, a longer dwell or a stronger dextrose bag looks sensible. Both are wrong: a longer dwell cuts the number of exchanges and dextrose only pulls water. The answer is to increase exchange frequency.",
+      "from": "DocT All India Mock 2 (2025) · cohort 35%"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "DT1335165": "K3-01",
+  "TS270369": "K3-01",
+  "TS270418": "K3-01",
+  "TS305047": "K3-01",
+  "DT1335300": "K3-01",
+  "DT1335306": "K3-01",
+  "TS460859": "K3-01",
+  "TS322262": "K3-01",
+  "TS310967": "K3-01",
+  "TS340627": "K3-03a",
+  "TS340675": "K3-03a",
+  "TS270366": "K3-03a",
+  "TS270371": "K3-03a",
+  "TS409130": "K3-03a",
+  "TS445817": "K3-03a",
+  "TS270370": "K3-03b",
+  "DT1335308": "K3-03b",
+  "TS347066": "K3-03b",
+  "TS334142": "cut"
+ },
+ "real_coverage": {
+  "2025-M3-Q12": "K3-01",
+  "2024-M5-Q9": "K3-03a",
+  "2025-M5-Q12": "K3-03a"
+ },
+ "cut": [
+  "TS334142: Ultrapure dialysate has bacteria below 0.1 CFU/mL and endotoxin below 0.03 EU/mL."
+ ],
+ "notes": "SPLIT: K3-03 split into K3-03a (IHD/SLED/CRRT, compare; carries both real NEET items) and K3-03b (SCUF, peritoneal dialysis, dialysis disequilibrium, qa), because ten questions on six separate ideas would not fit one card in plain sentences. Section is 4 cards, not 3. KEYS: none overruled. Flagged differences, handled without contradicting a key: (1) Potassium threshold: DocT explanations use 'above 6 with ECG changes' as absolute (TS305047, TS310967, TS460859 has K 6.4 with peaked T waves); the section task says 6.5 or ECG change despite treatment. Part a prints both so every key is answerable. (2) BUN: DocT lists BUN above 100 mg/dL as an absolute indication; current trial practice (AKIKI, AKIKI-2) uses 112 mg/dL as a trigger, not an emergency. Part f says so in the 'DocT lists' form and gives the rule that decides TS305047/TS310967 (potassium with ECG changes outranks it). (3) TS270371 stem asks for the 'most efficient' modality but keys PIRRT; the card treats it as 'most suitable' and keeps IHD as most efficient per hour (real 2024 and 2025 items). (4) AKIKI-2 harm: the primary outcome (RRT-free days) was neutral; 60-day mortality was 44% against 55% and higher only on adjusted analysis, so part f says 'pointed to harm'. K3-02 has no library questions; written from the trial reports (ELAIN 2016, AKIKI 2016, IDEAL-ICU 2018, STARRT-AKI 2020, AKIKI-2 2021) and KDIGO; stopping thresholds from the BEST Kidney data (about 400 mL/day without, about 2.3 L/day with diuretics). Its trap is a classic borrowed-rule error, labelled as such, with no library source. TRAPS: the only your_result entry in the section is TS460859 (GT7, Naven and HT both right and sure), so all three sourced traps rest on low cohort percentages (43%, 35%, 35%); no option split is quoted because none is in the data, and the 'tempting' choices named are the listed distractors, not known picks. Cohort 0 on TS460859, TS409130 and TS445817 was read as missing data, not as a hard question. SCOPE: hyperkalaemia drug doses left to the electrolyte deck (part g gives order and role only); poison list is one line, K5-03 owns it; CRRT modes, dose and flows left to K4; uraemic bleeding treatment left to K6-01; tumour lysis itself left to K2-06 (TS270418 is answered here by the potassium rule). OLD CARDS: RENAL03 read from Drive (RRT-02, RRT-10, RRT-13) for numbers only: magnesium above 4 mmol/L, pH 7.15, IHD 2-4 hours. Uraemic encephalopathy mechanism (DT1335300, DT1335306) sits in K3-01 part d."
+}

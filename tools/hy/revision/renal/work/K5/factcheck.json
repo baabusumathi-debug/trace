@@ -1,0 +1,154 @@
+{
+ "verdict": "pass with fixes: 3 errors, 1 outdated, 4 unclear, 8 style. No wrong number, threshold or dose found; both overruled keys (TS270372, TS384982) are correctly overruled.",
+ "fixes": [
+  {
+   "card": "K5-02b",
+   "field": "a",
+   "find": "Use **fentanyl**, alfentanil or **remifentanil**, which plasma esterases break down.",
+   "replace": "Use **fentanyl** or alfentanil, which the liver clears without active metabolites, or **remifentanil**, which plasma esterases break down.",
+   "severity": "error",
+   "source": "Standard pharmacology; DocT explanations TS340734 (fentanyl: hepatic, no active metabolite) and TS270373 (remifentanil: plasma esterases)",
+   "reason": "As written the clause reads as if plasma esterases break down all three. Only remifentanil is an ester; fentanyl and alfentanil are cleared by hepatic CYP3A4."
+  },
+  {
+   "card": "K5-01",
+   "field": "a",
+   "find": "once CRRT starts, if the drug crosses the filter.",
+   "replace": "once CRRT starts, if the drug crosses the filter. Small size and low protein binding decide this, even when the volume of distribution is large.",
+   "severity": "error",
+   "source": "TS262552 (key A; Choi et al., Crit Care Med 2009)",
+   "reason": "TS262552 gives a drug with a volume of distribution of 3 L/kg and keys 'increase the dose because of low protein binding and small molecular weight'. Part e says a drug needs all four properties (Vd under 1 L/kg), which would send the reader to option D. On a continuous filter Vd limits removal far less than on intermittent dialysis."
+  },
+  {
+   "card": "K5-01",
+   "field": "a",
+   "find": "A drug crosses the filter when it has all four of these:",
+   "replace": "A drug crosses the filter most easily when it has these four:",
+   "severity": "unclear",
+   "source": "TS262552",
+   "reason": "'All four' is too absolute and contradicts the keyed answer of TS262552 (large Vd, still removed by CVVHD)."
+  },
+  {
+   "card": "K5-03b",
+   "field": "trap.text",
+   "find": "The tempting answer is to start fomepizole or to wait for a level above 50.",
+   "replace": "The tempting answer is to start fomepizole alone or to continue fluids and bicarbonate.",
+   "severity": "error",
+   "source": "TS340640 options (B start fomepizole, C continue fluids and bicarbonate, D observe until EG under 20 mg/dL)",
+   "reason": "'Wait for a level above 50' is not an option in the question; it is an invented distractor. The real distractors are fomepizole alone and fluids with bicarbonate."
+  },
+  {
+   "card": "K5-03b",
+   "field": "a",
+   "find": "With acidosis and kidney injury already present, dialysis comes first.",
+   "replace": "With acidosis and kidney injury already present, haemodialysis is the next step, with fomepizole given alongside.",
+   "severity": "unclear",
+   "source": "DT1335594 (key: haemodialysis and fomepizole); TS340640 (key: haemodialysis); EXTRIP methanol 2015 and ethylene glycol 2023",
+   "reason": "'Dialysis comes first' suggests fomepizole is withheld; the sister question in the same card keys both together."
+  },
+  {
+   "card": "K5-03b",
+   "field": "a",
+   "find": "coma or a level **above 50 mg/dL**.",
+   "replace": "coma or a level **above 50 mg/dL** when no blocker is running (EXTRIP allows a higher level once fomepizole is on).",
+   "severity": "outdated",
+   "source": "EXTRIP methanol 2015 (over 50 mg/dL with no blocker, over 70 mg/dL on fomepizole); EXTRIP ethylene glycol 2023 (level cut-offs far higher on fomepizole; anion gap over 27, coma, seizures, AKI)",
+   "reason": "50 mg/dL is the classic figure and matches EXTRIP only when no alcohol dehydrogenase blocker is given. The exam-safe figure stays 50, but the qualifier stops it being applied to a patient already on fomepizole."
+  },
+  {
+   "card": "K5-03a",
+   "field": "a",
+   "find": "water-soluble, little bound and have a small volume of distribution",
+   "replace": "water-soluble, little bound at toxic levels (valproate and salicylate saturate their protein binding) and have a small volume of distribution",
+   "severity": "unclear",
+   "source": "EXTRIP valproate 2015 and salicylate 2015 rationale",
+   "reason": "Valproate is about 90% protein bound at therapeutic levels; it becomes dialysable because binding saturates in overdose. 'Little bound' as a flat statement is wrong for it and is itself an MCQ point."
+  },
+  {
+   "card": "K5-03a",
+   "field": "a",
+   "find": "because of a **large volume of distribution** and high protein binding:",
+   "replace": "because of a **large volume of distribution**, and most are also highly protein bound:",
+   "severity": "unclear",
+   "source": "Standard pharmacokinetics (digoxin about 25% bound, Vd 5 to 7 L/kg; metoprolol about 12% bound)",
+   "reason": "Digoxin and metoprolol are not highly protein bound; the large volume of distribution is what keeps them in. TS461050 keys large distribution volume."
+  },
+  {
+   "card": "K5-03a",
+   "field": "q",
+   "find": "e The machine of choice for poisons",
+   "replace": "e The machine of choice, and the poison that rebounds",
+   "severity": "style",
+   "source": "BRIEF.md: every back item must be cued on the front",
+   "reason": "Back part e carries the lithium rebound and the 6-hour repeat level, which the front does not ask for."
+  },
+  {
+   "card": "K5-02a",
+   "field": "q",
+   "find": "f Voriconazole in renal dysfunction",
+   "replace": "f Voriconazole: the renal rule and three spectrum facts",
+   "severity": "style",
+   "source": "BRIEF.md: every back item must be cued on the front",
+   "reason": "Back part f also gives aspergillosis first line, not for mucormycosis and fungistatic against Candida (needed for TS384982), with no cue on the front. Front stays under 350 characters."
+  },
+  {
+   "card": "K5-02b",
+   "field": "a",
+   "find": "Reduce levetiracetam. Measure a **free phenytoin level**. Phenytoin and valproate are cleared by the liver.",
+   "replace": "Reduce levetiracetam. Measure a **free phenytoin level**.",
+   "severity": "style",
+   "source": "BRIEF.md length rule",
+   "reason": "Back is over the length limit. The hepatic clearance of phenytoin and valproate is already stated in the trap printed on the same card, so this is the cheapest trim."
+  },
+  {
+   "card": "K5-02b",
+   "field": "a",
+   "find": "It is cleared by the kidney, accumulates and causes bleeding.",
+   "replace": "It accumulates and causes bleeding.",
+   "severity": "style",
+   "source": "BRIEF.md length rule",
+   "reason": "Trim: the 'same' line already says the kidney clears every drug in the table."
+  },
+  {
+   "card": "K5-02b",
+   "field": "a",
+   "find": "Both are cleared by the kidney and cause bleeding.",
+   "replace": "Both accumulate and cause bleeding.",
+   "severity": "style",
+   "source": "BRIEF.md length rule",
+   "reason": "Trim, as above."
+  },
+  {
+   "card": "K5-03a",
+   "field": "trap.from",
+   "find": "DocT GT · cohort 50%",
+   "replace": "DocT Group GT8 and Group GT3 · cohort 50%",
+   "severity": "style",
+   "source": "questions.json TS340651 source",
+   "reason": "Name the papers, as the K5-01 trap does. No personal result is recorded for this question."
+  },
+  {
+   "card": "K5-03b",
+   "field": "trap.from",
+   "find": "DocT GT · cohort 46%",
+   "replace": "DocT Group GT8 · cohort 46%",
+   "severity": "style",
+   "source": "questions.json TS340640 source",
+   "reason": "Name the paper. No personal result is recorded for this question."
+  },
+  {
+   "card": "SECTION",
+   "field": "notes",
+   "find": "Card K5-01a states the rule.",
+   "replace": "Card K5-01 (part a) states the rule.",
+   "severity": "style",
+   "source": "draft.json",
+   "reason": "There is no card K5-01a; the section's first card is K5-01."
+  }
+ ],
+ "ok_cards": [
+  "K5-02a: facts verified, one front-cue style fix only",
+  "K5-03b: parts a-d verified against EXTRIP with no change"
+ ],
+ "notes": "VERIFIED AS WRITTEN: vancomycin load 25-30 mg/kg not reduced; amikacin 25-30 mg/kg once daily, peak 8-10 x MIC, Vd up 25-50% (TS262546, TS425907); augmented renal clearance 130 mL/min/1.73 m2 or more; extended 3-4 h infusion; protein binding over 80% limits removal (TS262552 explanation); Vd under about 1 L/kg is a fair teaching figure. Eight no-adjustment antimicrobials are correct and include the real item (moxifloxacin, 2024-M4-Q3; the only real-NEET claim made, and it is in real_neet.json). IV voriconazole cyclodextrin at clearance under 50 is correct. Enoxaparin 1 mg/kg once daily at 15-30 and avoid under 15 (ESC), peak anti-Xa at 4 h; metformin contraindicated under eGFR 30; tirofiban halved under 30 and eptifibatide under 50 match the ESC table and Vincent (US tirofiban label halves at 60 or below, as the writer notes; ESC also says avoid eptifibatide under 30, left off the card for length). EXTRIP: lithium over 4.0 with impaired kidneys, over 5.0, or reduced consciousness/seizures/dysrhythmia; salicylate over 7.2 mmol/L (100 mg/dL), over 6.5 (90 mg/dL) with impaired kidneys, altered mental state, new hypoxia, pH 7.20 or below; metformin lactate over 20, pH 7.0 or below, failure of standard care, with shock/kidney/liver/coma lowering the threshold; intermittent haemodialysis preferred, CRRT if unavailable; atenolol and sotalol dialysable, propranolol not. All correct. KEYS: TS270372 key A (reduce vancomycin loading dose) is wrong; writer's overrule to D is right (C is also defensible, which the cut line handles). TS384982 key A is mislabelled; B, C and D are the false statements; writer right. DT1334731 linezolid kept as DocT's answer with current guidance (vancomycin or daptomycin) stated: right. TS454551: vancomycin alone is the only gentamicin-free valid option offered, so the key stands; AHA 2015 would also accept ceftriaxone alone for a ceftriaxone-susceptible isolate and keeps vancomycin for beta-lactam intolerance, not on the card and not needed for the MCQ. TRAPS: all five 'from' lines match source, cohort and your_result (TS262546 cohort 14; TS454551 GT7 HT wg pick C; LB603415 Mock 3 Naven wg pick A, HT wg, cohort 24; TS461063 GT7 Naven wg pick C; TS340651 cohort 50; TS340640 cohort 46). One invented distractor in the K5-03b trap text is fixed. COUNTS: count equals lettered parts on all five cards (7, 6, 7, 6, 5); list counts (8), (4), (8), (4) match the bullets. Anchors are single logic sentences; no mnemonics, no arrows. Fronts 215-332 characters (K5-02a becomes about 343 after its fix). Backs: K5-01 about 1,340 and rises to about 1,430 after the Vd sentence (accepted, the sentence decides TS262552); K5-02b about 1,500 as plain text, trimmed by about 95 net; K5-03a about 1,330 rising to about 1,420. If a further trim is wanted on K5-03a, drop 'Haemofiltration and peritoneal dialysis are too slow.' only if DT1335425 is not a concern (it asks haemodialysis against haemofiltration, so I kept it). COVERAGE: all 41 questions mapped; facts_line '12 questions lost or guessed' is correct by your_result. Spot-checked 26: TS317838, TS262546, TS262547, TS262552 (failed before fix, decided after), TS425907, TS298359, TS270372, DT1334731, TS270432, TS384982, TS454551, TS340734, TS270373, TS424521, TS300937, TS461063, TS436607, TS262471, TS436224, TS340651, LB603419, TS461050, TS436234, TS347097, DT1335425, DT1335429. All decided by the mapped card. MINOR, NOT FIXED: section.why_here says the lithium questions were 'right only by guessing'; HT guessed one of them wrong (LB603483), and HT's endocarditis loss is not listed. Old cards (RENAL02/RENAL04) were not consulted; checks are against the DocT explanations and guidance from knowledge, no web lookup was run."
+}

@@ -1,0 +1,904 @@
+[
+ {
+  "id": "TS340604",
+  "cluster": "K1-01",
+  "source": [
+   "NEET-SS Critical Care Group GT 8"
+  ],
+  "concept": "KDIGO: creatinine rise 0.3 in 48 h",
+  "shape": "diagnose",
+  "stem": "A 62-year-old man with septic shock is admitted to the ICU. His baseline serum creatinine was 0.8 mg/dL, which has risen to 1.2 mg/dL within 36 hours. His urine output in the last 12 hours has been 0.7 mL/kg/hr, and no diuretics were administered. Based on KDIGO criteria, does he meet the definition of acute kidney injury (AKI)?",
+  "options": [
+   "A) Increase creatinine ≥0.3 mg/dL within 48 hours",
+   "B) Urine <0.5 mL/kg/hr 6h",
+   "C) Creatinine ≥1.5× baseline week",
+   "D) GFR decrease by 30%"
+  ],
+  "key": "A",
+  "cohort_pct": 79,
+  "explanation": "The KDIGO (Kidney Disease: Improving Global Outcomes) criteria define AKI as any one of the following:\nIncrease in serum creatinine ≥0.3 mg/dL within 48 hours, OR\nIncrease to ≥1.5× baseline within the prior 7 days, OR\nUrine output <0.5 mL/kg/hr for ≥6 hours.\nIn this case, the patient's creatinine has risen by 4 mg/dL (from 0.8 → 1.2) within 36 hours, which meets the first criterion for AKI.\nHis urine output (0.7 mL/kg/hr) does not meet the oliguria threshold.\n\nExplanation of other options:\n\nUrine <0.5 mL/kg/hr 6h (Option B): Needs Urine <0.5 mL/kg/hr 6h, not present.\n\nCreatinine ≥1.5× baseline week (Option C): (1.5× baseline) is borderline but not required if the ≥0.3 mg/dL rule applies.\n\nGFR decrease by 30% (Option D): Is vague and not a KDIGO definition\n\nKey takeaways:\n\nA rise of ≥0.3 mg/dL in 48 hours is an early and sensitive marker of AKI.",
+  "your_result": []
+ },
+ {
+  "id": "DT1335150",
+  "cluster": "K1-01",
+  "source": [
+   "Renal & Urology Critical Care"
+  ],
+  "concept": "KDIGO: creatinine rise 0.3 in 48 h",
+  "shape": "diagnose",
+  "stem": "A 62-year-old man with septic shock is admitted to the ICU. His baseline serum creatinine was 0.8 mg/dL, but within 36 hours it has increased to 1.2 mg/dL. Urine output over the last 12 hours has been 0.7 mL/kg/hr, and no diuretics were given. The team wants to know if he already fulfills the KDIGO definition of acute kidney injury.",
+  "options": [
+   "A) Increase creatinine ≥0.3 mg/dL within 48 hours",
+   "B) Urine <0.5 mL/kg/hr 6h",
+   "C) Creatinine ≥1.5× baseline week",
+   "D) GFR decrease by 30%"
+  ],
+  "key": "A",
+  "cohort_pct": 72,
+  "explanation": "KDIGO defines acute kidney injury (AKI) as any of the following:\nIncrease in serum creatinine by ≥0.3 mg/dL within 48 hours\nIncrease in serum creatinine to ≥1.5 times baseline within 7 days\nUrine output <0.5 mL/kg/hr for ≥6 hours\nIn this patient, creatinine rose from 0.8 to 1.2 mg/dL within 36 hours (increase of 0.4 mg/dL).\nThis directly meets the ≥0.3 mg/dL in 48 hours criterion, so AKI is already diagnosed.\n\nExplanation of other options:\n\nB) Urine <0.5 mL/kg/hr for 6h (Option B): Not fulfilled. The patient has 0.7 mL/kg/hr urine output, which is above the threshold.\n\nC) Creatinine ≥1.5× baseline within 1 week (Option C): The baseline 0.8 × 1.5 = 1.2. This is just at the threshold, but the rise of ≥0.3 mg/dL within 48 hours already fulfills AKI criteria, so option A is more accurate in this time frame.\n\nD) GFR decrease by 30% (Option D): Not part of KDIGO criteria. KDIGO uses creatinine and urine output, not estimated GFR changes, for diagnosis.\n\nKey Takeaways:\n\nKDIGO AKI criteria: creatinine rise ≥0.3 mg/dL in 48h, ≥1.5× baseline in 7 days, or urine <0.5 mL/kg/hr for ≥6h.\nEven a small creatinine rise can indicate early AKI.\nGFR-based definitions are not used in KDIGO.",
+  "your_result": []
+ },
+ {
+  "id": "TS454488",
+  "cluster": "K1-01",
+  "source": [
+   "All India Mock 2 (2025) - Critical Care Group",
+   "NEET-SS Critical Care Group Grand Test 1",
+   "NEET-SS Critical Care Group Grand Test 5",
+   "NEET-SS Critical Care Group Grand Test 6",
+   "NEET-SS Critical Care Group Grand Test 7",
+   "NEET-SS Critical Care Group Grand Test 8"
+  ],
+  "concept": "RIFLE: anuria 12 h or creatinine x3 is Failure",
+  "shape": "diagnose",
+  "stem": "A postoperative patient develops anuria for 13 hours and creatinine rises to 4.2 mg/dL. Which RIFLE category applies?",
+  "options": [
+   "A) Risk",
+   "B) Failure",
+   "C) Injury",
+   "D) End stage"
+  ],
+  "key": "B",
+  "cohort_pct": 0,
+  "explanation": "Failure is defined by creatinine >4 mg/dL or anuria ≥12 hours, both of which this patient meets.\n\nRIFLE Criteria of AKI:\n\nExplanation of other options:\n\nOption A- Insufficient rise in creatinine and UO criteria not met.\n\nOption C- Requires only 2× creatinine or GFR decline >50%.\n\nOption D- Requires kidney dysfunction >3 months.\n\nKey takeaways:\n\nRIFLE “Failure” is triggered by severe creatinine elevation or sustained anuria, even over short time periods.\n\nReference: Irwin and Rippe’s Intensive Care Medicine, 9th Edition, Page no. 7085.",
+  "your_result": [
+   {
+    "paper": "DocT GT7",
+    "naven": "r",
+    "naven_pick": null,
+    "ht": "r",
+    "ht_pick": null,
+    "cohort": null
+   },
+   {
+    "paper": "DocT GT8",
+    "naven": "r",
+    "naven_pick": null,
+    "ht": "r",
+    "ht_pick": null,
+    "cohort": null
+   }
+  ]
+ },
+ {
+  "id": "TS322254",
+  "cluster": "K1-01",
+  "source": [
+   "NEET-SS Critical Care GT 6"
+  ],
+  "concept": "KDIGO: creatinine rise 0.3 in 48 h",
+  "shape": "except",
+  "stem": "All are true about AKI definition, except:",
+  "options": [
+   "A) Increase in S Cr by ≥ 0.3 mg/dl (≥ 26.5 µmol/l) within 48 hours",
+   "B) Increase in S Cr by ≥ 0.5mg/dl (≥ 26.5 µmol/l) within 48 hours",
+   "C) Increase in S Cr to ≥ 1.5 times baseline, which is known or presumed to have occurred within the prior 7 days",
+   "D) Urine volume ≤0.5 ml/kg/h for 6 hours"
+  ],
+  "key": "B",
+  "cohort_pct": 88,
+  "explanation": "The KDIGO 2012 definition unified previous criteria (RIFLE and AKIN) into a single system for diagnosing and staging Acute Kidney Injury (AKI).\n\nAKI is defined by any one of the following:\n\nIncrease in SCr by ≥ 0.3 mg/dL (26.5 µmol/L)within 48 hours, or\nIncrease in SCr to ≥ 1.5 times baseline, known or presumed to have occurred within the previous 7 days, or\nUrine volume < 0.5 mL/kg/hour for ≥ 6 hours.\n\nThus, an increase of ≥ 0.5 mg/dL (Option B) is incorrect, as the correct threshold is ≥ 0.3 mg/dL.\n\nKDIGO AKI Staging Criteria:\n\n(In patients <18 years, eGFR < 35 mL/min/1.73 m² also defines stage 3.)",
+  "your_result": []
+ },
+ {
+  "id": "TS322342",
+  "cluster": "K1-01",
+  "source": [
+   "NEET-SS Critical Care GT 6"
+  ],
+  "concept": "AKI hallmark: raised BUN",
+  "shape": "fact",
+  "stem": "Which of the following is the hallmark of AKI?",
+  "options": [
+   "A) Elevated BUN concentration",
+   "B) Elevated creatinine concentration",
+   "C) Oliguria",
+   "D) Impaired salt and water excretion"
+  ],
+  "key": "A",
+  "cohort_pct": 24,
+  "explanation": "Build-up of nitrogenous waste products, manifested as an elevated BUN concentration, is a hallmark of AKI.",
+  "your_result": []
+ },
+ {
+  "id": "TS298325",
+  "cluster": "K1-01",
+  "source": [
+   "Critical Care Group Grand Test - 1"
+  ],
+  "concept": "KDIGO stage 3: creatinine triple",
+  "shape": "numbers",
+  "stem": "A patient's serum creatinine triples from baseline and urine output is 0.4 mL/kg/h for 14 h. What AKI stage is this?",
+  "options": [
+   "A) Stage 1",
+   "B) Stage 2",
+   "C) Not AKI",
+   "D) Stage 3"
+  ],
+  "key": "D",
+  "cohort_pct": 70,
+  "explanation": "Tripling serum creatinine meets the KDIGO Stage 3 AKI criteria regardless of urine output.\n\nExplanation of other options:\n\nStage 1 (Option A) is SCr 1.5-1.9× baseline or +0.3 mg/dL.\n\nStage 2 (Option B) is 2-2.9× baseline or low urine output ≥12 h without meeting stage 3 criteria.\n\nStage 3 (Option D): This clearly fulfills AKI criteria.\n\nKey takeaways:\n\nKDIGO Stage 3 AKI includes SCr ≥3× baseline or ≥4 mg/dL or need for RRT.",
+  "your_result": []
+ },
+ {
+  "id": "TS334119",
+  "cluster": "K1-01",
+  "source": [
+   "NEET-SS Critical Care Group GT 7"
+  ],
+  "concept": "AKI risk factors",
+  "shape": "except",
+  "stem": "All of the following are risk factors for acute kidney disease (AKI) except:",
+  "options": [
+   "A) Age",
+   "B) Chronic kidney disease",
+   "C) Congestive heart failure",
+   "D) Thyroid disorders"
+  ],
+  "key": "D",
+  "cohort_pct": 58,
+  "explanation": "Acute Kidney Injury (AKI) is usually a secondary complication in critically ill or postoperative patients and results from multifactorial insults like sepsis, ischemia, or nephrotoxins.\n\nCommon Risk Factors for AKI:\n\nThyroid disorders are not direct risk factors for AKI.\nWhile severe hypothyroidism may slightly reduce renal perfusion and GFR, it does not predispose to true acute kidney injury in the same way as sepsis, CKD, or cardiac dysfunction.",
+  "your_result": []
+ },
+ {
+  "id": "TS445816",
+  "cluster": "K1-01",
+  "source": [
+   "NEET-SS Critical Care Group Grand Test (PYQ- Based)"
+  ],
+  "concept": "KDIGO: creatinine rise 0.3 in 48 h",
+  "shape": "numbers",
+  "stem": "According to standard AKI definitions, what minimum rise in serum creatinine within 48 hours is required to diagnose Acute Kidney Injury (AKI)?",
+  "options": [
+   "A) 0.3 mg/dL",
+   "B) 0.5 mg/dL",
+   "C) 1.0 mg/dL",
+   "D) 1.5 mg/dL"
+  ],
+  "key": "A",
+  "cohort_pct": 0,
+  "explanation": "Expalanation:\n\nAcute kidney injury (AKI) is defined by the impairment of kidney filtration and excretory function over days to weeks , resulting in the retention of nitrogenous and other waste products normally cleared by the kidneys.\n\nThe generally accepted KDIGO definition of AKI is an increase in serum creatinine (SCr) of ≥0.3 mg/dL within 48 hours or an increase in SCr ≥1.5 times from baseline over 7 days or urine output <0.5 mL/kg per h for >6 h.\n\nCauses of AKI:",
+  "your_result": []
+ },
+ {
+  "id": "TS310976",
+  "cluster": "K1-01",
+  "source": [
+   "NEET-SS Critical Care GT 4"
+  ],
+  "concept": "KDIGO stage 3: creatinine triple",
+  "shape": "numbers",
+  "stem": "A patient's serum creatinine level triples from baseline, and urine output remains at 0.4 mL/kg/h for 14 hours. What AKI stage is this?",
+  "options": [
+   "A) Stage 1",
+   "B) Stage 2",
+   "C) Not AKI",
+   "D) Stage 3"
+  ],
+  "key": "D",
+  "cohort_pct": 67,
+  "explanation": "Serum creatinine ≥3× baseline or ≥4 mg/dL, or need for RRT, corresponds to KDIGO AKI Stage 3\n\nKey Takeaway:",
+  "your_result": []
+ },
+ {
+  "id": "TS340620",
+  "cluster": "K1-02",
+  "source": [
+   "Critical Care Group Grand Test - 1",
+   "NEET-SS Critical Care GT 3",
+   "NEET-SS Critical Care GT 4",
+   "NEET-SS Critical Care Group GT 8",
+   "NEET-SS Critical Care Group Grand Test 1",
+   "NEET-SS Critical Care Group Grand Test 3"
+  ],
+  "concept": "Early AKI biomarkers before creatinine rise",
+  "shape": "fact",
+  "stem": "A critically ill ICU patient is at risk for AKI. Which biomarker would most likely predict AKI before a rise in serum creatinine?",
+  "options": [
+   "A) APACHE III score only",
+   "B) Urinary IL-18",
+   "C) Serum IL-6",
+   "D) KIM-1 at normal levels"
+  ],
+  "key": "B",
+  "cohort_pct": 56,
+  "explanation": "of answer:\n\nUrinary Interleukin-18 (IL-18) is one of the most sensitive early biomarkers of AKI.\nIt is produced by proximal tubular epithelial cells in response to ischemic or nephrotoxic injury, and:\nRises 24-48 hours before serum creatinine\nCorrelates with AKI severity and mortality risk.\nBecause serum creatinine rises late (after significant GFR loss), urinary IL-18 provides an early warning in ICU and post-cardiac surgery patients.\n\nExplanation of other answers:\n\nAPACHE III score only (Option A): APACHE III is a severity score, not a direct biomarker.\n\nSerum IL-6 (Option C): IL-6 is more useful as a prognostic marker for mortality, not for early AKI detection.\n\nKIM-1 at normal levels (Option D): KIM-1 is not predictive at normal levels; it only rises after injury is more established.\n\nKey takeaways:\n\nUrinary IL-18 is a validated early predictor of AKI that rises before creatinine in critically ill patients.",
+  "your_result": [
+   {
+    "paper": "DocT GT9",
+    "naven": null,
+    "naven_pick": null,
+    "ht": "rg",
+    "ht_pick": null,
+    "cohort": 0
+   }
+  ]
+ },
+ {
+  "id": "DT1335151",
+  "cluster": "K1-02",
+  "source": [
+   "NEET-SS Critical Care Group Grand Test 1",
+   "Renal & Urology Critical Care"
+  ],
+  "concept": "Creatinine unreliable with muscle loss",
+  "shape": "fact",
+  "stem": "A 70-year-old ICU patient with sepsis and multi-organ failure has lost 8 kg of muscle mass over 2 weeks. His serum creatinine remains stable at 0.9 mg/dL, though the team suspects significant renal dysfunction given his oliguria and rising urea. They consider alternative biomarkers not influenced by muscle mass to assess kidney function more accurately.",
+  "options": [
+   "A) Serum creatinine concentration",
+   "B) Serum cystatin C level",
+   "C) Creatinine-based GFR equations",
+   "D) Urine output measurement"
+  ],
+  "key": "B",
+  "cohort_pct": 86,
+  "explanation": "Cystatin C is a low molecular weight protein produced at a constant rate by all nucleated cells.\nIt is freely filtered at the glomerulus and neither secreted nor significantly reabsorbed.\nUnlike creatinine, it is not influenced by muscle mass, diet, or exercise, making it a more reliable marker of kidney function in critically ill patients with muscle wasting.\nIn this patient with severe catabolism and stable serum creatinine despite oliguria and rising urea, cystatin C is the preferred marker to assess renal function.\n\nExplanation of other options:\n\nA) Serum creatinine concentration (Option A): Depends heavily on muscle mass and dietary intake. With severe muscle wasting, creatinine may remain normal even in renal dysfunction, underestimating the degree of injury.\n\nC) Creatinine-based GFR equations (Option C): MDRD and CKD-EPI formulas are also creatinine dependent, so they share the same limitations in muscle-wasted ICU patients.\n\nD) Urine output measurement (Option D): Important for AKI diagnosis in KDIGO, but it reflects short-term renal function and fluid balance, not long-term filtration capacity. It cannot be used alone for accurate GFR estimation.\n\nKey Takeaways:\n\nCreatinine is unreliable in patients with low muscle mass (critical illness, cachexia, elderly).\nCystatin C provides a more accurate reflection of GFR in such patients.\nUrine output is useful for AKI staging but not for quantifying filtration.",
+  "your_result": []
+ },
+ {
+  "id": "DT1335154",
+  "cluster": "K1-02",
+  "source": [
+   "NEET-SS Critical Care GT 2",
+   "NEET-SS Critical Care GT 5",
+   "NEET-SS Critical Care Group Grand Test 1",
+   "Renal & Urology Critical Care"
+  ],
+  "concept": "IL-6 as AKI biomarker",
+  "shape": "fact",
+  "stem": "A 65-year-old ICU patient with septic shock develops rising creatinine. Serum IL-6 is markedly elevated at baseline. Which statement best describes the significance of this finding?",
+  "options": [
+   "A) IL-6 independently predicts AKI and mortality",
+   "B) IL-18 is superior for early AKI prediction",
+   "C) KIM-1 is the most validated ICU biomarker",
+   "D) IL-6 only rises after creatinine increases"
+  ],
+  "key": "A",
+  "cohort_pct": 55,
+  "explanation": "IL-6 is a key proinflammatory cytokine released early in sepsis and systemic inflammation.\nIn critically ill patients, elevated IL-6 levels are strongly associated with the development of AKI and are an independent predictor of mortality, even after adjusting for severity indices such as APACHE III.\nIts early rise makes it clinically useful for identifying patients at risk of AKI before creatinine changes become apparent.\n\nExplanation of other options:\n\nB) IL-18 is superior for early AKI prediction (Option B): Urinary IL-18 can be an early marker of AKI, particularly in ischemic injury, but studies show its predictive value is less consistent across ICU populations and it does not outperform IL-6 in mortality prediction.\n\nC) KIM-1 is the most validated ICU biomarker (Option C): Kidney Injury Molecule-1 (KIM-1) is a marker of proximal tubular injury but generally rises after AKI onset. It is valuable for diagnosis but is not established as an independent early prognostic marker like IL-6.\n\nD) IL-6 only rises after creatinine increases (Option D): IL-6 elevation occurs early during systemic inflammation, well before creatinine rises, which makes it a useful early biomarker.\n\nKey Takeaways:\n\nIL-6 rises early in sepsis and is a strong predictor of AKI and mortality.\nIL-18 and KIM-1 are useful but less robust for independent outcome prediction.\nCreatinine is a late marker; cytokines like IL-6 allow earlier risk stratification.",
+  "your_result": []
+ },
+ {
+  "id": "DT1335156",
+  "cluster": "K1-02",
+  "source": [
+   "Renal & Urology Critical Care"
+  ],
+  "concept": "NGAL: early AKI biomarker interpretation",
+  "shape": "fact",
+  "stem": "65-year-old ICU patient develops early AKI. Plasma NGAL is measured at 200 ng/mL. Which interpretation is most accurate?",
+  "options": [
+   "A) Predicts rapid recovery of renal function",
+   "B) Indicates early and persistent AKI likelihood",
+   "C) Unrelated to renal outcomes in critical illness",
+   "D) Marker exclusive to chronic kidney disease"
+  ],
+  "key": "B",
+  "cohort_pct": 81,
+  "explanation": "Neutrophil gelatinase-associated lipocalin (NGAL) is one of the most sensitive and specific early biomarkers of tubular injury.\nPlasma NGAL levels >150 ng/mL predict early AKI onset and the likelihood that AKI will persist for ≥48 hours.\nHigher levels (>300 ng/mL) correlate with severe AKI requiring renal replacement therapy (RRT).\nIn this patient with NGAL of 200 ng/mL, the finding strongly suggests early and likely persistent AKI.\n\nExplanation of other options\n\nA) Predicts rapid recovery of renal function: NGAL rise indicates risk of worsening/persistent injury, not rapid recovery.\n\nC) Unrelated to renal outcomes in critical illness: Incorrect; NGAL is a validated biomarker with strong diagnostic and prognostic accuracy in AKI.\n\nD) Marker exclusive to chronic kidney disease: NGAL is primarily an acute tubular injury marker; while it may be elevated in CKD, it is not exclusive to chronic disease.\n\nKey Takeaways:\n\nPlasma NGAL rises early in AKI, before creatinine.\nLevels >150 ng/mL predict early/persistent AKI; >300 ng/mL predict RRT requirement.\nNGAL is useful for risk stratification in critically ill patients with suspected AKI.",
+  "your_result": []
+ },
+ {
+  "id": "TS317964",
+  "cluster": "K1-02",
+  "source": [
+   "Critical Care Group Grand Test - 1",
+   "NEET-SS Critical Care GT 5"
+  ],
+  "concept": "Cystatin C in eGFR equation lowers estimate",
+  "shape": "fact",
+  "stem": "A 60-year-old woman with CKD has a serum creatinine of 1.1 mg/dL and a serum cystatin C of 1.2 mg/L. According to the CKD-EPI 2021 eGFRcr-cys equation, which factor lowers her eGFR estimate compared to using creatinine alone?",
+  "options": [
+   "A) Female sex adjustment only",
+   "B) Addition of cystatin C term",
+   "C) Use of max(Scr/k, 1) only",
+   "D) Age is not included"
+  ],
+  "key": "B",
+  "cohort_pct": 89,
+  "explanation": "The CKD-EPI 2021 eGFRcr-cys equation combines serum creatinine and cystatin C for a more accurate GFR estimate.\nElevated cystatin C relative to creatinine often lowers the calculated eGFR compared to the creatinine-only equation.\n\nExplanation of other options:\n\nA. Female sex adjustment only:\n\nBoth creatinine-only and creatinine+cystatin C equations account for sex.\n\nC. Use of max(Scr/k, 1) only:\n\nThis normalization is applied in both equations; it does not independently reduce eGFR.\n\nD. Age is not included:\n\nAge is included in all CKD-EPI equations; omitting it does not explain the lower eGFR.\n\nKey Takeaways:\n\nAdding cystatin C improves GFR accuracy and may lower eGFR if cystatin C is disproportionately high.\nCombined eGFR (creatinine + cystatin C) is preferred when precise kidney function assessment is needed.",
+  "your_result": []
+ },
+ {
+  "id": "TS304988",
+  "cluster": "K1-02",
+  "source": [
+   "NEET-SS Critical Care GT 3",
+   "NEET-SS Critical Care GT 4"
+  ],
+  "concept": "Plasma NGAL >150: early persistent AKI",
+  "shape": "numbers",
+  "stem": "A 65-year-old ICU patient develops early AKI. Plasma NGAL is measured at 200 ng/mL. Which interpretation is most accurate?",
+  "options": [
+   "A) Predicts rapid recovery of renal function",
+   "B) Indicates early and persistent AKI likelihood",
+   "C) Unrelated to renal outcomes in critical illness",
+   "D) Marker exclusive to chronic kidney disease"
+  ],
+  "key": "B",
+  "cohort_pct": 100,
+  "explanation": "Plasma NGAL >150 ng/mL predicts both early AKI onset and persistence ≥48h; >300 ng/mL correlates with RRT.\n\nExplanation of other options:\n\nPredicts rapid recovery of renal function (Option A): NGAL rise predicts severity, not recovery.\n\nUnrelated to renal outcomes in critical illness (Option C): NGAL has strong diagnostic accuracy in AKI.\n\nMarker exclusive to chronic kidney disease (Option D): It reflects acute tubular injury, not chronic disease only.\n\nKey takeaways:\n\nPlasma NGAL is a sensitive, early predictor of AKI severity and persistence.",
+  "your_result": []
+ },
+ {
+  "id": "TS300963",
+  "cluster": "K1-02",
+  "source": [
+   "NEET-SS Critical Care GT 2"
+  ],
+  "concept": "Urinary NGAL: early tubular injury marker",
+  "shape": "fact",
+  "stem": "A 58-year-old man develops oliguria in the ICU. His serum creatinine is normal, but urinary NGAL is elevated. Which statement best explains this finding?",
+  "options": [
+   "A) NGAL is a marker of tubular injury",
+   "B) Serum creatinine rises earlier than NGAL",
+   "C) Urine output is unaffected by diuretics",
+   "D) TIMP2*IGFBP7 measures nephron reserve capacity"
+  ],
+  "key": "A",
+  "cohort_pct": 93,
+  "explanation": "NGAL (neutrophil gelatinase-associated lipocalin) is a biochemical biomarker of renal tubular injury and rises before serum creatinine, making it an early detector of AKI.\n\nExplanation of other options:\n\nB. Serum creatinine rises earlier than NGAL → Opposite is true; NGAL rises before creatinine.\n\nC. Urine output is unaffected by diuretics → False, diuretics can mask AKI by increasing urine output.\n\nD. TIMP2*IGFBP7 measures nephron reserve capacity → No, it is a validated biomarker of AKI risk, not functional reserve.\n\nKey Takeaway: Creatinine remains the gold standard, but biomarkers like NGAL, KIM-1, and TIMP2*IGFBP7 allow earlier AKI detection and risk stratification in critically ill patients.",
+  "your_result": []
+ },
+ {
+  "id": "TS334147",
+  "cluster": "K1-02",
+  "source": [
+   "NEET-SS Critical Care Group GT 7"
+  ],
+  "concept": "Serum creatinine as AKI marker: limitations",
+  "shape": "except",
+  "stem": "Which of the following is false regarding serum creatinine as a marker of AKI?",
+  "options": [
+   "A) Creatinine production and its release into the circulation vary greatly with age, gender, muscle mass and diet.",
+   "B) Serum creatinine concentrations are specific for renal tubular injury.",
+   "C) Static measurement of the serum creatinine level does not reflect the real-time changes in the GFR.",
+   "D) Drug-induced reduction in tubular secretion of creatinine might result in underestimation of kidney function."
+  ],
+  "key": "B",
+  "cohort_pct": 86,
+  "explanation": "Serum creatinine is a widely used but imperfect marker of kidney function. It estimates glomerular filtration rate (GFR) but is not specific for tubular injury or for differentiating the cause of AKI.\n\nKey Limitations of Serum Creatinine:\n\nTherefore:\n\nSerum creatinine is a marker of glomerular filtration, not tubular injury.\nIt is useful but nonspecific and delayed in detecting early AKI.\n\nExplanation of other options:\n\nCreatinine production and its release into the circulation vary greatly with age, gender, muscle mass and diet (Option A): True. Creatinine is derived from muscle metabolism, so its baseline level depends on muscle mass, age, sex, and protein intake; hence, two people with the same GFR can have different serum creatinine values.\n\nStatic measurement of the serum creatinine level does not reflect real-time changes in the GFR (Option C): True. Serum creatinine rises hours to days after a fall in GFR, since it accumulates gradually; therefore, it lags behind acute changes in kidney function and is not a real-time indicator.\n\nDrug-induced reduction in tubular secretion of creatinine might result in underestimation of kidney function (Option D): True. Certain drugs like cimetidine and trimethoprim inhibit tubular secretion of creatinine, causing an artificial rise in serum creatinine even though the true GFR remains unchanged.",
+  "your_result": []
+ },
+ {
+  "id": "TS340649",
+  "cluster": "K1-03",
+  "source": [
+   "All India Mock 1 (2025) - Critical Care Group",
+   "NEET-SS Critical Care Group GT 8",
+   "NEET-SS Critical Care Group Grand Test 1",
+   "NEET-SS Critical Care Group Grand Test 3"
+  ],
+  "concept": "BUN and creatinine rise: prerenal azotemia",
+  "shape": "fact",
+  "stem": "A 54-year-old woman with acute pancreatitis has hemoconcentration, tachycardia, and collapsed neck veins. Which lab finding most strongly supports intravascular depletion?",
+  "options": [
+   "A) Elevated BUN and creatinine",
+   "B) Mild hyperbilirubinemia",
+   "C) Elevated serum amylase",
+   "D) Hypocalcemia from hypoalbuminemia"
+  ],
+  "key": "A",
+  "cohort_pct": 81,
+  "explanation": "BUN and creatinine rise in intravascular volume depletion due to prerenal azotemia (↓ renal perfusion).\nIn acute pancreatitis, this reflects significant hypovolemia from third-space fluid losses and capillary leak.\nPersistent rising BUN is also a poor prognostic marker, associated with increased mortality.\n\nExplanation of other options:\n\nMild hyperbilirubinemia (Option B): May occur due to oedema compressing the bile duct, but is non-specific for hypovolemia.\n\nElevated serum amylase (Option C): Diagnostic for pancreatitis, but not correlated with fluid status or disease severity.\n\nHypocalcemia from hypoalbuminemia (Option D): Can be seen in pancreatitis, but not a reliable indicator of volume depletion.\n\nKey takeaways:\n\nBUN and creatinine are reliable markers of fluid deficit.",
+  "your_result": []
+ },
+ {
+  "id": "TS384994",
+  "cluster": "K1-03",
+  "source": [
+   "NEET-SS Critical Care Group Grand Test 2"
+  ],
+  "concept": "FEUrea >50%: intrinsic AKI",
+  "shape": "fact",
+  "stem": "Which of the following urinary findings is most consistent with renal tubular injury (intrinsic acute kidney injury)?",
+  "options": [
+   "A) Spot urine sodium <20 mEq/L",
+   "B) Fractional excretion of sodium (FENa) <1%",
+   "C) Fractional excretion of urea (FEUrea) >50%",
+   "D) Urine osmolality >500 mOsm/kg"
+  ],
+  "key": "C",
+  "cohort_pct": 0,
+  "explanation": "Urinary indices are used to differentiate renal hypoperfusion (prerenal AKI) from intrinsic renal tubular injury (acute tubular necrosis).\n\nIn renal tubular injury, the tubular cells are unable to appropriately reabsorb sodium and urea. As a result:\n\nSpot urine sodium is typically >40 mEq/L\nFractional excretion of sodium (FENa) is elevated (>1–2%)\nFractional excretion of urea (FEUrea) is elevated (>50%)\nUrine osmolality is reduced (300–400 mOsm/kg)\nU/P osmolality ratio is low (1–1.3)\n\nTherefore, a FEUrea >50% is most consistent with intrinsic renal tubular injury.\n\nRelated important points and concepts (if needed and/or relevant):\n\nIn renal hypoperfusion (prerenal AKI):\nSpot urine sodium <20 mEq/L\nFENa <1%\nFEUrea <35%\nUrine osmolality >500 mOsm/kg\nU/P osmolality >1.5\nFEUrea is particularly useful in patients receiving diuretics, since diuretics increase sodium excretion and can falsely elevate FENa.\nIn prerenal states, tubular function is intact and the kidney conserves sodium and water.\nIn intrinsic renal injury, tubular dysfunction prevents effective reabsorption.\n\nKey Takeaways:\n\nLow urinary sodium and low FENa suggest renal hypoperfusion, whereas elevated FENa and FEUrea with low urine osmolality suggest intrinsic renal tubular injury.",
+  "your_result": []
+ },
+ {
+  "id": "DT1335153",
+  "cluster": "K1-03",
+  "source": [
+   "Renal & Urology Critical Care"
+  ],
+  "concept": "FENa unreliable after diuretics",
+  "shape": "fact",
+  "stem": "A 68-year-old woman with pneumonia receives IV furosemide for pulmonary edema. Urine sodium is 50 mEq/L and FENa is 2.2%. Despite these findings, the intensivist suspects hypoperfusion as the main cause of her worsening renal function. He decides to check another urinary index that is more reliable in patients receiving diuretics.",
+  "options": [
+   "A) Spot urine sodium concentration",
+   "B) Fractional excretion of sodium",
+   "C) Urine osmolality",
+   "D) Fractional excretion of urea"
+  ],
+  "key": "D",
+  "cohort_pct": 55,
+  "explanation": "In patients on loop diuretics, FENa and urine sodium become unreliable because diuretics increase sodium delivery to the distal nephron, falsely elevating sodium excretion.\nFractional excretion of urea (FEUrea) remains largely unaffected by diuretics, as urea reabsorption occurs mainly in the proximal tubule.\nFEUrea <35% suggests prerenal azotemia (hypoperfusion), while >50% suggests intrinsic renal injury (e.g., ATN).\nIn this patient with pulmonary edema on furosemide, FEUrea is the most reliable index for differentiating prerenal AKI from intrinsic AKI.\n\nExplanation of other options:\n\nA) Spot urine sodium concentration (Option A): Elevated by loop diuretics, thus falsely suggesting ATN even in prerenal states.\n\nB) Fractional excretion of sodium (Option B): Diuretics increase sodium excretion, making FENa unreliable in this context.\n\nC) Urine osmolality (Option C): Nonspecific, can be altered by diuretics, hydration status, and ADH, not reliable for differentiating prerenal AKI vs ATN.\n\nKey Takeaways:\n\nFEUrea is preferred over FENa in patients on diuretics to distinguish prerenal vs intrinsic AKI.\nCutoffs: FEUrea <35% = prerenal, >50% = ATN.\nAlways interpret indices in clinical context (e.g., sepsis, shock, diuretic use).",
+  "your_result": []
+ },
+ {
+  "id": "TS317872",
+  "cluster": "K1-03",
+  "source": [
+   "NEET-SS Critical Care GT 2",
+   "NEET-SS Critical Care GT 4",
+   "NEET-SS Critical Care GT 5"
+  ],
+  "concept": "Raised BUN with stable creatinine: GI bleed",
+  "shape": "mechanism",
+  "stem": "A 58-year-old ICU patient with cirrhosis and recent gastrointestinal bleeding develops rising serum urea nitrogen (SUN) while creatinine remains stable. Which factor best explains this disproportionate SUN elevation?",
+  "options": [
+   "A) Increased protein catabolism from GI bleeding",
+   "B) Stable renal function without protein input",
+   "C) Low protein intake with normal liver function",
+   "D) Direct nephrotoxicity of tetracyclines on GFR"
+  ],
+  "key": "A",
+  "cohort_pct": 100,
+  "explanation": "Gastrointestinal bleeding increases absorption of endogenous proteins, leading to enhanced hepatic urea production. This results in a disproportionate rise in SUN (BUN) even when GFR and creatinine remain stable.\n\nExplanation of other options:\n\nB. Stable renal function without protein input:\n\nWould not cause an increase in SUN.\n\nC. Low protein intake with normal liver function:\n\nSUN would decrease, not rise.\n\nD. Direct nephrotoxicity of tetracyclines on GFR:\n\nTetracyclines do not significantly alter GFR; any SUN change is due to protein catabolism, not renal injury.\n\nKey Takeaways:\n\nSUN/BUN is influenced by:\nProtein intake and catabolism\nGastrointestinal bleeding\nMedications (e.g., tetracyclines, corticosteroids)\nCreatinine is a more reliable marker of GFR than SUN.",
+  "your_result": []
+ },
+ {
+  "id": "TS270362",
+  "cluster": "K1-03",
+  "source": [
+   "NEET SS Critical Care Group Group GT 2(Open for All)"
+  ],
+  "concept": "Bilateral obstructive nephropathy pathophysiology",
+  "shape": "fact",
+  "stem": "Which of the following statements is MOST ACCURATE regarding the pathophysiology behind bilateral obstructive nephropathy?",
+  "options": [
+   "A) Glomerular filtration rate (GFR) is increased by increasing renal blood flow and decrease in tubular hydrostatic pressure.",
+   "B) Sodium excretion is partially stimulated after relief of obstruction due to upregulation of atrial natriuretic peptide.",
+   "C) Arterial blood gas will demonstrate a hypokalemic, metabolic alkalosis.",
+   "D) Renal ultrasound is NOT a useful screening tool for obstructive uropathy due to low specificity."
+  ],
+  "key": "B",
+  "cohort_pct": 69,
+  "explanation": "Often renal sodium excretion increases after relief of the obstruction.\n\nTwo mechanisms that could potentially contribute to this include the downregulation of the apical membrane transporters and an upregulation of atrial natriuretic peptide. In patients with obstructive uropathy, reduction in GFR occurs due to an increase in tubular hydrostatic pressure, which alters the balance between the glomerular capillaries and the renal tubules. The hyperkalemia and metabolic acidosis in these patients are most likely a reflection of a reduced GFR and renal function. Ultrasound is utilized as a good screening tool for patients with new-onset or unexplained AKI to rule out urinary tract obstruction as a potential etiology.\n\nReference:\n\nMontford J, Teitelbaum I, Liebman S. Urinary tract obstruction. In: Vincent JL, Abraham E, Moore FA, Kochanek PM, Fink MP, eds. Chapter 110: Textbook of Critical Care. 7th ed. 790-793.\nMourmouris P, Chiras T. Obstructive uropathy: from etiopathology to therapy. World J Nephrol Urol. 2014;3(1):1-6.",
+  "your_result": []
+ },
+ {
+  "id": "TS270363",
+  "cluster": "K1-03",
+  "source": [
+   "NEET SS Critical Care Group Group GT 2(Open for All)"
+  ],
+  "concept": "ATN: urinary indices and muddy brown casts",
+  "shape": "diagnose",
+  "stem": "A 65-year-old male admitted to the ICU with septic shock anddevelops nonoliguric AKI. Urinary microscopy reveals muddybrown, granular, and epithelial cell casts. Serum creatinine does notimprove with fluid resuscitation. Which of the following sets oflaboratory parameters is MOST consistent with a diagnosis of acutetubular necrosis?",
+  "options": [
+   "A) 1.2 500 30 15/1",
+   "B) 0.8 600 10 20/1",
+   "C) 0.9 300 15 20/1",
+   "D) 2.4 350 60 15/1"
+  ],
+  "key": "D",
+  "cohort_pct": 70,
+  "explanation": "There are three major diagnostic approaches that are used to distinguishprerenal disease from ATN:1. Urinalysis: Urinalysis with sediment examination is typically normalin prerenal disease. In patients with ATN, muddy brown, granular,and epithelial cell casts are seen. Although these findings are commonin ATN, they do not always indicate the presence of ATN, andconversely, their absence does not exclude ATN.2. Fractional excretion of sodium (FENa): Kidneys with intact tubularfunction tend to conserve the sodium resulting in a low urine sodiumconcentration (<20 mEq/L). This is seen with the prerenal etiologies.Tubular function is impaired in ATN leading to high urine sodiumconcentrations (>40-50 mEq/L) as a result of defective reabsorption.FENa is not affected by urine volume and is valuable in the evaluationof AKI. FENa is typically <1% in prerenal disease and greater than 2%in patients with ATN.3. Response to fluid resuscitation: Response to fluid repletion ishelpful to differentiate between prerenal from intrinsic renal disease.Return of the serum creatinine to previous baseline within 24 to72 hours with fluid resuscitation most likely indicates prerenaldisease, whereas persistence of AKI is most likely indicative of ATN.\n\nReference:\n\nMiller TR, Anderson RJ, Linas SL, et al. Urinary diagnostic indices inacute renal failure. Ann Intern Med. 1978;89(1):47. PMID:666184.\nEspinel CH, Gregory AW. Differential diagnosis of acute renal failure.Clin Nephrol. 1980;13(2):73. PMID:7363517.\nPerazella MA, Coca SG, Kanbay M, Brewster UC, Parikh CR. Diagnosticvalue of urine microscopy for differential diagnosis of acute kidneyinjury in hospitalized patients. Clin J Am Soc Nephrol. 2008;3(6):1615.Epub 2008 Sep 10. PMID:18784207.\nSteiner RW. Interpreting the fractional excretion of sodium. Am J Med.1984;77(4):699. PMID:6486145.",
+  "your_result": []
+ },
+ {
+  "id": "TS270378",
+  "cluster": "K1-03",
+  "source": [
+   "NEET SS Critical Care Group Group GT 2(Open for All)"
+  ],
+  "concept": "Renal Doppler in oliguric AKI",
+  "shape": "next-step",
+  "stem": "A 75-year-old male is in postoperative day 3 in the ICU status post liver resection. He was aggressively resuscitated with IV fluids in the perioperative period. Currently, he is mechanically ventilated and hemodynamically stable; however over the last 24 hours, his urine output has decreased significantly to 5 mL/h. What is the best test to assess his AKI?",
+  "options": [
+   "A) Serum urea/creatinine",
+   "B) Urine sodium",
+   "C) Renal ultrasound with Doppler",
+   "D) Abdominal CT scan"
+  ],
+  "key": "C",
+  "cohort_pct": 35,
+  "explanation": "Renal ultrasound with Doppler can easily detect obstruction and can be performed at the bedside. In addition, Doppler measurements allow for assessment of renal perfusion. The renal resistive index (RI) is defined as peak systolic velocity-end diastolic velocity/peak systolic velocity and is measured at the renal arcuate or interlobar arteries. It has a specificity and sensitivity of about 90% to discern between states of no AKI, kidney injury, and persistent AKI. It can also guide therapy to optimize renal perfusion. Normal RI is approximately 0.58 ± 0.10 and values >0.70 are considered to be abnormal and a high renal RI on ICU admission may be predictive for developing AKI. RI is unaffected by changes in sodium or creatinine in urine or serum after diuretics or hemodialysis. Serum urea and creatinine are late markers of renal failure and are not predictive of permanent renal failure. These laboratory parameters in conjunction with urine sodium might potentially help to predict whether the patient is in a prerenal or renal state, however this information is often unreliable in critically ill patients. Abdominal CT scan will show renal pathology, however this necessitates transport of the patient. Additionally, contrast is often required for best images and this might further decrease renal function.",
+  "your_result": []
+ },
+ {
+  "id": "TS304976",
+  "cluster": "K1-03",
+  "source": [
+   "Critical Care Group Grand Test - 1",
+   "NEET-SS Critical Care GT 3",
+   "NEET-SS Critical Care Group Grand Test 1"
+  ],
+  "concept": "Post-obstructive diuresis: tubular transporter downregulation",
+  "shape": "mechanism",
+  "stem": "A patient with bilateral ureteral obstruction develops hypovolemia and hypernatremia after relief. Which mechanism explains this?",
+  "options": [
+   "A) Upregulated aquaporins",
+   "B) Increased sodium reabsorption",
+   "C) Excessive aldosterone secretion",
+   "D) Downregulated sodium transporters"
+  ],
+  "key": "D",
+  "cohort_pct": 64,
+  "explanation": "After obstruction, multiple sodium transporters (e.g., Na+/H+ exchanger, NKCC2) are downregulated → reduced sodium reabsorption → salt wasting → hypovolemia → impaired concentrating ability → water loss → hypernatremia.\n\nExplanation of other answers:\n\nUpregulated aquaporins (Option A): Aquaporins are downregulated, not upregulated → worsens concentrating defect.\n\nIncreased sodium reabsorption (Option B): Sodium reabsorption decreases, not increases.\n\nExcessive aldosterone secretion (Option C): Aldosterone secretion may be low or normal, not excessive.\n\nKey takeaways:\n\nBilateral obstruction leads to transporter downregulation → sodium loss → impaired water conservation → nephrogenic DI, hypernatremia, and hypovolemia.",
+  "your_result": []
+ },
+ {
+  "id": "TS426661",
+  "cluster": "K1-03",
+  "source": [
+   "NEET-SS Critical Care GT 6",
+   "NEET-SS Critical Care Group Grand Test 4"
+  ],
+  "concept": "Prerenal AKI: causes",
+  "shape": "except",
+  "stem": "All of the following condition can cause pre-renal AKI except?",
+  "options": [
+   "A)\n\nACE inhibitor",
+   "B)\n\nLiver failure",
+   "C)\n\nCardicac failure",
+   "D)\n\nAcute glomerulonephritis"
+  ],
+  "key": "D",
+  "cohort_pct": 0,
+  "explanation": "Reference: Harrison's Principles of Internal Medicine 21st ed page no. 2297",
+  "your_result": []
+ },
+ {
+  "id": "TS300896",
+  "cluster": "K1-03",
+  "source": [
+   "All India Mock 1 (2025) - Critical Care Group",
+   "NEET-SS Critical Care GT 2"
+  ],
+  "concept": "FENa <1%: prerenal",
+  "shape": "diagnose",
+  "stem": "68-year-old man presents to the ICU with a 2-day history of profuse diarrhea and poor oral intake. He is hypotensive (BP 88/56 mmHg), tachycardic, and has dry mucous membranes. He is oliguric, with a urine output of <0.4 mL/kg/hr. Initial labs show a serum creatinine of 1.6 mg/dL (baseline 0.9), BUN 36 mg/dL, and a FENa of 0.6%.\nWhich of the following findings most strongly supports a prerenal cause of this patient's acute kidney injury?",
+  "options": [
+   "A) Urine sediment with granular casts",
+   "B) FENa >2%",
+   "C) History of diarrhea and hypotension",
+   "D) Bilateral hydronephrosis on renal ultrasound"
+  ],
+  "key": "C",
+  "cohort_pct": 88,
+  "explanation": "This patient's clinical presentation (volume loss, hypotension, dry mucosa) is classic for prerenal AKI, caused by reduced renal perfusion due to intravascular volume depletion.\nThe low FENa (<1%) further supports intact tubular function typical of a prerenal state.\n\nExplanation of other options:\n\nA. Urine sediment with granular casts: This finding is more typical of acute tubular necrosis (ATN), a form of intrinsic renal injury, not a prerenal etiology.\n\nB. FENa >2%: A FENa >2% suggests loss of tubular function, which is seen in intrinsic AKI like ATN. This contradicts the preserved tubular function seen in prerenal states.\n\nD. Bilateral hydronephrosis on ultrasound: This finding points to a postrenal (obstructive) cause of AKI, not a prerenal one.\n\nKey takeaways:\n\nPrerenal AKI often presents with a history of fluid loss (vomiting, diarrhea, bleeding) and clinical signs of hypovolemia.\nLow FENa (<1%) and bland urine sediment support the diagnosis.\nUrine sediment with casts or imaging showing obstruction rules out prerenal causes.",
+  "your_result": []
+ },
+ {
+  "id": "TS300916",
+  "cluster": "K1-03",
+  "source": [
+   "NEET-SS Critical Care GT 2"
+  ],
+  "concept": "Post-obstructive diuresis: tubular transporter downregulation",
+  "shape": "mechanism",
+  "stem": "A 64-year-old man develops brisk urine output after relief of bilateral ureteral obstruction. He becomes hypotensive and hypernatremic. Which mechanism best explains his condition?",
+  "options": [
+   "A) Down-regulation of sodium transporters post-obstruction",
+   "B) Increased aldosterone secretion with solute retention",
+   "C) Enhanced aquaporin expression in collecting ducts",
+   "D) Up-regulation of Na+/K+-ATPase in distal nephron"
+  ],
+  "key": "A",
+  "cohort_pct": 50,
+  "explanation": "Release of obstruction leads to reduced activity of sodium reabsorption transporters (Na+/H+ exchanger, NKCC2, thiazide-sensitive cotransporter), causing excessive natriuresis and diuresis, which can manifest as hypovolemia and hypernatremia.\n\nExplanation of other options:\n\nB. Increased aldosterone secretion with solute retention → Aldosterone deficiency, not excess, contributes to type 4 RTA and hyperkalemia; not the mechanism for postobstructive diuresis.\n\nC. Enhanced aquaporin expression in collecting ducts → Obstruction leads to down-regulation of aquaporins, impairing water reabsorption and worsening water loss.\n\nD. Up-regulation of Na+/K+-ATPase in distal nephron → The opposite occurs; impaired Na+/K+ ATPase activity reduces sodium reabsorption.\n\nKey Takeaway: Postobstructive diuresis results from impaired sodium and water reabsorption due to transporter and aquaporin down-regulation, predisposing to hypovolemia and hypernatremia.",
+  "your_result": []
+ },
+ {
+  "id": "DT1334813",
+  "cluster": "K1-03",
+  "source": [
+   "Shock"
+  ],
+  "concept": "Hydronephrosis on ultrasound: postrenal AKI",
+  "shape": "diagnose",
+  "stem": "A 55-year-old male with a history of chronic kidney disease is admitted to the ICU with reduced urine output. A renal ultrasound is shown below. What is the most likely cause of his acute kidney injury?",
+  "options": [
+   "A) Prerenal acute kidney injury",
+   "B) Postrenal acute kidney injury",
+   "C) Intrinsic acute kidney injury",
+   "D) Nephrotic syndrome"
+  ],
+  "key": "B",
+  "cohort_pct": 54,
+  "explanation": "Option B is correct because the ultrasound shows signs of hydronephrosis, indicating a blockage in the urinary tract, which leads to postrenal acute kidney injury.\n\nExplanation for other options:\n\nOption A is incorrect because prerenal AKI would show normal renal ultrasound findings unless there is a history of dehydration or fluid loss.\nOption C is incorrect because intrinsic AKI would show signs of renal parenchymal damage, not obstruction.\nOption D is incorrect because nephrotic syndrome would present with significant proteinuria and edema, not changes on ultrasound.\n\nKey Takeaway: Postrenal acute kidney injury is caused by obstruction of the urinary tract, which can be diagnosed with ultrasound showing hydronephrosis.",
+  "your_result": []
+ },
+ {
+  "id": "TS322224",
+  "cluster": "K1-03",
+  "source": [
+   "NEET-SS Critical Care GT 6"
+  ],
+  "concept": "FENa <1%: prerenal",
+  "shape": "except",
+  "stem": "Not true about prerenal azotemia:",
+  "options": [
+   "A) BUN/Creatinine ratio: >20",
+   "B) FeNa> 1 %",
+   "C) Urine osmolality >500mOsm/kg",
+   "D) Urine specific gravity >1.018"
+  ],
+  "key": "B",
+  "cohort_pct": 75,
+  "explanation": "",
+  "your_result": []
+ },
+ {
+  "id": "TS322331",
+  "cluster": "K1-03",
+  "source": [
+   "NEET-SS Critical Care GT 6"
+  ],
+  "concept": "Retroperitoneal fibrosis: best imaging",
+  "shape": "fact",
+  "stem": "A 49 years old female patient presents with dull abdominal pain and bilateral hydroureteronephrosis. Clinical suspicion is of retroperitoneal fibrosis. Which is the most sensitive imaging modality?",
+  "options": [
+   "A) IVP",
+   "B) MRI",
+   "C) CT scan",
+   "D) PET scan"
+  ],
+  "key": "D",
+  "cohort_pct": 53,
+  "explanation": "In the radiographic evaluation of RPF, MRI is useful as the fibrotic mass has characteristic T1- and T2-weighted characteristics.\nRPF is characterized as a diffusely low signal intensity on T1-weighted imaging, although the T2 signal may vary considerably, with high signal intensity consistent with active disease.\nWith treatment, T2 signal often diminishes and thus provides a measure of therapeutic efficacy.\nMoreover, gadolinium enhancement may also prove valuable in assessing the response to treatment because associated decreases in gadolinium contrast enhancement should also be expected after appropriate therapy\nSimilarly, contrast enhancement on CT can also be used to monitor therapy, as can positron emission tomography (PET).\nIn fact, PET appears to be the most sensitive imaging study for disease activity and may obviate the need for biopsy.\nIn addition, single-stop PET and contrast-enhanced CT has been used for ongoing assessment of patients with RPF",
+  "your_result": []
+ },
+ {
+  "id": "TS334069",
+  "cluster": "K1-03",
+  "source": [
+   "NEET-SS Critical Care Group GT 7"
+  ],
+  "concept": "Retroperitoneal fibrosis: site of onset",
+  "shape": "fact",
+  "stem": "Idiopathic Retroperitoneal fibrosis is characterized by chronic inflammation and fibrosis surrounding the abdominal aorta and iliac arteries. The process usually begins at:",
+  "options": [
+   "A) Bifurcation of the aorta",
+   "B) At the level of origin of renal arteries",
+   "C) At the aortic hiatus of the diaphgram",
+   "D) At the level of the inferior border of the pancreas"
+  ],
+  "key": "A",
+  "cohort_pct": 19,
+  "explanation": "Pathophysiology: Idiopathic retroperitoneal fibrosis (IRF) is a chronic inflammatory disorder that leads to dense fibrotic tissue formation in the retroperitoneum, typically around the abdominal aorta and iliac arteries.\nSite of origin: The fibrotic process usually begins at the level of the aortic bifurcation and spreads cephalad (upward) to involve the ureters, inferior vena cava, and occasionally the renal arteries.\nExtent: The fibrosis is generally confined to the central and paravertebral retroperitoneal spaces between the renal arteries and sacrum.\nClassification: Idiopathic RPF is considered part of the chronic periaortitis spectrum, which also includes:\nInflammatory abdominal aortic aneurysm\nPerianeurysmal retroperitoneal fibrosis",
+  "your_result": []
+ },
+ {
+  "id": "TS334123",
+  "cluster": "K1-03",
+  "source": [
+   "NEET-SS Critical Care Group GT 7"
+  ],
+  "concept": "Retroperitoneal fibrosis: best imaging",
+  "shape": "fact",
+  "stem": "A 49 year old female patient presents with dull abdominal pain and bilateral hydroureteronephrosis. Clinical suspicion is of retroperitoneal fibrosis. Which is the most sensitive imaging modality?",
+  "options": [
+   "A) IVP",
+   "B) MRI",
+   "C) CT scan",
+   "D) PET scan"
+  ],
+  "key": "D",
+  "cohort_pct": 13,
+  "explanation": "In the radiographic evaluation of RPF, MRI is useful as the fibrotic mass has characteristic T1- and T2-weighted characteristics.\nRPF is characterized as a diffusely low signal intensity on T1-weighted imaging, although the T2 signal may vary considerably, with high signal intensity consistent with active disease.\nWith treatment, T2 signal often diminishes and thus provides a measure of therapeutic efficacy.\nMoreover, gadolinium enhancement may also prove valuable in assessing the response to treatment because associated decreases in gadolinium contrast enhancement should also be expected after appropriate therapy\nSimilarly, contrast enhancement on CT can also be used to monitor therapy, as can positron emission tomography (PET).\nIn fact, PET appears to be the most sensitive imaging study for disease activity and may obviate the need for biopsy.\nIn addition, single-stop PET and contrast-enhanced CT has been used for ongoing assessment of patients with RPF",
+  "your_result": []
+ },
+ {
+  "id": "TS334148",
+  "cluster": "K1-03",
+  "source": [
+   "NEET-SS Critical Care Group GT 7"
+  ],
+  "concept": "Isomorphic haematuria: idiopathic hypercalciuria",
+  "shape": "fact",
+  "stem": "Which of the following is a common cause of isolated hematuria with isomorphic red cells in the urine?",
+  "options": [
+   "A) IgA nephropathy",
+   "B) Thin basement membrane disease",
+   "C) Idiopathic hypercalciuria",
+   "D) Alport's syndrome"
+  ],
+  "key": "C",
+  "cohort_pct": 4,
+  "explanation": "Microhematuria is defined as the presence of more than two red blood cells (RBCs) per high-power field in a spun urine sediment (3000 rpm for 5 minutes) or more than 10 × 106 RBCs/l.\nA glomerular origin especially should be considered if more than 5% of RBCs are acanthocytes or dysmorphic.\nIn Thin basement membrane disease and Alport's syndrome pathology is in glomerular basement membrane, so microscopic hematuria is dysmorphic in origin.\nSame as IgA nephropathy hematuria is glomerular in origin\nWhile idiopathic hypercalciuria there is increase calcium excretion and it is associated with increase chance of urolithiasis. here hematuria is isomorphic though exact pathogenesis of hematuria remain unexplained.",
+  "your_result": []
+ },
+ {
+  "id": "TS317828",
+  "cluster": "K1-04",
+  "source": [
+   "NEET-SS Critical Care GT 5"
+  ],
+  "concept": "Hyperchloraemic acidosis from saline: balanced crystalloid",
+  "shape": "next-step",
+  "stem": "A 65-year-old male in the ICU develops non-hemorrhagic hypovolemic shock from severe diarrhoea. He is resuscitated with 0.9% saline but develops hyperchloremic metabolic acidosis. Which of the following is the most appropriate next step in fluid management?",
+  "options": [
+   "A) Use buffered crystalloid instead",
+   "B) Switch to albumin infusion",
+   "C) Add sodium bicarbonate bolus",
+   "D) Begin vasopressor support immediately"
+  ],
+  "key": "A",
+  "cohort_pct": 100,
+  "explanation": "Normal saline (0.9%) contains high chloride levels and can cause hyperchloremic metabolic acidosis when used in large volumes.\nBuffered crystalloids like PlasmaLyte or lactated Ringer's are preferred alternatives as they maintain acid-base balance better.\n\nExplanation of other options:\n\nSwitch to albumin infusion (Option B): Albumin may be used in refractory cases but not first-line.\n\nAdd sodium bicarbonate bolus (Option C): Sodium bicarbonate is not routinely used unless there's severe acidosis impairing function.\n\nBegin vasopressor support immediately (Option D): Vasopressors are adjuncts after adequate fluid resuscitation fails to restore perfusion.\n\nKey takeaways:\n\nBuffered crystalloids are preferred over normal saline when large volumes are needed, due to lower risk of acidosis.",
+  "your_result": []
+ },
+ {
+  "id": "DT1334956",
+  "cluster": "K1-04",
+  "source": [
+   "Mechanical Ventilation"
+  ],
+  "concept": "PEEP oliguria: renal blood flow redistribution",
+  "shape": "mechanism",
+  "stem": "A patient on high PEEP develops oliguria despite restoration of cardiac output to baseline levels. Which of the following mechanisms most likely explains the persistent reduction in urine output?",
+  "options": [
+   "A) Increased renal cortical blood flow with reduced sodium reabsorption",
+   "B) Redistribution of renal blood flow toward juxtamedullary nephrons",
+   "C) Suppression of ADH release due to elevated intrathoracic pressure",
+   "D) Increased atrial natriuretic factor secretion from atrial stretch"
+  ],
+  "key": "B",
+  "cohort_pct": 33,
+  "explanation": "PPV can shift blood flow from the renal outer cortex to the inner cortex/juxtamedullary nephrons, which are more efficient at sodium and water reabsorption. This redistribution reduces urine output despite normalized cardiac output.\n\nExplanation of other options:\n\nIncreased renal cortical blood flow with reduced sodium reabsorption (Option A): The opposite occurs; cortical flow decreases, and sodium reabsorption increases.\n\nSuppression of ADH release due to elevated intrathoracic pressure (Option C): PPV stimulates ADH release, promoting water retention.\n\nIncreased atrial natriuretic factor secretion from atrial stretch (Option D): PPV reduces atrial stretch, lowering ANF levels and decreasing natriuresis.\n\nKey takeaways:\n\nRenal oliguria during PPV is multifactorial, but redistribution of blood flow to sodium-retaining juxtamedullary nephrons is a key contributor, along with hormonal effects (↑ADH, ↓ANF, ↑RAAS).",
+  "your_result": []
+ },
+ {
+  "id": "TS425866",
+  "cluster": "K1-04",
+  "source": [
+   "NEET-SS Critical Care Group Grand Test 4",
+   "NEET-SS Critical Care Group Grand Test 9"
+  ],
+  "concept": "MAP target 65 in septic shock, higher if hypoperfusion",
+  "shape": "fact",
+  "stem": "An 80-year-old male with a history of chronic hypertension is in septic shock. You have achieved a MAP of 65 mmHg. He remains oliguric. According to the guidelines, should you target a higher MAP?",
+  "options": [
+   "A) Yes, target a MAP of 80–85 mmHg in all patients with a history of chronic hypertension.",
+   "B) No, a MAP of 65 mmHg is the recommended target for all patients; higher targets only increase the risk of atrial fibrillation.",
+   "C) Target a higher MAP (>75 mmHg) only if there is evidence of ongoing organ hypoperfusion (e.g., worsening AKI) and monitor for adverse effects like arrhythmias.",
+   "D) Target a MAP of 55 mmHg to minimize the dose of vasopressors and protect the heart."
+  ],
+  "key": "C",
+  "cohort_pct": 0,
+  "explanation": "The recommended approach is to start at 65 mmHg. If the patient has markers of hypoperfusion (like oliguria), a clinician may trial a higher MAP. However, if the MAP is increased and the urine output does not improve, the MAP should be titrated back down to 65 mmHg to avoid unnecessary vasopressor toxicity.\n\nExplanation of other options:\n\nOption A: The SEPSISPAM trial showed that a higher MAP target (80–85 mmHg$) in hypertensive patients did reduce the need for renal replacement therapy but also significantly increased the risk of atrial fibrillation. Routine high-MAP targeting for all hypertensive patients is not recommended due to these cardiovascular side effects.\n\nOption B: While 65 mmHg is the standard starting point, the 2026 guidelines advocate for \"individualized MAP targets.\" A \"one size fits all\" approach of 65 mmHg may be insufficient for a patient whose baseline blood pressure was 160/100.\n\nOption D: A MAP of 55 mmHg (permissive hypotension) is being studied (e.g., in the 65 Trial for older patients), but it is not yet the standard recommendation for sepsis. It may be considered in very specific elderly cohorts to avoid vasopressors, but the general target remains 65 mmHg.\n\nKey takeaway: The initial MAP target is 65 mmHg; individualized higher targets may be trialed in patients with chronic hypertension or ongoing organ dysfunction, provided they are monitored for arrhythmias.\n\nReference: https://journals.lww.com/ccmjournal/fulltext/2026/04000/surviving_sepsis_campaign__international.5.aspx",
+  "your_result": [
+   {
+    "paper": "DocT GT9",
+    "naven": null,
+    "naven_pick": null,
+    "ht": "rg",
+    "ht_pick": null,
+    "cohort": 0
+   }
+  ]
+ },
+ {
+  "id": "TS300863",
+  "cluster": "K1-04",
+  "source": [
+   "All India Mock 1 (2025) - Critical Care Group",
+   "NEET-SS Critical Care GT 2"
+  ],
+  "concept": "Septic AKI: neutrophil activation and endothelial injury",
+  "shape": "mechanism",
+  "stem": "A 64-year-old man in septic shock develops worsening renal dysfunction despite adequate fluid resuscitation. Which of the following best explains his renal injury?",
+  "options": [
+   "A) Tubular ischemia from afferent vasoconstriction",
+   "B) Neutrophil activation and endothelial cell injury",
+   "C) Loss of atrial natriuretic peptide protection",
+   "D) Passive congestion from elevated venous pressure"
+  ],
+  "key": "B",
+  "cohort_pct": 50,
+  "explanation": "In septic shock, renal injury is multifactorial. Beyond ischemia, inflammatory mediator activation, neutrophil recruitment, endothelial dysfunction, and intrarenal shunting are major contributors to acute kidney injury.\n\nExplanation of other options:\n\nA. Tubular ischemia from afferent vasoconstriction: More characteristic of progressive cardiogenic/hypovolemic shock, not the primary driver in sepsis.\n\nC. Loss of atrial natriuretic peptide protection: ANP may preserve renal perfusion in cardiogenic shock, not central in sepsis-induced injury.\n\nD. Passive congestion from elevated venous pressure: Seen in right-sided heart failure or cardiogenic states, not the typical mechanism in sepsis.\n\nKey Takeaway:\n\nRenal failure in septic shock is not purely ischemic but largely mediated by inflammatory and endothelial injury, distinguishing it from cardiogenic or hypovolemic shock.",
+  "your_result": []
+ },
+ {
+  "id": "TS298327",
+  "cluster": "K1-04",
+  "source": [
+   "Critical Care Group Grand Test - 1"
+  ],
+  "concept": "Septic AKI: norepinephrine MAP 65",
+  "shape": "next-step",
+  "stem": "A 72-year-old male with a history of hypertension and coronary artery disease is admitted to the ICU with septic shock due to pneumonia. He received 3L of IV crystalloids but remains hypotensive with a MAP of 58 mmHg. Bedside echo shows preserved left ventricular function, and CVP is 11 mmHg. His urine output has been <0.3 mL/kg/hr for the last 6 hours. Serum creatinine has risen from 1.0 to 1.6 mg/dL in 24 hours.\n\nWhich of the following is the most appropriate next step in managing his oliguria?",
+  "options": [
+   "A) Administer low-dose dopamine to improve renal perfusion",
+   "B) Start norepinephrine to target MAP ≥65 mmHg",
+   "C) Initiate high-dose furosemide to convert oliguric to non-oliguric AKI",
+   "D) Start dobutamine to improve cardiac output"
+  ],
+  "key": "B",
+  "cohort_pct": 88,
+  "explanation": "The patient is in vasodilatory septic shock with persistent hypotension and oliguria despite fluid resuscitation.\nMaintaining adequate mean arterial pressure (MAP ≥65 mmHg) is critical to preserve renal perfusion in critically ill patients due to impaired autoregulation.\nNorepinephrine is the vasopressor of choice in sepsis to restore perfusion pressure and reduce AKI risk.\n\nExplanation of other options:\n\nAdminister low-dose dopamine to improve renal perfusion(Option A): Dopamine has not shown benefit in preventing or treating AKI. It may increase urine output without improving GFR, potentially masking ongoing renal damage and worsening mortality.\n\nInitiate high-dose furosemide to convert oliguric to non-oliguric AKI(Option C): There is no evidence that diuretics improve outcomes in AKI. High doses can cause ototoxicity and worsen renal perfusion in non-volume-overloaded patients. Diuretics should only be used in fluid-overloaded patients.\n\nStart dobutamine to improve cardiac output(Option D): This is not indicated as the patient has normal cardiac function on echo. Dobutamine is used when there's cardiorenal syndrome due to impaired cardiac output, not in isolated vasodilatory shock.\n\nKey takeaways:\n\nConsider RRT only after optimizing volume, pressure, and diuretic response, or if life-threatening complications arise.\nFurosemide stress test (FST) may predict progression of AKI but should only be used in euvolemic patients.\nDiuretics do not prevent or treat AKI unless there is volume overload.\nMAP ≥65 mmHg is critical for renal perfusion in septic shock; norepinephrine is the first-line vasopressor.",
+  "your_result": []
+ },
+ {
+  "id": "TS334122",
+  "cluster": "K1-04",
+  "source": [
+   "NEET-SS Critical Care Group GT 7"
+  ],
+  "concept": "Fluid responsiveness in AKI: PPV/SVV",
+  "shape": "fact",
+  "stem": "Which one of the following measures of intravascular volume is most appropriate for fluid responsiveness in AKI?",
+  "options": [
+   "A) Central venous pressure (CVP)",
+   "B) Pulmonary capillary wedge pressure (PCWP)",
+   "C) Pulse pressure variation (PPV) and stroke volume variation (SVV)",
+   "D) Inferior vena-caval diameter"
+  ],
+  "key": "C",
+  "cohort_pct": 94,
+  "explanation": "In acute kidney injury (AKI), maintaining adequate renal perfusion is crucial - but over-resuscitation can worsen outcomes.\n\nTherefore, dynamic measures that reflect real-time fluid responsiveness are preferred over static pressure-based measurements.\n\nComparison of Measures:\n\nWhy PPV and SVV are Preferred:\n\nPulse Pressure Variation (PPV) and Stroke Volume Variation (SVV) measure changes in preload and cardiac output during mechanical ventilation.\nThey assess heart-lung interaction, indicating whether the patient's stroke volume increases with volume loading.\nThese measures are highly predictive of fluid responsiveness when:\nPatient is on controlled mechanical ventilation\nSinus rhythm is present (no arrhythmia)\n\nKey Takeaway:\n\nDynamic parameters (PPV/SVV) are superior to static measures (CVP/PCWP) for guiding fluid therapy in critically ill patients, including those with AKI.",
+  "your_result": []
+ },
+ {
+  "id": "TS334199",
+  "cluster": "K1-04",
+  "source": [
+   "NEET-SS Critical Care Group GT 7"
+  ],
+  "concept": "Septic hypovolaemic AKI: crystalloid choice",
+  "shape": "next-step",
+  "stem": "A 48-year-old woman is admitted to the ICU with sepsis due to pneumonia. She has been vomiting for 4 days without any food intake. She stopped taking chlorthalidone 25 mg 2 days ago. Her BP is 80/60 mmHg with a heart rate of 114 BPM. Her labs: Na+ 130 mEq/L, K+ 4.4 mEq/L, Cl 87 mEq/L, HCO3 18 mEq/L, creatinine 1.6 mg/dL, BUN 36 mg/dL, and glucose 74 mg/dL. Lactate is 6 mmol/L. Haemoglobin is 9 g/dL. There is no peripheral oedema. Which one of the following resuscitation fluids is most appropriate for this patient?",
+  "options": [
+   "A) Ringer lactate",
+   "B) Normal saline (0.9 %)",
+   "C) 5% albumin",
+   "D) 6 % hydroxyethylstarch (hetastarch)"
+  ],
+  "key": "B",
+  "cohort_pct": 73,
+  "explanation": "In septic patients with hypovolemia and AKI, the goal is to restore effective circulating volume and organ perfusionwhile avoiding nephrotoxic or hyperoncotic agents.\n\nRationale for Choosing Normal Saline:\n\n9% Normal saline is a safe, isotonic crystalloid for initial volume resuscitation in AKI and shock.\nIt effectively restores intravascular volume, improves renal perfusion, and supports blood pressure.\nCaution: Overuse may cause hyperchloremic metabolic acidosis, so serum chloride and bicarbonate must be monitored.\n\nClinical Note:\n\nAfter initial stabilization, balanced crystalloids (e.g., Plasma-Lyte) can be used to avoid hyperchloremia.\nMonitor urine output, MAP, serum creatinine, and lactate clearance to guide further fluid therapy.\n\nExplanation of other options:\n\nRinger lactate (Option A): Contains 28 mEq/L lactate - contraindicated in patients with elevated serum lactate (6 mmol/L) or lactic acidosis, as it can confound lactate monitoring and worsen acidosis.\n\n5% albumin (Option C): The SAFE trial (NEJM 2004) found no mortality benefit over normal saline in ICU patients. Costly and not first-line for initial resuscitation.\n\n6 % hydroxyethylstarch (hetastarch) (Option D): Associated with increased risk of AKI and need for dialysis in sepsis. KDIGO 2012 strongly recommends against starch use for fluid resuscitation in critically ill or septic patients.\n\nReference:\n\nKidney Disease: Improving Global Outcomes (KDIGO) Acute Kidney Injury Work Group. KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int (Suppl). 2:1-138, 2012 PAGE 37-38",
+  "your_result": []
+ },
+ {
+  "id": "TS445770",
+  "cluster": "K1-04",
+  "source": [
+   "NEET-SS Critical Care Group Grand Test (PYQ- Based)"
+  ],
+  "concept": "Oliguria: echo assessment of volume status",
+  "shape": "diagnose",
+  "stem": "A 60-year-old male in the ICU develops oliguria (urine output <0.5 mL/kg/hr) after a hypotensive episode. Bedside echocardiography is performed to assess intravascular volume status. Which ECHO finding most strongly suggests a prerenal, hypovolemic cause of oliguria?",
+  "options": [
+   "A) Hyperdynamic left ventricle with near-complete cavity obliteration in systole",
+   "B) Dilated left ventricle with poor systolic function",
+   "C) Normal-sized left ventricle with preserved ejection fraction",
+   "D) Dilated right ventricle with septal flattening"
+  ],
+  "key": "A",
+  "cohort_pct": 0,
+  "explanation": "In prerenal acute kidney injury (AKI) due to hypovolemia, cardiac output is often preserved or elevated, and the left ventricle (LV) appears hyperdynamic on echocardiography.\n\nDuring systole, the LV cavity becomes small and nearly obliterates, also described as a \"kissing ventricle.\"\nThis is a classic bedside ECHO sign of low preload and volume depletion, indicating that oliguria is due to reduced renal perfusion rather than intrinsic renal or cardiac dysfunction.\n\nEcho findings in different types of shock:",
+  "your_result": []
+ }
+]

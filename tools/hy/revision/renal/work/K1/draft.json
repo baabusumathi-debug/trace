@@ -1,0 +1,235 @@
+{
+ "section": {
+  "code": "K1",
+  "title": "Finding AKI",
+  "short": "Finding AKI",
+  "foundation": "Urine is made in four steps: blood reaches the kidney, the glomerulus filters it, the tubule takes back what the body needs, and the rest drains out. AKI is a failure at one of these steps, and each test in this section asks which one. Creatinine and urine output only say that filtration has fallen; the urine itself says whether the tubule still works.",
+  "why_here": "The real paper asked the KDIGO creatinine rule (0.3 mg/dL in 48 hours) in 2024 and FENa below 1% with urine sodium below 20 as prerenal in 2025. Neither of you lost a mark here, but HT guessed the IL-18 and MAP-target questions, and the cohort fails on the BUN hallmark, PEEP oliguria and Doppler items.",
+  "inside": [
+   "KDIGO stages and the older systems",
+   "Biomarkers and why creatinine misleads",
+   "Prerenal or tubular necrosis: urine indices",
+   "Exceptions, casts and the blocked kidney",
+   "Protecting the kidney: what works",
+   "The oliguric patient: one decision path"
+  ],
+  "facts_line": "2 real NEET items · 42 library questions · 2 answers guessed (HT), none lost"
+ },
+ "blocks": [
+  {
+   "title": "Naming and measuring AKI",
+   "cards": [
+    {
+     "id": "K1-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "KDIGO stages and the older systems",
+     "count": 6,
+     "anchor": "AKI is diagnosed by a change in creatinine or urine output, and the stage is set by whichever of the two is worse; creatinine steps go 1.5, 2 and 3 times baseline, and urine steps go 6, 12 and 24 hours.",
+     "q": "How is AKI defined and staged, and how do the older systems differ?\na The KDIGO definition (3)\nb The three stages by creatinine\nc The three stages by urine output\nd The staging rule, and what else makes stage 3\ne The RIFLE classes (5)\nf How AKIN and KDIGO changed RIFLE",
+     "a": "a KDIGO diagnoses AKI when **any one** of these is met:\n- creatinine rises by **0.3 mg/dL or more within 48 hours**\n- creatinine reaches **1.5 times baseline within 7 days**\n- urine output is **below 0.5 mL/kg/h for 6 hours**\nb Stage 1 is **1.5–1.9 times** baseline or a rise of 0.3 mg/dL. Stage 2 is **2.0–2.9 times**. Stage 3 is **3 times** baseline or a creatinine of **4.0 mg/dL or more**.\nc Stage 1 is below 0.5 mL/kg/h for **6–12 hours**. Stage 2 is below 0.5 for **12 hours or more**. Stage 3 is **below 0.3 for 24 hours** or **anuria for 12 hours**.\nd The stage is the **worse** of the creatinine and urine criteria. **Starting RRT** is stage 3, and so is an eGFR below 35 in a patient under 18 years.\ne RIFLE has three severity classes and two outcome classes:\n- **Risk**: creatinine 1.5 times, or urine below 0.5 for 6 hours\n- **Injury**: creatinine 2 times, or urine below 0.5 for 12 hours\n- **Failure**: creatinine 3 times or above 4 mg/dL, or urine below 0.3 for 24 hours, or anuria for 12 hours\n- **Loss**: complete loss of function for more than **4 weeks**\n- **End-stage** kidney disease: more than **3 months**\nf RIFLE used a **7-day** window and also had GFR criteria. AKIN (2007) added the **0.3 mg/dL rise in 48 hours**, dropped the GFR criteria and the two outcome classes, and counted RRT as stage 3. KDIGO (2012) kept **both** time windows.",
+     "why": "The 0.3 mg/dL rule exists because even a small creatinine rise raises mortality, so AKIN added it to catch cases that never reach 1.5 times baseline.",
+     "trap": {
+      "text": "Asked for 'the hallmark of AKI', most people choose raised creatinine or oliguria. DocT's answer is a raised BUN, meaning the build-up of nitrogenous waste. This is a separate question from the KDIGO definition, which uses only creatinine and urine output.",
+      "from": "DocT GT6 · cohort 24%"
+     },
+     "plus": false
+    },
+    {
+     "id": "K1-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Biomarkers and why creatinine misleads",
+     "count": 7,
+     "anchor": "Creatinine and urea measure filtration and are bent by muscle, fluid and protein load, so they move late; the newer markers come from the stressed or injured tubule cell itself, so they move first.",
+     "q": "Why does creatinine mislead, and what do the other markers add?\na Why creatinine rises late\nb What shifts creatinine without a change in GFR (3)\nc What raises urea without a fall in GFR\nd What cystatin C offers\ne The tubular injury markers, and the NGAL cut-offs\nf The cell-cycle arrest markers and their cut-off\ng The furosemide stress test",
+     "a": "a Creatinine measures **filtration, not tubular injury**. It rises only **24–48 hours** after the insult, after about **half** of GFR is lost, and one value does not show real-time GFR.\nb Three things shift creatinine while GFR is unchanged:\n- **muscle loss**, age and low protein intake lower it\n- **fluid overload** dilutes it\n- drugs that block tubular secretion (**trimethoprim, cimetidine**) raise it\nc Urea rises out of proportion with **gastrointestinal bleeding**, **steroids**, tetracyclines, catabolism and a high protein load. Creatinine stays stable.\nd **Cystatin C** is made by all nucleated cells at a constant rate and is freely filtered. It **does not depend on muscle mass** or diet, so it is the marker to use in a wasted patient.\ne **NGAL**, **KIM-1** and **urinary IL-18** mark tubular injury and rise before creatinine; IL-18 leads by **24–48 hours**. Plasma NGAL **above 150 ng/mL** predicts early AKI that persists beyond 48 hours, and **above 300** predicts RRT. Serum **IL-6** is an inflammation marker that independently predicts AKI and death in sepsis.\nf **TIMP-2 and IGFBP7** in urine signal cell-cycle arrest, which is tubular stress before damage. A product **above 0.3** predicts stage 2–3 AKI within 12 hours. They do not measure nephron reserve.\ng Give furosemide **1 mg/kg** (1.5 mg/kg if already on a loop diuretic). Urine **below 200 mL in 2 hours** predicts progression to stage 3.",
+     "why": "A patient who has lost muscle makes less creatinine, so a normal value of 0.9 mg/dL can hide a large fall in GFR; cystatin C does not have this fault.",
+     "trap": {
+      "text": "Two questions with nearly the same options have different answers. 'Which marker predicts AKI before creatinine rises?' is urinary IL-18, not serum IL-6 and not 'KIM-1 at normal levels'. 'What does a high serum IL-6 in septic shock mean?' is that it independently predicts AKI and mortality.",
+      "from": "DocT GT9 · HT guessed right (IL-18); DocT QBank IL-6 item · cohort 55%"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Placing the cause",
+   "cards": [
+    {
+     "id": "K1-03a",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Prerenal or tubular necrosis: urine indices",
+     "count": 7,
+     "anchor": "A tubule that still works holds on to sodium, urea and water, so prerenal urine is scanty, concentrated and sodium-poor; a dead tubule cannot hold anything, so its urine looks like plasma.",
+     "q": "What does each test show in prerenal AKI and in acute tubular necrosis?\na Urine sodium\nb Fractional excretion of sodium\nc Fractional excretion of urea\nd Urine concentration\ne BUN to creatinine ratio\nf Urine sediment\ng Response to fluid",
+     "a": {
+      "cols": [
+       "",
+       "Prerenal (under-filled)",
+       "Acute tubular necrosis"
+      ],
+      "same": "Both raise urea and creatinine and both can be oliguric, so the history comes first: fluid loss with hypotension supports prerenal more strongly than any index. Fractional excretion of sodium is (urine sodium × plasma creatinine) ÷ (plasma sodium × urine creatinine) × 100.",
+      "rows": [
+       [
+        "a Urine sodium",
+        "**Below 20** mEq/L",
+        "**Above 40** mEq/L"
+       ],
+       [
+        "b Fractional excretion of sodium (FENa)",
+        "**Below 1%**",
+        "**Above 2%**"
+       ],
+       [
+        "c Fractional excretion of urea",
+        "**Below 35%**; this is the index to trust **after a diuretic**",
+        "**Above 50%**"
+       ],
+       [
+        "d Urine concentration",
+        "Osmolality **above 500** mOsm/kg; specific gravity above 1.018",
+        "Osmolality about **300–350**, close to plasma; specific gravity near 1.010"
+       ],
+       [
+        "e BUN to creatinine ratio",
+        "**Above 20 to 1**; a rising BUN marks volume depletion, for example in pancreatitis",
+        "**10–15 to 1**"
+       ],
+       [
+        "f Urine sediment",
+        "Bland, or hyaline casts only",
+        "**Muddy brown granular casts** and tubular epithelial cell casts"
+       ],
+       [
+        "g Response to fluid",
+        "Creatinine returns to baseline in **24–72 hours**",
+        "Creatinine does not improve"
+       ]
+      ]
+     },
+     "why": "Urea is reabsorbed in the proximal tubule, upstream of where loop diuretics act, so its fractional excretion stays low in an under-filled patient even when furosemide has pushed sodium out.",
+     "trap": {
+      "text": "A patient on furosemide has urine sodium 50 and FENa 2.2%, which looks like tubular necrosis. The diuretic caused the sodium loss, so neither figure can be trusted. The next test is the fractional excretion of urea, and below 35% means prerenal.",
+      "from": "DocT QBank (Renal & Urology) · cohort 55%"
+     },
+     "plus": false
+    },
+    {
+     "id": "K1-03b",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Exceptions, casts and the blocked kidney",
+     "count": 6,
+     "anchor": "Work from blood flow to filter to outflow: a low FENa only says the tubule still works and sees little flow, the cast names the injured part, and ultrasound answers the outflow question.",
+     "q": "Beyond the urine indices, how do you place the cause of AKI?\na Causes that count as prerenal\nb When a low FENa is not simple volume loss\nc Casts and red cells that name the intrinsic cause\nd The imaging test and what it shows\ne What obstruction does to GFR, potassium and acid\nf Why relief of obstruction causes a diuresis",
+     "a": "a Prerenal AKI comes from low renal perfusion with a normal kidney: volume loss, **heart failure**, **liver failure**, and drugs such as **ACE inhibitors** and NSAIDs. **Acute glomerulonephritis is intrinsic**, not prerenal.\nb FENa can be **below 1%** with real kidney injury when the tubule still works but flow is low:\n- contrast nephropathy\n- rhabdomyolysis\n- hepatorenal syndrome\n- acute glomerulonephritis\n- early obstruction and early sepsis\nc **Red cell casts** and dysmorphic red cells mean glomerulonephritis. **White cell casts** and urine eosinophils mean acute interstitial nephritis. **Isomorphic** red cells come from below the glomerulus, as with stones or **idiopathic hypercalciuria**.\nd **Bedside renal ultrasound** is the first test, and **hydronephrosis means postrenal AKI**. Adding **Doppler** gives the resistive index, which is (peak systolic minus end-diastolic velocity) divided by peak systolic velocity. Normal is about **0.6**, and **above 0.70** is abnormal and predicts persistent AKI.\ne Obstruction **raises tubular pressure**, which lowers GFR. Bilateral obstruction gives **hyperkalaemia with metabolic acidosis**, not hypokalaemic alkalosis.\nf After bilateral relief, **sodium transporters and aquaporins are down-regulated** and atrial natriuretic peptide is raised. Salt and water are lost, so the patient becomes **hypovolaemic and hypernatraemic**. Urine above **200 mL/h for 2 hours** or 3 litres a day defines post-obstructive diuresis.",
+     "why": "Contrast, myoglobin and hepatorenal syndrome all cut flow to the nephron by vasoconstriction or blockage while the tubule cells still reabsorb sodium, so FENa stays low despite true injury.",
+     "trap": {
+      "text": "For suspected retroperitoneal fibrosis with bilateral hydroureteronephrosis, the tempting answers for 'most sensitive imaging' are CT or MRI. DocT's answer is PET, because it is the most sensitive test for disease activity; CT or MRI remains the usual first diagnostic scan.",
+      "from": "DocT GT7 · cohort 13% (same item in GT6 · cohort 53%)"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Protecting the kidney and acting",
+   "cards": [
+    {
+     "id": "K1-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Protecting the kidney: what works",
+     "count": 7,
+     "anchor": "The kidney needs pressure and flow in and low pressure out, so protection means restoring perfusion and removing toxins; no drug protects the kidney, and those that raise urine output do not raise GFR.",
+     "q": "What protects the kidney in a sick ICU patient, and what does not?\na The pressure target and the first vasopressor\nb Which fluid, and which to avoid\nc How to judge whether fluid will help\nd Drugs that do not protect the kidney (4)\ne The KDIGO bundle for high-risk patients\nf Why high PEEP and abdominal pressure cut urine\ng How sepsis injures the kidney",
+     "a": "a Target a **MAP of 65 mmHg** with **noradrenaline**. In chronic hypertension, SEPSISPAM found that **80–85 mmHg** reduced RRT but caused more **atrial fibrillation**. Try a higher target only if hypoperfusion continues, and step back down if urine does not improve.\nb Use a **balanced crystalloid**; large volumes of 0.9% saline cause **hyperchloraemic acidosis**. **Hydroxyethyl starch** raises AKI and RRT rates and is avoided. DocT's answer in a vomiting patient with chloride 87 is 0.9% saline; current guidance is a balanced crystalloid.\nc Use dynamic measures, **pulse pressure variation or stroke volume variation**, not CVP or wedge pressure. On echo, a **hyperdynamic left ventricle whose cavity empties in systole** means hypovolaemia.\nd None of these prevents or treats AKI:\n- **low-dose dopamine**\n- fenoldopam\n- atrial natriuretic peptide\n- **diuretics**, which are only for fluid overload\ne The bundle is: **stop nephrotoxins**, avoid contrast where possible, optimise volume and perfusion pressure, consider haemodynamic monitoring, watch creatinine and urine output, and avoid hyperglycaemia.\nf Positive pressure lowers cardiac output and **shifts renal blood flow to the juxtamedullary nephrons**, which retain salt and water. It also raises ADH and lowers atrial natriuretic peptide. Raised abdominal pressure compresses the renal veins.\ng Septic AKI is mainly **neutrophil activation and endothelial injury** in the microcirculation, not simple ischaemia, so it can occur with normal or high renal blood flow.",
+     "why": "Dopamine and furosemide increase urine volume without increasing GFR, so the chart looks better while the injury continues, and trials show no fall in RRT or death.",
+     "trap": {
+      "text": "A ventilated patient on high PEEP stays oliguric although cardiac output is back to baseline. The tempting answers are suppressed ADH or raised atrial natriuretic factor, which are the reverse of what happens. The answer is redistribution of renal blood flow towards the juxtamedullary nephrons.",
+      "from": "DocT QBank · cohort 33%"
+     },
+     "plus": false
+    },
+    {
+     "id": "K1-05",
+     "type": "ladder",
+     "verb": "RECALL ALL",
+     "title": "The oliguric patient: one decision path",
+     "count": 6,
+     "anchor": "Follow the urine backwards and then forwards: first prove the way out is open, then restore what flows in, then ask the urine what the kidney itself is doing, and only then replace the kidney.",
+     "q": "A catheterised ICU patient passes less than 0.5 mL/kg/h for 6 hours. What do you do, in order?\na The way out\nb Flow and pressure in\nc What the urine and sediment say\nd What to remove\ne The cause to treat\nf When to replace the kidney",
+     "a": {
+      "steps": [
+       "a Check that the catheter is patent and scan the kidneys and bladder, because **hydronephrosis** means a postrenal cause that needs drainage, not fluid.",
+       "b Test **fluid responsiveness** with a dynamic measure and give balanced crystalloid only if it will help, then hold **MAP at 65 mmHg** with noradrenaline.",
+       "c Send urine indices and sediment: **FENa below 1%** with bland sediment is prerenal, **muddy brown casts** with FENa above 2% is tubular necrosis, and after a diuretic use the **fractional excretion of urea**.",
+       "d **Stop nephrotoxins** and avoid contrast where possible, re-dose renally cleared drugs, and do not give dopamine or a diuretic to make urine.",
+       "e Stage the AKI by KDIGO and treat the named cause, for example rhabdomyolysis, hepatorenal syndrome, raised abdominal pressure or interstitial nephritis (section K2).",
+       "f Start RRT for a life-threatening problem that medical treatment cannot fix: **hyperkalaemia, severe acidosis, fluid overload or uraemic complications** (section K3); the stage alone is not a trigger."
+      ]
+     },
+     "why": "Obstruction comes first because it is quick to exclude at the bedside and fluid given to a blocked kidney only adds overload.",
+     "trap": null,
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS340604": "K1-01",
+  "DT1335150": "K1-01",
+  "TS454488": "K1-01",
+  "TS322254": "K1-01",
+  "TS322342": "K1-01",
+  "TS298325": "K1-01",
+  "TS334119": "cut",
+  "TS445816": "K1-01",
+  "TS310976": "K1-01",
+  "TS340620": "K1-02",
+  "DT1335151": "K1-02",
+  "DT1335154": "K1-02",
+  "DT1335156": "K1-02",
+  "TS317964": "cut",
+  "TS304988": "K1-02",
+  "TS300963": "K1-02",
+  "TS334147": "K1-02",
+  "TS340649": "K1-03a",
+  "TS384994": "K1-03a",
+  "DT1335153": "K1-03a",
+  "TS317872": "K1-02",
+  "TS270362": "K1-03b",
+  "TS270363": "K1-03a",
+  "TS270378": "K1-03b",
+  "TS304976": "K1-03b",
+  "TS426661": "K1-03b",
+  "TS300896": "K1-03a",
+  "TS300916": "K1-03b",
+  "DT1334813": "K1-03b",
+  "TS322224": "K1-03a",
+  "TS322331": "K1-03b",
+  "TS334069": "cut",
+  "TS334123": "K1-03b",
+  "TS334148": "K1-03b",
+  "TS317828": "K1-04",
+  "DT1334956": "K1-04",
+  "TS425866": "K1-04",
+  "TS300863": "K1-04",
+  "TS298327": "K1-04",
+  "TS334122": "K1-04",
+  "TS334199": "K1-04",
+  "TS445770": "K1-04"
+ },
+ "real_coverage": {
+  "2024-M5-Q8": "K1-01",
+  "2025-M5-Q11": "K1-03a"
+ },
+ "cut": [
+  "TS334119: Age, chronic kidney disease and heart failure are risk factors for AKI; thyroid disorders are not.",
+  "TS317964: Adding cystatin C to the CKD-EPI 2021 equation lowers the eGFR estimate when cystatin C is raised out of proportion to creatinine.",
+  "TS334069: Idiopathic retroperitoneal fibrosis starts at the aortic bifurcation and spreads upwards to trap the ureters."
+ ],
+ "notes": "SPLIT: K1-03 split into K1-03a (prerenal versus tubular necrosis indices, compare, 7 rows) and K1-03b (prerenal causes, FENa exceptions, casts, imaging, obstruction, qa, 6 parts); the cluster has 17 questions and could not fit one card in plain sentences. Section is therefore 6 cards, not 5. KEYS: none overruled outright; four handled with wording. (1) TS334199 keys 0.9% saline and calls Ringer lactate contraindicated because lactate is 6 mmol/L. Current guidance (SSC 2021) prefers balanced crystalloids and a raised lactate is not a bar to Ringer lactate; saline is defensible in that stem only because vomiting has depleted chloride (Cl 87). K1-04 part b prints both: 'DocT's answer in a vomiting patient with chloride 87 is 0.9% saline; current guidance is a balanced crystalloid.' (2) TS322342 'hallmark of AKI' keyed raised BUN (cohort 24%): kept as DocT's answer in the K1-01 trap. (3) TS322331/TS334123 retroperitoneal fibrosis 'most sensitive imaging' keyed PET: kept as DocT's answer in the K1-03b trap, with CT/MRI named as the usual first scan (the brief's sample cut line said CT; the key says PET). (4) TS340620 keys urinary IL-18 as the early marker while DT1335154 keys serum IL-6 as an independent predictor of AKI and death; both printed, contrast placed in the K1-02 trap. TS425866 cites a 2026 Surviving Sepsis update for individualised MAP targets; the card states the keyed rule (start at 65, trial higher only for ongoing hypoperfusion, step back down) without quoting that document, which I did not verify. MOVED: TS317872 (urea rise in GI bleed) is answered on K1-02 part c, not K1-03, as SECTION.md places the urea point there. LOSSES: no wrong answers by Naven or HT in this section; HT guessed right on TS340620 and TS425866 (GT9). Traps therefore come from low-cohort items (24%, 55%, 13%, 33%), with no option split invented; K1-05 has no trap. NUMBERS NOT FROM DocT, from standard sources: TIMP-2·IGFBP7 above 0.3, furosemide stress test (1 or 1.5 mg/kg, below 200 mL in 2 hours), creatinine lag (about half of GFR lost), post-obstructive diuresis definition (200 mL/h for 2 hours or 3 L/day), FENa formula, RIFLE Loss 4 weeks and ESKD 3 months. ATN osmolality printed as 300–350 (DocT explanation says 300–400; stem option uses 350). LENGTH: K1-01, K1-02, K1-03b and K1-04 backs run over the 1,300-character aim (see reply). OLD CARDS: RENAL01 was fetched from Drive and used only to check the KDIGO/RIFLE numbers; RENAL02 was not fetched. K1-05 uses only facts from K1 cards plus the generic RRT triggers and cause names that belong to K2/K3, with no numbers of its own beyond those already in K1."
+}
