@@ -1,0 +1,244 @@
+{
+ "deck": {
+  "title": "Transplant Revision",
+  "short": "Revision · Transplant",
+  "cover_code": "X0",
+  "lead": "Transplant questions hang on two things: who is attacking whom, and how long since the transplant. The facts were already on your cards, split across the infection, neuro, renal and toxicology decks; here they sit side by side. 6 cards, each with a trap you actually fell into.",
+  "sections": [
+   [
+    "Transplant in one place",
+    "6 cards · 2 real NEET items · about 130 library questions · 18 answers lost or guessed"
+   ]
+  ],
+  "how": [
+   "Read the front and the anchor, say every item aloud (the count is printed), then flip.",
+   "A miss, a guess or a slow answer reopens the whole card.",
+   "Every trap box is a question from your own papers."
+  ]
+ },
+ "sections": [
+  {
+   "section": {
+    "code": "X1",
+    "title": "Transplant in one place",
+    "short": "Transplant",
+    "foundation": "Every transplant question turns on two things. First, who is attacking whom: in rejection the recipient attacks the graft; in graft-versus-host disease donor T cells attack the recipient. Second, how long it has been since the transplant: the infection or complication that fits the date is usually the answer. The rest is a short set of rules about who may donate, who may receive, and how brain death is proved.",
+    "why_here": "Across GT7, GT8, GT9, the 1 Dec paper and Mock 2, Naven missed 6 of 13 donation and solid-organ questions (46%, against 28% overall), and got 12 of 17 stem cell transplant and CAR-T questions right only by guessing. The same engraftment syndrome question came three times and was guessed each time. Real NEET 2024 asked CMV after liver transplant and an absolute contraindication to lung transplant.",
+    "inside": [
+     "Who attacks whom",
+     "Time since transplant decides the infection",
+     "After stem cell transplant: lung, liver, brain",
+     "CAR-T: CRS and ICANS",
+     "Brain death and donation after circulatory death",
+     "Who may receive, and the graft in the first days"
+    ],
+    "facts_line": "2 real NEET items · about 130 library questions · 18 answers lost or guessed"
+   },
+   "blocks": [
+    {
+     "title": "The two axes",
+     "cards": [
+      {
+       "id": "X1-01",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "Who attacks whom",
+       "count": 5,
+       "anchor": "Rejection is the recipient attacking the graft. Graft-versus-host disease is donor T cells attacking the recipient. Transfusion-associated GVHD is the same donor attack, carried in by blood.",
+       "q": "Compare rejection, GVHD after stem cell transplant, and transfusion-associated GVHD.\na Who attacks\nb What is attacked\nc When\nd Who is at risk\ne Treatment or prevention",
+       "a": {
+        "cols": [
+         "",
+         "Rejection",
+         "GVHD after HSCT",
+         "Transfusion-associated GVHD"
+        ],
+        "same": "In both kinds of GVHD the attacker is a **donor T cell**; only rejection is the recipient's own immune system.",
+        "rows": [
+         [
+          "a Attacker",
+          "**Recipient** T cells and antibodies",
+          "**Donor T cells** in the graft",
+          "**Donor T cells** in an unirradiated cellular blood product"
+         ],
+         [
+          "b Target",
+          "The transplanted organ",
+          "Recipient skin, gut and liver",
+          "Skin, gut, liver **and the recipient's marrow**"
+         ],
+         [
+          "c When",
+          "Hyperacute in minutes; acute cellular in days to months; chronic over years",
+          "Acute GVHD classically before day 100; chronic later",
+          "About **1 to 4 weeks** after transfusion"
+         ],
+         [
+          "d At risk",
+          "Under-immunosuppression, missed doses, HLA mismatch",
+          "HLA mismatch, unrelated donor",
+          "Immunosuppressed patients, or a healthy patient given **blood from a relative**"
+         ],
+         [
+          "e Treat",
+          "Pulse methylprednisolone; **antithymocyte globulin** for severe or steroid-resistant rejection",
+          "Prevented with a calcineurin inhibitor plus methotrexate; first-line treatment is steroids",
+          "Prevented by **irradiating** the product; once it starts, mortality is over 90%"
+         ]
+        ]
+       },
+       "why": "A relative can be homozygous for an HLA haplotype that the patient also carries (a one-way match). The patient's immune system then sees the donor lymphocytes as self and leaves them alone, while those lymphocytes see the patient as foreign and attack, marrow included, which is why the pancytopenia makes it fatal.",
+       "trap": {
+        "text": "In GT8 Q50, an immunocompetent man given his sibling's blood developed TA-GVHD. Naven picked recipient antibody activation; the answer is donor T-cell proliferation. The attacker in any GVHD is always the donor cell.",
+        "from": "GT8 Q50 · Naven wrong · also GT8 Q61 (antithymocyte globulin for rejection), guessed right"
+       }
+      },
+      {
+       "id": "X1-02",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "Time since transplant decides the infection",
+       "count": 4,
+       "anchor": "Each phase brings the infections of whatever defence is missing at that time: first the broken barriers (wounds, lines, mucosa) and, after HSCT, the neutrophils, then T-cell immunity, then, as immunity recovers, the ordinary community bugs.",
+       "q": "Solid organ versus allogeneic stem cell transplant: which infections come when?\na The first month\nb The next phase (to month 6 after an organ, to day 100 after HSCT)\nc Late\nd Standard prophylaxis",
+       "a": {
+        "cols": [
+         "",
+         "Solid organ",
+         "Allogeneic HSCT"
+        ],
+        "same": "**The commonest opportunistic infection after liver transplant is CMV** (real NEET 2024), and without prophylaxis it peaks in the middle phase of both transplants; prophylaxis pushes it later.",
+        "rows": [
+         [
+          "a First month",
+          "Hospital infections: wound, line, pneumonia, urine, *C. difficile*; donor-derived infection; Candida",
+          "Before engraftment, **neutropenia and mucositis**: Gram-negative and Gram-positive bacteria, line staphylococci, Candida, and **Aspergillus** if neutropenia is long; HSV"
+         ],
+         [
+          "b Middle",
+          "Months 1 to 6, latent infections wake up: **CMV**, Pneumocystis, Aspergillus, Nocardia, Listeria, Toxoplasma, EBV, BK virus in kidney grafts",
+          "Day 30 to 100, T-cell immunity is still low: **CMV, Pneumocystis, Aspergillus**, adenovirus; acute GVHD"
+         ],
+         [
+          "c Late",
+          "After 6 months, community infections, unless rejection was treated and immunosuppression increased",
+          "After day 100, encapsulated bacteria, VZV, late CMV, chronic GVHD"
+         ],
+         [
+          "d Prophylaxis",
+          "**Co-trimoxazole** for Pneumocystis; valganciclovir for CMV",
+          "**Co-trimoxazole** for Pneumocystis; **letermovir** for CMV in seropositive recipients; azole antifungal"
+         ]
+        ]
+       },
+       "why": "The date tells you which defence is down, so the date tells you the bug. A fever with nodules and a halo sign at day 20 after HSCT, while still neutropenic, is invasive aspergillosis until proved otherwise, and the first-line drug is **voriconazole** (isavuconazole is an accepted equal alternative).",
+       "trap": {
+        "text": "GT9 Q18: allogeneic HSCT, day 20, halo sign on CT. Naven guessed wrong; the answer is voriconazole, not high-dose amphotericin deoxycholate or caspofungin as first-line treatment.",
+        "from": "GT9 Q18 · Naven guessed wrong · Mock 2 Q97 (day 55 means CMV, Pneumocystis and Aspergillus) and Q105 (co-trimoxazole) right"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Stem cell transplant and CAR-T",
+     "cards": [
+      {
+       "id": "X1-03",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "After stem cell transplant: lung, liver, brain",
+       "count": 4,
+       "anchor": "Fever with lung infiltrates after HSCT is not always infection. Date it against neutrophil recovery, then look for the organ that points away from the lung.",
+       "q": "Name each non-infectious complication after HSCT, its clue and its treatment.\na Fever, rash and leaky lungs as the neutrophils come back\nb Painful liver, jaundice and weight gain in the first weeks\nc Diffuse infiltrates with a negative BAL\nd Seizures, high blood pressure and cortical blindness on a calcineurin inhibitor",
+       "a": "a **Engraftment syndrome**: fever without infection, an erythematous rash, **non-cardiogenic pulmonary oedema** with hypoxaemia and weight gain, around **neutrophil recovery** (roughly day 7 to 21). It responds to **corticosteroids**. In GT7, GT8 and the 1 Dec paper the answer to the same stem was **pulmonary engraftment syndrome**.\nb **Veno-occlusive disease** (sinusoidal obstruction syndrome): **painful hepatomegaly, jaundice and fluid gain or ascites**, usually in the first 3 weeks. Doppler can show **reversed portal venous flow**. Treatment is **defibrotide**. Ground-glass lungs favour engraftment syndrome; painful liver, weight gain and reversed portal flow favour veno-occlusive disease.\nc **Idiopathic pneumonia syndrome**: widespread alveolar injury with **no infection on BAL**, mostly in the first months. Treatment is corticosteroids; the exam keys **etanercept** as the agent added to steroids, though the only randomised trial in adults found no added benefit.\nd **Posterior reversible encephalopathy syndrome (PRES)** from **cyclosporine or tacrolimus**: posterior white-matter oedema on MRI. **Reduce or stop the calcineurin inhibitor**, control blood pressure, treat the seizures. **Low magnesium** raises the risk of cyclosporine seizures.",
+       "why": "Engraftment syndrome is cytokine release from the returning neutrophils, so it starts with the count, not with a bug. Veno-occlusive disease is injury to the liver's sinusoids from conditioning chemotherapy, so blood backs up into the liver and the signs are hepatic.",
+       "trap": {
+        "text": "GT9 Q26: PRES on cyclosporine. Naven guessed wrong; the answer is to reduce or withdraw the calcineurin inhibitor, not acyclovir for herpes or anticoagulation for a sinus thrombosis.",
+        "from": "GT9 Q26 · Naven guessed wrong · GT7 Q38, GT8 Q128, 1 Dec Q57 (engraftment) and GT8 Q51 (engraftment vs VOD) all guessed right"
+       }
+      },
+      {
+       "id": "X1-04",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "CAR-T: CRS and ICANS",
+       "count": 4,
+       "anchor": "CAR-T cells release a cytokine storm, which is CRS and is treated by blocking IL-6. The brain syndrome, ICANS, does not respond to IL-6 blockade and is treated with steroids.",
+       "q": "Compare cytokine release syndrome and ICANS after CAR-T.\na Onset\nb The picture\nc Treatment\nd Why tocilizumab fails in the brain",
+       "a": {
+        "cols": [
+         "",
+         "Cytokine release syndrome",
+         "ICANS (neurotoxicity)"
+        ],
+        "same": "Both follow CAR-T infusion, and infection must be excluded in both; fever in CRS looks like sepsis, so empirical antibiotics are given, especially if neutropenic.",
+        "rows": [
+         [
+          "a Onset",
+          "Days 1 to 14, often in the first 2 to 3 days",
+          "Usually during or **after** CRS, around days 4 to 6"
+         ],
+         [
+          "b Picture",
+          "**Fever first**, then hypotension and hypoxaemia",
+          "**Word-finding difficulty and aphasia**, tremor, poor handwriting, confusion, then seizures and cerebral oedema; graded on the ASTCT scale, which combines the ICE score with consciousness, seizures, motor signs and raised ICP"
+         ],
+         [
+          "c Treatment",
+          "**Tocilizumab**, with **corticosteroids** for higher grades; **anakinra** when refractory",
+          "**Corticosteroids** (dexamethasone); levetiracetam for seizures"
+         ],
+         [
+          "d Tocilizumab",
+          "Works: it blocks the IL-6 receptor in the circulation",
+          "Fails or may worsen it: blocking the receptor raises free IL-6, and **IL-6 is thought to rise in the CNS**"
+         ]
+        ]
+       },
+       "why": "Tocilizumab is a large antibody that stays in the blood. It blocks IL-6 receptors there, so free IL-6 builds up and is thought to cross into the brain and keep driving neuroinflammation where the drug cannot reach.",
+       "trap": {
+        "text": "1 Dec Q21: word-finding difficulty, aphasia and tremor days after CAR-T, after CRS. Naven guessed wrong; this is immune effector cell-associated neurotoxicity syndrome (ICANS).",
+        "from": "1 Dec Q21 · Naven guessed wrong · GT7 Q146, GT9 Q10, 1 Dec Q17, Q18 and Q20 all guessed right"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Donor and recipient",
+     "cards": [
+      {
+       "id": "X1-05",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Brain death and donation after circulatory death",
+       "count": 5,
+       "anchor": "Brain death is certified only after its preconditions are met and a stable apnoea test pushes the CO2 high enough to prove that the brainstem cannot breathe. A patient who is not brain dead can still donate, but only after circulatory death.",
+       "q": "Brain death and donation:\na Preconditions before testing\nb Running the apnoea test and when it is positive\nc When an ancillary test is needed\nd Certification in India\ne Donation without brain death",
+       "a": "a Known irreversible cause; no sedatives or paralysis; core temperature **at least 36 °C**; systolic pressure **at least 100** or MAP at least 60 in the Indian guideline (AAN 2023 asks for SBP 100 and MAP 75); metabolic causes corrected. At **32.5 °C** the next step is to **rewarm before testing**.\nb Preoxygenate with 100% oxygen, disconnect, give oxygen through a catheter at the carina, watch for about 8 to 10 minutes, then take a blood gas. It is positive only if there is no breathing **and PaCO2 is at least 60 mmHg and at least 20 above baseline**. A rise from 40 to 58 meets **neither**, so the test is not positive; if the patient is stable, continue and repeat the gas.\nc An ancillary test is needed when the clinical exam or the apnoea test **cannot be completed** or a confounder cannot be excluded, for example when the test is aborted for systolic pressure below 90 or SpO2 below 85% for over 30 seconds. Eyes that stay fixed in the midline when the head is turned mean an absent oculocephalic reflex, that is, brainstem dysfunction.\nd A board of four certifies on **Form 10**, with **two examinations at least 6 hours apart** in adults.\ne **Donation after circulatory death (DCD)**: life support is withdrawn by the treating team after a decision made independently of donation, then circulatory arrest, then a no-touch period, then retrieval.",
+       "why": "CO2 is the strongest drive to breathe. Only a high, clearly risen PaCO2 proves that the brainstem fails to respond; a smaller rise proves nothing either way.",
+       "trap": {
+        "text": "GT8 Q64: PaCO2 40 to 58 with no breaths. Naven picked 'ancillary test mandatory'; the exam keys a negative test, because the thresholds were not reached; strictly, the test is inconclusive, not proof of brainstem function, and is continued or repeated. GT8 Q60: withdrawal of support and donation without brain death. Naven picked expanded criteria donor; the answer is circulatory death donor. Expanded criteria describes an older kidney donor, not a pathway.",
+        "from": "GT8 Q64 Naven wrong · GT8 Q60 Naven guessed wrong · GT8 Q63 (rewarm), GT9 Q33 and GT4 Q1 right"
+       }
+      },
+      {
+       "id": "X1-06",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Who may receive, and the graft in the first days",
+       "count": 5,
+       "anchor": "A transplant is refused when the patient cannot survive it or the graft cannot survive the patient: uncontrolled cancer and active uncontrolled infection. Critical illness alone is not a bar. In the first days, a failing graft is usually its blood supply.",
+       "q": "Recipient and early graft:\na Absolute contraindications to receiving an organ\nb The liver graft failing on day 2 with absent arterial flow\nc Primary graft dysfunction after heart transplant\nd Leg ischaemia after simultaneous pancreas-kidney transplant\ne VV-ECMO as a bridge to lung transplant",
+       "a": "a **Uncontrolled or metastatic malignancy** and **active uncontrolled infection**; also severe irreversible disease of another organ and inability to adhere. **The real NEET 2024 key for lung transplant was active extrapulmonary infection (HIV in the stem).** ISHLT 2021 bars HIV only when the viral load is detectable. ICU admission or critical illness alone is not an absolute bar, because many patients are listed from the ICU; for lung, though, eGFR below 40, septic shock and acute renal failure unlikely to recover are absolute bars.\nb **Hepatic artery thrombosis**: rising enzymes and **biliary injury**, absent arterial flow on Doppler. It needs urgent revascularisation or retransplant.\nc **Primary graft dysfunction** is graft failure in the first 24 hours. ISHLT 2014, and the exam key, use **right atrial pressure (CVP) above 15 mmHg** (with wedge above 20 for the left ventricle), cardiac index below 2.0, and inotropes or mechanical support.\nd **Diabetic vasculopathy**: diseased native vessels are easily injured by clamps.\ne A single dual-lumen cannula avoids the groin so the patient can sit and walk. When the right internal jugular is not offered, the **subclavian vein** gives comfortable long-term fixation.",
+       "why": "Bile ducts in a liver graft are supplied only by the hepatic artery, so arterial thrombosis causes biliary necrosis and leak as well as rising enzymes; very early thrombosis can cause outright graft necrosis.",
+       "trap": {
+        "text": "Mock 2 Q98: metastatic lung cancer in a renal patient. Naven picked 'critical illness state'; the answer is uncontrolled metastatic carcinoma. Mock 2 Q59: heart transplant PGD. Naven picked PAoP above 12; the key is CVP above 15. GT7 Q150: lung transplant bridge. Naven picked the right femoral vein; the key is the left subclavian vein.",
+        "from": "Mock 2 Q98, Q59 Naven wrong · GT7 Q150 guessed wrong · Mock 2 Q99 (hepatic artery thrombosis) and Q70 (SPK) right · Real NEET 2024 M4-Q15"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

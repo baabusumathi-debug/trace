@@ -1,0 +1,133 @@
+{
+ "verdict": "The section is broadly accurate and matches current guidance on GVHD, the post-transplant infection timeline, engraftment syndrome, VOD/defibrotide, PRES, CAR-T toxicity and the Indian brain stem death criteria. One real error: X1-06 said low eGFR and ongoing organ failure are never absolute bars, but ISHLT 2021 makes eGFR below 40, septic shock and unrecoverable acute renal failure absolute bars to lung transplant. The other fixes tighten wording: the haplotype logic of TA-GVHD, the 58 mmHg apnoea test being inconclusive rather than negative, weak evidence for etanercept, isavuconazole as an equal option, controlled HIV, and the ISHLT PGD and AAN 2023 pressure thresholds.",
+ "fixes": [
+  {
+   "card": "X1-01",
+   "field": "why",
+   "find": "A relative's blood can share an HLA haplotype with the patient. The patient's immune system then sees",
+   "replace": "A relative can be homozygous for an HLA haplotype that the patient also carries (a one-way match). The patient's immune system then sees",
+   "severity": "wording",
+   "source": "TA-GVHD risk from donors homozygous for a shared HLA haplotype: Vox Sang 2008 review https://clinlab.ucsf.edu/sites/clinlab.ucsf.edu/files/wysiwyg/VoxSang_2008_TA-GVHD.pdf ; https://pathologyoutlines.com/topic/transfusionmedgvhd.html"
+  },
+  {
+   "card": "X1-02",
+   "field": "anchor",
+   "find": "first the skin and the neutrophils,",
+   "replace": "first the broken barriers (wounds, lines, mucosa) and, after HSCT, the neutrophils,",
+   "severity": "wording",
+   "source": "Fishman JA, Infection in solid-organ transplant recipients, NEJM 2007 https://www.nejm.org/doi/full/10.1056/NEJMra064928 ; Tomblyn M et al., HSCT infection prevention guidelines, BBMT 2009 https://pmc.ncbi.nlm.nih.gov/articles/PMC3103296/"
+  },
+  {
+   "card": "X1-02",
+   "field": "a",
+   "find": "and it peaks in the middle phase of both transplants.",
+   "replace": "and without prophylaxis it peaks in the middle phase of both transplants; prophylaxis pushes it later.",
+   "severity": "wording",
+   "source": "Fishman JA, Infection in solid-organ transplant recipients, NEJM 2007 https://www.nejm.org/doi/full/10.1056/NEJMra064928 ; Marty FM et al., Letermovir prophylaxis for CMV in HSCT, NEJM 2017 https://www.nejm.org/doi/full/10.1056/NEJMoa1706640"
+  },
+  {
+   "card": "X1-02",
+   "field": "why",
+   "find": "is invasive aspergillosis, and the first-line drug is **voriconazole**.",
+   "replace": "is invasive aspergillosis until proved otherwise, and the first-line drug is **voriconazole** (isavuconazole is an accepted equal alternative).",
+   "severity": "unclear",
+   "source": "IDSA aspergillosis guideline 2016 (Patterson et al., CID) https://academic.oup.com/cid/article/63/4/e1/2595039 ; ECIL-6 (Tissot et al., Haematologica 2017) https://haematologica.org/article/view/7949"
+  },
+  {
+   "card": "X1-03",
+   "field": "a",
+   "find": "the exam keys **etanercept** as the agent added to steroids.",
+   "replace": "the exam keys **etanercept** as the agent added to steroids, though the only randomised trial in adults found no added benefit.",
+   "severity": "unclear",
+   "source": "Yanik GA et al., BMT CTN 0403 etanercept for IPS, BBMT 2014 https://pmc.ncbi.nlm.nih.gov/articles/PMC4128626 ; ATS 2011 IPS statement https://www.atsjournals.org/doi/10.1164/rccm.201107-1155ST"
+  },
+  {
+   "card": "X1-04",
+   "field": "a",
+   "find": "and infection must be covered empirically in both, because the picture looks like sepsis.",
+   "replace": "and infection must be excluded in both; fever in CRS looks like sepsis, so empirical antibiotics are given, especially if neutropenic.",
+   "severity": "wording",
+   "source": "Lee DW et al., ASTCT consensus grading for CRS and ICANS, BBMT 2019 https://pubmed.ncbi.nlm.nih.gov/30592986/ ; EBMT/JACIE CAR-T management recommendations (Hayden et al., Ann Oncol 2022) https://pubmed.ncbi.nlm.nih.gov/34895805/"
+  },
+  {
+   "card": "X1-04",
+   "field": "a",
+   "find": "graded with the ICE score",
+   "replace": "graded on the ASTCT scale, which combines the ICE score with consciousness, seizures, motor signs and raised ICP",
+   "severity": "wording",
+   "source": "Lee DW et al., ASTCT consensus grading for CRS and ICANS, BBMT 2019 https://pubmed.ncbi.nlm.nih.gov/30592986/"
+  },
+  {
+   "card": "X1-04",
+   "field": "a",
+   "find": "Fails or worsens it: blocking the receptor raises free IL-6, and **IL-6 rises in the CNS**",
+   "replace": "Fails or may worsen it: blocking the receptor raises free IL-6, and **IL-6 is thought to rise in the CNS**",
+   "severity": "wording",
+   "source": "Lee DW et al., ASTCT consensus grading for CRS and ICANS, BBMT 2019 https://pubmed.ncbi.nlm.nih.gov/30592986/ (tocilizumab does not cross the blood-brain barrier well; the CNS IL-6 rise is a proposed mechanism)"
+  },
+  {
+   "card": "X1-04",
+   "field": "why",
+   "find": "so free IL-6 builds up, crosses into the brain and keeps driving",
+   "replace": "so free IL-6 builds up and is thought to cross into the brain and keep driving",
+   "severity": "wording",
+   "source": "Lee DW et al., ASTCT consensus grading for CRS and ICANS, BBMT 2019 https://pubmed.ncbi.nlm.nih.gov/30592986/"
+  },
+  {
+   "card": "X1-05",
+   "field": "a",
+   "find": "systolic pressure **at least 100** (MAP at least 60)",
+   "replace": "systolic pressure **at least 100** or MAP at least 60 in the Indian guideline (AAN 2023 asks for SBP 100 and MAP 75)",
+   "severity": "wording",
+   "source": "MoHFW/NOTTO National Brain Stem Death Guidelines 2026 https://neurosocietyindia.com/wp-content/uploads/2026/08/BSD-National-Guidelines.pdf ; AAN/AAP/CNS/SCCM 2023 brain death guideline (Greer et al., Neurology 2023), summary https://guidelinecentral.com/guideline/3303590"
+  },
+  {
+   "card": "X1-05",
+   "field": "a",
+   "find": "An ancillary test is needed only when the clinical exam or the apnoea test **cannot be completed**,",
+   "replace": "An ancillary test is needed when the clinical exam or the apnoea test **cannot be completed** or a confounder cannot be excluded,",
+   "severity": "wording",
+   "source": "MoHFW/NOTTO National Brain Stem Death Guidelines 2026 https://neurosocietyindia.com/wp-content/uploads/2026/08/BSD-National-Guidelines.pdf ; AAN/AAP/CNS/SCCM 2023 brain death guideline (Greer et al., Neurology 2023), summary https://guidelinecentral.com/guideline/3303590"
+  },
+  {
+   "card": "X1-05",
+   "field": "trap.text",
+   "find": "the keyed answer is a negative test, because the thresholds were not reached.",
+   "replace": "the exam keys a negative test, because the thresholds were not reached; strictly, the test is inconclusive, not proof of brainstem function, and is continued or repeated.",
+   "severity": "unclear",
+   "source": "MoHFW/NOTTO National Brain Stem Death Guidelines 2026 https://neurosocietyindia.com/wp-content/uploads/2026/08/BSD-National-Guidelines.pdf (inconclusive test in a stable patient may be repeated) ; AAN/AAP/CNS/SCCM 2023 brain death guideline (Greer et al., Neurology 2023), summary https://guidelinecentral.com/guideline/3303590"
+  },
+  {
+   "card": "X1-06",
+   "field": "a",
+   "find": "**The real NEET 2024 key for lung transplant was active extrapulmonary infection (HIV in the stem).**",
+   "replace": "**The real NEET 2024 key for lung transplant was active extrapulmonary infection (HIV in the stem).** ISHLT 2021 bars HIV only when the viral load is detectable.",
+   "severity": "unclear",
+   "source": "ISHLT 2021 lung transplant candidate selection consensus (Leard et al., JHLT 2021), contraindication table https://pmc.ncbi.nlm.nih.gov/articles/PMC9488499/table/TB2"
+  },
+  {
+   "card": "X1-06",
+   "field": "a",
+   "find": "ICU admission, low eGFR or ongoing organ failure are not absolute bars, because many patients are listed from the ICU.",
+   "replace": "ICU admission or critical illness alone is not an absolute bar, because many patients are listed from the ICU; for lung, though, eGFR below 40, septic shock and acute renal failure unlikely to recover are absolute bars.",
+   "severity": "error",
+   "source": "ISHLT 2021 lung transplant candidate selection consensus (Leard et al., JHLT 2021) https://pmc.ncbi.nlm.nih.gov/articles/PMC9488499/table/TB2"
+  },
+  {
+   "card": "X1-06",
+   "field": "a",
+   "find": "The exam keys the filling-pressure criterion as **right atrial pressure (CVP) above 15 mmHg**, with a low cardiac index and inotropes or mechanical support.",
+   "replace": "ISHLT 2014, and the exam key, use **right atrial pressure (CVP) above 15 mmHg** (with wedge above 20 for the left ventricle), cardiac index below 2.0, and inotropes or mechanical support.",
+   "severity": "wording",
+   "source": "Kobashigawa J et al., ISHLT consensus on PGD after heart transplant, JHLT 2014 https://pubmed.ncbi.nlm.nih.gov/24661451/ ; review https://pmc.ncbi.nlm.nih.gov/articles/PMC6697758"
+  },
+  {
+   "card": "X1-06",
+   "field": "why",
+   "find": "so arterial thrombosis shows first as biliary necrosis and leak, not only as rising enzymes.",
+   "replace": "so arterial thrombosis causes biliary necrosis and leak as well as rising enzymes; very early thrombosis can cause outright graft necrosis.",
+   "severity": "wording",
+   "source": "AASLD, Why do we care about hepatic artery thrombosis in liver transplantation https://www.aasld.org/liver-fellow-network/core-series/why-series/why-do-we-care-about-hepatic-artery-thrombosis-liver"
+  }
+ ]
+}
