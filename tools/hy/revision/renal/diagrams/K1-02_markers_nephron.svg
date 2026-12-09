@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="1440" viewBox="0 0 810 1440" font-family="Poppins, DejaVu Sans, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5D4037"/></marker>
+    <style>
+      .h{font-weight:700;fill:#3E2A22}
+      .t{font-size:19px;fill:#3E2A22}
+      .s{font-size:16px;fill:#5D4037}
+      .b{font-weight:700}
+      .lab{font-size:15px;font-weight:700;letter-spacing:2px}
+      .lead{stroke:#8D6E63;stroke-width:1.6;stroke-dasharray:5 4;fill:none}
+    </style>
+  </defs>
+  <rect width="810" height="1440" fill="#FBF8F5"/>
+
+  <!-- header -->
+  <text x="40" y="52" class="s" style="letter-spacing:2px">K1-02 · FINDING AKI · DIAGRAM</text>
+  <text x="40" y="98" class="h" font-size="32">Where each kidney marker comes from</text>
+  <text x="40" y="132" class="t">Three places: the <tspan class="b">blood</tspan> makes it, the <tspan class="b">filter</tspan> clears it,</text>
+  <text x="40" y="158" class="t">the <tspan class="b">tubule cell</tspan> leaks it when stressed or hurt.</text>
+
+  <!-- ZONE 1 BLOOD -->
+  <rect x="30" y="185" width="750" height="215" rx="16" fill="#F3E3DC" stroke="#8D4A3A" stroke-width="2"/>
+  <text x="50" y="217" class="lab" fill="#8D4A3A">① BLOOD · WHAT IS MADE</text>
+  <g class="t">
+    <rect x="50" y="232" width="168" height="92" rx="10" fill="#fff" stroke="#C9A99A"/>
+    <text x="62" y="260" class="b">Creatinine</text><text x="62" y="284" class="s">from muscle</text><text x="62" y="306" class="s">tracks muscle</text>
+    <rect x="230" y="232" width="168" height="92" rx="10" fill="#fff" stroke="#C9A99A"/>
+    <text x="242" y="260" class="b">Urea</text><text x="242" y="284" class="s">from protein</text><text x="242" y="306" class="s">tracks protein</text>
+    <rect x="410" y="232" width="168" height="92" rx="10" fill="#fff" stroke="#C9A99A"/>
+    <text x="422" y="260" class="b">Cystatin C</text><text x="422" y="284" class="s">all body cells</text><text x="422" y="306" class="s">steady, muscle-free</text>
+    <rect x="590" y="232" width="172" height="92" rx="10" fill="#fff" stroke="#C9A99A"/>
+    <text x="602" y="260" class="b">Serum IL-6</text><text x="602" y="284" class="s">inflammation</text><text x="602" y="306" class="s">predicts AKI, death</text>
+  </g>
+  <text x="50" y="352" class="s"><tspan class="b">Level moves, GFR does not:</tspan> muscle loss, age, low protein lower creatinine;</text>
+  <text x="50" y="376" class="s">fluid overload dilutes it; GI bleed, steroids, catabolism raise urea alone.</text>
+
+  <!-- NEPHRON DRAWING -->
+  <!-- afferent arteriole from blood band -->
+  <path d="M95,400 C95,430 100,440 108,452" stroke="#A0453A" stroke-width="7" fill="none"/>
+  <!-- Bowman's capsule -->
+  <circle cx="125" cy="505" r="56" fill="#FFF" stroke="#5D4037" stroke-width="4"/>
+  <!-- glomerular tuft -->
+  <g fill="#E9B8AE" stroke="#A0453A" stroke-width="2">
+    <circle cx="112" cy="492" r="14"/><circle cx="136" cy="488" r="13"/><circle cx="125" cy="512" r="14"/>
+    <circle cx="104" cy="516" r="12"/><circle cx="146" cy="512" r="12"/><circle cx="125" cy="532" r="11"/>
+  </g>
+  <!-- proximal convoluted tubule -->
+  <path d="M176,520 C200,500 215,540 196,560 C178,580 215,600 232,575 C246,555 262,590 248,612" stroke="#5D4037" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <!-- descending limb -->
+  <path d="M248,612 L248,960" stroke="#5D4037" stroke-width="7" fill="none"/>
+  <!-- loop bottom -->
+  <path d="M248,960 C248,1000 300,1000 300,960" stroke="#5D4037" stroke-width="8" fill="none"/>
+  <!-- thick ascending limb -->
+  <path d="M300,960 L300,640" stroke="#7B4A1E" stroke-width="13" fill="none"/>
+  <!-- distal convoluted -->
+  <path d="M300,640 C300,600 330,610 330,580 C330,550 355,560 362,530" stroke="#5D4037" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <!-- collecting duct -->
+  <path d="M362,530 C372,505 395,500 400,490 L400,1030" stroke="#5D4037" stroke-width="11" fill="none"/>
+  <path d="M400,1030 L400,1055" stroke="#5D4037" stroke-width="5" marker-end="url(#ar)"/>
+  <text x="300" y="1086" class="s">collecting duct · urine</text>
+  <!-- segment labels -->
+  <text x="40" y="590" class="s">glomerulus</text>
+  <text x="140" y="640" class="s" transform="rotate(0)">proximal</text>
+  <text x="156" y="660" class="s">tubule</text>
+  <text x="314" y="800" class="s">thick</text><text x="314" y="820" class="s">limb</text>
+  <text x="320" y="508" class="s">distal</text>
+
+  <!-- ZONE 2 FILTER callout -->
+  <rect x="460" y="425" width="320" height="150" rx="14" fill="#F1ECE9" stroke="#5D4037" stroke-width="2"/>
+  <text x="476" y="453" class="lab" fill="#5D4037">② FILTER · MEASURES GFR</text>
+  <text x="476" y="482" class="t"><tspan class="b">Creatinine, cystatin C</tspan></text>
+  <text x="476" y="506" class="s">freely filtered, so they show GFR</text>
+  <text x="476" y="530" class="s">but move <tspan class="b">late: 24–48 h</tspan>, after</text>
+  <text x="476" y="554" class="s">about <tspan class="b">half</tspan> the GFR is lost</text>
+  <path d="M460,470 C340,405 230,420 178,478" class="lead"/>
+
+  <!-- ZONE 3 TUBULE CELL callouts -->
+  <text x="460" y="612" class="lab" fill="#7B4A1E">③ TUBULE CELL · MOVES FIRST</text>
+
+  <rect x="460" y="625" width="320" height="170" rx="14" fill="#F6EDE4" stroke="#7B4A1E" stroke-width="2"/>
+  <text x="476" y="653" class="t b">Proximal tubule</text>
+  <text x="476" y="679" class="s"><tspan class="b">KIM-1, urinary IL-18:</tspan> injury;</text>
+  <text x="476" y="701" class="s">IL-18 leads creatinine by 24–48 h</text>
+  <text x="476" y="729" class="s"><tspan class="b">Secretes creatinine:</tspan> trimethoprim,</text>
+  <text x="476" y="751" class="s">cimetidine block it, so creatinine</text>
+  <text x="476" y="773" class="s">rises with GFR unchanged</text>
+  <path d="M460,690 C380,690 300,600 250,585" class="lead"/>
+
+  <rect x="460" y="808" width="320" height="128" rx="14" fill="#F6EDE4" stroke="#7B4A1E" stroke-width="2"/>
+  <text x="476" y="836" class="t b">Thick limb · furosemide test</text>
+  <text x="476" y="862" class="s">1 mg/kg (1.5 if on a loop diuretic)</text>
+  <text x="476" y="886" class="s">urine <tspan class="b">below 200 mL in 2 h</tspan> predicts</text>
+  <text x="476" y="910" class="s">progression to stage 3</text>
+  <path d="M460,860 C400,860 340,830 308,820" class="lead"/>
+
+  <rect x="460" y="949" width="320" height="104" rx="14" fill="#F6EDE4" stroke="#7B4A1E" stroke-width="2"/>
+  <text x="476" y="977" class="t b">Distal nephron · NGAL</text>
+  <text x="476" y="1003" class="s">plasma <tspan class="b">above 150</tspan>: AKI that persists</text>
+  <text x="476" y="1027" class="s">plasma <tspan class="b">above 300</tspan>: predicts RRT</text>
+  <path d="M460,1000 C440,1000 425,960 406,955" class="lead"/>
+
+  <!-- stress marker spanning the cell -->
+  <rect x="40" y="1100" width="740" height="92" rx="14" fill="#FFFFFF" stroke="#7B4A1E" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="58" y="1130" class="t"><tspan class="b">Stressed, not yet broken:</tspan> TIMP-2 × IGFBP7 in urine = cell-cycle arrest</text>
+  <text x="58" y="1160" class="t">Product <tspan class="b">above 0.3</tspan> predicts stage 2–3 AKI within <tspan class="b">12 h</tspan></text>
+
+  <!-- TIMELINE -->
+  <text x="40" y="1232" class="lab" fill="#5D4037">WHICH MOVES FIRST</text>
+  <line x1="60" y1="1275" x2="770" y2="1275" stroke="#5D4037" stroke-width="3" marker-end="url(#ar)"/>
+  <g>
+    <circle cx="70" cy="1275" r="9" fill="#5D4037"/>
+    <text x="52" y="1305" class="s b">Insult</text>
+    <circle cx="250" cy="1275" r="9" fill="#7B4A1E"/>
+    <text x="180" y="1305" class="s">1 · stress</text><text x="180" y="1325" class="s">TIMP-2 × IGFBP7</text>
+    <circle cx="450" cy="1275" r="9" fill="#7B4A1E"/>
+    <text x="380" y="1305" class="s">2 · injury</text><text x="380" y="1325" class="s">IL-18, KIM-1, NGAL</text>
+    <circle cx="690" cy="1275" r="9" fill="#5D4037"/>
+    <text x="600" y="1305" class="s">3 · filtration</text><text x="600" y="1325" class="s">creatinine, 24–48 h</text>
+  </g>
+
+  <rect x="30" y="1352" width="750" height="62" rx="12" fill="#5D4037"/>
+  <text x="50" y="1390" font-size="19" fill="#FFF">Hold it: the cell cries first, the filter reports late, the blood bends the number.</text>
+</svg>
