@@ -1,0 +1,61 @@
+{
+ "verdict": "The section is accurate on almost every point: DKA criteria, potassium and bicarbonate thresholds, resolution criteria, insulin overlap, NICE-SUGAR, thyroid storm and myxoedema regimens, adrenal crisis and CIRCI doses, phaeochromocytoma, DI and hypercalcaemia all match current guidance, and the trap boxes correctly state where the exam key differs. Two errors were fixed in E1-04 (euglycaemic DKA is glucose below 200 in ADA 2024, not 250; the coma osmolality threshold is effective osmolality above 320, not 350), and the DKA fluid rate and phosphate threshold were updated to show ADA 2024 beside the older values. Three small wording fixes clarify Sheehan's syndrome, the AVP-resistance name and lithium-induced hyperparathyroidism.",
+ "fixes": [
+  {
+   "card": "E1-02",
+   "field": "a",
+   "find": "Give isotonic crystalloid first: **1 to 1.5 L in the first hour** (saline or a balanced solution).",
+   "replace": "Give isotonic crystalloid first (saline or a balanced solution): **500 to 1000 mL per hour for the first 2 to 4 hours** (ADA 2024). Older protocols give 1 to 1.5 L in the first hour. Use smaller boluses (about 250 mL) in the elderly and in heart or kidney failure.",
+   "severity": "unclear",
+   "source": "Umpierrez GE et al. Hyperglycemic crises in adults with diabetes: a consensus report. Diabetes Care 2024;47:1257 (same text Diabetologia 2024, https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900); summary https://www.ccjm.org/content/92/3/152 ('500–1000 ml/h during the first 2–4 h'); older 1–1.5 L first hour from Kitabchi AE et al. Hyperglycemic crises in adult patients with diabetes. Diabetes Care 2009/2006, https://care.diabetesjournals.org/content/29/12/2739.full"
+  },
+  {
+   "card": "E1-03",
+   "field": "a",
+   "find": "Replace it, as **potassium phosphate**, only when it is very low (about 1.0 mg/dL or less) or there is weakness, heart or breathing trouble.",
+   "replace": "Replace it, as **potassium phosphate**, only when it is very low or there is weakness, heart or breathing trouble (older ADA: below 1.0 mg/dL; ADA 2024 writes below 1.0 mmol/L with weakness).",
+   "severity": "unclear",
+   "source": "Umpierrez GE et al. Hyperglycemic crises in adults with diabetes: a consensus report. Diabetes Care 2024;47:1257 (same text Diabetologia 2024, https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900); summary https://www.ccjm.org/content/92/3/152 (replace only with muscle weakness incl. respiratory/cardiac compromise and phosphate <1.0 mmol/l); Kitabchi AE et al. Hyperglycemic crises in adult patients with diabetes. Diabetes Care 2009/2006, https://care.diabetesjournals.org/content/29/12/2739.full (<1.0 mg/dl with cardiac dysfunction, anaemia or respiratory depression)"
+  },
+  {
+   "card": "E1-04",
+   "field": "a",
+   "find": "\"**Below 250**, often near normal\"",
+   "replace": "\"**Below 200** (ADA 2024; older texts below 250), often near normal\"",
+   "severity": "error",
+   "source": "Umpierrez GE et al. Hyperglycemic crises in adults with diabetes: a consensus report. Diabetes Care 2024;47:1257 (same text Diabetologia 2024, https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900); summary https://www.ccjm.org/content/92/3/152 — euglycaemic DKA defined as plasma glucose <11.1 mmol/l (200 mg/dl) with ketosis and acidosis"
+  },
+  {
+   "card": "E1-04",
+   "field": "a",
+   "find": "coma and seizures usually **above 350**",
+   "replace": "stupor or coma is expected only when effective osmolality is **above 320**; coma below that means look for another cause",
+   "severity": "error",
+   "source": "Kitabchi AE et al. Hyperglycemic crises in adult patients with diabetes. Diabetes Care 2009/2006, https://care.diabetesjournals.org/content/29/12/2739.full — stupor or coma without effective osmolality ≥320 mOsm/kg should prompt a search for other causes; ADA 2024 drops mental status from HHS criteria"
+  },
+  {
+   "card": "E1-09",
+   "field": "a",
+   "find": "After postpartum haemorrhage it is **Sheehan's syndrome**.",
+   "replace": "Pituitary infarction after postpartum haemorrhage is **Sheehan's syndrome**; it usually shows later as failure to breast-feed and low pituitary hormones, but can present acutely like apoplexy.",
+   "severity": "wording",
+   "source": "Rajasekaran S et al. UK guidelines for the management of pituitary apoplexy. Clin Endocrinol 2011;74:9-20, https://pubmed.ncbi.nlm.nih.gov/21044119/; Sheehan syndrome review, Karaca Z et al. Nat Rev Dis Primers 2016, https://www.nature.com/articles/nrdp201692"
+  },
+  {
+   "card": "E1-11",
+   "field": "a",
+   "find": "ADH is made but the **kidney does not respond**",
+   "replace": "ADH is made but the **kidney does not respond** (now called AVP resistance)",
+   "severity": "wording",
+   "source": "Arima H et al. Changing the name of diabetes insipidus: a position statement of the Working Group for Renaming Diabetes Insipidus. J Clin Endocrinol Metab 2023 / Endocr J 2022, https://pubmed.ncbi.nlm.nih.gov/36239929/"
+  },
+  {
+   "card": "E1-12",
+   "field": "a",
+   "find": "**Lithium** can mimic hyperparathyroidism.",
+   "replace": "**Lithium** can cause hyperparathyroidism (it raises the calcium set-point), so check for it before surgery.",
+   "severity": "wording",
+   "source": "Bilezikian JP et al. Evaluation and management of primary hyperparathyroidism: summary statement and guidelines from the Fifth International Workshop. J Bone Miner Res 2022, https://pubmed.ncbi.nlm.nih.gov/36245251/"
+  }
+ ]
+}

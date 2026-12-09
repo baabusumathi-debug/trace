@@ -1,0 +1,367 @@
+{
+ "section": {
+  "code": "E1",
+  "title": "Endocrine emergencies in one place",
+  "short": "Endocrine",
+  "foundation": "Every endocrine emergency is a hormone that is missing or in excess, and the order of treatment follows from what kills first. In DKA the danger during treatment is potassium, so potassium is checked before insulin. In thyroid storm and phaeochromocytoma the hormone's effects are blocked before its source is touched. In any shocked patient who may lack cortisol, hydrocortisone goes in before the result comes back.",
+  "why_here": "About 120 DocT library questions test endocrine emergencies; DKA and HHS alone are 39 of them, then diabetes insipidus, thyroid and adrenal. Real NEET 2024 asked the DKA glucose fall (50 to 75 mg/dL per hour) and insulin shock. On the papers he sat, Naven lost or guessed 17 of 21 endocrine answers; on the 1 Dec paper it was 13 of 15, with misses on DKA complications, sulfonylurea poisoning, nesidioblastosis, pituitary apoplexy and denosumab.",
+  "inside": [
+   "DKA: diagnosis, treatment order, what goes wrong",
+   "DKA, euglycaemic DKA and HHS",
+   "Low glucose: insulin shock, sulfonylureas, C-peptide",
+   "Glucose targets in the ICU",
+   "Thyroid storm and myxoedema coma",
+   "Adrenal crisis, CIRCI and apoplexy",
+   "Phaeochromocytoma",
+   "Diabetes insipidus",
+   "Calcium crises"
+  ],
+  "facts_line": "2 real NEET items · about 120 library questions · 17 of Naven's 21 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Diabetic emergencies",
+   "cards": [
+    {
+     "id": "E1-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "DKA: the diagnosis and the ketone you measure",
+     "count": 6,
+     "anchor": "DKA needs three things together: high glucose or known diabetes, ketones, and acid. The ketone that matters is beta-hydroxybutyrate, which the urine strip cannot see.",
+     "q": "How do you diagnose DKA, and which ketone do you measure?\na The three diagnostic criteria\nb The main ketone in the blood\nc What the urine strip detects\nd Why urine ketones rise as the patient improves\ne The hormones that drive DKA and HHS\nf Correcting the sodium for glucose",
+     "a": "a All three are needed (ADA 2024): glucose **at least 200 mg/dL** or known diabetes; **beta-hydroxybutyrate at least 3.0 mmol/L** or urine ketones 2+; and **pH below 7.3** or **bicarbonate below 18**. The UK (JBDS) criterion, which a DocT key uses, is glucose **above 11 mmol/L**.\nb **Beta-hydroxybutyrate** is the main ketone, three or more times the acetoacetate in severe DKA, because the high NADH to NAD ratio favours it. Acetone is breathed out and gives the fruity smell.\nc The urine strip uses the **nitroprusside** reaction. It detects **acetoacetate** (and acetone) but **not beta-hydroxybutyrate**, so it underestimates the ketosis at the start.\nd With insulin, **beta-hydroxybutyrate is turned back into acetoacetate**. The strip then turns more positive while the patient gets better. This is expected, not treatment failure; follow **blood beta-hydroxybutyrate** instead.\ne Insulin deficiency plus excess **counter-regulatory hormones**: glucagon, catecholamines, **cortisol** and growth hormone. They drive glucose production and fat breakdown.\nf Add **1.6 mEq/L** of sodium for every 100 mg/dL of glucose above 100. Sodium 130 with glucose 600 corrects to **138**. Some use 2.4, which gives 142; the exam keys 138.",
+     "why": "Without insulin, fatty acids flood the liver, and the liver turns them into ketoacids faster than the tissues can burn them.",
+     "trap": {
+      "text": "Mock 2 Q18: urine ketones worsening while the pH returns to normal. Naven picked acetone to acetoacetate; the answer is beta-hydroxybutyrate to acetoacetate, because the nitroprusside strip sees only acetoacetate.",
+      "from": "DocT All India Mock 2 (2026) Q18 · Naven wrong (picked A) · NEET_SS_Critical_Care_Group_GT_7 Q121 (DKA criteria, cohort 30%)"
+     }
+    },
+    {
+     "id": "E1-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "DKA: the order of treatment",
+     "count": 7,
+     "anchor": "Fluids first, potassium checked before insulin, then a fixed insulin rate that brings the glucose down slowly while it switches off the ketones.",
+     "q": "How do you treat DKA, step by step?\na The first fluid\nb Potassium before insulin\nc The insulin infusion\nd How fast the glucose should fall\ne When to add dextrose\nf When to give bicarbonate\ng When DKA has resolved, and stopping the drip",
+     "a": "a Give isotonic crystalloid first (saline or a balanced solution): **500 to 1000 mL per hour for the first 2 to 4 hours** (ADA 2024). Older protocols give 1 to 1.5 L in the first hour. Use smaller boluses (about 250 mL) in the elderly and in heart or kidney failure.\nb Check potassium before insulin. If it is **below 3.5 mmol/L, give potassium and hold the insulin** (older protocols say 3.3). Between 3.5 and 5.0, add potassium to each litre. Above 5.0, give none and recheck. Total body potassium is low even when the first value is high.\nc Run a fixed-rate infusion of **0.1 unit/kg per hour**; a starting bolus is optional.\nd **Bring the glucose down by 50 to 75 mg/dL per hour (real NEET 2024).** A faster fall shifts water into brain cells and risks **cerebral oedema**.\ne When glucose falls **below 250 mg/dL**, add **5 to 10% dextrose** and keep the insulin running (it can be halved to 0.05). The insulin is there to clear the ketones, not only the glucose.\nf Give bicarbonate only when the **pH is below 7.0** (older texts say 6.9).\ng DKA has resolved when **beta-hydroxybutyrate is below 0.6 mmol/L** and venous pH is at least 7.3 or bicarbonate at least 18. Give subcutaneous long-acting insulin and **keep the drip on for 1 to 2 hours after it**. Stopping the drip with no overlap brings the ketoacidosis back within hours.",
+     "why": "Insulin drives potassium into cells within minutes, so insulin given on top of a low potassium can stop the heart.",
+     "trap": {
+      "text": "1 Dec paper Q118: insulin given before fluid and potassium, then ventricular tachycardia. Naven guessed the right mechanism, a rapid shift of potassium into cells. The same idea has appeared on four other papers.",
+      "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q118 · Naven guessed right · NEET_SS_Critical_Care_Group_Grand_Test_P Q33 (glucose fall 50 to 75 per hour) · Real NEET 2024 M5-Q6"
+     }
+    },
+    {
+     "id": "E1-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "DKA: what goes wrong during treatment",
+     "count": 5,
+     "anchor": "Most problems during DKA treatment come from the treatment itself: insulin moves potassium and phosphate into cells, saline adds chloride, and fast shifts swell a child's brain.",
+     "q": "Which complications appear during DKA treatment, and what do you do?\na An arrhythmia soon after insulin\nb Weakness and breathing failure a few hours in\nc Acidosis that stays after the gap closes\nd Headache and falling consciousness in a child\ne Shock that does not respond to fluids",
+     "a": "a **Hypokalaemia**: insulin pushes potassium into cells. It is the **commonest complication in adults**. Prevent it with the potassium rules; treat with IV potassium.\nb **Hypophosphataemia**: insulin also drives phosphate into cells. A severe fall causes weakness, **rhabdomyolysis**, respiratory failure and haemolysis. Replace it, as **potassium phosphate**, only when it is very low or there is weakness, heart or breathing trouble (older ADA: below 1.0 mg/dL; ADA 2024 writes below 1.0 mmol/L with weakness). Routine replacement does not help.\nc **Normal anion gap (hyperchloraemic) acidosis.** Large volumes of saline add chloride, and the ketones lost in urine can no longer be turned back into bicarbonate. It is expected and is **not treatment failure**. Balanced crystalloids reduce it.\nd **Cerebral oedema**, mostly in children, usually 4 to 12 hours into treatment: headache, slowing pulse, rising blood pressure, irritability, a falling sodium. Give **mannitol 0.5 to 1 g/kg** (or 3% saline) **at once, before the CT**, and slow the fluids.\ne Look for a hidden cause: **myocardial infarction** (high CVP, ST changes), sepsis, or adrenal insufficiency.",
+     "why": "The anion gap tracks the ketones, so a closed gap with a low bicarbonate means the ketones are gone and only the chloride is left.",
+     "trap": {
+      "text": "1 Dec paper Q119: weakness and breathing trouble 5 hours after insulin, with very low phosphate. Naven picked hyperkalaemia and HT also guessed wrong; the answer is rhabdomyolysis. After insulin, potassium falls; it does not rise. Q130 on the same paper: Naven guessed ongoing ketones for a normal-gap acidosis; the answer is hyperchloraemia from saline.",
+      "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q119 (Naven wrong guess, picked C; HT wrong guess) and Q130 (Naven wrong guess, picked A) · DocT GT7 Q51 (normal-gap phase) guessed right"
+     }
+    },
+    {
+     "id": "E1-04",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "DKA, euglycaemic DKA and HHS",
+     "count": 5,
+     "anchor": "Ketones and acid make it DKA whatever the glucose; a huge glucose and osmolality without acid make it HHS.",
+     "q": "Compare DKA, euglycaemic DKA and HHS.\na Glucose\nb Acid and ketones\nc Osmolality\nd Who gets it and why\ne The treatment twist",
+     "a": {
+      "cols": [
+       "",
+       "DKA",
+       "Euglycaemic DKA",
+       "HHS"
+      ],
+      "same": "HHS makes few ketones because **some insulin is still there** and fewer fat-releasing hormones act. Euglycaemic DKA hides because **SGLT2 inhibitors pour glucose into the urine** while ketones keep forming.",
+      "rows": [
+       [
+        "a Glucose",
+        "At least 200 mg/dL (classically above 250)",
+        "**Below 200** (ADA 2024; older texts below 250), often near normal",
+        "**At least 600**"
+       ],
+       [
+        "b Acid and ketones",
+        "pH below 7.3, bicarbonate below 18, beta-hydroxybutyrate 3 or more",
+        "Same acid and ketones as DKA",
+        "**pH 7.3 or more, bicarbonate 15 or more**, few ketones"
+       ],
+       [
+        "c Osmolality",
+        "Usually below 320",
+        "Normal or a little high",
+        "**Effective above 300** (total above 320); stupor or coma is expected only when effective osmolality is **above 320**; coma below that means look for another cause"
+       ],
+       [
+        "d Who and why",
+        "Type 1 diabetes; missed insulin, infection",
+        "**SGLT2 inhibitor**, **pregnancy**, fasting, low-carbohydrate diet",
+        "Older type 2 patient; infection; days of thirst and passing urine"
+       ],
+       [
+        "e Treatment twist",
+        "Fluids, potassium, insulin 0.1 unit/kg per hour",
+        "Insulin plus **dextrose from the start**, so the insulin can keep running; stop the SGLT2 inhibitor",
+        "**Fluids first**; insulin at **0.05 unit/kg per hour**; lower osmolality by 3 to 8 per hour and glucose by no more than 90 to 120 per hour"
+       ]
+      ]
+     },
+     "why": "Pregnancy and SGLT2 inhibitors both keep the glucose low while ketone production runs on, so the glucose no longer warns you.",
+     "trap": {
+      "text": "1 Dec paper Q101: a pregnant diabetic with vomiting, fast breathing, ketonuria and only mild hyperglycaemia. Naven guessed hyperosmolar syndrome; the answer is euglycaemic DKA. Low glucose with ketones and acid is never HHS.",
+      "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q101 · Naven wrong guess (picked A), HT right · Q122 (why HHS makes fewer ketones) Naven guessed right, HT wrong"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Low glucose and glucose in the ICU",
+   "cards": [
+    {
+     "id": "E1-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Insulin shock and treating a low glucose",
+     "count": 6,
+     "anchor": "Give glucose by the fastest safe route for the patient's level of consciousness, then ask why it fell, because a sulfonylurea keeps releasing insulin after every dextrose bolus.",
+     "q": "How do you recognise and treat a dangerously low glucose?\na What 'insulin shock' means\nb The awake patient\nc The unconscious patient, with and without IV access\nd Sulfonylurea poisoning that keeps relapsing\ne A low glucose that looks like a stroke\nf Alcohol and a low glucose",
+     "a": "a **Insulin shock is the old name for insulin-induced hypoglycaemic coma (real NEET 2024).** Treat it with **IV dextrose**, or **IM glucagon** if there is no IV access.\nb If awake and able to swallow, give **15 to 20 g of oral glucose** and recheck in 15 minutes.\nc If unconscious or unable to swallow, give **IV dextrose, 25 g** (50 mL of 50%, or 250 mL of 10%). With no IV access, give **glucagon 1 mg IM**. Glucagon fails when liver glycogen is used up (alcohol, starvation, liver failure).\nd After the bolus, run a **dextrose infusion** and add **octreotide**, which stops the pancreas releasing insulin. The exam also keys **diazoxide**, an older drug that opens the beta-cell potassium channel. Glucagon helps only briefly.\ne Hypoglycaemia mimics a stroke. **Correct the glucose and reassess before any thrombolysis.**\nf Alcohol **blocks gluconeogenesis** (too much NADH), so a starved drinker cannot make glucose. Give **thiamine with or before the glucose**.",
+     "why": "A sulfonylurea closes the beta-cell potassium channel, so every dextrose bolus triggers more insulin release; octreotide stops the release itself.",
+     "trap": {
+      "text": "1 Dec paper Q125: sulfonylurea poisoning with a low glucose that keeps coming back despite dextrose boluses. Naven picked glucagon and HT was also wrong. The exam keys diazoxide; current guidance prefers octreotide with a dextrose infusion, and Group GT 2 Q114 keys D50 plus octreotide.",
+      "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q125 · Naven wrong (picked B), HT wrong · NEET_SS_Critical_Care_Group_Group_GT_2_O Q114 (octreotide) · Real NEET 2024 M5-Q7"
+     }
+    },
+    {
+     "id": "E1-06",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Whose insulin? Reading insulin and C-peptide",
+     "count": 5,
+     "anchor": "First ask whether insulin is high; then C-peptide tells you whether the patient's own beta cells made it.",
+     "q": "In hypoglycaemia, what do insulin and C-peptide show for each cause?\na Injected insulin\nb Sulfonylurea\nc Insulinoma\nd Nesidioblastosis\ne Non-islet cell tumour",
+     "a": {
+      "cols": [
+       "",
+       "Insulin",
+       "C-peptide",
+       "Other clue"
+      ],
+      "same": "Insulin and C-peptide are cut from the same proinsulin, so the beta cell always releases them together. Only insulin from a vial comes **without C-peptide**.",
+      "rows": [
+       [
+        "a Injected insulin",
+        "**High**",
+        "**Low or undetectable**",
+        "Sulfonylurea screen negative; often a health worker or a diabetic's relative"
+       ],
+       [
+        "b Sulfonylurea",
+        "High",
+        "High",
+        "**Sulfonylurea screen positive**"
+       ],
+       [
+        "c Insulinoma",
+        "High",
+        "High",
+        "Screen negative; low glucose after fasting"
+       ],
+       [
+        "d Nesidioblastosis",
+        "High",
+        "High",
+        "**An infant** with diffuse beta-cell enlargement and islet hyperplasia (in adults, after gastric bypass)"
+       ],
+       [
+        "e Non-islet cell tumour",
+        "**Low**",
+        "**Low**",
+        "Large tumour; **high IGF-2 to IGF-1 ratio**; growth hormone suppressed"
+       ]
+      ]
+     },
+     "why": "C-peptide is not in pharmaceutical insulin, so it marks only the body's own secretion.",
+     "trap": {
+      "text": "1 Dec paper Q124: an infant with a low glucose that will not correct, and diffuse beta-cell enlargement. Naven guessed somatostatinoma and HT also guessed wrong; the answer is nesidioblastosis. A somatostatinoma raises glucose; it does not lower it.",
+      "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q124 · Naven wrong guess (picked B), HT wrong guess · Q123 (high insulin, absent C-peptide) Naven guessed right · NEET_SS_Critical_Care_Group_GT_7 Q114 (non-islet cell tumour)"
+     }
+    },
+    {
+     "id": "E1-07",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Glucose in the ICU",
+     "count": 5,
+     "anchor": "In the ICU, moderate control wins: start insulin above 180 and aim for 140 to 180, because tight control causes hypoglycaemia and more deaths.",
+     "q": "How do you manage a high glucose in a critically ill patient?\na When to start insulin, and the target\nb What NICE-SUGAR showed\nc Why critical illness raises glucose\nd A drug that causes new hyperglycaemia and ketosis\ne A hormone excess that causes diabetes with low potassium",
+     "a": "a Start an **insulin infusion when glucose is above 180 mg/dL** and aim for **140 to 180**. Use insulin, not oral drugs.\nb Tight control (**81 to 108 mg/dL**) **raised 90-day mortality** (27.5% against 24.9%) and caused far more severe hypoglycaemia (40 or below) than a target below 180. Hypoglycaemia itself was linked to death, more so when severe or on more than one day.\nc **Stress hyperglycaemia** comes from **more glucose made by the liver plus insulin resistance**, driven by cortisol, catecholamines, glucagon and cytokines. It is not harmless and is treated.\nd **Olanzapine** and other atypical antipsychotics can cause sudden hyperglycaemia and even DKA, mainly through **insulin resistance**.\ne **Primary hyperaldosteronism**: resistant hypertension, **hypokalaemia** and a high glucose. A low potassium reduces insulin secretion.",
+     "why": "Below 140 the gain against infection and poor healing is small, while every hypoglycaemic episode adds to the risk of death.",
+     "trap": {
+      "text": "1 Dec paper Q99: olanzapine with sudden hyperglycaemia and ketosis. Naven guessed reduced liver glycogen; the answer is increased insulin resistance. Q100 on the same paper (resistant hypertension, low potassium and a high glucose: primary hyperaldosteronism) was left blank.",
+      "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q99 (Naven wrong guess, picked B) and Q100 (Naven blank) · Glucose_Related_Disorders Q1 (target 140 to 180)"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Thyroid, adrenal, pituitary and parathyroid",
+   "cards": [
+    {
+     "id": "E1-08",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Thyroid storm and myxoedema coma",
+     "count": 4,
+     "anchor": "In storm, block the hormone's effects, then its making, then its release, in that order. In coma, cover the adrenals first, then replace T4.",
+     "q": "Compare thyroid storm and myxoedema coma.\na The clue\nb Trigger and diagnosis\nc The drugs, in order\nd The fine points",
+     "a": {
+      "cols": [
+       "",
+       "Thyroid storm",
+       "Myxoedema coma"
+      ],
+      "same": "In both, cover a hidden **adrenal insufficiency** with hydrocortisone and treat the trigger, usually **infection**.",
+      "rows": [
+       [
+        "a Clue",
+        "**High fever**, a pulse fast out of proportion to the fever, AF, agitation or delirium, vomiting and diarrhoea, heart failure",
+        "**Altered consciousness** with low temperature, slow pulse, underbreathing, low sodium, low glucose"
+       ],
+       [
+        "b Trigger and diagnosis",
+        "Infection is the commonest trigger. The diagnosis is clinical: **Burch–Wartofsky 45 or more** suggests storm, 25 to 44 an impending storm. Sepsis and adrenal crisis look alike",
+        "Infection, cold, sedatives. ECG: **low voltage, slow rate, T-wave inversion, long QT**. Aspiration is common"
+       ],
+       [
+        "c Drugs, in order",
+        "1 **Beta-blocker** (propranolol). 2 **Thionamide** (PTU or methimazole). 3 **Iodine at least 1 hour after the thionamide**. 4 **Hydrocortisone** 300 mg, then 100 mg every 8 hours. Also cholestyramine and cooling",
+        "1 **Hydrocortisone 100 mg every 8 hours, first**. 2 **IV levothyroxine (T4)**, 200 to 400 µg load, then a daily dose. 3 T3 only with caution"
+       ],
+       [
+        "d Fine points",
+        "**PTU** also blocks T4 to T3 conversion and is used in the first trimester; steroids also block conversion. With heart failure and AF the exam keys **digoxin plus a cautious beta-blocker**. Avoid aspirin",
+        "**T3 risks arrhythmia and myocardial infarction**, so T4 comes first. Rewarm passively"
+       ]
+      ]
+     },
+     "why": "Iodine given before a thionamide becomes raw material for new hormone; given an hour after, it only stops the release of stored hormone.",
+     "trap": {
+      "text": "GT 5 Q90: thyroid storm with AF and severe heart failure. Only a third chose the key, digoxin plus a cautious beta-blocker; a propranolol bolus can collapse a failing heart. Current ATA guidance also allows a short-acting beta-1 blocker such as esmolol, titrated with care. Naven has no miss here; he was sure and right on PTU (1 Dec Q128).",
+      "from": "NEET_SS_Critical_Care_GT_5 Q90 (cohort 33%) · DocT All India Mock 3 (2026), the 1 Dec GT paper, Q128 Naven right · iodine after PTU asked on 3 papers"
+     }
+    },
+    {
+     "id": "E1-09",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Adrenal crisis, CIRCI and pituitary apoplexy",
+     "count": 5,
+     "anchor": "Never wait for a test: a shocked patient who may lack cortisol gets hydrocortisone now, and the tests explain the cause later.",
+     "q": "How do you recognise and treat cortisol failure in the ICU?\na Primary versus secondary adrenal insufficiency\nb Treating an adrenal crisis\nc Diagnosing CIRCI\nd Steroids in septic shock\ne Coma with a sellar mass after postpartum haemorrhage",
+     "a": "a The commonest primary cause is **autoimmune** (Addison's); tuberculosis is common in India. Primary disease loses cortisol and aldosterone, so it gives **hyperkalaemia** and **hyperpigmentation** (the high ACTH darkens the skin). In secondary disease **aldosterone stays normal**, because renin controls it.\nb Give **hydrocortisone 100 mg IV at once**, then **200 mg a day** (infusion or 50 mg every 6 hours), with **saline**. Do not wait for results. Fludrocortisone is not needed while hydrocortisone is above 50 mg a day.\nc **CIRCI** (critical illness-related corticosteroid insufficiency): a **rise in cortisol below 9 µg/dL** after 250 µg of cosyntropin, or a random cortisol **below 10 µg/dL**. A normal baseline can still be too little for the stress. **Etomidate** blocks cortisol synthesis (11-beta-hydroxylase) for a day or more after one dose.\nd In septic shock that needs moderate to high-dose vasopressor despite fluids, give **hydrocortisone 200 mg a day** (always below 400); fludrocortisone 50 µg may be added.\ne **Pituitary apoplexy**: sudden headache, **eye-movement palsy**, loss of vision, coma. Pituitary infarction after postpartum haemorrhage is **Sheehan's syndrome**; it usually shows later as failure to breast-feed and low pituitary hormones, but can present acutely like apoplexy. Give **hydrocortisone first**; operate if vision or consciousness worsens.",
+     "why": "ACTH controls cortisol but renin controls aldosterone, so only destruction of the adrenal itself loses both.",
+     "trap": {
+      "text": "1 Dec paper Q51: coma, eye-movement palsy, subarachnoid blood and a sellar mass after postpartum haemorrhage. Naven guessed aneurysmal haemorrhage; the answer is pituitary apoplexy. The sellar mass and the obstetric bleed decide it.",
+      "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q51 · Naven wrong guess (picked A), HT right · Critical_Care_Group_Grand_Test_1 Q49 (relative adrenal insufficiency, cohort 9%)"
+     }
+    },
+    {
+     "id": "E1-10",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Phaeochromocytoma",
+     "count": 5,
+     "anchor": "Block alpha first, always: a beta-blocker alone leaves the catecholamine squeeze on the vessels unopposed, and the pressure climbs.",
+     "q": "How do you diagnose and control a phaeochromocytoma?\na The clue\nb The first test\nc Preparing for surgery\nd A hypertensive crisis\ne Pregnancy",
+     "a": "a Episodes of **headache, sweating and palpitations** with bursts of high blood pressure. A crisis can cause pulmonary oedema, brain haemorrhage, seizures or collapse. An adrenal mass that sends the pressure soaring when it is handled at surgery is a phaeochromocytoma until proved otherwise.\nb **Plasma free (fractionated) metanephrines** are the first test. They are the most sensitive, and a normal result rules it out. Urine fractionated metanephrines are the alternative.\nc Start **alpha-blockade first** (phenoxybenzamine or doxazosin) for 7 to 14 days, with salt and fluids. If the pressure is still high, add a **calcium channel blocker**; metyrosine is another add-on. A **beta-blocker comes only after adequate alpha-blockade**, to control a fast pulse.\nd In a crisis, give **IV phentolamine** first; nitroprusside or nicardipine are alternatives. **Labetalol and esmolol are wrong first choices**: labetalol is mostly a beta-blocker.\ne In pregnancy it mimics pre-eclampsia, but the attacks are **episodic** and can start before 20 weeks. Treat with alpha- then beta-blockade. Remove the tumour before 24 weeks, or at or after delivery (usually by caesarean).",
+     "why": "Catecholamines constrict vessels through alpha receptors and dilate some through beta-2, so blocking only beta removes the one force that was holding the pressure down.",
+     "trap": {
+      "text": "GT8 Q148: blood pressure still high despite alpha-blockade. HT picked a beta-blocker before alpha-blockade; the answer is to add a calcium channel blocker. Naven was right.",
+      "from": "DocT GT8 Q148 · HT wrong (picked B), Naven right · DocT GT7 Q124 (pregnancy) Naven guessed right · NEET_SS_Critical_Care_Group_Group_GT_2_O Q107 (plasma metanephrines, cohort 13%)"
+     }
+    },
+    {
+     "id": "E1-11",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Diabetes insipidus: central, nephrogenic or polydipsia",
+     "count": 5,
+     "anchor": "Water deprivation asks whether the patient can concentrate urine; desmopressin then asks whether the kidney can answer ADH.",
+     "q": "Compare central DI, nephrogenic DI and primary polydipsia.\na The fault\nb Causes\nc During water deprivation\nd After desmopressin\ne Treatment",
+     "a": {
+      "cols": [
+       "",
+       "Central DI",
+       "Nephrogenic DI",
+       "Primary polydipsia"
+      ],
+      "same": "Lithium enters collecting-duct cells through the **sodium channel (ENaC)** and reduces aquaporin-2; amiloride blocks that entry. After pituitary surgery DI can be **triphasic**: DI, then an SIADH-like phase about a week later, then lasting DI. SIADH and tolvaptan (real NEET 2024) sit in the sodium deck.",
+      "rows": [
+       [
+        "a The fault",
+        "**No ADH made** (now called AVP deficiency)",
+        "ADH is made but the **kidney does not respond** (now called AVP resistance)",
+        "Too much drinking; ADH is suppressed"
+       ],
+       [
+        "b Causes",
+        "Head injury, **pituitary or hypothalamic surgery**, tumours, **sarcoidosis**",
+        "**Lithium**, **high calcium**, **low potassium**, demeclocycline, amphotericin, foscarnet, aminoglycosides",
+        "Psychiatric illness"
+       ],
+       [
+        "c Water deprivation",
+        "Urine stays dilute (rises a little if partial); plasma osmolality rises",
+        "Urine stays dilute; plasma osmolality rises",
+        "**Urine concentrates**; plasma osmolality stays normal"
+       ],
+       [
+        "d After desmopressin",
+        "**Urine osmolality rises by more than 50%**",
+        "**Little or no rise**",
+        "Little further rise"
+       ],
+       [
+        "e Treatment",
+        "**Desmopressin**; watch for **hyponatraemia**; check cortisol too",
+        "Remove the cause; **thiazide**, **amiloride for lithium**, NSAID",
+        "Restrict water"
+       ]
+      ]
+     },
+     "why": "If desmopressin concentrates the urine, the kidney works and the hormone was missing; if it does not, the kidney is at fault.",
+     "trap": {
+      "text": "1 Dec paper Q40: lithium nephrogenic DI. Naven guessed the right mechanism, sodium-channel entry into the collecting duct. In the topic test, only 30% knew that sarcoidosis is the odd one out among nephrogenic causes: it causes central DI.",
+      "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q40 · Naven guessed right · Q137 (central DI after head injury) right · SIADH_Diabetes_Insipidus Q14 (cohort 30%)"
+     }
+    },
+    {
+     "id": "E1-12",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Calcium crises and the parathyroids",
+     "count": 6,
+     "anchor": "Treat high calcium as a ladder: refill the volume with saline, use a fast but short drug, then a slow but lasting one chosen to suit the kidneys.",
+     "q": "How do you treat severe hypercalcaemia, and when is the parathyroid removed?\na The first step\nb The fast drug and its limit\nc The lasting drug\nd The choice when the kidneys have failed\ne When to remove the parathyroids\nf Signs of acute hypoparathyroidism",
+     "a": "a **IV saline**, to restore volume and wash calcium out in the urine. Use a loop diuretic only after the volume is back, and only for fluid overload.\nb **Calcitonin** (4 units/kg) lowers calcium within hours, but it stops working (**tachyphylaxis**) within about 48 hours.\nc An IV bisphosphonate such as **zoledronic acid 4 mg** works in 2 to 4 days and lasts weeks. It needs a dose change in kidney disease and is avoided when kidney failure is severe.\nd **Denosumab** (anti-RANKL) is **not cleared by the kidney**, so it suits kidney failure and bisphosphonate-resistant cases; watch for low calcium afterwards. **Dialysis** treats severe hypercalcaemia with kidney failure. **Steroids** work when vitamin D drives the calcium (granulomas, lymphoma).\ne In kidney disease with hyperparathyroidism: **calciphylaxis**, severe itch, severe hypercalcaemia, and **high phosphate** (not low). In primary hyperparathyroidism: calcium 1 mg/dL above normal, stones or nephrocalcinosis, osteoporosis, eGFR below 60, or age below 50. **Lithium** can cause hyperparathyroidism (it raises the calcium set-point), so check for it before surgery.\nf **Tetany** (Chvostek and Trousseau signs), **laryngospasm**, seizures and a **long QT**. The PR interval does not lengthen.",
+     "why": "Bisphosphonates are filtered by the kidney and can injure it, while denosumab is an antibody cleared like other proteins.",
+     "trap": {
+      "text": "1 Dec paper Q19: refractory hypercalcaemia of malignancy with severe kidney failure. Naven guessed pamidronate; the answer is denosumab, which is not cleared by the kidney. He got the same question right on GT8 Q126.",
+      "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q19 · Naven wrong guess (picked A) · DocT GT8 Q126 Naven right, HT guessed right · NEET_SS_Critical_Care_GT_6 Q119 (parathyroidectomy)"
+     }
+    }
+   ]
+  }
+ ]
+}

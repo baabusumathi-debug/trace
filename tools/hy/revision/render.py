@@ -91,6 +91,9 @@ SHADES = {
     # revision transplant = olive (kept apart from yellow, green, blue, red, brown, orange and GI slate); number + name always printed.
     'X0': ('#4F5B1E', '#8C9A48', '#EFF2E0'),   # cover: dark olive
     'X1': ('#5E6B22', '#9AA852', '#F1F4E2'),   # transplant in one place: olive
+    # revision endocrine = deep teal; deck name and section number are always printed.
+    'E0': ('#0B5357', '#3E9599', '#E0F0F0'),   # cover: dark teal
+    'E1': ('#0E6A6F', '#4FA7AB', '#E3F2F2'),   # endocrine emergencies: teal
     # revision GI & liver = slate greys, kept near-neutral so they never read as resp blue or any violet; number + name always printed.
     'G0': ('#33383C', '#6B7378', '#E9EBEC'),   # cover: charcoal slate
     'G1': ('#3E4549', '#7C858A', '#ECEEEF'),   # acute liver failure: slate
