@@ -1,0 +1,69 @@
+{
+ "verdict": "Mostly accurate: the hyponatraemia numbers (European 2014 and US 2013 panel), copeptin cut-offs (4.9 pmol/L after hypertonic saline, 21.4 baseline), free water deficit, ODS risk groups and rescue, RTA, Bartter/Gitelman/Gordon, Liddle/AME and tubule physiology all check out. No hard errors; fixes tighten the mild-hyponatraemia range, complete the EXTRIP lithium criteria, correct the pseudohyperkalaemia advice for very high white cells (reverse pseudohyperkalaemia), move cisplatin to segment 4, and clear up three misleading phrasings.",
+ "fixes": [
+  {
+   "card": "W1-02",
+   "field": "a",
+   "find": "**Liddle**, **Conn's**, **type 1 and type 4 RTA**",
+   "replace": "**Type 4 RTA** copies the drug; **Liddle** and **Conn's** are the mirror picture; **type 1 RTA** is a failed acid pump",
+   "severity": "wording",
+   "source": "Liddle = gain of function of ENaC, Conn's = aldosterone excess (mirror of amiloride/spironolactone); type 4 RTA = hypoaldosteronism. Rossier BC, Liddle syndrome, Hypertension 2014 https://www.ncbi.nlm.nih.gov/books/NBK536911/"
+  },
+  {
+   "card": "W1-03",
+   "field": "a",
+   "find": "Mild is **130 to 134**",
+   "replace": "Mild is **130 to 135**",
+   "severity": "wording",
+   "source": "Spasovski G et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170:G1-47. https://academic.oup.com/ejendo/article/170/3/G1/6668028 (mild 130-135, moderate 125-129, profound <125 mmol/L)"
+  },
+  {
+   "card": "W3-02",
+   "field": "a",
+   "find": "**High calcium** (through the calcium-sensing receptor), **cisplatin** and **aminoglycosides** switch 3 off and waste salt, potassium and magnesium.",
+   "replace": "**High calcium** (through the calcium-sensing receptor) and **aminoglycosides** switch 3 off and waste salt, potassium and magnesium. **Cisplatin** also wastes magnesium and potassium, mainly at 4 (a Gitelman-like picture).",
+   "severity": "unclear",
+   "source": "Cisplatin hypomagnesaemia is a Gitelman-like distal tubule defect (TRPM6 down-regulation, hypocalciuria); aminoglycosides give a Bartter-like loop defect via CaSR. Kidney Int / review: https://pmc.ncbi.nlm.nih.gov/articles/PMC3685166/"
+  },
+  {
+   "card": "W4-02",
+   "field": "a",
+   "find": "Bartter and Gitelman look like secret diuretic use: all three have **high urine chloride**.",
+   "replace": "Bartter and Gitelman look like secret diuretic use: Bartter, Gitelman and current diuretic use all have **high urine chloride**.",
+   "severity": "wording",
+   "source": "'All three' read as the three table columns (Gordon is volume-expanded, not a chloride-wasting state). Standard urine chloride approach to metabolic alkalosis: https://www.ncbi.nlm.nih.gov/books/NBK482291/"
+  },
+  {
+   "card": "W5-04",
+   "field": "a",
+   "find": "repeat as a **heparinised plasma sample** without a tourniquet, or on a blood-gas analyser.",
+   "replace": "repeat without a tourniquet as a **plasma (heparin) sample** when platelets are high; when **white cells are very high**, measure **whole blood on a blood-gas analyser**, carried by hand, not by pneumatic tube, because fragile leukaemic cells can break even in a heparin tube.",
+   "severity": "unclear",
+   "source": "Reverse pseudohyperkalaemia in leukaemia (plasma K falsely high, worsened by heparin and pneumatic tube): CMAJ 2023;195:E1580 https://www.cmaj.ca/content/195/46/E1580 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4600565"
+  },
+  {
+   "card": "W5-05",
+   "field": "a",
+   "find": "or for **coma, seizures or dangerous arrhythmia** at any level.",
+   "replace": "or for **reduced consciousness, seizures or dangerous arrhythmia** at any level (EXTRIP 2015). It is suggested for a level **above 5.0**, significant confusion, or when the level will take **over 36 hours** to fall below 1.0.",
+   "severity": "wording",
+   "source": "Decker BS et al. Extracorporeal treatment for lithium poisoning: EXTRIP recommendations. CJASN 2015;10:875-87. https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246"
+  },
+  {
+   "card": "W6-01",
+   "field": "a",
+   "find": "NSAIDs and desmopressin increase the kidney's response to ADH.",
+   "replace": "NSAIDs increase the kidney's response to ADH, and desmopressin acts as ADH itself.",
+   "severity": "wording",
+   "source": "Desmopressin is a V2 agonist (ADH analogue), not a potentiator. Spasovski G et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170:G1-47. https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+  },
+  {
+   "card": "W6-07",
+   "field": "trap.text",
+   "find": "which the key calls isotonic dextrose (cohort 72%).",
+   "replace": "which the key calls isotonic dextrose (cohort 72%). It is iso-osmotic in the bag, but once the glucose is used it acts as free water, so in the body it is hypotonic.",
+   "severity": "wording",
+   "source": "5% dextrose is iso-osmolar but physiologically hypotonic (electrolyte-free water). Adrogué HJ, Madias NE. Hypernatremia. NEJM 2000;342:1493 https://www.nejm.org/doi/full/10.1056/NEJM200005183422006"
+  }
+ ]
+}

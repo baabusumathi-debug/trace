@@ -99,6 +99,15 @@ SHADES = {
     # revision endocrine = deep teal; deck name and section number are always printed.
     'E0': ('#0B5357', '#3E9599', '#E0F0F0'),   # cover: dark teal
     'E1': ('#0E6A6F', '#4FA7AB', '#E3F2F2'),   # endocrine emergencies: teal
+    # revision sodium-water = charcoal; deck name and section number always printed.
+    'W0': ('#2E2E2E', '#7A7A7A', '#EEEDEA'),
+    'W1': ('#3A3A3A', '#8A8A86', '#F0EFEB'),
+    'W2': ('#3A3A3A', '#8A8A86', '#F0EFEB'),
+    'W3': ('#3A3A3A', '#8A8A86', '#F0EFEB'),
+    'W4': ('#3A3A3A', '#8A8A86', '#F0EFEB'),
+    'W5': ('#3A3A3A', '#8A8A86', '#F0EFEB'),
+    'W6': ('#3A3A3A', '#8A8A86', '#F0EFEB'),
+    'W7': ('#3A3A3A', '#8A8A86', '#F0EFEB'),
     # revision GI & liver = slate greys, kept near-neutral so they never read as resp blue or any violet; number + name always printed.
     'G0': ('#33383C', '#6B7378', '#E9EBEC'),   # cover: charcoal slate
     'G1': ('#3E4549', '#7C858A', '#ECEEEF'),   # acute liver failure: slate
@@ -130,8 +139,8 @@ def shade(code):
     c = str(code)
     return [HexColor(x) for x in SHADES.get(c, SHADES.get(c[0] + '1', SHADES['N1']))]
 
-SUBJ = {'N': 'neuro', 'I': 'infection', 'R': 'resp & MV', 'C': 'cardiac', 'K': 'renal & CRRT', 'T': 'toxicology', 'X': 'transplant', 'G': 'GI & liver', 'B': 'biostats & epi', 'E': 'endocrine', 'S': 'special topics', 'V': 'sepsis & shock'}
-KIND = {'N': 'high yield', 'I': 'high yield', 'R': 'revision', 'C': 'revision', 'K': 'revision', 'T': 'revision', 'X': 'revision', 'G': 'revision', 'B': 'revision', 'E': 'revision', 'S': 'revision', 'V': 'revision'}
+SUBJ = {'N': 'neuro', 'I': 'infection', 'R': 'resp & MV', 'C': 'cardiac', 'K': 'renal & CRRT', 'T': 'toxicology', 'X': 'transplant', 'G': 'GI & liver', 'B': 'biostats & epi', 'E': 'endocrine', 'S': 'special topics', 'V': 'sepsis & shock', 'W': 'sodium & water'}
+KIND = {'N': 'high yield', 'I': 'high yield', 'R': 'revision', 'C': 'revision', 'K': 'revision', 'T': 'revision', 'X': 'revision', 'G': 'revision', 'B': 'revision', 'E': 'revision', 'S': 'revision', 'V': 'revision', 'W': 'revision'}
 
 def md(s):
     s = html.escape(str(s), quote=False)
@@ -399,7 +408,7 @@ def cover(c, deck):
     S, Mid, T = shade(deck.get('cover_code', 'N0'))
     c.setFillColor(S); c.rect(0, 0, W, H, fill=1, stroke=0)
     c.setFillColor(Mid); c.circle(W - 10, H - 160, 120, fill=1, stroke=0)
-    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced(('revision  ·  ' if str(deck.get('cover_code', 'N0'))[0] in 'RCKTXGBESV' else 'hy rapid-fire  ·  ') + SUBJ.get(str(deck.get('cover_code', 'N0'))[0], 'neuro')))
+    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced(('revision  ·  ' if str(deck.get('cover_code', 'N0'))[0] in 'RCKTXGBESVW' else 'hy rapid-fire  ·  ') + SUBJ.get(str(deck.get('cover_code', 'N0'))[0], 'neuro')))
     flows = [P(deck['title'], 26, 'PopB', white, 1.15, space=10), P(deck.get('lead', ''), 10.2, 'Pop', white, 1.45, space=16)]
     for k, s in enumerate(deck.get('sections', []), 1):
         flows.append(R(f'<font name="PopB">{k}</font>&nbsp;&nbsp;&nbsp;<b>{md(s[0])}</b><br/><font size="8">{md(s[1])}</font>', 10.6, 'Pop', white, 1.3, space=8))

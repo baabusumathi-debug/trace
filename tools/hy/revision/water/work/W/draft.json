@@ -1,0 +1,867 @@
+{
+ "sections": [
+  {
+   "section": {
+    "code": "W1",
+    "title": "The rule, the map, and how to read a sodium",
+    "short": "The rule",
+    "foundation": "Two control systems run the picture. The sodium concentration is a water problem: osmoreceptors sense a 1 to 2% change in osmolality and answer with ADH and thirst, which act only at the water band. Body volume is a sodium problem: baroreceptors, renin, angiotensin, aldosterone and ANP change how much sodium segments 1 to 5 keep. When the two disagree, volume wins: a fall of about 10% in effective circulating volume releases ADH even when the sodium is already low. So every low sodium is read with two questions: is ADH acting (urine osmolality above 100), and why (volume status)?",
+    "why_here": "About 21 library questions test how ADH, thirst and the renin system are controlled and how a low sodium is read; in more than half of them, fewer than half the cohort chose the key. Naven was sure and right on the two 1 Dec items here (pseudohyponatraemia, and SIADH from a urine osmolality of 550). His misses come later, in causes and treatment, so this section is the frame for the rest.",
+    "inside": [
+     "The rule: water sets the sodium, sodium sets the volume",
+     "The tube in one table: 1 to 5 and the water band",
+     "Reading a low sodium: tonicity, urine osmolality, urine sodium",
+     "Low, normal and high volume hyponatraemia"
+    ],
+    "facts_line": "21 library questions · Naven 2 of 2 sure and right"
+   },
+   "blocks": [
+    {
+     "title": "The frame",
+     "cards": [
+      {
+       "id": "W1-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At the water band: water sets the sodium, sodium sets the volume",
+       "count": 6,
+       "anchor": "At the water band for concentration, at 1 to 5 for volume: two sensors, two sets of hormones, and volume wins when they disagree.",
+       "q": "What controls the sodium concentration, what controls the volume, and which wins?\na The sensor and the answer for concentration\nb How small a change it answers\nc The sensors and hormones for volume\nd What wins when the two disagree\ne What ADH does at the water band\nf What ANP and angiotensin II do to sodium",
+       "a": "a **Osmoreceptors** in the hypothalamus sense osmolality and answer with **ADH and thirst**. ADH is made in the supraoptic and paraventricular nuclei and released from the posterior pituitary. Thirst is a separate brain response, not an action of ADH.\nb A rise of only **1 to 2%** in osmolality releases ADH. ADH starts to rise above about **280 mOsm/kg**; thirst starts a little higher.\nc **Baroreceptors** (carotid, aortic, atrial and the afferent arteriole) sense effective circulating volume. They answer with **renin, angiotensin II and aldosterone** to keep sodium, and with **ANP and BNP** to lose it.\nd **Volume wins.** A fall of about **10%** in effective circulating volume or pressure releases ADH even when the sodium is low. This is why low volume, **heart failure** and **cirrhosis** all cause hyponatraemia.\ne ADH acts on **V2 receptors** in the collecting duct, which put **aquaporin 2** into the luminal membrane so water leaves the tube. It also opens urea channels in the inner medulla. V1a receptors constrict vessels; V1b receptors release ACTH.\nf **ANP and BNP** lose sodium and water: they raise GFR, block sodium uptake at 5 and suppress renin. **Angiotensin II** keeps sodium: it drives the sodium–hydrogen exchanger at 1, constricts the efferent arteriole and releases aldosterone.",
+       "why": "Sodium is the main solute outside cells, so the amount of sodium sets the volume, while the water held with it sets the concentration.",
+       "trap": {
+        "text": "SIADH_Diabetes_Insipidus Q15: when pressure is low, does ADH follow osmolality or pressure? Only 37% chose pressure. Q12 of the same module: thirst is not an action of ADH; 56% knew. In heart failure the low sodium comes from baroreceptor-driven ADH, because the effective volume is low despite the oedema.",
+        "from": "SIADH_Diabetes_Insipidus Q15 (cohort 37%), Q12 (cohort 56%), Q27 (heart failure, cohort 40%), Q16 (ANP, cohort 47%), Q17 (angiotensin II, cohort 64%)"
+       }
+      },
+      {
+       "id": "W1-02",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "The tube in one table: what each number does",
+       "count": 6,
+       "anchor": "At 1 to 5 and the water band: each segment has a carrier, a drug that blocks it, and a disease that behaves like that drug.",
+       "q": "For each number on the picture, what does it move, which drug blocks it, and which disease copies the drug?\na 1, the proximal tubule\nb 2, the descending limb\nc 3, the thick ascending limb\nd 4, the distal convoluted tubule\ne 5, the collecting duct\nf The water band",
+       "a": {
+        "cols": [
+         "",
+         "What it moves",
+         "Drug that blocks it",
+         "Disease that copies the drug"
+        ],
+        "same": "Segments 3 and 4 take salt without water, so fluid leaving them is dilute; whether it stays dilute depends only on ADH at the water band. A drug or a gene that blocks a carrier gives the same picture; a gene that overworks it gives the mirror picture. RTA means renal tubular acidosis; ENaC is the epithelial sodium channel.",
+        "rows": [
+         [
+          "a 1 Proximal tubule",
+          "About **65%** of sodium and water; all glucose; most bicarbonate, phosphate and urate",
+          "**Acetazolamide**, **SGLT2 inhibitor**, mannitol",
+          "**Fanconi syndrome**, **type 2 (proximal) RTA**"
+         ],
+         [
+          "b 2 Descending limb",
+          "Water only, through aquaporin 1; no salt",
+          "Mannitol (osmotic)",
+          "None; it builds the concentrated tip"
+         ],
+         [
+          "c 3 Thick ascending limb",
+          "About **25%** of sodium by **Na-K-2Cl**; no water; calcium and magnesium between cells",
+          "**Loop diuretic**",
+          "**Bartter syndrome**"
+         ],
+         [
+          "d 4 Distal convoluted tubule",
+          "About **5%** of sodium by **Na-Cl**; no water; calcium under PTH",
+          "**Thiazide**",
+          "**Gitelman** (carrier lost); **Gordon** (carrier stuck on)"
+         ],
+         [
+          "e 5 Collecting duct",
+          "**1 to 3%** of sodium by **ENaC** under aldosterone; potassium and acid out",
+          "**Amiloride**, **spironolactone**, trimethoprim",
+          "**Liddle**, **Conn's**, **type 1 and type 4 RTA**"
+         ],
+         [
+          "f Water band",
+          "Water through **aquaporin 2** when ADH acts on V2 receptors",
+          "**Tolvaptan**; lithium (enters through ENaC)",
+          "**Nephrogenic DI** and central DI; SIADH is the opposite"
+         ]
+        ]
+       },
+       "why": "Knowing the carrier at each number lets you predict a syndrome's potassium, acid–base, calcium and blood pressure without memorising it.",
+       "trap": {
+        "text": "Aquaporin 1 sits at 1 and 2 and is always open; only aquaporin 2 at the water band answers ADH. In Mock 2 Q17 Naven picked aquaporin-1 degradation as the way lithium causes DI; lithium acts at 5, and the key was adenylate cyclase blocked inside the principal cell, so aquaporin 2 is lost. GT8 Q141 used the same aquaporin-1 distractor.",
+        "from": "DocT All India Mock 2 (2026) Q17 · Naven wrong (picked A) · DocT GT8 Q141 option A"
+       }
+      },
+      {
+       "id": "W1-03",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Reading a low sodium: three questions in order",
+       "count": 5,
+       "anchor": "At the water band first: before asking why, ask whether the low sodium is real and whether ADH is acting.",
+       "q": "How do you work up a low sodium?\na Is it real and hypotonic?\nb Is ADH acting?\nc Why is ADH acting?\nd How severe and how old\ne What decides how fast you treat",
+       "a": "a Measure **serum osmolality**. A normal osmolality means **pseudohyponatraemia**: very high **triglycerides or protein** distort an indirect electrode; a blood-gas (direct) electrode reads true. A high osmolality means **glucose or mannitol** is pulling water out of cells; add **1.6 mmol/L** of sodium per 100 mg/dL of glucose above 100 (some use 2.4). Only **hypotonic** hyponatraemia (below 275) goes on.\nb Measure **urine osmolality**. **100 mOsm/kg or less** means ADH is off and intake beats excretion: primary polydipsia, **beer potomania**, tea-and-toast diet. **Above 100** means ADH is acting.\nc Look at **volume status** and **urine sodium**. Urine sodium **30 mmol/L or less** means low effective volume (vomiting, diarrhoea, heart failure, cirrhosis). **Above 30** means the kidney is losing salt (diuretic, adrenal failure, cerebral salt wasting) or the volume is normal (SIADH, hypothyroidism, cortisol deficiency).\nd Mild is **130 to 134**, moderate **125 to 129**, profound **below 125**. Acute means documented within **48 hours**; if unknown, treat as chronic.\ne **Symptoms**, not the number, decide. Severe symptoms (vomiting, seizures, deep somnolence, coma) need **hypertonic saline now**, whatever the cause or duration.",
+       "why": "Hyponatraemia is too much water for the sodium, so the first test is whether ADH is the reason the water is being kept.",
+       "trap": {
+        "text": "1 Dec Q135: sodium 122 with very high triglycerides and a normal osmolality. Naven was sure and right: pseudohyponatraemia. GT6 Q79 and GT4 Q29: the one item that does not help find the cause is the plasma sodium itself (cohort 47%). SIADH_Diabetes_Insipidus Q25: symptoms decide the treatment (cohort 68%).",
+        "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q135 · Naven right (C) · NEET_SS_Critical_Care_GT_6 Q79 (cohort 47%) · SIADH_Diabetes_Insipidus Q25 (cohort 68%) · Metabolic_Encephalopathy Q1 (hyponatraemia the commonest metabolic cause)"
+       }
+      },
+      {
+       "id": "W1-04",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "Low, normal or high volume: where the low sodium comes from",
+       "count": 4,
+       "anchor": "At 1 to 5 for the salt and at the water band for the water: volume status tells you which signal turned ADH on.",
+       "q": "Compare hyponatraemia with low, normal and high body volume.\na Examples\nb Urine sodium\nc Why ADH is on\nd First treatment",
+       "a": {
+        "cols": [
+         "",
+         "Low volume",
+         "Normal volume",
+         "High volume"
+        ],
+        "same": "Cortisol deficiency releases ADH and looks like SIADH; primary adrenal failure adds **salt loss and high potassium**. In pituitary failure (Sheehan's) **aldosterone stays normal**, because it runs on renin, not ACTH. In cirrhosis a low sodium can tip the patient into **hepatic encephalopathy**.",
+        "rows": [
+         [
+          "a Examples",
+          "Vomiting, diarrhoea, **diuretics**, **adrenal failure**, **cerebral salt wasting**",
+          "**SIADH**, **hypothyroidism**, **cortisol deficiency** (pituitary), low solute intake",
+          "**Heart failure**, **cirrhosis**, nephrotic syndrome, advanced kidney failure"
+         ],
+         [
+          "b Urine sodium",
+          "**Below 30** if lost outside the kidney; **above 30** if the kidney loses it",
+          "**Above 30**",
+          "**Below 30**, unless on diuretics or in kidney failure"
+         ],
+         [
+          "c Why ADH is on",
+          "Baroreceptors: true volume loss",
+          "**Not explained by volume**: tumour, brain, lung, drugs, pain",
+          "Baroreceptors: low **effective** volume despite oedema"
+         ],
+         [
+          "d First treatment",
+          "**Isotonic saline**; hydrocortisone for adrenal failure",
+          "**Fluid restriction**; treat the cause",
+          "**Fluid restriction**, loop diuretic; treat the heart or liver"
+         ]
+        ]
+       },
+       "why": "In each group ADH is on for a different reason, so saline helps only the low-volume group and harms the others.",
+       "trap": {
+        "text": "SIADH_Diabetes_Insipidus Q26: tuberculous meningitis, sodium 118, urine osmolality 150 and urine sodium 10. Only 17% chose the key, low-volume hyponatraemia; SIADH and salt wasting are the tempting wrong answers. A urine sodium below 30 means the kidney is holding salt, so neither SIADH nor salt wasting fits.",
+        "from": "SIADH_Diabetes_Insipidus Q26 (cohort 17%) · Q21 (hypothyroidism, cohort 38%) · Hepatic_Encephalopathy_Hepatic_Syndromes Q11 (cohort 25%) · NEET_SS_Critical_Care_Group_Group_GT_1_O Q34 (Sheehan's: aldosterone normal, cohort 46%)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "W2",
+    "title": "At 1: the proximal tubule",
+    "short": "Segment 1",
+    "foundation": "Segment 1 takes back about two-thirds of the filtered salt and water, and almost all the glucose, amino acids, phosphate and bicarbonate, by riding on the sodium gradient. Block one carrier with a drug (acetazolamide, an SGLT2 inhibitor) and one thing leaks. Break the whole cell and everything leaks together: that is Fanconi syndrome, and its bicarbonate leak is type 2 renal tubular acidosis. Lithium is handled like sodium here, which is why a dry patient becomes lithium-toxic (see the lithium card at 5).",
+    "why_here": "Only 3 library questions sit squarely at segment 1 (dopamine natriuresis, the urine pH of type 2 RTA, and type 2 RTA as the odd one out of a high-gap list), so this is one card. Type 2 RTA is compared with types 1 and 4 at segment 5.",
+    "inside": [
+     "What segment 1 takes back",
+     "Acetazolamide and SGLT2 inhibitors",
+     "Fanconi syndrome and type 2 RTA",
+     "Angiotensin II and dopamine at 1"
+    ],
+    "facts_line": "3 library questions · no Naven attempts"
+   },
+   "blocks": [
+    {
+     "title": "Segment 1",
+     "cards": [
+      {
+       "id": "W2-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At 1, the proximal tubule: what it takes back and what leaks",
+       "count": 6,
+       "anchor": "At 1: the proximal tubule reclaims most of what is filtered by riding on sodium, so a blocked carrier leaks one thing and a broken cell leaks everything.",
+       "q": "What does segment 1 take back, and what happens when it is blocked or broken?\na What and how much it reclaims\nb Acetazolamide\nc SGLT2 inhibitors\nd Fanconi syndrome: what leaks\ne Fanconi syndrome: causes\nf The signals that speed or slow it",
+       "a": "a It reclaims about **65% of sodium and water**, **all filtered glucose and amino acids**, about **80% of bicarbonate**, most phosphate and much urate. Water follows salt through **aquaporin 1**, so fluid leaving 1 is still isotonic.\nb **Acetazolamide** blocks **carbonic anhydrase**, so bicarbonate is lost in urine: a **normal-gap acidosis**, **alkaline urine** and **low potassium**, because more sodium reaches 5 and swaps for potassium. Use it for **metabolic alkalosis in an overloaded patient**, after hypercapnia, and for mountain sickness.\nc **SGLT2 inhibitors** block sodium–glucose uptake: glucose in urine with a normal blood glucose, a mild salt loss, and a risk of **euglycaemic DKA**.\nd **Fanconi syndrome** is failure of the whole cell. Glucose leaks with a **normal blood glucose**, plus **amino acids, phosphate, urate and bicarbonate** (this is **type 2 renal tubular acidosis**), with low potassium. Bones soften from phosphate loss.\ne Causes: **tenofovir**, **ifosfamide**, **myeloma light chains**, aminoglycosides, **expired tetracycline**, lead, cystinosis and Wilson's disease.\nf **Angiotensin II** speeds the sodium–hydrogen exchanger here, so a dry patient keeps salt, urate and lithium. **Dopamine** made in the kidney during a salt load **slows Na-K-ATPase** here and causes natriuresis.",
+       "why": "Every carrier at 1 runs on the sodium gradient made by Na-K-ATPase, so when the cell's energy fails, all the carriers fail together.",
+       "trap": {
+        "text": "GT2 Q114: a salt load raises urine sodium because renal dopamine slows Na-K-ATPase at 1 (cohort 50%). GT6 Q69 and GT7 Q83: type 2 RTA is the one cause on the list that does not raise the anion gap (cohort 82%). Proximal RTA urine is alkaline at first and turns acid once plasma bicarbonate falls below the lowered threshold.",
+        "from": "NEET_SS_Critical_Care_GT_2 Q114 and GT_4 Q91 (cohort 50%) · NEET_SS_Critical_Care_GT_6 Q69 / Group_GT_7 Q83 (cohort 82%) · NEET_SS_Critical_Care_Group_Grand_Test_2 Q110 (type 2 urine pH)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "W3",
+    "title": "At 2 and 3: the loop, the medulla and furosemide",
+    "short": "Segments 2–3",
+    "foundation": "The loop makes the medulla salty so that ADH has something to work with. At 3 the thick limb pumps salt out by Na-K-2Cl but lets no water follow; at 2 the descending limb lets water out but no salt. Repeated along the loop, this builds an interstitium of about 1200 mOsm/kg at the tip. Block 3 with furosemide, or lose it by gene (Bartter), and the gradient washes out: the urine can be neither fully concentrated nor fully diluted, and salt, potassium, calcium and magnesium are lost.",
+    "why_here": "About 10 library questions test the loop: post-obstructive diuresis (known by only 22%), furosemide in hypercalcaemia, the macula densa, and magnesium at the loop. Naven and HT both guessed right on GT7 Q23 (magnesium is held mainly at the loop).",
+    "inside": [
+     "How 2 and 3 build the concentrated medulla",
+     "Medullary washout and post-obstructive diuresis",
+     "Furosemide: potassium, alkalosis, calcium, magnesium",
+     "The macula densa and Bartter syndrome"
+    ],
+    "facts_line": "10 library questions · Naven 1 guessed right"
+   },
+   "blocks": [
+    {
+     "title": "Segments 2 and 3",
+     "cards": [
+      {
+       "id": "W3-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At 2 and 3: how the loop builds the salty medulla",
+       "count": 5,
+       "anchor": "At 2 water leaves without salt; at 3 salt leaves without water. Together they make the medulla salty and the fluid leaving 3 dilute.",
+       "q": "How do segments 2 and 3 let the kidney concentrate urine, and what breaks it?\na What happens at 2\nb What happens at 3\nc How the gradient is kept\nd Medullary washout\ne Post-obstructive diuresis",
+       "a": "a The **thin descending limb** has **aquaporin 1** and no salt carriers. Water leaves into the salty medulla, so fluid at the tip of the loop is concentrated, up to about **1200 mOsm/kg**.\nb The **thick ascending limb** pumps salt out by **Na-K-2Cl** but is **impermeable to water**. Fluid leaving 3 is **dilute, about 100 mOsm/kg**, so 3 is the diluting segment. This small step, repeated along the loop, is the **countercurrent multiplier**.\nc The **vasa recta** run in a hairpin and swap salt and water without washing the gradient away (countercurrent exchange). **Urea**, recycled from the inner medullary collecting duct through ADH-opened channels, supplies about half the osmolality at the tip.\nd The gradient **washes out** with a **loop diuretic**, osmotic diuresis, a low-protein diet (little urea), high medullary blood flow and **long-standing polyuria** of any cause. Then even full ADH cannot make concentrated urine; this is why a heavy drinker may concentrate poorly on a water deprivation test.\ne After relief of a **bilateral obstruction**, carriers at 1 to 4 and aquaporin 2 are **down-regulated**, retained urea and salt pour out, and **ANP** is high. The large diuresis can cause **low volume and high sodium**; replace part of the output, guided by sodium and volume.",
+       "why": "Urine can be concentrated only as far as the medulla around the collecting duct, so ADH works only if 2 and 3 have built the gradient first.",
+       "trap": {
+        "text": "GT3 Q39: high sodium and low volume after relief of bilateral ureteric obstruction. Only 22% chose down-regulated sodium transporters; up-regulated aquaporins is the tempting distractor and the opposite of the truth. Aquaporins fall too, so the urine is dilute.",
+        "from": "NEET_SS_Critical_Care_GT_3 Q39 / Critical_Care_Group_Grand_Test_1 Q32 (cohort 22%) · NEET_SS_Critical_Care_GT_2 Q89 (cohort 50%) · NEET_SS_Critical_Care_Group_Group_GT_2_O Q77 (ANP, cohort 69%)"
+       }
+      },
+      {
+       "id": "W3-02",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At 3, the thick limb: furosemide and Bartter",
+       "count": 6,
+       "anchor": "At 3: the Na-K-2Cl carrier also powers calcium and magnesium uptake, so blocking it loses all of them.",
+       "q": "What does the thick limb do, and what do furosemide and Bartter syndrome cause?\na The carrier and the positive lumen\nb Furosemide: potassium and acid–base\nc Furosemide: calcium and magnesium\nd The macula densa\ne Bartter syndrome\nf Other things that switch 3 off",
+       "a": "a **Na-K-2Cl (NKCC2)** takes up about **25% of filtered sodium**. Potassium leaks back into the lumen through **ROMK** (a potassium channel), making the lumen **positive**. That charge pushes **calcium and magnesium** between the cells into the blood.\nb Furosemide loses salt and water, so **aldosterone** rises and more sodium reaches 5, where it swaps for potassium and hydrogen: **low potassium** and **metabolic alkalosis**. It also causes **ototoxicity** and a high urate.\nc With the positive lumen gone, **calcium and magnesium** are lost. The loop holds about **60% of filtered magnesium**, more than any other segment. Use furosemide for **hypercalcaemia only after volume is restored with saline**.\nd The **macula densa**, at the end of 3, senses **chloride delivery** through NKCC2. Low chloride releases **renin** and dilates the afferent arteriole (**tubuloglomerular feedback**). Loop diuretics blind it, so renin rises.\ne **Bartter syndrome** is lifelong furosemide from a gene fault: **low potassium, alkalosis, high renin and aldosterone, normal or low blood pressure**, **high urine calcium** (nephrocalcinosis) and **dilute urine**, as the medulla washes out. Prostaglandins are high, so indomethacin helps.\nf **High calcium** (through the calcium-sensing receptor), **cisplatin** and **aminoglycosides** switch 3 off and waste salt, potassium and magnesium.",
+       "why": "The positive lumen at 3 is made by potassium recycling, so anything that blocks the carrier removes the force that drives calcium and magnesium uptake.",
+       "trap": {
+        "text": "GT7 Q23: low magnesium that will not correct on a loop diuretic. Naven and HT both guessed the loop of Henle, which is right. Group GT 2 Q109: the false statement was that low oxygen at the macula densa releases renin; it senses chloride (cohort 40%). Group GT 1 Q38: severe hypercalcaemia with a raised urea gets saline first, not furosemide.",
+        "from": "DocT GT7 Q23 · Naven guessed right, HT guessed right · NEET_SS_Critical_Care_Group_Group_GT_2_O Q109 (cohort 40%) · NEET_SS_Critical_Care_Group_Group_GT_1_O Q38 (cohort 75%) · Drug_Related_Disorders Q16 (cisplatin, cohort 32%)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "W4",
+    "title": "At 4: the distal tubule and thiazides",
+    "short": "Segment 4",
+    "foundation": "Segment 4 takes about 5% of filtered sodium through the Na-Cl carrier, again without water, so it keeps diluting the urine. It also fine-tunes calcium (under PTH) and magnesium. A thiazide blocks it: the urine cannot be fully diluted, but the medulla stays salty, so ADH can still concentrate and water is kept. That is why thiazides, not loop diuretics, cause hyponatraemia. Gitelman syndrome is the gene version of a thiazide; Gordon syndrome is the carrier stuck on.",
+    "why_here": "About 5 library questions sit at 4: thiazides for nephrogenic DI, the thiazide–lithium interaction, ciclosporin and magnesium, and Bartter against its look-alikes. Naven was right on all three he sat here; HT guessed wrong on Bartter (1 Dec Q133).",
+    "inside": [
+     "Thiazides: why they cause hyponatraemia",
+     "Thiazides for nephrogenic DI, and the lithium risk",
+     "Calcineurin inhibitors at 4",
+     "Bartter, Gitelman and Gordon side by side"
+    ],
+    "facts_line": "5 library questions · Naven 3 of 3 right"
+   },
+   "blocks": [
+    {
+     "title": "Segment 4",
+     "cards": [
+      {
+       "id": "W4-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At 4, the distal tubule: thiazides",
+       "count": 6,
+       "anchor": "At 4: the Na-Cl carrier dilutes the urine without touching the medullary gradient, so blocking it leaves ADH free to hold water.",
+       "q": "What do thiazides do at segment 4, and where do they help or harm?\na The carrier and what else 4 handles\nb Why thiazides cause hyponatraemia\nc The other blood results\nd Why a thiazide reduces urine in nephrogenic DI\ne The lithium danger\nf Calcineurin inhibitors at 4",
+       "a": "a The **Na-Cl cotransporter (NCC)** takes about **5% of sodium**, with **no water**. Segment 4 also takes back **calcium under PTH** and fine-tunes **magnesium**.\nb A thiazide stops dilution at 4 but leaves the **medulla salty**, so ADH can still concentrate the urine and water is kept. With the salt and potassium lost, the sodium falls, typically in an **older woman within the first 2 weeks**. Loop diuretics wash out the medulla, so they rarely do this.\nc **Low potassium**, **metabolic alkalosis**, **low magnesium**, **high calcium with low urine calcium** (useful for calcium stones), high urate and high glucose.\nd Mild volume loss makes 1 take back more salt and water, so **less fluid reaches the water band** and urine volume falls by up to half. Pair it with a **low-salt diet**.\ne The same volume loss makes 1 take back more **lithium**, so the **lithium level rises**. ACE inhibitors and NSAIDs do the same.\nf **Ciclosporin and tacrolimus** switch NCC **on**, giving a Gordon-like picture (high potassium, high blood pressure, acidosis) that responds to a thiazide. They also waste **magnesium**, and low magnesium raises the risk of **ciclosporin seizures**.",
+       "why": "Thiazides block dilution but not concentration, so the patient still makes concentrated urine while losing salt.",
+       "trap": {
+        "text": "GT2 Q50 and SIADH_Diabetes_Insipidus Q3: lithium nephrogenic DI is treated with a thiazide and a low-salt diet; only 52% chose it in the module. Mock 2 Q116: the drug class that raises lithium levels was the thiazide, and Naven was right. Check lithium levels closely if a thiazide is added.",
+        "from": "NEET_SS_Critical_Care_GT_2 Q50 (cohort 60%) · SIADH_Diabetes_Insipidus Q3 (cohort 52%) · DocT All India Mock 2 (2026) Q116 Naven right · Mock 2 Q67 (ciclosporin and low magnesium) Naven right"
+       }
+      },
+      {
+       "id": "W4-02",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "At 3 and 4: Bartter, Gitelman and Gordon",
+       "count": 6,
+       "anchor": "At 3 and 4: a lost carrier copies its diuretic; a carrier stuck on gives the mirror picture.",
+       "q": "Compare Bartter, Gitelman and Gordon syndromes.\na The segment and the drug it copies\nb Blood pressure and renin\nc Potassium and acid–base\nd Urine calcium and blood magnesium\ne Who and when\nf Treatment",
+       "a": {
+        "cols": [
+         "",
+         "Bartter",
+         "Gitelman",
+         "Gordon"
+        ],
+        "same": "Bartter and Gitelman look like secret diuretic use: all three have **high urine chloride**. Vomiting gives the same low potassium and alkalosis but **low urine chloride**. The urine calcium separates 3 from 4.",
+        "rows": [
+         [
+          "a Segment and drug",
+          "**3**, Na-K-2Cl lost: like **furosemide**",
+          "**4**, Na-Cl lost: like a **thiazide**",
+          "**4**, Na-Cl **overactive** (WNK kinase genes): the opposite of a thiazide"
+         ],
+         [
+          "b Blood pressure and renin",
+          "Normal or low; **high renin and aldosterone**",
+          "Normal or low; **high renin and aldosterone**",
+          "**High blood pressure**; **low renin**"
+         ],
+         [
+          "c Potassium and acid–base",
+          "**Low potassium**, metabolic **alkalosis**",
+          "**Low potassium**, metabolic **alkalosis**",
+          "**High potassium**, normal-gap **acidosis**"
+         ],
+         [
+          "d Urine calcium, magnesium",
+          "**High urine calcium**, nephrocalcinosis; magnesium normal or a little low",
+          "**Low urine calcium**; **low magnesium** (cramps, tetany)",
+          "Urine calcium normal or high"
+         ],
+         [
+          "e Who and when",
+          "Infant or child; polyuria, poor growth; antenatal form with polyhydramnios",
+          "Teenager or adult, often found by chance; milder",
+          "Young adult with hypertension and high potassium"
+         ],
+         [
+          "f Treatment",
+          "Potassium, indomethacin, spironolactone or amiloride",
+          "Potassium and **magnesium**",
+          "**Thiazide**, which works very well"
+         ]
+        ]
+       },
+       "why": "At 3 losing the positive lumen sends calcium into the urine, while at 4 blocking Na-Cl increases calcium uptake, so the two syndromes move urine calcium in opposite directions.",
+       "trap": {
+        "text": "1 Dec Q133: chronic low potassium, alkalosis, high renin and normal blood pressure. Naven was right (Bartter); HT guessed wrong. The main distractor, primary hyperaldosteronism, has high blood pressure and low renin.",
+        "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q133 · Naven right (picked B), HT wrong guess"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "W5",
+    "title": "At 5: the collecting duct, aldosterone and lithium",
+    "short": "Segment 5",
+    "foundation": "Segment 5 makes the final adjustments. Principal cells take up sodium through ENaC under aldosterone; this leaves the lumen negative, so potassium and hydrogen follow out. Alpha intercalated cells pump acid into the urine. So aldosterone, ENaC and the acid pump set the potassium and the acid–base. Too much ENaC action (Conn's, Liddle) gives high blood pressure, low potassium and alkalosis. Too little (spironolactone, amiloride, trimethoprim, type 4 RTA) gives high potassium and acidosis. Lithium enters the cell through ENaC and breaks the water band.",
+    "why_here": "About 29 library questions sit at 5, and this is where most of Naven's losses are: the lithium mechanism (Mock 2 Q17, wrong), distal RTA (1 Dec Q131, wrong guess), pseudohyperkalaemia (1 Dec Q42, wrong guess), Conn's (1 Dec Q100, blank) and lithium seizures (GT8 Q73, wrong guess). Real NEET 2025 asked a positive urine anion gap with low potassium (distal RTA); real NEET 2024 asked lithium's low anion gap.",
+    "inside": [
+     "Principal and intercalated cells: sodium in, potassium and acid out",
+     "High blood pressure with low potassium: Conn's, Liddle, liquorice",
+     "RTA types 1, 2 and 4",
+     "Drugs and states that raise potassium at 5",
+     "Lithium from 1 to the water band"
+    ],
+    "facts_line": "29 library questions · 2 real NEET items · Naven 7 of 10 lost or guessed"
+   },
+   "blocks": [
+    {
+     "title": "Aldosterone, potassium and acid",
+     "cards": [
+      {
+       "id": "W5-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At 5, the principal and intercalated cells: sodium in, potassium and acid out",
+       "count": 6,
+       "anchor": "At 5: sodium taken up through ENaC leaves the lumen negative, and that charge pulls potassium and hydrogen into the urine.",
+       "q": "How does segment 5 handle sodium, potassium and acid?\na The principal cell and aldosterone\nb What releases aldosterone\nc The two things potassium loss needs\nd Why low magnesium keeps potassium low\ne The intercalated cells\nf Shifts of potassium into cells",
+       "a": "a Aldosterone acts on the **mineralocorticoid receptor** and adds **ENaC** (epithelial sodium channels) and Na-K-ATPase. Sodium enters through ENaC, the lumen turns **negative**, and **potassium leaves through ROMK**.\nb **Angiotensin II** and a **high potassium** release aldosterone; ACTH has only a small effect. So in **pituitary failure aldosterone stays normal**; in **primary adrenal failure** both cortisol and aldosterone fall, giving **low sodium and high potassium**.\nc Potassium loss needs **aldosterone plus sodium and flow reaching 5**. Diuretics at 1, 3 and 4 send more sodium to 5 while volume loss raises aldosterone, so all of them waste potassium. **Amphotericin B** makes the membrane leaky and wastes potassium too.\nd Magnesium normally blocks **ROMK** from inside the cell. With low magnesium, ROMK stays open and potassium pours out, so **potassium will not correct until magnesium is given**.\ne **Alpha intercalated cells** pump hydrogen into the urine (H+-ATPase) and take potassium back (H+/K+-ATPase). **Beta cells** secrete bicarbonate through **pendrin**, which needs chloride in the lumen.\nf Insulin, **beta-2 agonists** (salbutamol), alkalosis and **cooling** (bypass, therapeutic hypothermia) move potassium into cells; it comes back out on rewarming.",
+       "why": "Sodium can only enter the principal cell by leaving a negative charge behind in the lumen, and potassium and hydrogen are the cations that follow.",
+       "trap": {
+        "text": "1 Dec Q41 and GT8 Q66: potassium that will not rise until magnesium is given, because distal potassium secretion is unblocked. Naven was sure and right both times. In the adrenal module only 43% chose isolated hypoaldosteronism for high potassium with low aldosterone, and 46% knew aldosterone stays normal in secondary adrenal failure.",
+        "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q41 and DocT GT8 Q66 · Naven right both · Adrenal_Insufficiency_Crisis Q14 (cohort 43%), Q2 (cohort 46%) · Mock 2 Q35 (amphotericin) Naven right"
+       }
+      },
+      {
+       "id": "W5-02",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "At 5: high blood pressure with low potassium",
+       "count": 4,
+       "anchor": "At 5: high blood pressure, low potassium and alkalosis mean ENaC is overdriven; renin and aldosterone tell you by what.",
+       "q": "In high blood pressure with low potassium, how do renin and aldosterone tell the causes apart?\na Conn's syndrome\nb Liddle syndrome\nc Apparent mineralocorticoid excess\nd Renal artery stenosis and malignant hypertension",
+       "a": {
+        "cols": [
+         "",
+         "Renin",
+         "Aldosterone",
+         "What is switched on",
+         "Treatment"
+        ],
+        "same": "All four give **metabolic alkalosis**, yet **no oedema**, because pressure natriuresis and ANP let some sodium escape. A mildly high sodium is common in Conn's. Malignant hypertension can also cause **polyuria and weight loss** from pressure natriuresis.",
+        "rows": [
+         [
+          "a Conn's (primary hyperaldosteronism)",
+          "**Low**",
+          "**High**; high aldosterone to renin ratio",
+          "An adrenal adenoma or both adrenals make aldosterone",
+          "**Spironolactone** or eplerenone; remove an adenoma"
+         ],
+         [
+          "b Liddle",
+          "**Low**",
+          "**Low**",
+          "**ENaC stuck on** (gene); it is not removed from the membrane",
+          "**Amiloride** or triamterene; spironolactone **does not work**"
+         ],
+         [
+          "c Apparent mineralocorticoid excess",
+          "Low",
+          "Low",
+          "**Cortisol** acts on the mineralocorticoid receptor because 11-beta-HSD2 is lost (gene, **liquorice**)",
+          "Spironolactone; stop liquorice"
+         ],
+         [
+          "d Renal artery stenosis, malignant hypertension",
+          "**High**",
+          "**High**",
+          "Low pressure at the kidney releases renin",
+          "Control pressure; ACE inhibitor with care; revascularise"
+         ]
+        ]
+       },
+       "why": "Aldosterone acts through its receptor, while Liddle works below the receptor at the channel itself, so only an ENaC blocker treats Liddle.",
+       "trap": {
+        "text": "1 Dec Q100: resistant hypertension, low potassium and high glucose with pulmonary oedema. Naven left it blank; HT was right: primary hyperaldosteronism. GT4 Q145: in malignant hypertension, renin–angiotensin activation causes the low potassium and polyuria; only 29% knew.",
+        "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q100 · Naven blank, HT right · NEET_SS_Critical_Care_GT_4 Q145 (cohort 29%)"
+       }
+      },
+      {
+       "id": "W5-03",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "At 5 and at 1: renal tubular acidosis types 1, 2 and 4",
+       "count": 7,
+       "anchor": "At 5 for types 1 and 4, at 1 for type 2: all three are normal-gap acidoses; potassium and urine pH tell them apart.",
+       "q": "Compare the three renal tubular acidoses (RTA).\na Where and what fails\nb Potassium\nc Urine pH during acidosis\nd Urine anion gap\ne Stones and bones\nf Causes\ng Treatment",
+       "a": {
+        "cols": [
+         "",
+         "Type 1 (distal)",
+         "Type 2 (proximal)",
+         "Type 4"
+        ],
+        "same": "**Positive urine anion gap with severe low potassium: distal (type 1) RTA (real NEET 2025).** Diarrhoea also gives a normal-gap acidosis with low potassium, but its urine anion gap is **negative**.",
+        "rows": [
+         [
+          "a Where and what fails",
+          "**At 5**: alpha intercalated cell cannot **pump hydrogen** into urine",
+          "**At 1**: bicarbonate reclaim fails; threshold falls to about 15 to 18",
+          "**At 5**: **aldosterone missing or not working**; high potassium cuts ammonia production"
+         ],
+         [
+          "b Potassium",
+          "**Low**",
+          "**Low** (worse with bicarbonate)",
+          "**High**"
+         ],
+         [
+          "c Urine pH in acidosis",
+          "**Above 5.5**, always",
+          "Above 5.5 at first, **below 5.5** once plasma bicarbonate falls below threshold",
+          "**Below 5.5** (can acidify, but makes little ammonium)"
+         ],
+         [
+          "d Urine anion gap",
+          "**Positive**",
+          "Negative once below threshold",
+          "**Positive**"
+         ],
+         [
+          "e Stones and bones",
+          "**Stones and nephrocalcinosis** (alkaline urine, low citrate)",
+          "No stones; **soft bones**; often part of Fanconi",
+          "None"
+         ],
+         [
+          "f Causes",
+          "**Sjögren's**, lupus, **amphotericin B**, lithium, toluene, obstruction",
+          "Tenofovir, ifosfamide, myeloma, acetazolamide",
+          "**Diabetic kidney disease** (low renin), **ACE inhibitors**, NSAIDs, heparin, trimethoprim, calcineurin inhibitors, adrenal failure"
+         ],
+         [
+          "g Treatment",
+          "Alkali **1 to 2 mmol/kg per day** (citrate) and potassium",
+          "Large alkali doses, **10 to 15 mmol/kg per day**, plus potassium",
+          "Fludrocortisone if no hypertension; loop diuretic; lower the potassium"
+         ]
+        ]
+       },
+       "why": "In type 1 the pump is broken, so urine never acidifies; in type 2 the pump works once the leak stops; in type 4 the pump works but high potassium starves it of ammonia.",
+       "trap": {
+        "text": "1 Dec Q131: stones, low potassium, normal-gap acidosis and persistently alkaline urine. Naven guessed proximal RTA and HT also guessed wrong; the answer is distal RTA. Proximal RTA does not form stones, and its urine turns acid once bicarbonate falls. Group GT 2 Q95: urine sodium 56, potassium 10 and chloride 56 give a positive gap; with an NSAID and high potassium, that is type 4.",
+        "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q131 · Naven wrong guess (picked A), HT wrong guess · NEET_SS_Critical_Care_Group_2025_Recall Q19 (real NEET 2025 M5-Q3) · NEET_SS_Critical_Care_Group_Grand_Test_5 Q99 · NEET_SS_Critical_Care_Group_Group_GT_2_O Q95 (cohort 69%)"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Potassium-raising drugs and lithium",
+     "cards": [
+      {
+       "id": "W5-04",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At 5: drugs and states that raise potassium",
+       "count": 6,
+       "anchor": "At 5: anything that removes aldosterone, blocks its receptor or blocks ENaC stops potassium leaving in the urine.",
+       "q": "Which drugs and states raise potassium by acting at segment 5?\na Blocking the mineralocorticoid receptor\nb Blocking ENaC\nc Making less aldosterone\nd Calcineurin inhibitors\ne States with the same effect\nf The high potassium that is not real",
+       "a": "a **Spironolactone** and **eplerenone** block the receptor. The risk is highest with an ACE inhibitor, kidney disease or diabetes.\nb **Amiloride** and **triamterene** block ENaC. **Trimethoprim** (high-dose co-trimoxazole) and **pentamidine** do the same, so co-trimoxazole can raise potassium within days.\nc **ACE inhibitors and ARBs** (less angiotensin II), **NSAIDs** and **beta-blockers** (less renin), and **heparin** (less aldosterone made in the adrenal).\nd **Ciclosporin and tacrolimus** blunt aldosterone's effect at 5 and switch on Na-Cl at 4, so potassium rises with the blood pressure.\ne **Primary adrenal failure**, the **low-renin hypoaldosteronism** of diabetic kidney disease (type 4 RTA), and obstruction. Sodium and flow reaching 5 also matter: an oliguric kidney cannot excrete potassium.\nf **Pseudohyperkalaemia**: potassium leaks from cells after the sample is taken (tight tourniquet, haemolysis, **very high white cells or platelets**). Suspect it when the **ECG and kidney function are normal**; repeat as a **heparinised plasma sample** without a tourniquet, or on a blood-gas analyser.",
+       "why": "Potassium is excreted almost only at 5, so a drug that stops aldosterone or ENaC there leaves potassium with no way out.",
+       "trap": {
+        "text": "1 Dec Q42: a leukaemia patient with potassium 8.8, a normal ECG and normal kidneys. Naven guessed tumour lysis and HT was also wrong; the answer is pseudohyperkalaemia from fragile white cells breaking in the tube. A potassium of 8.8 with a normal ECG is almost never real.",
+        "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q42 · Naven wrong guess (picked A), HT wrong · All_India_Mock_2_2025 Q85 (tourniquet, cohort 92%)"
+       }
+      },
+      {
+       "id": "W5-05",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Lithium on the picture: from 1 to the water band",
+       "count": 6,
+       "anchor": "At 1 lithium is taken back like sodium; at 5 it enters the principal cell through ENaC and switches off the water band.",
+       "q": "How does lithium move through the nephron, and what does it do?\na Why a dry patient becomes toxic\nb How it enters the collecting duct cell\nc What it does inside the cell\nd Treating lithium nephrogenic DI\ne Its other ion effects\nf Severe poisoning",
+       "a": "a At **1** lithium is taken back **like sodium**. Dehydration, **thiazides**, **ACE inhibitors and NSAIDs** make 1 take back more, so the level rises on a steady dose.\nb At **5** lithium enters principal cells through **ENaC**, the same channel as sodium.\nc Inside, it **inhibits adenylate cyclase** (and GSK-3 beta), so the V2 receptor cannot make cAMP and **aquaporin 2** is not made or inserted: **nephrogenic DI**. It also lowers medullary tonicity by cutting urea transporters.\nd **Amiloride** blocks ENaC so lithium cannot get in; it is the specific treatment. A **thiazide** also cuts urine volume but **raises the lithium level**. Desmopressin does not work.\ne Lithium raises **calcium and PTH** by resetting the calcium sensor, can cause **distal (type 1) RTA**, and at toxic levels **lowers the anion gap**, because it is an unmeasured cation. **Of the poisons listed, lithium was the one least likely to cause a high-gap acidosis (real NEET 2024).**\nf Give **benzodiazepines** for seizures; avoid phenytoin. **Haemodialysis** is advised for a level **above 4.0 mmol/L with poor kidney function**, or for **coma, seizures or dangerous arrhythmia** at any level. Charcoal does not bind lithium.",
+       "why": "Lithium is a small cation that the kidney cannot tell apart from sodium, so it follows sodium in at 1 and through ENaC at 5.",
+       "trap": {
+        "text": "1 Dec Q40: Naven guessed the right mechanism, sodium-channel entry at 5. 1 Dec Q138: a dry elderly patient becomes toxic through increased proximal reabsorption; Naven guessed right, HT guessed wrong. GT8 Q73: lithium seizures; Naven guessed calcium gluconate, the answer is a benzodiazepine. SIADH_Diabetes_Insipidus Q11: only 21% chose amiloride for lithium DI.",
+        "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q40 and Q138 · Naven guessed right both, HT wrong guess on Q138 · DocT GT8 Q73 Naven wrong guess (picked C), HT guessed right · SIADH_Diabetes_Insipidus Q11 (cohort 21%) · Real NEET 2024 S-Q4"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "W6",
+    "title": "The water band: ADH, aquaporin 2 and the sodium",
+    "short": "Water band",
+    "foundation": "The water band is ADH acting on V2 receptors to put aquaporin 2 into the collecting duct. Too much ADH for the osmolality (SIADH) keeps water and dilutes the sodium; too little ADH (central DI) or no response to it (nephrogenic DI) loses water and raises the sodium. Cerebral salt wasting is different: the kidney loses salt first, and ADH rises appropriately for the lost volume. Treatment follows the brain: severe symptoms need fast hypertonic saline, but a brain that has adapted over 48 hours is injured by correction that is too fast.",
+    "why_here": "This is the largest cluster: about 43 library questions on SIADH, salt wasting, correction limits, ODS, DI and hypernatraemia. Real NEET 2024 asked tolvaptan for SIADH; real NEET 2025 asked ODS after 3% saline in cirrhosis. Naven's losses here: the correction rate (GT8 Q108, wrong), SIADH labs in an infant (GT8 Q68, wrong) and Guillain–Barré hyponatraemia (1 Dec Q90, guessed salt wasting). He was sure and right on salt wasting, central DI and two SIADH stems.",
+    "inside": [
+     "SIADH: criteria, causes, reset osmostat",
+     "SIADH or cerebral salt wasting",
+     "Treating hyponatraemia: hypertonic saline, restriction, vaptans",
+     "Correction limits, ODS and the rescue",
+     "Central DI, nephrogenic DI or primary polydipsia",
+     "DI in the ICU and desmopressin",
+     "Hypernatraemia and the free water deficit"
+    ],
+    "facts_line": "43 library questions · 2 real NEET items · Naven 3 of 9 lost"
+   },
+   "blocks": [
+    {
+     "title": "Low sodium",
+     "cards": [
+      {
+       "id": "W6-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At the water band, SIADH: criteria and causes",
+       "count": 5,
+       "anchor": "At the water band: in SIADH aquaporin 2 stays in the membrane although the plasma is dilute, so water is kept and the sodium falls while the volume looks normal.",
+       "q": "How do you diagnose SIADH, and what causes it?\na The criteria\nb Lung and brain causes\nc Drug causes\nd Other clues in the blood\ne Reset osmostat",
+       "a": "a **Serum osmolality below 275**, **urine osmolality above 100**, **clinically euvolaemic**, **urine sodium above 30** on a normal salt intake, no recent diuretic, and **normal thyroid, adrenal and kidney function**.\nb **Small cell lung cancer** (ectopic ADH, the commonest tumour cause), pneumonia and positive-pressure ventilation; meningitis, SAH, head injury and **Guillain–Barré syndrome**; also pain, nausea and the period after surgery.\nc **Carbamazepine and oxcarbazepine**, **SSRIs**, cyclophosphamide, vincristine, opioids, and **MDMA** (ecstasy), which adds heavy water drinking. NSAIDs and desmopressin increase the kidney's response to ADH.\nd Water is kept but salt is excreted normally, so **urea and urate are low**, with a high urate fractional excretion.\ne **Reset osmostat**: ADH is switched off at a lower sodium, so the sodium sits **stable at 125 to 135** whatever the intake, and the urine still dilutes after a water load. It needs no treatment; it occurs in pregnancy, tuberculosis and malnutrition.",
+       "why": "Salt handling is normal in SIADH, so the patient is euvolaemic and the urine sodium simply equals the intake.",
+       "trap": {
+        "text": "GT8 Q68: which result supports SIADH in a ventilated infant? Naven picked sodium 132 with urine osmolality 80; a urine osmolality below 100 means ADH is off, so it cannot be SIADH. 1 Dec Q90: Guillain–Barré with profound low sodium; Naven guessed salt wasting, the key is SIADH (HT right). Without low volume, think SIADH.",
+        "from": "DocT GT8 Q68 · Naven wrong (picked D), HT right · DocT All India Mock 3 (2026), the 1 Dec GT paper, Q90 · Naven wrong guess (picked C), HT right · DocT GT8 Q141 and Mock 2 Q80 (small cell lung cancer) Naven right · SIADH_Diabetes_Insipidus Q24 (reset osmostat)"
+       }
+      },
+      {
+       "id": "W6-02",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "At the water band or at the tubule: SIADH or cerebral salt wasting",
+       "count": 5,
+       "anchor": "At the water band for SIADH, at the tubule for salt wasting: both have high urine sodium and concentrated urine, so only the volume separates them.",
+       "q": "Compare SIADH and cerebral salt wasting.\na What goes wrong first\nb Volume\nc Urine sodium and osmolality\nd Urate after the sodium is corrected\ne Treatment",
+       "a": {
+        "cols": [
+         "",
+         "SIADH",
+         "Cerebral salt wasting"
+        ],
+        "same": "After **SAH**, never restrict fluid, whatever the label: low volume raises the risk of **delayed cerebral ischaemia**. Give isotonic or hypertonic saline, and fludrocortisone or hydrocortisone.",
+        "rows": [
+         [
+          "a What goes wrong first",
+          "Too much **ADH**; water is kept",
+          "The kidney **loses salt** (brain natriuretic peptide, less sympathetic drive to the kidney); ADH then rises appropriately for the low volume"
+         ],
+         [
+          "b Volume",
+          "**Euvolaemic**; normal CVP; balance even or positive",
+          "**Low**: **low CVP**, negative balance, weight loss, rising haematocrit and urea, **polyuria**"
+         ],
+         [
+          "c Urine sodium and osmolality",
+          "Urine sodium **above 30**; urine osmolality above 100",
+          "Urine sodium high, often **above 40**; urine osmolality above 100. A urine sodium **below 20 rules it out**"
+         ],
+         [
+          "d Urate",
+          "Low; urate loss **returns to normal** once sodium is corrected",
+          "Low; urate loss **stays high** after correction"
+         ],
+         [
+          "e Treatment",
+          "**Fluid restriction**; then urea or a vaptan",
+          "**Replace salt and volume** (0.9% or 3% saline); add **fludrocortisone** if losses go on"
+         ]
+        ]
+       },
+       "why": "Both conditions lose salt in the urine and concentrate it, so only the patient's volume, not the urine, tells you which came first.",
+       "trap": {
+        "text": "1 Dec Q136: a neurocritical patient with urine sodium 80 and a low CVP. Naven was sure and right: salt wasting. GT6 Q9 and GT7 Q94: the feature that does not belong to salt wasting is a urine sodium below 20. Mock 2 Q16 (brain natriuretic peptide) and Q89 (fludrocortisone): Naven right.",
+        "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q136 · Naven right (B) · NEET_SS_Critical_Care_GT_6 Q9 (cohort 83%) / Group_GT_7 Q94 (cohort 97%) · DocT All India Mock 2 (2026) Q16 and Q89 Naven right"
+       }
+      },
+      {
+       "id": "W6-03",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At the water band: treating hyponatraemia",
+       "count": 6,
+       "anchor": "At the water band: you either remove water faster than ADH lets it go (restriction, urea, vaptans) or add salt faster than water (hypertonic saline).",
+       "q": "How do you treat hyponatraemia, from emergency to chronic?\na Severe symptoms\nb Moderately severe symptoms\nc Acute hyponatraemia\nd Chronic SIADH: first and second line\ne Tolvaptan\nf Low solute intake: beer potomania",
+       "a": "a Give **3% saline 150 mL over 20 minutes** (or 2 mL/kg), check sodium, and repeat **up to twice more** until it has risen by **5 mmol/L** (European 2014). The US panel uses **100 mL over 10 minutes**, up to 3 times.\nb One **150 mL bolus of 3% saline** over 20 minutes, then find the cause.\nc Within **48 hours** (MDMA, marathon, after surgery) the brain has not adapted, so a fast rise is safe and needed if symptoms are present. Mild symptoms with normal volume, as after ecstasy, can be managed by restricting fluid.\nd First, **fluid restriction**, about 500 mL a day below urine output. Second, **urea 0.25 to 0.5 g/kg per day**, or a **low-dose loop diuretic with salt tablets**. Avoid lithium and demeclocycline.\ne **Tolvaptan** is an oral **V2 blocker** that removes water without salt. **Use it for euvolaemic hyponatraemia, SIADH (real NEET 2024)**, or high-volume hyponatraemia, never low-volume. Start in hospital at 15 mg, **do not restrict fluid** in the first 24 hours, stop by **30 days**, **avoid in liver disease**. The European guideline advises against vaptans in SIADH; the exam keys them as the drug that treats the cause.\nf **Beer potomania**: too little solute to excrete water, urine osmolality **below 100**. Urine volume equals solute intake over urine osmolality: 250 mOsm a day at 50 mOsm/kg allows only **5 L**.",
+       "why": "Hypertonic saline raises the sodium at once by adding salt, while restriction and vaptans work only as fast as the kidney clears water.",
+       "trap": {
+        "text": "SIADH_Diabetes_Insipidus Q19: acute symptomatic hyponatraemia after a drug; only 31% chose prompt correction; the 10 mmol/L cap is the tempting wrong answer, and it applies to chronic cases. Q18: the module keys vaptans as the treatment that targets the cause (58%). Q20: tolvaptan needs caution in liver disease (55%).",
+        "from": "SIADH_Diabetes_Insipidus Q19 (cohort 31%), Q18 (cohort 58%), Q20 (cohort 55%) · NEET_SS_Critical_Care_GT_6 Q52 · NEET_SS_Critical_Care_Group_Group_GT_2_O Q106 (ecstasy, cohort 44%) · Real NEET 2024 M5-Q10"
+       }
+      },
+      {
+       "id": "W6-04",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At the water band: correction limits, ODS and the rescue",
+       "count": 6,
+       "anchor": "At the water band: once ADH switches off, the kidney pours out dilute urine and the sodium can rise faster than the adapted brain can bear.",
+       "q": "How fast may a chronic low sodium rise, and what if it goes too fast?\na The limits\nb Who is at high risk of ODS\nc What ODS looks like\nd Who overcorrects and why\ne The rescue\nf Why potassium counts",
+       "a": "a European 2014: no more than **10 mmol/L in the first 24 hours** and **8 in each 24 hours after**. US panel: aim for **4 to 8 a day**; never above **10 to 12** (normal risk) or **8** (high risk). Per hour, about **0.5 mmol/L** in chronic hyponatraemia.\nb **Sodium 105 or less**, **alcohol use**, **malnutrition**, **low potassium**, **advanced liver disease** and liver transplant.\nc Better at first, then **2 to 6 days later**: **dysarthria, dysphagia**, quadriparesis, behaviour change, locked-in state. MRI may stay normal for up to 2 weeks. **Cirrhosis given 3% saline, then dysarthria and dysphagia: osmotic demyelination syndrome (real NEET 2025).**\nd When the ADH stimulus goes, a **water diuresis** starts: **saline for low volume**, stopping a **thiazide**, **cortisol** for adrenal failure, stopping desmopressin, feeding a **beer potomania** patient. A urine output above **100 mL per hour** is the warning.\ne Stop the saline. Give **10 mL/kg of 5% dextrose over 1 hour** and **desmopressin 2 µg IV**, not more often than every 8 hours, to bring the sodium back under the limit. Some units give desmopressin from the start (a clamp).\nf Serum sodium follows body **sodium plus potassium** over body water, so potassium given for a low potassium also raises the sodium.",
+       "why": "After 48 hours the brain has shed its own solutes to stop swelling; a fast rise then pulls water out of brain cells that cannot rebuild solute quickly, and myelin is stripped.",
+       "trap": {
+        "text": "GT8 Q108: chronic hyponatraemia after SAH. Naven picked 1 mmol/L per hour and HT left it blank; the key is 0.5. GT9 Q139: a chronic alcoholic with sodium 108 who rose 14 in 12 hours; HT guessed ODS correctly. Group GT 2 Q34: a malnourished alcoholic improves, then becomes quadriparetic on day 6; the cause was the saline (cohort 51%).",
+        "from": "DocT GT8 Q108 · Naven wrong (picked A), HT blank · DocT GT9 Q139 HT guessed right (Naven not recorded) · NEET_SS_Critical_Care_Group_2025_Recall Q17 (real NEET 2025 M5-Q2) · NEET_SS_Critical_Care_Group_Group_GT_2_O Q34 (cohort 51%)"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Diabetes insipidus and high sodium",
+     "cards": [
+      {
+       "id": "W6-05",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "At the water band: central DI, nephrogenic DI or primary polydipsia",
+       "count": 6,
+       "anchor": "At the water band: water deprivation asks whether ADH can be made; desmopressin then asks whether the band can answer it.",
+       "q": "Compare central DI, nephrogenic DI and primary polydipsia.\na The fault\nb Plasma sodium at rest\nc After water deprivation\nd After desmopressin\ne Copeptin\nf Treatment",
+       "a": {
+        "cols": [
+         "",
+         "Central DI",
+         "Nephrogenic DI",
+         "Primary polydipsia"
+        ],
+        "same": "Polyuria with **urine osmolality above 300** is a solute diuresis (glucose, urea, mannitol, saline), not DI. Nephrogenic causes: **lithium**, **high calcium**, **low potassium**, amphotericin, demeclocycline, foscarnet, relief of obstruction. **Sarcoidosis** causes central DI; **high potassium** does not cause DI.",
+        "rows": [
+         [
+          "a The fault",
+          "**No ADH made** (now called AVP deficiency)",
+          "ADH made but the **band does not answer** (AVP resistance)",
+          "Too much drinking; ADH rightly off"
+         ],
+         [
+          "b Sodium at rest",
+          "High normal or **high**",
+          "High normal or **high**",
+          "**Low normal**"
+         ],
+         [
+          "c After deprivation",
+          "Urine stays dilute; plasma osmolality rises above 300",
+          "Urine stays dilute; plasma osmolality rises",
+          "**Urine concentrates**, often below maximum (washed-out medulla)"
+         ],
+         [
+          "d After desmopressin",
+          "Urine osmolality rises **more than 50%**; **partial** central DI: submaximal rise on deprivation, then a clear further rise",
+          "**Little or no rise**",
+          "Little further rise"
+         ],
+         [
+          "e Copeptin",
+          "Low after hypertonic saline (**4.9 pmol/L or less**)",
+          "**High at baseline** (above 21.4 pmol/L)",
+          "Rises normally (above 4.9 after hypertonic saline)"
+         ],
+         [
+          "f Treatment",
+          "**Desmopressin**",
+          "Remove the cause; **thiazide**, low-salt diet, NSAID; **amiloride for lithium**",
+          "Restrict water"
+         ]
+        ]
+       },
+       "why": "If desmopressin concentrates the urine, the band works and the hormone was missing; if it does not, the band itself is broken.",
+       "trap": {
+        "text": "1 Dec Q137: polyuria and high sodium after head injury; Naven was sure and right, central DI. Group GT 1 Q22: after hypertonic saline for a head injury, urine osmolality 199 with serum 338 is central DI, not osmotic diuresis. SIADH_Diabetes_Insipidus Q7 (partial central DI) and Q14 (sarcoidosis is central) were each known by fewer than half.",
+        "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q137 · Naven right (A) · NEET_SS_Critical_Care_Group_Group_GT_1_O Q22 (cohort 53%) · SIADH_Diabetes_Insipidus Q7 (cohort 48%), Q14 (cohort 30%) · NEET_SS_Critical_Care_Group_Group_GT_1_O Q33 (high potassium not a cause)"
+       }
+      },
+      {
+       "id": "W6-06",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At the water band in the ICU: DI after pituitary surgery, head injury and brain death",
+       "count": 5,
+       "anchor": "At the water band: in the ICU, central DI comes from injury to the hypothalamus or stalk, and desmopressin replaces the missing hormone at V2.",
+       "q": "How does central DI behave in the ICU, and how is desmopressin used?\na The triphasic response\nb Why you check cortisol\nc DI in brain death\nd Desmopressin: receptor, doses and main risk\ne Desmopressin for bleeding",
+       "a": "a After **pituitary surgery** or stalk injury: **DI** in the first days, then an **SIADH phase** around days 6 to 11 as stored ADH leaks from dying nerve endings, then **permanent DI** if most neurons are lost. Fixed desmopressin during the second phase causes dangerous hyponatraemia.\nb Cortisol is needed to excrete water, so **cortisol deficiency hides DI**, and hydrocortisone can unmask it. Check and cover **adrenal function** in central DI after trauma or surgery.\nc DI develops in most brain-dead donors. Give **desmopressin**, or **vasopressin** if blood pressure also needs support; replace losses with hypotonic fluid and keep the sodium **below about 150**, since a high donor sodium harms the liver graft.\nd Desmopressin acts on **V2 only**, with almost no vasoconstriction. IV or subcutaneous **1 to 2 µg**, intranasal 10 to 20 µg, oral 100 to 200 µg. The main risk is **hyponatraemia** if the patient keeps drinking.\ne Desmopressin releases **von Willebrand factor and factor VIII**, so it treats **uraemic bleeding** and aspirin platelet dysfunction: **0.3 µg/kg** IV.",
+       "why": "Desmopressin is V2-selective, so it replaces ADH's water effect without vasopressin's pressor effect.",
+       "trap": {
+        "text": "GT9 Q3: bleeding in kidney failure with normal platelets; HT picked wrong, the key is desmopressin. SIADH_Diabetes_Insipidus Q4: central DI should prompt a check for adrenal failure (cohort 75%). Q13: the triphasic response follows transsphenoidal surgery (cohort 72%).",
+        "from": "DocT GT9 Q3 · HT wrong (Naven not recorded) · SIADH_Diabetes_Insipidus Q4 (cohort 75%), Q13 (cohort 72%), Q6 (desmopressin hyponatraemia, cohort 69%) · NEET_SS_Critical_Care_GT_4 Q10 (desmopressin for aspirin platelets)"
+       }
+      },
+      {
+       "id": "W6-07",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At the water band: hypernatraemia and the free water deficit",
+       "count": 5,
+       "anchor": "At the water band: a high sodium almost always means water lost and not replaced, because thirst normally prevents it.",
+       "q": "How do you find the cause of a high sodium and replace the water?\na The causes\nb The free water deficit\nc Which fluid\nd How fast\ne Why the speed matters",
+       "a": "a **Water lost and not replaced**: DI, osmotic diuresis (glucose, urea, mannitol), diarrhoea, fever and sweating, in a patient who **cannot drink** (intubated, elderly, confused, infant). **Sodium gained**: hypertonic saline, **sodium bicarbonate**, wrongly mixed infant formula.\nb Deficit = **total body water × (sodium ÷ 140 − 1)**. Body water is **0.6 of weight** in young men, 0.5 in young women and older men, 0.45 in older women. A 70-kg man with sodium 160: 42 × (160 ÷ 140 − 1) = **6 L**. Add ongoing losses.\nc **5% dextrose** IV or **water by nasogastric tube** gives free water. If the patient is in **shock**, restore volume first with **isotonic saline**, then switch. Treat the cause, for example desmopressin for central DI.\nd **Chronic** (over 48 hours or unknown): lower the sodium by no more than about **0.5 mmol/L per hour** and **10 to 12 a day**. **Acute** (a salt load over hours): **1 mmol/L per hour** is safe.\ne A brain exposed to a high sodium for days has made its own solutes. Lowering the sodium fast draws water into brain cells: **cerebral oedema and seizures**.",
+       "why": "Thirst is a strong defence, so lasting hypernatraemia means the patient could not reach or sense water, and the deficit is spread through all body water, not just plasma.",
+       "trap": {
+        "text": "SIADH_Diabetes_Insipidus Q1: the first step for sodium 158 in DI is 5% dextrose, which the key calls isotonic dextrose (cohort 72%). Q9: a head injury 3 weeks ago and sodium 165 is chronic, so lower it by no more than 10 to 12 in 24 hours. Paediatric Q9: an infant with sodium 168 needs the free water deficit replaced.",
+        "from": "SIADH_Diabetes_Insipidus Q1 (cohort 72%), Q5 (cohort 60%), Q9 (cohort 73%) · Pediatric_Critical_Care Q9 (cohort 63%)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "W7",
+    "title": "Acid–base and potassium links on the picture",
+    "short": "Acid–base links",
+    "foundation": "Acid–base and potassium problems are read on the same picture. Vomiting makes an alkalosis, and segments 1 and 5 keep it going because they hold sodium at any cost. Normal-gap acidoses are told apart by asking whether 5 is still making ammonium (the urine anion gap). The urine sodium and FENa ask whether 1 to 5 are holding salt. Refeeding moves potassium, phosphate and magnesium into cells while the kidney holds sodium and water.",
+    "why_here": "This section holds 9 of the 11 real NEET items: vomiting and alkalosis (2024 and 2025), alkalosis as the commonest acid–base cause of low potassium (2024), a positive urine anion gap (2025), Ringer's lactate for low potassium with acidosis (2025), saline with potassium in hyperemesis (2025), lithium's low anion gap (2024), FENa in prerenal azotaemia (2025) and refeeding (2024). About 24 library questions sit here; Naven missed the citrate alkalosis on 1 Dec Q132.",
+    "inside": [
+     "Vomiting: the alkalosis the kidney keeps",
+     "Urine anion gap and the fluid for low potassium with acidosis",
+     "The anion gap: lithium, albumin and the lists",
+     "Urine sodium and FENa",
+     "Refeeding syndrome"
+    ],
+    "facts_line": "24 library questions · 9 real NEET items · Naven 1 of 1 lost"
+   },
+   "blocks": [
+    {
+     "title": "Acid–base and potassium",
+     "cards": [
+      {
+       "id": "W7-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At 1 and 5: vomiting and the alkalosis the kidney keeps",
+       "count": 6,
+       "anchor": "At 1 and 5: vomiting makes the alkalosis, but the kidney keeps it, because holding sodium at 1 and 5 costs hydrogen and potassium.",
+       "q": "Why does vomiting cause a lasting alkalosis with low potassium, and how do you treat it?\na What vomiting removes\nb Why the kidney keeps the alkalosis\nc Where the potassium goes\nd Paradoxical aciduria\ne Urine chloride\nf Treatment",
+       "a": "a **Vomiting causes metabolic alkalosis (real NEET 2024).** Each hydrogen ion lost from the stomach leaves a bicarbonate behind in the blood, and chloride is lost with it.\nb Low volume raises **angiotensin II and aldosterone**, so 1 reclaims all bicarbonate and 5 swaps sodium for hydrogen. Low **chloride** stops beta cells excreting bicarbonate through pendrin.\nc Gastric juice holds little potassium; most is lost **in urine**, driven by aldosterone and bicarbonate reaching 5. **Metabolic alkalosis is the acid–base state that most often causes low potassium (real NEET 2024).**\nd When volume and potassium are very low, 5 keeps sodium by giving up hydrogen, so the urine is **acid despite the alkalosis**.\ne **Vomiting: metabolic alkalosis with low potassium and urine chloride below 20 (real NEET 2025).** Below 20 means chloride-responsive: vomiting, nasogastric suction, past diuretics, after hypercapnia. **Above 40**: current diuretic, Bartter, Gitelman, or mineralocorticoid excess with high blood pressure. Urine sodium misleads, because bicarbonate drags sodium out.\nf Give **saline with potassium chloride**. **Hyperemesis, hypotension, no intake for 3 days: 0.9% saline with KCl 20 to 40 mmol/L, and thiamine before any dextrose (real NEET 2025).**",
+       "why": "Chloride and volume are what let the kidney excrete the extra bicarbonate, so the alkalosis lasts until saline and potassium chloride are given.",
+       "trap": {
+        "text": "1 Dec Q132: alkalosis after a massive transfusion. Naven picked distal hydrogen retention; the answer is citrate, which the liver turns into bicarbonate (HT right). Group GT 1 Q24: a new diuretic in COPD, pH 7.47 with bicarbonate 38, is a metabolic alkalosis with respiratory compensation (cohort 55%).",
+        "from": "DocT All India Mock 3 (2026), the 1 Dec GT paper, Q132 · Naven wrong (picked D), HT right · NEET_SS_Critical_Care_Group_Group_GT_1_O Q24 (cohort 55%) · Real NEET 2024 M5-Q3 and M5-Q4; 2025 M5-Q6 and M7-Q7"
+       }
+      },
+      {
+       "id": "W7-02",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At 5: urine anion gap and the fluid for low potassium with acidosis",
+       "count": 5,
+       "anchor": "At 5: the urine anion gap estimates the ammonium that 5 excretes; a healthy kidney makes a lot of it in acidosis.",
+       "q": "How does the urine anion gap separate normal-gap acidoses, and which fluid do you give?\na The formula and what it measures\nb A negative gap\nc A positive gap\nd When the gap misleads\ne The fluid for low potassium with acidosis",
+       "a": "a **Urine sodium + urine potassium − urine chloride.** Ammonium leaves with chloride, so the more ammonium, the more chloride and the **more negative** the gap.\nb **Negative** (about −20 to −50): the kidney is excreting acid well, so bicarbonate was lost elsewhere: **diarrhoea** (the main stool anion is bicarbonate), fistula, ileal conduit; also saline-induced acidosis.\nc **Positive**: the kidney is not making ammonium: **distal (type 1) RTA** with low potassium, or **type 4 RTA** with high potassium. **Positive urine anion gap with severe low potassium: distal RTA (real NEET 2025).**\nd When **urine sodium is below 20**, or another anion is in the urine (**ketones**, hippurate from **toluene**), the gap is falsely positive. Use the **urine osmolal gap** instead.\ne **Low potassium with metabolic acidosis: Ringer's lactate is the fluid of choice (real NEET 2025).** It carries less chloride, and its lactate becomes bicarbonate; saline adds chloride and worsens a normal-gap acidosis. Add potassium, and give it **before any bicarbonate**. The DocT recall of this item keys saline with KCl; the answer recorded for the real paper is Ringer's lactate, which fits the physiology.",
+       "why": "Ammonium is the kidney's main way to excrete acid, and it leaves with chloride, so urine chloride above sodium plus potassium means the kidney is doing its job.",
+       "trap": {
+        "text": "Group GT 1 Q17: diarrhoea after pancreatic surgery with a normal-gap acidosis. Half chose the key, high chloride with a negative urine anion gap; a positive gap would point to the kidney. GT4 Q53 and GT9 Q104: when saline causes a high-chloride acidosis, switch to a balanced crystalloid (HT right on GT9 Q104).",
+        "from": "NEET_SS_Critical_Care_Group_Group_GT_1_O Q17 (cohort 50%) · NEET_SS_Critical_Care_Group_2025_Recall Q19 and Q21 (real NEET 2025 M5-Q3 and M5-Q4) · NEET_SS_Critical_Care_GT_4 Q53 (cohort 79%) · DocT GT9 Q104 HT right · NEET_SS_Critical_Care_Group_GT_7 Q136 (stool bicarbonate)"
+       }
+      },
+      {
+       "id": "W7-03",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At 5 and in the blood: the anion gap, lithium and albumin",
+       "count": 5,
+       "anchor": "At 5 for lithium, in the blood for the rest: the anion gap counts unmeasured anions, so an unmeasured cation such as lithium shrinks it.",
+       "q": "How do you calculate and correct the anion gap, and what makes it low?\na The formula\nb Correcting for albumin\nc What lowers the gap\nd The high-gap list\ne The normal-gap list",
+       "a": "a **Anion gap = sodium − (chloride + bicarbonate)**, normally about **8 to 12** without potassium. Example: 121 − (92 + 15.6) = **13.4**.\nb Albumin is the main unmeasured anion. The gap falls about **2.5 for each 1 g/dL** of albumin below 4, so corrected gap = gap + 2.5 × (4 − albumin). With albumin 1.5, a gap of 13 becomes about **19**: a hidden high-gap acidosis.\nc **Low albumin** (commonest), **lithium** at toxic levels and **IgG myeloma** (extra unmeasured cations), high calcium or magnesium, and **bromide** (read as chloride). **Lithium was the poison least likely to cause a high-gap acidosis (real NEET 2024).**\nd High gap: **ketones** (diabetic, alcoholic, starvation), **lactate**, **kidney failure**, **toxic alcohols** (methanol, ethylene glycol, with a high osmolal gap), salicylate, paracetamol (5-oxoproline).\ne Normal gap: **diarrhoea**, fistula, **RTA of any type** (type 2 is the classic odd one out in a high-gap list), acetazolamide, **saline**, ureteric diversion.",
+       "why": "The gap only sets sodium against chloride and bicarbonate, so losing a negative protein or adding a positive ion makes it smaller without any change in acid.",
+       "trap": {
+        "text": "GT9 Q119: cirrhosis with sepsis, albumin 1.5, gap 13. HT left it blank; the key is a high-gap acidosis hidden by low albumin, with a corrected gap of about 19. GT6 Q121: a lactate of 8.5 with a gap of only 10 is explained by an albumin of 1.8.",
+        "from": "DocT GT9 Q119 · HT blank (Naven not recorded) · NEET_SS_Critical_Care_Group_Grand_Test_6 Q121 · NEET_SS_Critical_Care_GT_6 Q82 / Group_GT_7 Q91 (gap 13.4, cohort 57%) · Real NEET 2024 S-Q4"
+       }
+      },
+      {
+       "id": "W7-04",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At 1 to 5: urine sodium and FENa",
+       "count": 5,
+       "anchor": "At 1 to 5: in low perfusion every segment holds sodium, so little reaches the urine; injured tubules cannot hold it.",
+       "q": "How do the urine sodium and FENa separate a prerenal kidney from tubular injury?\na The formula and cut-offs\nb Other signs of a prerenal kidney\nc Low FENa without low volume\nd High FENa despite low volume\ne The index to use on diuretics",
+       "a": "a FENa = (urine sodium × plasma creatinine) ÷ (plasma sodium × urine creatinine) × 100. **FENa below 1% and urine sodium below 20: prerenal azotaemia (real NEET 2025).** FENa **above 2%** and urine sodium above 40 suggest **acute tubular necrosis**.\nb Urine osmolality **above 500**, specific gravity **above 1.018**, urea to creatinine ratio **above 20**, a bland sediment. The history (diarrhoea, hypotension) supports it most strongly.\nc **Contrast nephropathy**, **rhabdomyolysis**, early **sepsis**, **hepatorenal syndrome**, acute glomerulonephritis and early obstruction.\nd **Diuretics**, chronic kidney disease, **vomiting with bicarbonate in the urine**, adrenal failure and salt-wasting states.\ne **Fractional excretion of urea**: **below 35%** prerenal, **above 50%** tubular injury. Urea is reclaimed mainly at 1, upstream of where diuretics act.",
+       "why": "An underfilled but healthy kidney reclaims over 99% of filtered sodium, while injured tubules let it through.",
+       "trap": {
+        "text": "GT6 Q17: the false statement about prerenal azotaemia is FENa above 1% (cohort 75%). Renal_Urology Q6: on furosemide, a FENa of 2.2% does not exclude hypoperfusion; check the fractional excretion of urea (cohort 55%).",
+        "from": "NEET_SS_Critical_Care_GT_6 Q17 (cohort 75%) · Renal_Urology_Critical_Care Q6 (cohort 55%) · NEET_SS_Critical_Care_Group_Grand_Test_2 Q111 · All_India_Mock_1_2025 Q50 · Real NEET 2025 M5-Q11"
+       }
+      },
+      {
+       "id": "W7-05",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "At 1 and 3, but not the kidney's fault: refeeding syndrome",
+       "count": 5,
+       "anchor": "At 1 and 3 the kidney normally holds phosphate and magnesium; in refeeding they fall because insulin drives them into cells, while the kidney holds sodium and water.",
+       "q": "What happens to the electrolytes when a starved patient is fed?\na The mechanism\nb The electrolytes that fall\nc The one that does not\nd Who is at risk\ne Prevention and the order of replacement",
+       "a": "a Feeding releases **insulin**. Insulin drives **phosphate, potassium and magnesium into cells** and uses up **thiamine**, when the stores are already empty.\nb **Low phosphate** is the hallmark: weakness, **failure to wean**, confusion, haemolysis, heart failure. **Low potassium** and **low magnesium** add arrhythmias and a long QT.\nc **Parenteral nutrition (TPN) in a malnourished, oedematous, confused patient: hyponatraemia is the least likely change (real NEET 2024).** Insulin makes the kidney **hold sodium and water**, so oedema and fluid overload are typical.\nd Little or no intake for 5 to 10 days, BMI below 16 to 18.5, recent weight loss, **alcohol use**, and low phosphate, potassium or magnesium before feeding.\ne Give **thiamine before feeding**, start at about **10 kcal/kg per day** (5 in extreme cases) and build up slowly, and check phosphate, potassium and magnesium daily. If calcium and phosphate are both low, give **calcium first**, then phosphate.",
+       "why": "The deficit was always inside the cells; insulin exposes it by moving what little is left in the blood into the cells at once.",
+       "trap": {
+        "text": "GT2 Q102: an alcoholic with pancreatitis fed after 8 days, then weakness and failure to wean: low phosphate. Group GT 1 Q16: seizures and tetany in a TPN patient with fistulae point to low magnesium (cohort 51%). Group GT 2 Q100: only 24% chose calcium before phosphate.",
+        "from": "NEET_SS_Critical_Care_Group_Grand_Test_2 Q102 · NEET_SS_Critical_Care_Group_Group_GT_1_O Q16 (cohort 51%) · NEET_SS_Critical_Care_Group_Group_GT_2_O Q100 (cohort 24%) · Real NEET 2024 S-Q8"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
