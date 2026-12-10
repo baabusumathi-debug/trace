@@ -88,6 +88,11 @@ SHADES = {
     'T11': ('#C06A10', '#F0A445', '#FEF3DF'),  # bites & stings: marigold
     'T12': ('#93300F', '#CE6E42', '#FAE8DD'),  # hyperthermic syndromes: dark rust
     'T13': ('#B4480D', '#EE8740', '#FDEDDD'),  # the rest: pumpkin
+    # revision biostats & epi = fuchsia pink (cardiac already has raspberry/rose; violet avoided, Naven cannot split blue from purple); number + name always printed.
+    'B0': ('#8E0F55', '#D4498F', '#FBE1EE'),   # cover: deep fuchsia
+    'B1': ('#B0136A', '#E363A4', '#FCE6F1'),   # data and significance: fuchsia
+    'B2': ('#96105B', '#D2508F', '#FAE2EE'),   # choosing the test: dark fuchsia
+    'B3': ('#C21A78', '#EE77B4', '#FDE9F3'),   # epidemiology: bright fuchsia
     # revision transplant = olive (kept apart from yellow, green, blue, red, brown, orange and GI slate); number + name always printed.
     'X0': ('#4F5B1E', '#8C9A48', '#EFF2E0'),   # cover: dark olive
     'X1': ('#5E6B22', '#9AA852', '#F1F4E2'),   # transplant in one place: olive
@@ -107,8 +112,8 @@ def shade(code):
     c = str(code)
     return [HexColor(x) for x in SHADES.get(c, SHADES.get(c[0] + '1', SHADES['N1']))]
 
-SUBJ = {'N': 'neuro', 'I': 'infection', 'R': 'resp & MV', 'C': 'cardiac', 'K': 'renal & CRRT', 'T': 'toxicology', 'X': 'transplant', 'G': 'GI & liver'}
-KIND = {'N': 'high yield', 'I': 'high yield', 'R': 'revision', 'C': 'revision', 'K': 'revision', 'T': 'revision', 'X': 'revision', 'G': 'revision'}
+SUBJ = {'N': 'neuro', 'I': 'infection', 'R': 'resp & MV', 'C': 'cardiac', 'K': 'renal & CRRT', 'T': 'toxicology', 'X': 'transplant', 'G': 'GI & liver', 'B': 'biostats & epi'}
+KIND = {'N': 'high yield', 'I': 'high yield', 'R': 'revision', 'C': 'revision', 'K': 'revision', 'T': 'revision', 'X': 'revision', 'G': 'revision', 'B': 'revision'}
 
 def md(s):
     s = html.escape(str(s), quote=False)
@@ -285,7 +290,7 @@ def q_page(c, card, sec, i, tot, deckname):
     c.setFillColor(T); c.setFont('PopB', 92); c.drawString(M - 4, H - 190, 'Q')
     flows = [P(card['title'], 17, 'Pop', INK, 1.3, space=10)]
     if card.get('anchor'):
-        flows.append(Box('the way to hold it' if str(sec['code'])[0] in 'CKG' else 'the anchor', [P(card['anchor'], 10.6, 'DV', INK, 1.4)], T, INK, pad=9))
+        flows.append(Box('the way to hold it' if str(sec['code'])[0] in 'CKGB' else 'the anchor', [P(card['anchor'], 10.6, 'DV', INK, 1.4)], T, INK, pad=9))
         flows.append(Spacer(1, 10))
     qlines = [l for l in str(card.get('q') or '').split('\n') if l.strip()]
     for ln in qlines:
@@ -330,7 +335,7 @@ def a_page(c, card, sec, i, tot, deckname):
     hook_h = 62
     top = H - 84; bottom = 34 + hook_h + 10
     sizes = [11.2, 10.6, 10, 9.4, 8.8, 8.2, 7.6]
-    two = str(sec['code'])[0] in 'CKG'
+    two = str(sec['code'])[0] in 'CKGB'
     best = None
     for size in sizes:
         flows = [P(card['title'], 13.5, 'PopB', INK, 1.25, space=8)] + answer_flows(card, sec, size) + _extras(card, size)
@@ -376,7 +381,7 @@ def cover(c, deck):
     S, Mid, T = shade(deck.get('cover_code', 'N0'))
     c.setFillColor(S); c.rect(0, 0, W, H, fill=1, stroke=0)
     c.setFillColor(Mid); c.circle(W - 10, H - 160, 120, fill=1, stroke=0)
-    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced(('revision  ·  ' if str(deck.get('cover_code', 'N0'))[0] in 'RCKTXG' else 'hy rapid-fire  ·  ') + SUBJ.get(str(deck.get('cover_code', 'N0'))[0], 'neuro')))
+    c.setFillColor(white); c.setFont('PopM', 7.5); c.drawString(M, H - 70, spaced(('revision  ·  ' if str(deck.get('cover_code', 'N0'))[0] in 'RCKTXGB' else 'hy rapid-fire  ·  ') + SUBJ.get(str(deck.get('cover_code', 'N0'))[0], 'neuro')))
     flows = [P(deck['title'], 26, 'PopB', white, 1.15, space=10), P(deck.get('lead', ''), 10.2, 'Pop', white, 1.45, space=16)]
     for k, s in enumerate(deck.get('sections', []), 1):
         flows.append(R(f'<font name="PopB">{k}</font>&nbsp;&nbsp;&nbsp;<b>{md(s[0])}</b><br/><font size="8">{md(s[1])}</font>', 10.6, 'Pop', white, 1.3, space=8))

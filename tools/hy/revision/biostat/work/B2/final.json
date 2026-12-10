@@ -1,0 +1,211 @@
+{
+ "section": {
+  "code": "B2",
+  "title": "Choosing the test",
+  "short": "Choosing the test",
+  "foundation": "Every test question is answered by three questions asked in order. What kind of data is the outcome: categories, or numbers? How many groups are being compared? Are the groups independent people, or the same people measured more than once? For numbers, one more question decides between the two families of tests: is the data normally distributed?",
+  "why_here": "This is where both of you lost the most. On Marrow GT 1 you both missed the uses and the assumptions of chi-square and the meaning of regression. Naven chose a paired t-test for three repeated measurements on DocT GT 8, HT missed the same repeated-measures idea on GT 7, and you both picked chi-square for comparing two normal means on All India Mock 3.",
+  "inside": [
+   "Foundation: three questions pick the test",
+   "Chi-square: uses and assumptions",
+   "Comparing numbers: parametric tests and their non-parametric partners",
+   "Relationships: correlation, regression, agreement and survival",
+   "Look-alike pairs"
+  ],
+  "facts_line": "0 real NEET items · 25 library and mock questions · 6 questions lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Choosing the test",
+   "cards": [
+    {
+     "id": "B2-01",
+     "type": "foundation",
+     "verb": "READ FIRST",
+     "title": "Three questions pick the test",
+     "count": 0,
+     "q": "How do you pick a statistical test?\na The first question: the type of outcome\nb The second question: how many groups\nc The third question: paired or independent\nd The fourth question for numbers: normal or not",
+     "a": "a If the outcome is a **category** (alive or dead, intubated or not), you compare **proportions**: chi-square, Fisher's exact or McNemar. If the outcome is a **number** (lactate, length of stay), you compare **means or medians**: t-tests, ANOVA and their partners.\nb **Two** groups use a t-test or its partner; **three or more** groups use ANOVA or its partner.\nc **Independent** groups are different people. **Paired** data are the same people measured twice (before and after); **repeated measures** are the same people measured three or more times. Paired data need a paired test, because each person's values are correlated.\nd Numbers that are **normally distributed** with similar variances use **parametric** tests (t-test, ANOVA, Pearson). Skewed numbers, small samples and ordinal scores use **non-parametric** tests, which work on ranks (Wilcoxon, Mann-Whitney, Kruskal-Wallis, Spearman).",
+     "click": "Categories go to chi-square; numbers go to t-test or ANOVA; same people go to the paired version; non-normal goes to the rank-based partner."
+    },
+    {
+     "id": "B2-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Chi-square: uses and assumptions",
+     "count": 4,
+     "anchor": "Chi-square compares the counts you observed in each cell of a table with the counts you would expect if there were no association, so it only works on counts of categories.",
+     "q": "What is chi-square used for, and what does it assume?\na Its three uses\nb Its assumptions\nc When to use Fisher's exact or McNemar instead\nd A worked table and its degrees of freedom",
+     "a": "a Chi-square tests: whether **two categorical variables are associated** (independence); whether **proportions differ** between groups (homogeneity); and whether observed counts fit an expected distribution (**goodness of fit**).\nb It assumes: data are **categorical counts (frequencies), not quantitative measurements or means**; observations are **independent** (each person counted once); the sample is random; and the **expected count is at least 5** in every cell of a 2 × 2 table (in larger tables, in at least 80% of cells, with none below 1).\nc If expected counts are **below 5**, use **Fisher's exact test**. If the categories are **paired** (the same people before and after), use **McNemar's test**.\nd Worked: 40 patients got high-flow oxygen and 35 avoided intubation; 60 did not and 55 avoided intubation. Both variables are yes-or-no, so this 2 × 2 table is a **chi-square** question, and chi-square is DocT's key. Strictly, the expected number intubated in the high-flow group is 40 × 10 ÷ 100 = 4, below 5, so by part c Fisher's exact test would be preferred; Fisher was not an option. Degrees of freedom = (rows − 1) × (columns − 1) = **1** for a 2 × 2 table.",
+     "why": "Chi-square is built from observed minus expected counts in each cell, which is why it needs counts, independent people and cells that are not nearly empty.",
+     "trap": [
+      {
+       "text": "You both missed that chi-square does not assume quantitative data: it needs categorical counts. The false assumption was \"data must be quantitative\".",
+       "from": "Marrow NEET GT 1 Q126 · cohort 40% · Naven and HT both wrong"
+      },
+      {
+       "text": "You both missed that all the listed uses (association, comparing proportions, goodness of fit) were correct, so the answer was \"all of these\".",
+       "from": "Marrow NEET GT 1 Q97 · cohort 49% · Naven and HT both wrong"
+      }
+     ],
+     "plus": false
+    },
+    {
+     "id": "B2-03",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Comparing numbers: parametric tests and their non-parametric partners",
+     "count": 5,
+     "anchor": "Each parametric test has one rank-based partner for when the data are not normal; learn them as pairs by design.",
+     "q": "Which test compares numbers in each design, and what is its non-parametric partner?\na Two independent groups\nb The same people measured twice\nc Three or more independent groups\nd The same people measured three or more times\ne Two numerical variables related to each other",
+     "a": {
+      "cols": [
+       "Design",
+       "Normal data (parametric)",
+       "Not normal (non-parametric)"
+      ],
+      "same": "Use a parametric test when the numbers are normal with similar variances: it is more powerful. ANOVA means analysis of variance. Non-parametric tests compare ranks (the whole distribution, often summarised as medians), not means.",
+      "rows": [
+       [
+        "a Two independent groups",
+        "**Unpaired (independent) t-test**",
+        "**Mann-Whitney U** (= Wilcoxon rank-sum)"
+       ],
+       [
+        "b Same people, twice",
+        "**Paired t-test**",
+        "**Wilcoxon signed-rank**"
+       ],
+       [
+        "c Three or more groups",
+        "**One-way ANOVA**",
+        "**Kruskal-Wallis**"
+       ],
+       [
+        "d Same people, three or more times",
+        "**Repeated-measures ANOVA**",
+        "**Friedman test**"
+       ],
+       [
+        "e Two numerical variables",
+        "**Pearson correlation**",
+        "**Spearman rank correlation**"
+       ]
+      ]
+     },
+     "why": "Standard ANOVA assumes independent observations; measurements from the same patient are correlated, so repeated readings need repeated-measures ANOVA, just as two readings need the paired t-test.",
+     "trap": [
+      {
+       "text": "For pain scores at baseline, 6 and 24 hours in the same patients, Naven chose the paired t-test. A paired t-test handles only two time points; three or more need repeated-measures ANOVA. HT missed the same idea on GT 7, where standard ANOVA fails because the repeated observations are correlated.",
+       "from": "DocT GT 8 TS469344 · Naven wrong (picked C) · DocT GT 7 TS460957 · HT wrong (picked D), guessed; Naven guessed right"
+      },
+      {
+       "text": "For mean lactate in two large normal groups with similar variances, you both picked chi-square. Chi-square is for categories; normal numbers take a parametric test.",
+       "from": "DocT All India Mock 3 (2026) LB603604 · cohort 42% · Naven and HT both wrong (picked B), guessed"
+      }
+     ],
+     "plus": false
+    },
+    {
+     "id": "B2-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Relationships: correlation, regression, agreement and survival",
+     "count": 5,
+     "anchor": "Correlation asks how closely two things move together; regression asks how to predict one from the other; agreement asks whether two methods give the same number; survival asks how long until an event.",
+     "q": "How do you analyse a relationship between variables?\na Correlation\nb Linear regression and R squared\nc Logistic and multiple regression\nd Comparing two measuring methods\ne Time-to-event data",
+     "a": "a **Correlation** measures the strength and direction of a linear association between two numerical variables. The coefficient **r** runs from −1 to +1, and 0 means no linear association. It does not predict, and it does not prove cause. A **scatter plot** shows it.\nb **Regression** describes a **functional relationship: one variable predicts another**. Linear regression fits y = a + bx, where y is the dependent (outcome) variable and x the independent (predictor). **R squared** is the share of the variation in the outcome explained by the predictor.\nc **Logistic regression** predicts a **binary outcome** (died or survived) and gives odds ratios. **Multiple regression** uses several predictors together and adjusts for confounders.\nd To compare a new method with a reference (for example a non-invasive cardiac output monitor against thermodilution), use **Bland-Altman analysis**: it plots the difference between the two methods against their average, showing bias and limits of agreement. Correlation is wrong here, because two methods can correlate closely and still disagree. **Cohen's kappa** measures agreement between two observers on categories.\ne **Kaplan-Meier** curves (life tables) estimate survival over time and handle patients who leave the study early (censored). The **log-rank test** compares two curves; **Cox regression** gives the **hazard ratio**.",
+     "why": "Correlation is symmetrical (x with y equals y with x); regression has a direction (y from x), and that direction is what makes it a prediction.",
+     "trap": {
+      "text": "You both missed that \"one variable predicts another\" (a functional relationship) defines regression, not correlation. Only 21% of the cohort got it.",
+      "from": "Marrow NEET GT 1 Q69 · cohort 21% · Naven and HT both wrong"
+     },
+     "plus": false
+    },
+    {
+     "id": "B2-05",
+     "type": "compare",
+     "verb": "TELL APART",
+     "title": "Look-alike pairs: choosing the test",
+     "count": 6,
+     "q": "How do you tell each pair apart?\na Chi-square and Fisher's exact\nb Chi-square and McNemar\nc Paired t-test and repeated-measures ANOVA\nd Mann-Whitney U and Wilcoxon signed-rank\ne Correlation and regression\nf Correlation and Bland-Altman",
+     "a": {
+      "cols": [
+       "",
+       "Use the first when",
+       "Use the second when"
+      ],
+      "same": "Say the deciding feature before you look.",
+      "rows": [
+       [
+        "a Chi-square or Fisher",
+        "Categories, expected counts **5 or more**",
+        "Expected counts **below 5** (small samples)"
+       ],
+       [
+        "b Chi-square or McNemar",
+        "Categories in **independent** groups",
+        "Categories in **paired** data (same people before and after)"
+       ],
+       [
+        "c Paired t or repeated ANOVA",
+        "Same people, **two** time points",
+        "Same people, **three or more** time points"
+       ],
+       [
+        "d Mann-Whitney or Wilcoxon signed-rank",
+        "Non-normal, **two independent** groups",
+        "Non-normal, **paired** data"
+       ],
+       [
+        "e Correlation or regression",
+        "How **strongly** two variables move together",
+        "**Predicting** one variable from another"
+       ],
+       [
+        "f Correlation or Bland-Altman",
+        "Association between two variables",
+        "**Agreement** between two methods measuring the same thing"
+       ]
+      ]
+     },
+     "why": "Each pair turns on one question from the foundation card: cell size, pairing, number of time points, or whether you are describing, predicting or checking agreement.",
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "TS262585": "B2-02",
+  "DT1346910": "B2-02",
+  "GT1-97": "B2-02",
+  "GT1-126": "B2-02",
+  "DT1346887": "B2-03",
+  "DT1347366": "B2-03",
+  "DT1347368": "B2-03",
+  "DT1347370": "B2-03",
+  "DT1347379": "B2-03",
+  "DT1347383": "B2-03",
+  "TS469342": "B2-03",
+  "TS469344": "B2-03",
+  "TS460957": "B2-03",
+  "TS454481": "B2-03",
+  "TS454482": "B2-03",
+  "LB603604": "B2-03",
+  "DT1346882": "B2-04",
+  "DT1346889": "B2-04",
+  "DT1347400": "B2-04",
+  "DT1346909": "B2-04",
+  "TS262587": "B2-04",
+  "GT1-69": "B2-04",
+  "DT1347374": "B2-04",
+  "DT1346883": "B2-04",
+  "GT1-23": "B2-04"
+ },
+ "real_coverage": {},
+ "cut": [
+  "Kruskal-Wallis compares two or more independent groups (it extends Mann-Whitney U beyond two) without assuming normality.",
+  "Mann-Whitney U compares the distributions (ranks) of two independent groups, not their means."
+ ],
+ "notes": ""
+}

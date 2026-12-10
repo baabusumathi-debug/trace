@@ -4,7 +4,7 @@ Changelog format: 2 (stable entry IDs `T-NNN`, newest first). The rules for read
 
 In progress: none
 
-## State (as of entry T-205; timer row as of T-218)
+## State (as of entry T-205; timer row as of T-219)
 
 This summary helps you orient. It **does not prove** that content is unchanged; only a verified commit or content fingerprint does (`AGENTS.md` §12).
 
@@ -18,10 +18,17 @@ This summary helps you orient. It **does not prove** that content is unchanged; 
 | Meditation | Test build only. Sample scripts are read by the device voice, and **one Journal pilot recording** (`Trace › meditation › …_trace_pilot….mp3`) is loaded through the existing bridge. Real file verified in Naven's Chrome on 31 Oct: found, downloaded (6,381,340 bytes), decoded (531.72 s), and actually played to 0:12. Pause held and resume advanced. Not yet checked: offline playback, and whether the sound was actually heard. Nothing is automated or scheduled, and the producer's capabilities are unverified. |
 | Flow message pilot | Test build only. The route `#/pilot` sends **one** request, `req-<id>.json`, to `Trace › flowmsg` on the first Next after Reveal, and shows **one** plain-text reply from Journal, `res-<id>.json`, within 5 minutes. **One real round trip passed on 31 Oct (T-015)**, as an active-session pilot. Journal's watch was started by hand in chat, so that was **not** unattended automation. Since T-016, the test build also asks bridge v4 to wake Journal's webhook routine. **Two automatic wakes passed on 1 Nov with no chat watch** (request/reply pairs `fm-20261101-160706-k5qi7c` and `fm-20261101-161241-a2n8vw` are in Drive). Each took about 37–61 s from request to reply, nearly all of it on Journal's side. Naven then paused Journal work. **The current `JOURNAL_ENABLED` value is unconfirmed.** |
 | QBank/GT layer | Test 1.3.8 only. `test/data/qbank.json` (version in the file) holds, per card: bank chips (NEET 25 recall · Marrow · DocT · DocT GT), Top-up lines, Crossfire lines and checked corrections; plus 242 Top-up cards in 94 decks and 5 Top-up decks (80 cards: TU-NEURO 24, TU-IE 15, TU-TX 15, TU-AIR 13, TU-SAFE 13). Built by Claude from the DocT QBank, 20 DocT GTs and the Marrow map; every item was approved by Naven on 2 Nov. Source of truth for its content: the CCM project files `claude/QMap_FINAL_*.csv`. |
-| Study timer | **Live** · `timer/` (T-210, same files as `test/timer/`, T-209): shared-laptop wall clock + per-card timer; decks HY Infection (default since T-211), HY Neuro and Revision Resp & MV (T-213), Revision Cardiac (T-215), Revision Renal & CRRT (T-216), Revision Toxicology (T-217), Revision GI & Liver (T-218). Standalone page; not part of the app shell or its versions. Live and test keep separate saved sessions. |
+| Study timer | **Live** · `timer/` (T-210, same files as `test/timer/`, T-209): shared-laptop wall clock + per-card timer; decks HY Infection (default since T-211), HY Neuro and Revision Resp & MV (T-213), Revision Cardiac (T-215), Revision Renal & CRRT (T-216), Revision Toxicology (T-217), Revision GI & Liver (T-218), Revision Biostats & Epi (T-219). Standalone page; not part of the app shell or its versions. Live and test keep separate saved sessions. |
 | Waiting on Naven | Device check of live 1.4.0 · meditation producer, times and input source · sign-off after the visual pilot |
 
 ---
+
+## T-219 — 2026-12-10 — Claude — live + test — timer (standalone, no app version) + tools
+- New deck preset **Revision Biostats & Epi (15)** in `timer/` and `test/timer/` (same file): sections B1–B3 (5 cards each), card IDs B1-01… matching `tools/hy/revision/biostat/Biostats Epi Revision.pdf` (40 pages, 12 cut lines).
+- Built in `tools/hy/revision/biostat/` for first-time learners: each section is a foundation card, rule cards with worked calculations, then a look-alike-pairs card. Evidence: 3 real-NEET items (2025 NNT, I squared, RCT for causality; 2024 asked none), Marrow GT 0/GT 1 research items, and the DocT library (Biostatistics Parts 1–3 plus 28 GT and mock captures from Drive, 103 items) classified into 12 concept groups (`classify.py`, `classified.json`). Naven cut the proposed 29 cards to 15; low-yield items went to the cut list.
+- Independent fact-check with web verification (12 fixes applied, incl. the worked chi-square table's expected count of 4 and the 2 × 2 expected-count rule); blind replay 101/102 (the miss is an image-only overdiagnosis graph). After replay: lines added for the meaning of a 95% confidence interval, control and placebo groups, internal validity, and ranks (not means) in non-parametric tests.
+- `render.py`: fuchsia shades B0–B3 (raspberry is already cardiac C3; violet avoided); `SUBJ`/`KIND` gain `B`; B answers run to a second page rather than shrinking, as for C, K and G.
+- `timer_preset.py` is idempotent.
 
 ## T-218 — 2026-12-09 — Claude — live + test — timer (standalone, no app version) + tools
 - New deck preset **Revision GI & Liver (31)** in `timer/` and `test/timer/` (same file): sections G1–G6 (3, 5, 7, 5, 3, 8 cards), card IDs G1-01… matching `tools/hy/revision/gi/GI Liver Pancreas Revision.pdf` (82 pages, 45 cut lines).

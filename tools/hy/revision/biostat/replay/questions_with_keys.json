@@ -1,0 +1,1306 @@
+[
+{
+"id": "DT1346873",
+"stem": "In a research study, what is the primary purpose of \"descriptive statistics\"?",
+"options": [
+"A) To make inferences about a population based on sample data",
+"B) To summarize and present data in a meaningful way",
+"C) To test hypotheses and establish causal relationships",
+"D) To ensure complete anonymity of study participants"
+],
+"key": "B",
+"explanation": "Descriptive statistics are used to organize, summarize, and describe data collected in a study\nThey provide a clear overview of data characteristics without drawing conclusions beyond the observed data\nCommon descriptive measures include mean, median, mode, range, variance, and standard deviation\nThese methods help researchers understand data distribution and patterns before applying inferential techniques\n\nExplanation of other options:\n\nTo make inferences about a population based on sample data (Option A) refers to inferential statistics, which involve estimating population parameters, hypothesis testing, confidence intervals, and p-values. This goes beyond mere description and is not the role of descriptive statistics.\n\nTo test hypotheses and establish causal relationships (Option C) is also a function of inferential statistical methods, such as regression analysis, randomized comparisons, and hypothesis testing, rather than descriptive analysis.\n\nTo ensure complete anonymity of study participants (Option D) relates to ethical and data protection practices, not to statistical methodology. Descriptive statistics do not address participant anonymity.",
+"card": "B1-01",
+"results": {}
+},
+{
+"id": "DT1346904",
+"stem": "In a research study, what is the difference between \"quantitative\" and \"qualitative\" data?",
+"options": [
+"A) Quantitative data is numerical, while qualitative data is non-numerical",
+"B) Quantitative data is categorical, while qualitative data is continuous",
+"C) Quantitative data is related to quality, while qualitative data is related to quantity",
+"D) Quantitative data is measured on an ordinal scale, while qualitative data is measured on a nominal scale"
+],
+"key": "A",
+"explanation": "Quantitative data consist of numerical values that can be measured or counted\nThese data allow statistical analysis, including calculation of means and standard deviations\nQualitative data are non-numerical and describe categories, attributes, or characteristics\nSuch data are often expressed as labels, themes, or classifications rather than numbers\n\nExplanation of other options:\n\nQuantitative data is categorical, while qualitative data is continuous (Option B) is incorrect because categorical data are qualitative, while continuous data are a type of quantitative data.\n\nQuantitative data is related to quality, while qualitative data is related to quantity (Option C) reverses the definitions and misrepresents the fundamental distinction between the two data types.\n\nQuantitative data is measured on an ordinal scale, while qualitative data is measured on a nominal scale (Option D) is incorrect because quantitative data can be measured on interval or ratio scales, and qualitative data may be nominal or ordinal.",
+"card": "B1-02",
+"results": {}
+},
+{
+"id": "TS460954",
+"stem": "An ICU study records RASS scores after sedation. The investigators classify patients by sedation category but assume equal intervals between scores. Which variable type is most appropriate?",
+"options": [
+"A) Nominal variable",
+"B) Ordinal variable",
+"C) Continuous variable",
+"D) Dichotomous variable"
+],
+"key": "B",
+"explanation": "Ordinal variables have categories possessing a meaningful order.\nHowever, the intervals between successive categories are not necessarily equal.\nThe Richmond Agitation-Sedation Scale is specifically cited as an ordinal example.\nThus, RASS categories can be ranked from deeper sedation to greater agitation.\nThe numerical labels do not guarantee equal quantitative distances.\nTreating these categories as continuous measurements may therefore be inappropriate.\nCorrect classification is important when selecting an appropriate statistical test.\n\nExplanation of other options:\nA. Nominal variable: Nominal categories have no inherent ordering.\nRASS categories clearly possess a clinically meaningful order.\n\nC. Continuous variable: Continuous measurements can theoretically take values across a continuum.\nRASS categories do not possess equal quantitative intervals.\n\nD. Dichotomous variable: Dichotomous data have only two categories.\nRASS contains multiple ordered categories.\n\nKey takeaway:\nOrdinal data have order without guaranteed equal intervals, making RASS an important clinical example.\n\nReference: https://journals.lww.com/ijaweb/fulltext/2016/60090/basic_statistical_tools_in_research_and_data.10.aspx",
+"card": "B1-02",
+"results": {
+"DocT GT7/naven": "rg:None",
+"DocT GT7/ht": "r:None"
+}
+},
+{
+"id": "DT1347367",
+"stem": "In a normal distribution, what is the value of the mean, median, and mode?",
+"options": [
+"A) They are all equal",
+"B) The mean is greater than the median and mode",
+"C) The mean is less than the median and mode",
+"D) The mode is greater than the mean and median"
+],
+"key": "A",
+"explanation": "A normal distribution is perfectly symmetrical around its center\nThe mean, median, and mode coincide at the central peak of the distribution\nThis equality reflects the absence of skewness in the data\nThese measures together describe the central tendency of normally distributed variables\n\nExplanation of other options:\n\nThe mean is greater than the median and mode (Option B) describes a positively skewed (right-skewed) distribution, not a normal distribution.\n\nThe mean is less than the median and mode (Option C) corresponds to a negatively skewed (left-skewed) distribution.\n\nThe mode is greater than the mean and median (Option D) is not characteristic of a normal distribution and reflects skewed data patterns.",
+"card": "B1-02",
+"results": {}
+},
+{
+"id": "DT1346897",
+"stem": "In a normal distribution, what percentage of data falls within two standard deviations from the mean?",
+"options": [
+"A) Approximately 34%",
+"B) Approximately 68%",
+"C) Approximately 95%",
+"D) Approximately 99%"
+],
+"key": "C",
+"explanation": "A normal distribution follows the empirical rule (68-95-99.7 rule) describes data distribution in a normal (bell-shaped) curve, stating that approximately 68% of data falls within one standard deviation of the mean, 95% within two, and 7% within three standard deviations\nApproximately 95% of observations lie within ±2 standard deviations from the mean\nThis rule helps describe the spread and variability of normally distributed data\nIt is widely used in biostatistics and clinical research for data interpretation\n\nExplanation of other options:\n\nApproximately 34% (Option A) represents the proportion of data between the mean and one standard deviation on one side of the mean, not within two standard deviations.\n\nApproximately 68% (Option B) refers to the proportion of data within ±1 standard deviation from the mean.\n\nApproximately 99% (Option D) underestimates the correct empirical value, as approximately 99.7% of data lie within ±3 standard deviations, not two.",
+"card": "B1-02",
+"results": {}
+},
+{
+"id": "LB603603",
+"stem": "A study of ICU serum sodium values shows 68% of observations lie within one standard deviation of the mean. Which distribution best explains this finding?",
+"options": [
+"A) Positively skewed",
+"B) Gaussian distribution",
+"C) Bimodal distribution",
+"D)\n\nUniform distribution"
+],
+"key": "B",
+"explanation": "A Gaussian (normal) distribution is characterized by a symmetrical bell-shaped curve centered around the mean.\n\nOne of its defining properties is that approximately 68% of observations lie within ±1 standard deviation (SD) of the mean.\n\nAdditionally, about 95% lie within ±2 SDs and 99% within ±3 SDs. Many biological variables follow this pattern because they cluster around a central value with symmetric variation.\n\nRecognition of this distribution is fundamental for interpreting clinical data and statistical analyses. Therefore, the observed pattern is most consistent with a Gaussian distribution.\n\nExplanation of other options:\n\nA. Positively skewed:\nA positively skewed distribution has a long right tail and lacks symmetry around the mean. The 68–95–99 rule does not accurately apply. Therefore, this option is incorrect.\n\nC. Bimodal distribution:\nA bimodal distribution contains two peaks rather than a single central peak. Such distributions do not exhibit the classic bell-shaped pattern. Hence, this answer is incorrect.\n\nD. Uniform distribution:\nIn a uniform distribution, values occur with similar frequency across the range. There is no central clustering around the mean. Thus, this option is incorrect.\n\nKey takeaway:\nA normal distribution follows the 68–95–99 rule and is characterized by a symmetric bell-shaped curve.\n\nReference: https://journals.lww.com/ijaweb/fulltext/2016/60090/basic_statistical_tools_in_research_and_data.10.aspx",
+"card": "B1-02",
+"results": {
+"DocT All India Mock 3 (2026)/naven": "wg:D",
+"DocT All India Mock 3 (2026)/ht": "rg:None"
+}
+},
+{
+"id": "TS460950",
+"stem": "A 70-year-old ICU patient has a prolonged stay due to sepsis. ICU stays are highly right-skewed because one patient remained hospitalized for 150 days. Which measure best represents the typical ICU stay?",
+"options": [
+"A) Median ICU stay",
+"B) Mean ICU stay",
+"C) Standard deviation",
+"D) Range of ICU stay"
+],
+"key": "A",
+"explanation": "The median is the middle observation after data are ranked.\nIt divides the observations into two equal portions.\nUnlike the mean, it is relatively resistant to extreme values.\nA single prolonged ICU stay can markedly increase the mean.\nThis patient population therefore has a positively skewed distribution.\nThe median better reflects the typical patient's ICU duration.\nThe article specifically highlights prolonged ICU stays as an example of outlier influence.\n\nExplanation of other options:\nB. Mean ICU stay: The mean is strongly influenced by extreme observations.\nA very prolonged ICU admission can substantially increase it.\n\nC. Standard deviation: SD measures dispersion around the mean.\nIt does not identify the central typical observation.\n\nD. Range of ICU stay: Range describes minimum-to-maximum spread.\nIt is particularly sensitive to extreme observations.\n\nKey takeaway:\nFor markedly skewed clinical data with outliers, the median is generally more representative than the mean.\n\nReference: https://journals.lww.com/ijaweb/fulltext/2016/60090/basic_statistical_tools_in_research_and_data.10.aspx",
+"card": "B1-02",
+"results": {
+"DocT GT7/naven": "wg:B",
+"DocT GT7/ht": "r:None"
+}
+},
+{
+"id": "TS454480",
+"stem": "A retrospective ICU study evaluates length of stay after septic shock. One survivor remained hospitalized for 162 days, whereas most patients stayed 6–12 days. Which measure best represents the central tendency of ICU stay?",
+"options": [
+"A)\n\nArithmetic mean",
+"B)\n\nMedian stay",
+"C)\n\nMode value",
+"D)\n\nStandard deviation"
+],
+"key": "B",
+"explanation": "The median is the middle value of an ordered dataset, with half of observations above and half below it. It is the preferred measure of central tendency when data are skewed or contain outliers, such as prolonged ICU stays.\n\nIn this scenario, a single patient with a 162-day stay would markedly inflate the arithmetic mean, making it unrepresentative of the typical patient.\n\nThe median remains largely unaffected by such extreme values and therefore better reflects the \"typical\" ICU length of stay. Many critical care outcomes, including ICU stay, ventilator days, and hospital costs, are commonly summarized using the median and interquartile range because of their non-normal distribution.\n\nExplanation of other options:\n\nOption A. Arithmetic mean\nThe mean is highly sensitive to extreme observations. A prolonged ICU stay significantly increases the average, reducing its representativeness in skewed datasets.\n\nOption C. Mode value\nThe mode identifies the most frequently occurring value but ignores the distribution of remaining observations. It is rarely useful for continuous ICU outcome variables.\n\nOption D. Standard deviation\nStandard deviation measures variability around the mean rather than central tendency. It cannot identify the typical value of a skewed dataset.\n\nKey takeaway:\n\nFor skewed ICU data with outliers, report the median with the interquartile range rather than the mean with standard deviation.\n\nReference: https://journals.lww.com/ijaweb/fulltext/2016/60090/basic_stat",
+"card": "B1-02",
+"results": {}
+},
+{
+"id": "DT1347380",
+"stem": "What does the \"coefficient of variation\" primarily measure?",
+"options": [
+"A) The spread or variability of data",
+"B) The strength of correlation between two variables",
+"C) The central tendency of data",
+"D) The probability of an event"
+],
+"key": "A",
+"explanation": "The coefficient of variation (CV) measures the relative variability of a dataset\nIt is calculated as the standard deviation divided by the mean, usually expressed as a percentage\nCV allows comparison of variability between datasets with different units or means\nA higher CV indicates greater dispersion relative to the mean\n\nExplanation of Other Options\n\nThe strength of correlation between two variables (Option B) is assessed using correlation coefficients such as Pearson or Spearman, not the coefficient of variation.\n\nThe central tendency of data (Option C) is described by measures such as the mean, median, and mode, not by CV.\n\nThe probability of an event (Option D) is evaluated using probability theory or risk measures, not descriptive variability statistics.",
+"card": "B1-02",
+"results": {}
+},
+{
+"id": "DT1347369",
+"stem": "In statistical analysis, what does \"heteroscedasticity\" refer to?",
+"options": [
+"A) A symmetric distribution of data",
+"B) A normal distribution of data",
+"C) Non-constant variability in data across its range",
+"D) A linear relationship between variables"
+],
+"key": "C",
+"explanation": "Heteroscedasticity describes a condition in which the variance of errors is not constant across all levels of an independent variable\nIt commonly occurs in regression analysis, especially with increasing values of predictors\nThe presence of heteroscedasticity violates a key assumption of linear regression models\nIt can lead to inefficient estimates and incorrect statistical inferences if not addressed\n\nExplanation of other options:\n\nA symmetric distribution of data (Option A) refers to distribution shape and is unrelated to variability patterns across predictor values.\n\nA normal distribution of data (Option B) describes the overall distribution of a variable and does not address variance behavior.\n\nA linear relationship between variables (Option D) refers to correlation or regression structure, not variability of residuals.",
+"card": "cut",
+"results": {}
+},
+{
+"id": "DT1346888",
+"stem": "What is the primary purpose of stratified sampling in research?",
+"options": [
+"A) To ensure equal representation of all subgroups in the sample",
+"B) To select a random sample from a population",
+"C) To select a convenience sample",
+"D) To calculate the standard error of the sample mean"
+],
+"key": "A",
+"explanation": "Stratified sampling divides the population into distinct subgroups (strata) based on relevant characteristics\nIt ensures that each subgroup is adequately represented in the final sample\nSampling within each stratum improves the representativeness and precision of study estimates\nThis approach reduces sampling variability when important subgroup differences exist\n\nExplanation of other options:\n\nTo select a random sample from a population (Option B) describes simple random sampling, which does not account for subgroup structure within the population.\n\nTo select a convenience sample (Option C) refers to non-probability sampling based on ease of access and does not ensure representativeness of subgroups.\n\nTo calculate the standard error of the sample mean (Option D) is a statistical computation performed after data collection and is unrelated to the sampling method used.",
+"card": "B1-03",
+"results": {}
+},
+{
+"id": "DT1346890",
+"stem": "Which type of sampling method is often used in epidemiological studies to select a specific number of subjects from each stratum?",
+"options": [
+"A) Simple random sampling",
+"B) Convenience sampling",
+"C) Stratified sampling",
+"D) Snowball sampling"
+],
+"key": "C",
+"explanation": "Stratified sampling involves dividing the population into homogeneous subgroups (strata)\nA predetermined number of subjects is selected from each stratum\nThis ensures adequate representation of all key subgroups\nIt improves the precision and validity of epidemiological estimates\n\nExplanation of other options:\n\nSimple random sampling (Option A) selects participants without regard to subgroup structure and does not guarantee representation from each stratum.\n\nConvenience sampling (Option B) is a non-probability method based on accessibility and does not ensure systematic subgroup representation.\n\nSnowball sampling (Option D) is used to identify hard-to-reach populations through participant referrals and is not based on predefined strata.",
+"card": "B1-03",
+"results": {}
+},
+{
+"id": "DT1346908",
+"stem": "What is the primary goal of random sampling in research?",
+"options": [
+"A) To ensure that every subject in the population is selected",
+"B) To eliminate selection bias",
+"C) To make the sample representative of the population",
+"D) To minimize the cost of data collection"
+],
+"key": "C",
+"explanation": "Random sampling gives each member of the population a known and equal chance of selection\nThis process helps ensure the sample reflects the characteristics of the target population\nA representative sample allows findings to be generalized to the broader population\nRandom sampling reduces systematic errors arising from non-random selection\n\nExplanation of other options:\n\nTo ensure that every subject in the population is selected (Option A) is incorrect because random sampling selects a subset of the population, not all individuals.\n\nTo eliminate selection bias (Option B) is partially correct but incomplete. Random sampling reduces selection bias, but its primary goal is achieving representativeness of the population.\n\nTo minimize the cost of data collection (Option D) relates to logistical considerations and is not the main objective of random sampling.",
+"card": "B1-03",
+"results": {}
+},
+{
+"id": "DT1347385",
+"stem": "What is the primary purpose of \"probability sampling\" in research?",
+"options": [
+"A) To make the sample representative of the population",
+"B) To minimize the cost of data collection",
+"C) To ensure that every subject in the population is selected",
+"D) To eliminate selection bias"
+],
+"key": "A",
+"explanation": "Probability sampling gives every member of the population a known and non-zero chance of selection\nThis approach helps ensure that the sample accurately reflects the population\nRepresentative samples allow findings to be generalized to the target population\nProbability sampling reduces systematic errors arising from non-random selection\n\nExplanation of other options:\n\nTo minimize the cost of data collection (Option B) is a logistical consideration and not the primary objective of probability sampling.\n\nTo ensure that every subject in the population is selected (Option C) is incorrect because probability sampling selects a subset, not the entire population.\n\nTo eliminate selection bias (Option D) is partially correct but incomplete. Probability sampling reduces selection bias, but its main goal is representativeness, which enables generalization.",
+"card": "B1-03",
+"results": {}
+},
+{
+"id": "DT1347398",
+"stem": "In research, what is the primary purpose of \"sampling bias\"?",
+"options": [
+"A) To ensure that all participants are included in the study",
+"B) To increase the sample size",
+"C) To reduce the cost of data collection",
+"D) To introduce systematic error in the sample selection"
+],
+"key": "D",
+"explanation": "Sampling bias occurs when the selection of participants is not random\nIt leads to systematic differences between the study sample and the target population\nAs a result, study findings may not accurately represent the population of interest\nSampling bias threatens the external validity and generalizability of research results\n\nExplanation of other options:\n\nTo ensure that all participants are included in the study (Option A) is incorrect, as sampling bias results from improper selection, not complete inclusion.\n\nTo increase the sample size (Option B) is unrelated to bias and concerns study power rather than representativeness.\n\nTo reduce the cost of data collection (Option C) refers to logistical considerations and may increase bias but is not its purpose.",
+"card": "B1-03",
+"results": {}
+},
+{
+"id": "DT1346874",
+"stem": "In research, what is the primary purpose of \"hypothesis testing\"?",
+"options": [
+"A) To summarize data",
+"B) To make predictions about future events",
+"C) To establish a causal relationship between variables",
+"D) To evaluate whether an observed effect is statistically significant"
+],
+"key": "D",
+"explanation": "Hypothesis testing is a statistical method used to assess whether observed results are likely due to chance\nIt involves comparing a null hypothesis against an alternative hypothesis\nThe process evaluates statistical significance, commonly using p-values\nThis allows researchers to make inferences about the population based on sample data\n\nExplanation of other options:\n\nTo summarize data (Option A) describes the role of descriptive statistics, which focus on organizing and presenting data using measures such as mean and standard deviation, rather than testing hypotheses.\n\nTo make predictions about future events (Option B) relates to predictive modeling or forecasting, which may use statistical methods but is not the primary goal of hypothesis testing in clinical research.\n\nTo establish a causal relationship between variables (Option C) is beyond the direct scope of hypothesis testing. While hypothesis testing can support evidence for an association, causality depends on study design, such as randomized controlled trials, and not on hypothesis testing alone.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "DT1346891",
+"stem": "In a study comparing the effectiveness of two drugs, researchers find a p-value of 0.09. What does this p-value indicate?",
+"options": [
+"A) Strong evidence against the null hypothesis",
+"B) Strong evidence in favor of the null hypothesis",
+"C) Weak evidence against the null hypothesis",
+"D) The study has insufficient statistical power"
+],
+"key": "C",
+"explanation": "A p-value of 0.09 indicates that the observed results could reasonably occur by chance under the null hypothesis\nIt provides some evidence against the null hypothesis, but this evidence is weak\nBecause the p-value is greater than the conventional significance threshold (α = 0.05), the result is not statistically significant\nSuch findings do not justify rejection of the null hypothesis at standard significance levels\n\nExplanation of other options:\n\nStrong evidence against the null hypothesis (Option A) would require a much smaller p-value, typically less than 0.05 or lower, indicating low compatibility of the data with the null hypothesis.\n\nStrong evidence in favor of the null hypothesis (Option B) is incorrect because p-values do not provide evidence proving the null hypothesis; they only measure evidence against it.\n\nThe study has insufficient statistical power (Option D) cannot be concluded solely from the p-value. Power depends on sample size, effect size, and variability, which are not determined by the p-value alone.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "DT1346900",
+"stem": "What does it mean if the p-value in a hypothesis test is less than the chosen significance level (alpha)?",
+"options": [
+"A) There is no evidence to support the alternative hypothesis",
+"B) The null hypothesis is rejected in favor of the alternative hypothesis",
+"C) The null hypothesis is proven true",
+"D) The sample size is too small to draw any conclusions"
+],
+"key": "B",
+"explanation": "When the p-value is less than the significance level (α), the observed data are unlikely under the null hypothesis\nThis provides strong evidence against the null hypothesis\nAs a result, the null hypothesis is rejected in favor of the alternative hypothesis\nThis decision rule is fundamental to statistical inference in clinical research\n\nExplanation of other options:\n\nThere is no evidence to support the alternative hypothesis (Option A) is incorrect because a p-value less than α indicates evidence supporting the alternative hypothesis.\n\nThe null hypothesis is proven true (Option C) is incorrect because hypothesis testing does not prove hypotheses; it only assesses evidence against them.\n\nThe sample size is too small to draw any conclusions (Option D) cannot be concluded solely from the p-value. Sample size considerations relate to statistical power, not the decision rule itself.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "DT1346906",
+"stem": "What does a small p-value in hypothesis testing indicate?",
+"options": [
+"A) Strong evidence in favour of the null hypothesis",
+"B) Weak evidence in favour of the null hypothesis",
+"C) Strong evidence against the null hypothesis",
+"D) Weak evidence against the null hypothesis"
+],
+"key": "C",
+"explanation": "A small p-value indicates that the observed data are unlikely to have occurred by chance under the null hypothesis\nIt reflects strong statistical evidence against the null hypothesis\nWhen the p-value is below the chosen significance level (commonly 0.05), the null hypothesis is rejected\nThis supports acceptance of the alternative hypothesis\n\nExplanation of other options:\n\nStrong evidence in favour of the null hypothesis (Option A) is incorrect because p-values do not provide evidence supporting the null hypothesis; they only assess evidence against it.\n\nWeak evidence in favour of the null hypothesis (Option B) is also incorrect, as p-values do not measure evidence in favor of the null hypothesis.\n\nWeak evidence against the null hypothesis (Option D) would be associated with a larger p-value, not a small one.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "DT1346911",
+"stem": "In a study, what does it mean if the 95% confidence interval for a parameter includes the value of zero?",
+"options": [
+"A) There is a high level of statistical significance",
+"B) The parameter is likely different from zero",
+"C) The parameter is not statistically significant",
+"D) The sample size is too small to draw any conclusions"
+],
+"key": "C",
+"explanation": "A 95% confidence interval that includes zero indicates that the true parameter value could be zero\nThis means there is insufficient statistical evidence to conclude a real effect\nWhen zero lies within the confidence interval, the result is not statistically significant at the 5% level\nConfidence intervals provide both magnitude and significance of an effect estimate\n\nExplanation of other options:\n\nThere is a high level of statistical significance (Option A) is incorrect because inclusion of zero indicates lack of statistical significance.\n\nThe parameter is likely different from zero (Option B) would be suggested only if the confidence interval excluded zero.\n\nThe sample size is too small to draw any conclusions (Option D) cannot be inferred directly from the confidence interval alone, as lack of significance may result from variability rather than sample size alone.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "DT1346876",
+"stem": "What is the primary purpose of \"confidence intervals\" in statistics?",
+"options": [
+"A) To report the sample size",
+"B) To estimate population parameters and provide a range of values",
+"C) To determine the significance level",
+"D) To test for normality in the data"
+],
+"key": "B",
+"explanation": "Confidence intervals provide an estimated range of values within which the true population parameter is likely to lie\nThey reflect the precision of the estimate obtained from sample data\nA confidence interval incorporates both the point estimate and the variability of the data\nWider intervals indicate greater uncertainty, whereas narrower intervals indicate more precise estimates\n\nExplanation of other options:\n\nTo report the sample size (Option A) is incorrect because sample size is a descriptive characteristic of the study population and is not the function of confidence intervals.\n\nTo determine the significance level (Option C) refers to choosing an alpha value (such as 0.05) before hypothesis testing. Confidence intervals are related to statistical significance but do not determine the significance level itself.\n\nTo test for normality in the data (Option D) involves diagnostic procedures such as graphical assessment or formal normality tests. Confidence intervals do not assess data distribution shape.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "DT1346895",
+"stem": "When using a 95% confidence interval, what does the 95% represent?",
+"options": [
+"A) The probability that the interval contains the population parameter",
+"B) The width of the interval",
+"C) The sample size",
+"D) The number of standard deviations from the mean"
+],
+"key": "A",
+"explanation": "A 95% confidence interval reflects the confidence level of the estimation procedure\nIt means that if the same study were repeated many times, approximately 95% of the calculated confidence intervals would contain the true population parameter\nThe confidence level describes the reliability of the estimation method, not a single interval\nIt is a key concept in inferential statistics used to express uncertainty around estimates\n\nExplanation of other options:\n\nThe width of the interval (Option B) depends on factors such as variability in the data and sample size, not on the confidence level alone.\n\nThe sample size (Option C) influences the precision of the interval but does not define what the 95% represents.\n\nThe number of standard deviations from the mean (Option D) is related to z-scores in normal distributions but does not directly define the interpretation of a confidence interval.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "DT1346903",
+"stem": "What does a confidence interval of 95% represent in statistical terms?",
+"options": [
+"A) The range within which the population parameter falls with a 95% probability",
+"B) The range within which the sample mean falls with a 95% probability",
+"C) The range within which the sample mean falls with a 5% probability",
+"D) The range within which the population parameter falls with a 5% probability"
+],
+"key": "A",
+"explanation": "A 95% confidence interval provides an estimated range of values for a population parameter\nIt reflects the confidence level of the estimation procedure used\nIn repeated sampling, approximately 95% of such calculated intervals would contain the true population parameter\nConfidence intervals express the precision and uncertainty associated with sample-based estimates\n\nExplanation of other options:\n\nThe range within which the sample mean falls with a 95% probability (Option B) is incorrect because the sample mean is a fixed value once the sample is drawn; confidence intervals pertain to population parameters, not sample statistics.\n\nThe range within which the sample mean falls with a 5% probability (Option C) is incorrect and misrepresents both the confidence level and the concept of confidence intervals.\n\nThe range within which the population parameter falls with a 5% probability (Option D) incorrectly interprets the confidence level, as 5% corresponds to the complement of a 95% confidence level.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "DT1347375",
+"stem": "In a research study, hypothesis testing is primarily performed to:",
+"options": [
+"A) Prove the null hypothesis is true",
+"B) Provide an exhaustive review of the literature",
+"C) Evaluate the strength of the study design",
+"D) Assess whether there is evidence to support a particular hypothesis"
+],
+"key": "D",
+"explanation": "Hypothesis testing is used to evaluate whether observed data provide sufficient statistical evidence\nIt involves testing a null hypothesis against an alternative hypothesis\nThe process helps determine whether results are likely due to chance\nDecisions are guided by p-values and significance levels (α)\n\nExplanation of other options:\n\nProve the null hypothesis is true (Option A) is incorrect because hypothesis testing does not prove hypotheses; it only assesses evidence against the null hypothesis.\n\nProvide an exhaustive review of the literature (Option B) is the role of the introduction or literature review, not hypothesis testing.\n\nEvaluate the strength of the study design (Option C) relates to methodological appraisal and study planning, not statistical hypothesis testing.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "DT1347386",
+"stem": "In a research study, what is the primary purpose of a \"null hypothesis\" (H₀)?",
+"options": [
+"A) To propose the researcher's expectations",
+"B) To provide a comprehensive literature review",
+"C) To serve as a default assumption that there is no effect",
+"D) To establish a causal relationship between variables"
+],
+"key": "C",
+"explanation": "The null hypothesis (H₀) represents the default statistical position\nIt assumes no difference, no association, or no effect between groups or variables\nHypothesis testing evaluates whether observed data provide sufficient evidence to reject H₀\nDecisions are made by comparing the p-value with the predefined significance level (α)\n\nExplanation of other options:\n\nTo propose the researcher's expectations (Option A) describes the alternative hypothesis (H₀), not the null hypothesis.\n\nTo provide a comprehensive literature review (Option B) is part of the background or introduction of a research paper, not the purpose of H₀.\n\nTo establish a causal relationship between variables (Option D) is not the role of the null hypothesis; causality depends on study design and internal validity.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "DT1347372",
+"stem": "In statistical hypothesis testing, what does the \"alpha level\" represent?",
+"options": [
+"A) The probability of a Type I error",
+"B) The probability of a Type II error",
+"C) The level of statistical power",
+"D) The sample size"
+],
+"key": "A",
+"explanation": "The alpha level (α) is the predefined significance threshold used in hypothesis testing\nIt represents the probability of committing a Type I error, i.e., rejecting a true null hypothesis\nCommonly used alpha values include 05 or 0.01\nAlpha defines the criterion for statistical significance before data analysis\n\nExplanation of other options:\n\nThe probability of a Type II error (Option B) is represented by beta (β), not alpha, and refers to failing to reject a false null hypothesis.\n\nThe level of statistical power (Option C) is defined as 1-β and reflects the probability of correctly rejecting a false null hypothesis.\n\nThe sample size (Option D) influences power and precision but is not what alpha represents.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "DT1347392",
+"stem": "In statistical hypothesis testing, what does the \"beta level\" represent?",
+"options": [
+"A) The level of statistical power",
+"B) The probability of a Type I error",
+"C) The probability of a Type II error",
+"D) The significance level"
+],
+"key": "C",
+"explanation": "The beta level (β) represents the probability of committing a Type II error\nA Type II error occurs when a false null hypothesis is not rejected\nBeta reflects the risk of missing a true effect or difference\nLower beta values correspond to higher statistical power\n\nExplanation of other options:\n\nThe level of statistical power (Option A) is defined as 1 - β, not β itself.\n\nThe probability of a Type I error (Option B) is represented by the alpha level (α), not beta.\n\nThe significance level (Option D) also refers to alpha (α), which is the threshold for rejecting the null hypothesis.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "DT1347395",
+"stem": "In research, what does \"power analysis\" involve?",
+"options": [
+"A) Analyzing the statistical power of a test",
+"B) Determining the sample size required to detect an effect",
+"C) Identifying outliers in the dataset",
+"D) Assessing the normality of data"
+],
+"key": "B",
+"explanation": "Power analysis is performed during the planning phase of a study\nIt estimates the minimum sample size needed to detect a specified effect size\nThe calculation considers significance level (α), power (1 - β), and expected variability\nAdequate power reduces the risk of a Type II error (failing to detect a true effect)\n\nExplanation of other options:\n\nAnalyzing the statistical power of a test (Option A) is incomplete, as power analysis is mainly used to determine sample size, not merely analyze power after data collection.\n\nIdentifying outliers in the dataset (Option C) is part of data cleaning and exploratory analysis, not power analysis.\n\nAssessing the normality of data (Option D) relates to assumption checking and is unrelated to sample size estimation.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "DT1347396",
+"stem": "In a research study, what is the primary goal of \"effect size\" reporting?",
+"options": [
+"A) To ensure that the sample size is large enough",
+"B) To determine the p-value",
+"C) To quantify the magnitude of the observed effect",
+"D) To report the statistical power of the analysis"
+],
+"key": "C",
+"explanation": "Effect size quantifies the magnitude of the difference or association observed in a study\nIt provides information about the practical or clinical significance of results, beyond statistical significance\nEffect size measures are independent of sample size\nReporting effect size helps clinicians and researchers interpret the real-world impact of findings\n\nExplanation of other options:\n\nTo ensure that the sample size is large enough (Option A) relates to power analysis and study planning, not effect size reporting.\n\nTo determine the p-value (Option B) involves hypothesis testing, whereas effect size complements p-values by providing magnitude information.\n\nTo report the statistical power of the analysis (Option D) refers to power calculations and is distinct from effect size.",
+"card": "B1-05",
+"results": {}
+},
+{
+"id": "TS426684",
+"stem": "In a research study, what is the primary purpose of \"p-value\" in hypothesis testing?",
+"options": [
+"A)\n\nTo estimate the effect size",
+"B)\n\nTo establish causation between variables",
+"C)\n\nTo determine the strength of the relationship between variables",
+"D)\n\nTo assess the strength of evidence against the null hypothesis"
+],
+"key": "D",
+"explanation": "The p-value represents the probability of obtaining results at least as extreme as the ones observed, under the assumption that the null hypothesis ($H_0$) is true.\n\nLow p-value (e.g., p < 0.05): This means that if the null hypothesis were true, your results would be very rare (surprising). This provides strong evidence to reject the null hypothesis.\nHigh p-value (e.g., p > 0.05): This means your results are common under the null hypothesis. You do not have enough evidence to reject it.\n\nExplanation of other options:\n\nOption A: This is a common misconception. The p-value only tells you whether an effect exists (statistical significance); it says nothing about how large or meaningful that effect is.\n\nExample: A study might find a \"statistically significant\" (p = 0.001) weight loss drug that only causes people to lose 0. 1 kg over a year. The p-value is tiny, but the effect size (clinical significance) is negligible.\nActual Tools: To estimate effect size, researchers use metrics like Cohen’s d, Pearson’s r, or Odds Ratios.\n\nOption B: A p-value cannot prove that one thing caused another. It is a mathematical calculation based on data distribution, not a commentary on the study’s logic.\n\nExample: Ice cream sales and drowning rates might have a very low p-value (strong correlation), but ice cream doesn't cause drowning—the heat of summer causes both.\nActual Tools: Causation is established through study design (like Randomized Controlled Trials), not through a statistical p-value a",
+"card": "B1-04",
+"results": {
+"DocT GT9/ht": "rg:None"
+}
+},
+{
+"id": "LB603605",
+"stem": "A randomized ICU trial comparing two vasopressors reports a P value of 0.008 for mortality reduction. How should this result be interpreted?",
+"options": [
+"A) Highly significant result",
+"B) Not significant",
+"C) Borderline significance",
+"D)\n\nInconclusive finding"
+],
+"key": "A",
+"explanation": "A P value less than 0.01 is considered highly significant according to conventional statistical interpretation.\n\nThis indicates that the observed difference is unlikely to have occurred by chance alone if the null hypothesis were true. Therefore, the null hypothesis should be rejected. The smaller the P value, the stronger the statistical evidence against the null hypothesis.\n\nHowever, statistical significance does not necessarily imply clinical significance. In this case, P = 0.008 meets the criterion for a highly significant result.\n\nExplanation of other options:\n\nB. Not significant:\nA result is considered not significant when the P value is 0.05 or greater. Since 0.008 is well below this threshold, this interpretation is incorrect.\n\nC. Borderline significance:\nBorderline significance is not the standard interpretation for P values below 0.01. Such values are classified as highly significant. Therefore, this option is incorrect.\n\nD. Inconclusive finding:\nA highly significant P value provides statistical evidence against the null hypothesis. Thus, the result is not considered inconclusive.\n\nKey takeaway:\nP < 0.01 indicates a highly significant result and warrants rejection of the null hypothesis.\n\nReference: https://journals.lww.com/ijaweb/fulltext/2016/60090/basic_statistical_tools_in_research_and_data.10.aspx",
+"card": "B1-04",
+"results": {
+"DocT All India Mock 3 (2026)/naven": "wg:B",
+"DocT All India Mock 3 (2026)/ht": "r:None"
+}
+},
+{
+"id": "TS262586",
+"stem": "An intensivist performs a study which examines the impact of a chlorhexidine bathing protocol on the incidence of new methicillinresistantStaphylococcus aureus (MRSA) infections in the ICU. Basedon her sample size calculation, 300 patients are needed forrandomization to the two study groups (chlorhexidine vs. standardcare), to detect a clinically meaningful difference with power of 0.8.However, due to cost constraints, only 200 patients are ultimatelyenrolled in the study. Statistical testing of the data reveals a lowerincidence of MRSA infection in the chlorhexidine group comparedwith the standard care group (P < .001). Which of the followingstatements regarding interpretation of the findings is MOST correct?",
+"options": [
+"A) The chlorhexidine protocol is effective",
+"B) The chlorhexidine protocol is not effective",
+"C) A type 1 error is likely",
+"D) A type 2 error is likely"
+],
+"key": "A",
+"explanation": "The power of a study is the likelihood that it will distinguish an effect ofa certain size from chance. The study in the question was at risk for being under powered given that the calculated sample size was not achieved. Nonetheless a difference was detected between groups, which suggests that the power was adequate for the effect measured. In statistical hypothesis testing, a type I error is the rejection of a truenull hypothesis (also known as a \"false-positive\" finding or conclusion), while a type II error is the failure to reject a false null hypothesis (alsoknown as a \"false-negative\" finding or conclusion). Although a type 1 erroris possible, it is unlikely given that p-value is <0.001.",
+"card": "B1-04",
+"results": {}
+},
+{
+"id": "TS262585",
+"stem": "A study involving 100 patients assessed the efficacy of a high-flow nasal cannula (HFNC) administration in preventing intubation after chest trauma. Among 40 patients who received HFNC, 35 did not require intubation. Among the 60 patients who did not receive HFNC, 55 did not require intubation. The statistical test MOST appropriate to determine if HFNC use is associated with a reduction in the need for intubation is",
+"options": [
+"A) Chi-square test",
+"B) Analysis of variance",
+"C) Log-rank test",
+"D) A relative risk"
+],
+"key": "A",
+"explanation": "The chi-square test measures the association between two categorical variables. In the question above, the categorical variables are HFNC and intubation and each patient can be classified as \"YES\" or \"NO\" based on these variables. Analysis of variance is used to examine the differences in mean values of more than two groups. The log-rank test is used in analysis of time-to-endpoint data to test for differences in hazard rates. Relative risk is a ratio of the probability of an event occurring in the exposed group versus the probability of the event occurring in the nonexposed group.",
+"card": "B2-02",
+"results": {}
+},
+{
+"id": "DT1346910",
+"stem": "Which statistical test is used to determine if there is a significant association between two categorical variables?",
+"options": [
+"A) T-test",
+"B) Chi-squared test",
+"C) Analysis of Variance (ANOVA)",
+"D) Pearson correlation"
+],
+"key": "B",
+"explanation": "The chi-squared test evaluates whether there is a statistically significant association between categorical variables\nIt compares observed frequencies with expected frequencies under the assumption of independence\nThis test is commonly applied to contingency tables\nIt helps determine whether differences between categories are due to chance or represent a true association\n\nExplanation of other ptions:\n\nT-test (Option A) is used to compare the means of two groups involving continuous variables, not categorical data.\n\nAnalysis of Variance (ANOVA) (Option C) is used to compare means across three or more groups and is inappropriate for testing associations between categorical variables.\n\nPearson correlation (Option D) measures the strength of linear association between two continuous variables and does not apply to categorical data.",
+"card": "B2-02",
+"results": {}
+},
+{
+"id": "DT1346887",
+"stem": "Which statistical test is used to compare the means of more than two groups?",
+"options": [
+"A) T-test",
+"B) Chi-squared test",
+"C) Analysis of Variance (ANOVA)",
+"D) Wilcoxon rank-sum test"
+],
+"key": "C",
+"explanation": "Analysis of Variance (ANOVA) is designed to compare the means of three or more groups simultaneously\nIt evaluates whether the observed differences among group means are greater than would be expected by chance\nANOVA assesses variability between groups relative to variability within groups\nIt helps avoid inflation of type I error that would occur if multiple t-tests were performed\n\nExplanation of other options:\n\nT-test (Option A) is used to compare the means of only two groups and is not appropriate when more than two groups are involved.\n\nChi-squared test (Option B) is used to analyze associations between categorical variables, not to compare group means of continuous data.\n\nWilcoxon rank-sum test (Option D) is a nonparametric alternative to the t-test for comparing two independent groups and does not apply to comparisons among more than two groups.",
+"card": "B2-03",
+"results": {}
+},
+{
+"id": "DT1347366",
+"stem": "In statistical analysis, what does \"ANOVA\" stand for?",
+"options": [
+"A) Analysis of Variance",
+"B) Association of Variables",
+"C) Assessment of Normality",
+"D) Analysis of Variability"
+],
+"key": "A",
+"explanation": "ANOVA stands for Analysis of Variance\nIt is a statistical method used to compare the means of three or more groups\nANOVA evaluates whether observed differences among group means are greater than expected by chance\nIt analyzes between-group variance relative to within-group variance\n\nExplanation of other options:\n\nAssociation of Variables (Option B) is not a standard statistical term and does not describe ANOVA.\n\nAssessment of Normality (Option C) refers to evaluating data distribution assumptions and is not the meaning of ANOVA.\n\nAnalysis of Variability (Option D) is a misleading description; although variance is analyzed, the correct and accepted term is Analysis of Variance.",
+"card": "B2-03",
+"results": {}
+},
+{
+"id": "DT1347368",
+"stem": "Which of the following is a non-parametric statistical test?",
+"options": [
+"A) Student's t-test",
+"B) Analysis of Variance (ANOVA)",
+"C) Wilcoxon signed-rank test",
+"D) Chi-squared test"
+],
+"key": "C",
+"explanation": "The Wilcoxon signed-rank test is a non-parametric test used for paired or matched samples\nIt does not assume normal distribution of the data\nThe test compares the median differences between paired observations\nIt is commonly used as an alternative to the paired t-test when parametric assumptions are violated\n\nExplanation of Other Options:\n\nStudent's t-test (Option A) is a parametric test that assumes normal distribution of the data and is used to compare means between groups.\n\nAnalysis of Variance (ANOVA) (Option B) is also a parametric method used to compare means across multiple groups and requires assumptions of normality and equal variances.\n\nChi-squared test (Option D), although non-parametric in nature, is primarily used for testing associations between categorical variables, not for comparing paired numerical data as in this question context.",
+"card": "B2-03",
+"results": {}
+},
+{
+"id": "DT1347370",
+"stem": "What non-parametric test is used to compare two or more independent groups?",
+"options": [
+"A) Mann-Whitney U test",
+"B) Chi-squared test",
+"C) Kruskal-Wallis test",
+"D) Wilcoxon signed-rank test"
+],
+"key": "C",
+"explanation": "The Kruskal-Wallis test is a non-parametric alternative to one-way ANOVA\nIt is used to compare two or more independent groups\nThe test evaluates whether the distribution of ranks differs among groups\nIt does not assume normal distribution of the data\n\nExplanation of other options:\n\nMann-Whitney U test (Option A) is a non-parametric test used to compare two independent groups only, not more than two groups.\n\nChi-squared test (Option B) is used to assess association between categorical variables, not to compare distributions of continuous or ordinal data across groups.\n\nWilcoxon signed-rank test (Option D) is a non-parametric test for paired or matched samples, not independent groups.",
+"card": "B2-03",
+"results": {}
+},
+{
+"id": "DT1347379",
+"stem": "What is the primary purpose of the Mann-Whitney U test in non-parametric statistics?",
+"options": [
+"A) To compare the means of two independent groups",
+"B) To compare the variances of two independent groups",
+"C) To assess the correlation between two variables",
+"D) To test for differences in the distribution of two independent groups"
+],
+"key": "D",
+"explanation": "The Mann-Whitney U test is a non-parametric alternative to the independent t-test\nIt is used to compare two independent groups when data do not follow a normal distribution\nThe test evaluates whether the distributions (or central tendencies) of the two groups differ\nIt is based on ranked data rather than raw values\n\nExplanation of other options:\n\nTo compare the means of two independent groups (Option A) describes the purpose of the independent t-test, which is a parametric method.\n\nTo compare the variances of two independent groups (Option B) refers to tests such as the F-test or Levene's test, not the Mann-Whitney U test.\n\nTo assess the correlation between two variables (Option C) is performed using correlation coefficients such as Pearson or Spearman correlation.",
+"card": "B2-03",
+"results": {}
+},
+{
+"id": "DT1347383",
+"stem": "An unpaired (independent) t-test is most appropriately used under which of the following conditions?",
+"options": [
+"A) When you have two dependent samples",
+"B) When you have two independent samples from different populations",
+"C) When you want to compare means within the same sample",
+"D) When you want to assess correlation between two variables"
+],
+"key": "B",
+"explanation": "An unpaired t-test compares the means of two independent groups\nThe samples are unrelated, meaning observations in one group do not correspond to those in the other\nIt assumes the outcome variable is continuous and approximately normally distributed\nThis test is commonly used in comparative clinical studies involving two separate groups\n\nExplanation of other options:\n\nWhen you have two dependent samples (Option A) describes the scenario for a paired t-test, not an unpaired t-test.\n\nWhen you want to compare means within the same sample (Option C) also implies paired or repeated-measures analysis, not independent samples.\n\nWhen you want to assess correlation between two variables (Option D) refers to correlation analysis (e.g., Pearson or Spearman correlation), not t-tests.",
+"card": "B2-03",
+"results": {}
+},
+{
+"id": "TS469342",
+"stem": "Question: A trial compares sedation duration before and after a protocol in the same ICU patients. The distribution is approximately normal, and each patient provides one measurement before and one after intervention. Which statistical test is most appropriate?",
+"options": [
+"A)\n\nPaired Student t-test",
+"B)\n\nUnpaired Student t-test",
+"C)\n\nOne-way ANOVA test",
+"D)\n\nRepeated measures ANOVA"
+],
+"key": "A",
+"explanation": "A paired t-test compares means from two dependent measurements.\nHere, the same patients are assessed before and after intervention.\nTherefore, the two observations are inherently related.\nThe article specifically describes this as a typical paired t-test setting.\nNormality supports the use of this parametric approach.\nThe test evaluates whether the mean paired difference differs significantly.\nThus, paired Student t-test is the most appropriate choice.\n\nExplanation of other options:\nB. Unpaired Student t-test: This compares means from independent samples.\nIt is inappropriate because the measurements come from the same patients.\n\nC. One-way ANOVA test: Standard ANOVA compares means across multiple groups.\nIt does not appropriately model this paired before-after structure.\n\nD. Repeated measures ANOVA: This is designed for three or more repeated measurements.\nWith only two paired measurements, the paired t-test is appropriate.\n\nKey takeaways:\nTwo normally distributed measurements from the same subjects require a paired t-test when comparing their means.\n\nReference: https://journals.lww.com/ijaweb/fulltext/2016/60090/basic_statistical_tools_in_research_and_data.10.aspx",
+"card": "B2-03",
+"results": {
+"DocT GT8/naven": "r:None",
+"DocT GT8/ht": "r:None"
+}
+},
+{
+"id": "TS469344",
+"stem": "An ICU trial measures pain scores in the same patients at baseline, six hours, and 24 hours after intervention. The measurements are repeated within each patient, creating dependence between observations over time. Which analysis best accounts for this design?",
+"options": [
+"A)\n\nUnpaired Student t-test",
+"B)\n\nOne-way ANOVA test",
+"C)\n\nPaired Student t-test",
+"D)\n\nRepeated measures ANOVA"
+],
+"key": "D",
+"explanation": "Repeated measures ANOVA evaluates means across repeated observations.\nIt is appropriate when the same sample is measured under different conditions.\nIt can also accommodate measurements obtained at different time points.\nHere, every patient contributes baseline, six-hour, and 24-hour observations.\nThese repeated observations are therefore correlated within individuals.\nA standard ANOVA assumes independent observations and would not model this correlation.\nRepeated measures ANOVA appropriately addresses the repeated-measurement structure.\n\nExplanation of other options:\nA. Unpaired Student t-test: This assumes independent observations between groups.\nThe repeated observations here are dependent within each patient.\n\nB. One-way ANOVA test: Standard ANOVA assumes independence of observations.\nIt fails to appropriately model the correlation between repeated measurements.\n\nC. Paired Student t-test: This is suited to two dependent measurements.\nThree time points require a repeated-measures approach.\n\nKey takeaways:\nRepeated measurements from the same subjects at three or more time points require an analysis that accounts for within-subject correlation.\n\nReference: https://journals.lww.com/ijaweb/fulltext/2016/60090/basic_statistical_tools_in_research_and_data.10.aspx",
+"card": "B2-03",
+"results": {
+"DocT GT8/naven": "w:C",
+"DocT GT8/ht": "r:None"
+}
+},
+{
+"id": "TS460957",
+"stem": "A ventilated ICU patient has PaO₂ measured at baseline, 6, 12, and 24 hours. Researchers compare all four measurements using standard ANOVA. Which issue makes this analysis inappropriate?",
+"options": [
+"A) Non-normal distribution",
+"B) Unequal group sizes",
+"C) Correlated repeated observations",
+"D) Excessive sample variance"
+],
+"key": "C",
+"explanation": "Standard ANOVA assumes that observations within groups are independent.\nRepeated measurements from the same patient violate this assumption.\nMeasurements obtained from one patient are inherently correlated with one another.\nConsequently, standard ANOVA does not appropriately model this within-patient correlation.\nRepeated-measures ANOVA is designed for repeated dependent measurements.\nIt accounts for the dependence between observations from the same participant.\nThe article specifically recommends repeated-measures ANOVA for such situations.\n\nExplanation of other options:\nA. Non-normal distribution: Non-normality can affect parametric testing.\nHowever, the key problem here is lack of independence.\n\nB. Unequal group sizes: Unequal sample sizes are not the fundamental issue.\nThe repeated observations remain correlated within each patient.\n\nD. Excessive sample variance: Variability alone does not invalidate standard ANOVA.\nThe critical violation is dependence among repeated observations.\n\nKey takeaway:\nRepeated measurements from the same patient require methods accounting for within-subject correlation.\n\nReference: https://journals.lww.com/ijaweb/fulltext/2016/60090/basic_statistical_tools_in_research_and_data.10.aspx",
+"card": "B2-03",
+"results": {
+"DocT GT7/naven": "rg:None",
+"DocT GT7/ht": "wg:D"
+}
+},
+{
+"id": "TS454481",
+"stem": "A trial evaluates SOFA scores before and after cytokine adsorption in 24 septic patients. The paired differences are markedly non-normally distributed despite transformation. Which statistical test is most appropriate?",
+"options": [
+"A)\n\nWilcoxon's signed rank test",
+"B)\n\nMann–Whitney U test",
+"C)\n\nUnpaired t-test",
+"D)\n\nKruskal–Wallis test"
+],
+"key": "A",
+"explanation": "The Wilcoxon's signed rank test is the non-parametric alternative to the paired t-test and is used for paired or matched observations when the differences are not normally distributed. Unlike the simpler sign test, it incorporates both the direction and magnitude (rank) of the paired differences, thereby increasing statistical power.\n\nObservations equal to the reference value are excluded before ranking. In critical care research, it is commonly used for before-and-after comparisons such as SOFA score, lactate, vasopressor dose, or oxygenation indices when normality assumptions are violated.\n\nIt tests whether the median difference between paired observations is zero.\n\nExplanation of other options:\n\nOption B. Mann–Whitney U test\nThis test compares two independent groups, not repeated measurements in the same patients. It ignores the paired nature of the data.\n\nOption C. Unpaired t-test\nThe unpaired t-test assumes independent observations and normally distributed data. Neither assumption is satisfied in this scenario.\n\nOption D. Kruskal–Wallis test\nThe Kruskal–Wallis test compares three or more independent groups and is inappropriate for paired before-and-after measurements.\n\nKey takeaway:\n\nWilcoxon's signed rank test is the preferred non-parametric test for paired continuous data when the differences are not normally distributed.\n\nReference: https://journals.lww.com/ijaweb/fulltext/2016/60090/basic_statistical_tools_in_research_and_data.10.aspx",
+"card": "B2-03",
+"results": {}
+},
+{
+"id": "TS454482",
+"stem": "A multicenter ICU trial compares median ventilator-free days among four independent treatment groups. Data are non-normally distributed. Which statistical test is most appropriate?",
+"options": [
+"A)\n\nKruskal–Wallis test",
+"B)\n\nFriedman test",
+"C)\n\nPearson correlation",
+"D)\n\nPaired t-test"
+],
+"key": "A",
+"explanation": "The Kruskal–Wallis test is the nonparametric equivalent of one-way ANOVA and is used to compare three or more independent groups when continuous data are not normally distributed. In this study, four independent treatment groups are being compared, and the outcome variable is skewed.\n\nThe Kruskal–Wallis test ranks all observations and determines whether the distributions differ significantly among groups without assuming normality. It is therefore the correct statistical method for this scenario.\n\nExplanation of other options:\n\nOption B. Friedman test:\nThe Friedman test is the nonparametric alternative to repeated-measures ANOVA. It is used when the same subjects undergo multiple measurements. Since the treatment groups are independent, this test is inappropriate.\n\nOption C. Pearson correlation:\nPearson correlation evaluates the strength of a linear relationship between two continuous variables. It does not compare outcomes across multiple independent groups. Hence, it is not applicable.\n\nOption D. Paired t-test:\nA paired t-test compares two related samples assuming normally distributed differences. This study involves four independent groups with non-normal data. Therefore, it is not the correct choice.\n\nKey takeaway:\n\nUse the Kruskal–Wallis test to compare non-normally distributed continuous data across three or more independent groups.\n\nReference: https://journals.lww.com/ijaweb/fulltext/2016/60090/basic_statistical_tools_in_research_and_data.10.aspx",
+"card": "B2-03",
+"results": {}
+},
+{
+"id": "LB603604",
+"stem": "A critical care researcher compares mean serum lactate levels between two large ICU cohorts. Data are normally distributed with similar variances. Which statistical approach is most appropriate?",
+"options": [
+"A) Parametric test",
+"B) Chi-square test",
+"C) Rank-based analysis",
+"D)\n\nNon-parametric test"
+],
+"key": "A",
+"explanation": "Parametric tests are designed for quantitative data that follow a normal distribution. Their use requires two key assumptions: normality of the data and equality of variances between groups.\n\nWhen these assumptions are met, parametric methods provide efficient and powerful statistical analysis. In this scenario, serum lactate is a numerical variable, the distribution is normal, and variances are similar.\n\nTherefore, a parametric test is the most appropriate choice. Such tests are specifically intended for normally distributed quantitative data.\n\nExplanation of other options:\n\nB. Chi-square test:\nChi-square analysis is primarily used for categorical variables rather than continuous numerical measurements. Serum lactate levels are quantitative data. Therefore, this option is inappropriate.\n\nC. Rank-based analysis:\nRank-based methods are generally used when parametric assumptions are violated. They are not the preferred choice when normality and equal variance exist. Thus, this option is incorrect.\n\nD. Non-parametric test:\nNon-parametric tests are reserved for skewed distributions, small samples, or ordinal data. Since assumptions for parametric testing are satisfied, this is not the best answer.\n\nKey takeaway:\nParametric tests are preferred for normally distributed quantitative data with equal variances.\n\nReference: https://journals.lww.com/ijaweb/fulltext/2016/60090/basic_statistical_tools_in_research_and_data.10.aspx",
+"card": "B2-03",
+"results": {
+"DocT All India Mock 3 (2026)/naven": "wg:B",
+"DocT All India Mock 3 (2026)/ht": "wg:B"
+}
+},
+{
+"id": "DT1346882",
+"stem": "In a research study, what does \"correlation\" measure?",
+"options": [
+"A) Causation between variables",
+"B) The strength of the relationship between two continuous variables",
+"C) The difference between two groups",
+"D) The odds of an outcome occurring"
+],
+"key": "B",
+"explanation": "Correlation quantifies the degree and direction of association between two continuous variables\nIt describes how closely changes in one variable are related to changes in another\nCorrelation coefficients range from -1 to +1, indicating negative, no, or positive association\nCorrelation assesses association only and does not indicate cause-and-effect relationships\n\nExplanation of other options:\n\nCausation between variables (Option A) is incorrect because correlation alone cannot establish causality. Determining causation requires appropriate study design, such as randomized controlled trials, and control of confounding factors.\n\nThe difference between two groups (Option C) refers to comparative statistical methods such as t-tests or analysis of variance, not correlation analysis.\n\nThe odds of an outcome occurring (Option D) relates to measures such as odds ratios used in case-control studies and regression models, rather than correlation coefficients.",
+"card": "B2-04",
+"results": {}
+},
+{
+"id": "DT1346889",
+"stem": "What is the coefficient of determination, R-squared, in linear regression used to measure?",
+"options": [
+"A) The strength of the relationship between two variables",
+"B) The probability of a Type I error",
+"C) The amount of variance in the dependent variable explained by the independent variable",
+"D) The effect size in a t-test"
+],
+"key": "C",
+"explanation": "R-squared represents the proportion of total variance in the dependent variable that is explained by the independent variable(s)\nIt provides an indication of the goodness of fit of the regression model\nValues range from 0 to 1, with higher values indicating a better explanatory model\n\nExplanation of other options:\n\nThe strength of the relationship between two variables (Option A) is better described by correlation coefficients. While related, R-squared specifically quantifies explained variance rather than simple association.\n\nThe probability of a Type I error (Option B) refers to the significance level (alpha) used in hypothesis testing and is not measured by R-squared.\n\nThe effect size in a t-test (Option D) relates to group comparisons using hypothesis tests and does not apply to linear regression model fit.",
+"card": "B2-04",
+"results": {}
+},
+{
+"id": "DT1347400",
+"stem": "What is the primary purpose of \"logistic regression\" in statistical analysis?",
+"options": [
+"A) To predict a continuous outcome variable",
+"B) To assess the normality of data",
+"C) To analyze the relationship between multiple independent variables",
+"D) To predict a binary outcome variable"
+],
+"key": "D",
+"explanation": "Logistic regression is used when the dependent variable is dichotomous\nIt models the probability of occurrence of an outcome (e.g., event vs no event)\nThe relationship between predictors and outcome is expressed using odds ratios\nIt allows adjustment for multiple independent variables simultaneously\n\nExplanation of other options:\n\nTo predict a continuous outcome variable (Option A) describes linear regression, not logistic regression.\n\nTo assess the normality of data (Option B) relates to assumption testing and exploratory data analysis, not regression modeling.\n\nTo analyze the relationship between multiple independent variables (Option C) is incomplete, as logistic regression specifically analyzes their relationship with a binary dependent variable.",
+"card": "B2-04",
+"results": {}
+},
+{
+"id": "DT1346909",
+"stem": "What is the primary purpose of a scatterplot in data analysis?",
+"options": [
+"A) To display the distribution of data",
+"B) To compare means between groups",
+"C) To assess the normality of data",
+"D) To visualize the relationship between two variables"
+],
+"key": "D",
+"explanation": "A scatterplot graphically displays paired values of two variables\nIt allows visualization of the direction, strength, and pattern of association between variables\nScatterplots help identify linear or non-linear trends, clusters, and outliers\nThey are commonly used as a preliminary step before correlation or regression analysis\n\nExplanation of other options:\n\nTo display the distribution of data (Option A) is typically achieved using histograms, box plots, or density plots rather than scatterplots.\n\nTo compare means between groups (Option B) is addressed using bar charts, box plots, or statistical tests such as t-tests or ANOVA.\n\nTo assess the normality of data (Option C) is done using Q-Q plots, histograms, or formal normality tests, not scatterplots.",
+"card": "B2-04",
+"results": {}
+},
+{
+"id": "TS262587",
+"stem": "An investigator wants to compare a new noninvasive cardiac output measurement technology to cardiac output obtained from a pulmonary artery catheter using the thermodilution technique. Which of the following statistical methods is MOST appropriate for comparing the two techniques?",
+"options": [
+"A) Cohen's kappa statistic",
+"B) Correlation analysis",
+"C) Bland-Altman analysis",
+"D) Kaplan-Meier plot"
+],
+"key": "C",
+"explanation": "Bland-Altman analysis is used to compare a measurement technique against a reference value, especially when the reference value may not be a true gold standard. Bland and Altman suggest that when a new technology has bias and precision comparable with the previous technology, then it may be accepted in the clinical setting. The Bland-Altman graph plots the difference between two techniques against their averages.\n\nThe resulting scatter diagram allows the clinician to determine the following:\n\nBias-average difference, (ideal bias = 0)\n\nPrecision-1 standard deviation that describes range for 68% of comparison points\n\nLimits of agreement-2 standard deviations that describe the range for 95% of comparison points\n\nCorrelation analysis (eg, the Pearson correlation coefficient) can be misleading in method agreement studies, since correlation measures linear association rather than agreement. Two methods of measurement can correlate well yet disagree greatly, as would occur if one method read consistently higher than the other. Furthermore, correlation typically depends on the range of measures being assessed, with wider ranges being assessed often resulting in higher correlations but not as a result of better agreement between the methods of measurement being assessed.\n\nCohen's kappa statistic uses Cohen’s kappa coefficient (κ) to measure inter-rater agreement of qualitative (categorical) items. The Kaplan-Meier plots are used for estimating the survival function from lifetime data.",
+"card": "B2-04",
+"results": {}
+},
+{
+"id": "DT1347374",
+"stem": "What is the primary purpose of a \"Kaplan-Meier survival curve\" in survival analysis?",
+"options": [
+"A) To compare different treatment groups",
+"B) To visualize the distribution of data",
+"C) To summarize the overall effect of an intervention",
+"D) To estimate survival probabilities over time"
+],
+"key": "D",
+"explanation": "The Kaplan-Meier survival curve is used to estimate survival probability as a function of time\nIt accounts for censored observations, where the event has not occurred during follow-up\nSurvival probability is recalculated at each time point where an event occurs\nThe curve provides a clear visual representation of time-to-event outcomes, such as death or recurrence\n\nExplanation of other options:\n\nTo compare different treatment groups (Option A) is not the primary purpose of the Kaplan-Meier curve itself; group comparison is formally performed using tests such as the log-rank test, although curves may be visually compared.\n\nTo visualize the distribution of data (Option B) refers to descriptive plots such as histograms or box plots, not survival curves.\n\nTo summarize the overall effect of an intervention (Option C) is typically the role of effect measures (hazard ratio, relative risk) rather than Kaplan-Meier estimation.",
+"card": "B2-04",
+"results": {}
+},
+{
+"id": "DT1346883",
+"stem": "What is the primary purpose of survival analysis in biostatistics?",
+"options": [
+"A) To estimate the mean and median of a continuous variable",
+"B) To analyze cross-sectional data",
+"C) To assess the relationship between two continuous variables",
+"D) To analyze time-to-event data"
+],
+"key": "D",
+"explanation": "Survival analysis focuses on data in which the outcome is the time until a specific event occurs\nCommon events include death, disease recurrence, or progression\nIt appropriately handles censored data, where the event has not occurred for some subjects at the time of analysis\nSurvival analysis enables estimation of survival probabilities and comparison of outcomes between treatment groups\n\nExplanation of other options:\n\nTo estimate the mean and median of a continuous variable (Option A) describes descriptive statistical methods applied to continuous data, not survival analysis, which specifically addresses time-to-event outcomes.\n\nTo analyze cross-sectional data (Option B) refers to analyses performed at a single point in time. Survival analysis, in contrast, requires follow-up over time and accounts for varying observation periods.\n\nTo assess the relationship between two continuous variables (Option C) is the purpose of correlation or regression analysis, not survival analysis.",
+"card": "B2-04",
+"results": {}
+},
+{
+"id": "DT1346905",
+"stem": "What is the primary objective of a cohort study in epidemiology?",
+"options": [
+"A) To calculate prevalence rates",
+"B) To compare disease rates across regions",
+"C) To identify individuals with the disease",
+"D) To measure the incidence of disease and assess risk factors"
+],
+"key": "D",
+"explanation": "A cohort study follows a group of disease-free individuals over time\nIt measures the incidence of disease or outcomes as they occur\nThe design allows assessment of the relationship between exposures (risk factors) and subsequent outcomes\nCohort studies are particularly useful for studying multiple outcomes from a single exposure\n\nExplanation of other options:\n\nTo calculate prevalence rates (Option A) is characteristic of cross-sectional studies, which assess disease burden at a single point in time.\n\nTo compare disease rates across regions (Option B) relates to ecological studies or surveillance data rather than cohort study design.\n\nTo identify individuals with the disease (Option C) is not the objective of cohort studies, as participants are initially free of the outcome of interest.",
+"card": "B3-02",
+"results": {}
+},
+{
+"id": "DT1347376",
+"stem": "What is the primary goal of a \"cohort study\" in epidemiology?",
+"options": [
+"A) To calculate prevalence rates",
+"B) To identify individuals with the disease",
+"C) To measure the incidence of disease and assess risk factors",
+"D) To compare disease rates across regions"
+],
+"key": "C",
+"explanation": "A cohort study follows a group of initially disease-free individuals over time\nIt allows direct measurement of incidence of disease or outcome\nThe design evaluates the effect of exposure or risk factors on subsequent disease development\nCohort studies establish a clear temporal relationship between exposure and outcome\n\nExplanation of other options:\n\nTo calculate prevalence rates (Option A) is characteristic of cross-sectional studies, which assess disease burden at a single point in time.\n\nTo identify individuals with the disease (Option B) is not the objective of cohort studies, as participants are selected based on exposure status, not disease status.\n\nTo compare disease rates across regions (Option D) is typically addressed by ecological or surveillance studies, not cohort designs.",
+"card": "B3-02",
+"results": {}
+},
+{
+"id": "DT1347373",
+"stem": "What is the primary goal of a case-control study?",
+"options": [
+"A) To calculate incidence rates",
+"B) To establish causality",
+"C) To identify risk factors for a specific outcome",
+"D) To assess the prevalence of a disease"
+],
+"key": "C",
+"explanation": "A case-control study is designed to identify and evaluate risk factors associated with a particular disease or outcome\nIndividuals with the outcome (cases) are compared to those without the outcome (controls)\nThe study looks backward to assess previous exposure status\nThis design is especially useful for rare diseases or diseases with a long latency period\n\nExplanation of other options:\n\nTo calculate incidence rates (Option A) is characteristic of cohort studies, where new cases are followed over time; incidence cannot be directly measured in case-control studies.\n\nTo establish causality (Option B) is not the primary aim of case-control studies because their retrospective and observational nature limits causal inference.\n\nTo assess the prevalence of a disease (Option D) is the objective of cross-sectional studies, not case-control designs.",
+"card": "B3-02",
+"results": {}
+},
+{
+"id": "DT1346893",
+"stem": "What is the primary objective of a cross-sectional study?",
+"options": [
+"A) To assess disease trends over time",
+"B) To explore causal relationships between variables",
+"C) To collect data from the same subjects at different time points",
+"D) To measure the prevalence of a condition at a single point in time"
+],
+"key": "D",
+"explanation": "A cross-sectional study collects data from a population at one specific point in time\nIt is primarily used to measure prevalence of diseases or characteristics\nThis design provides a snapshot of the population, without follow-up\nCross-sectional studies are useful for describing disease burden and health status\n\nExplanation of other options:\n\nTo assess disease trends over time (Option A) describes longitudinal or cohort studies, which involve repeated observations over extended periods.\n\nTo explore causal relationships between variables (Option B) is not the primary purpose of cross-sectional studies, as they lack temporal sequencing required to infer causality.\n\nTo collect data from the same subjects at different time points (Option C) refers to longitudinal study designs, such as cohort studies, not cross-sectional studies.",
+"card": "B3-02",
+"results": {}
+},
+{
+"id": "DT1347399",
+"stem": "An investigator evaluates hemoglobin levels, body mass index, and symptom burden in patients attending an oncology outpatient department during a defined study period. Each participant is assessed only once, and no follow-up measurements are planned. What is the primary purpose of the type of data collected in this study?",
+"options": [
+"A) To collect data from the same subjects at multiple time points",
+"B) To measure changes in a variable over time",
+"C) To collect data from subjects of different age groups at a single time point",
+"D) To analyze the correlation between two continuous variables"
+],
+"key": "C",
+"explanation": "Cross-sectional data are collected at a single point in time\nThey provide a snapshot of population characteristics, such as disease status or clinical parameters\nSuch data are useful for estimating prevalence and distribution of variables\nNo temporal sequence or follow-up is involved\n\nExplanation of other options:\n\nTo collect data from the same subjects at multiple time points (Option A) refers to longitudinal or cohort data, which require repeated observations.\n\nTo measure changes in a variable over time (Option B) requires follow-up and temporal assessment, which is absent in this design.\n\nTo analyze the correlation between two continuous variables (Option D) describes an analytical method rather than the fundamental purpose of the data type.",
+"card": "B3-02",
+"results": {}
+},
+{
+"id": "TS426686",
+"stem": "In a research study, what is the primary purpose of \"crossover design\" in clinical trials?",
+"options": [
+"A)\n\nTo compare two groups with different baseline characteristics",
+"B)\n\nTo assess long-term treatment effects",
+"C)\n\nTo minimize carryover effects in a repeated measures study",
+"D)\n\nTo ensure the blinding of participants"
+],
+"key": "C",
+"explanation": "The primary benefit of a crossover study is statistical power (reducing variability because you compare a person to themselves).\n\nThe carryover effect is a major disadvantage of this design. It occurs when the effects of the first treatment \"leak\" into the second phase. To combat this, researchers must include a washout period—a gap in time long enough for the first drug to be eliminated from the body before the second phase begins.\n\nExplanation of other options:\n\nOption A: The goal of most clinical trials is actually the opposite—to ensure groups are as similar as possible so that any difference in outcome is due to the medicine, not the people.\n\nIf you were specifically looking at how a drug affects different groups (e.g., men vs. women), you would use a Stratified Parallel Design. In a crossover study, you aren't comparing different groups; you are comparing the same group to itself at different time points.\n\nOption B: Crossover designs are poorly suited for long-term effects. Because a participant must take one drug, wait for it to leave their system (the washout period), and then take a second drug, the study duration per person is doubled.\n\nOption D: Blinding (making sure the patient doesn't know if they are taking the real drug or a placebo) is a separate procedural step achieved through masking. You can have a \"blinded\" parallel study or a \"blinded\" crossover study.\n\nKey takeaway: A crossover design is most useful for reducing the required sample size in stable condit",
+"card": "B3-02",
+"results": {
+"DocT GT9/ht": "rg:None"
+}
+},
+{
+"id": "DT1347387",
+"stem": "What is the primary purpose of \"crossover design\" in clinical trials?",
+"options": [
+"A) To compare two groups with different baseline characteristics",
+"B) To assess long-term treatment effects",
+"C) To minimize carryover effects in a repeated measures study",
+"D) To ensure the blinding of participants"
+],
+"key": "C",
+"explanation": "A crossover design allows the same participants to receive more than one treatment sequentially\nEach participant acts as their own control, reducing inter-individual variability\nWashout periods are incorporated between treatments to minimize carryover effects\nThis design increases statistical efficiency when treatment effects are reversible\n\nExplanation of other options:\n\nTo compare two groups with different baseline characteristics (Option A) is incorrect because crossover designs intentionally avoid baseline differences by using the same participants for all treatments.\n\nTo assess long-term treatment effects (Option B) is not the primary goal of crossover designs, which are better suited for short-term, reversible outcomes.\n\nTo ensure the blinding of participants (Option D) refers to masking and is independent of the crossover design itself.",
+"card": "B3-02",
+"results": {}
+},
+{
+"id": "DT1347388",
+"stem": "In a research study, what is the primary purpose of \"mixed methods research\"?",
+"options": [
+"A) To exclusively use quantitative data for analysis",
+"B) To explore the relationship between variables",
+"C) To combine both qualitative and quantitative data to address research questions",
+"D) To focus on collecting demographic information"
+],
+"key": "C",
+"explanation": "Mixed methods research intentionally integrates quantitative and qualitative approaches within a single study\nIt allows researchers to measure outcomes numerically while also exploring experiences, meanings, and context\nCombining both data types provides a more comprehensive understanding of complex research questions\nThis approach is particularly useful when neither quantitative nor qualitative methods alone are sufficient\n\nExplanation of other options:\n\nTo exclusively use quantitative data for analysis (Option A) describes a purely quantitative research approach, not mixed methods.\n\nTo explore the relationship between variables (Option B) is a general aim of quantitative studies and does not capture the defining feature of mixed methods research.\n\nTo focus on collecting demographic information (Option D) is a descriptive activity that may be part of a study but does not define mixed methods research.",
+"card": "cut",
+"results": {}
+},
+{
+"id": "DT1347382",
+"stem": "In research methodology, what does \"qualitative research\" primarily focus on?",
+"options": [
+"A) The collection of numerical data",
+"B) The measurement of variables",
+"C) The exploration of meanings, experiences, and understanding",
+"D) The use of statistical tests"
+],
+"key": "C",
+"explanation": "Qualitative research aims to explore human experiences, perceptions, and meanings\nIt focuses on understanding context and subjective interpretations rather than numerical measurement\nCommon qualitative data sources include interviews, focus groups, observations, and textual analysis\nThis approach is valuable for exploring complex phenomena that cannot be easily quantified\n\nExplanation of other options:\n\nThe collection of numerical data (Option A) is characteristic of quantitative research, which relies on measurable variables.\n\nThe measurement of variables (Option B) is a core feature of quantitative methodologies, not qualitative research.\n\nThe use of statistical tests (Option D) is associated with quantitative analysis and is not central to qualitative research approaches.",
+"card": "cut",
+"results": {}
+},
+{
+"id": "DT1347381",
+"stem": "In epidemiology, what does the \"prevalence\" of a disease measure?",
+"options": [
+"A) The number of new cases in a population over a specific time period",
+"B) The number of people with a disease at a specific point in time",
+"C) The proportion of the population at risk of developing a disease",
+"D) The rate of mortality due to a disease"
+],
+"key": "B",
+"explanation": "Prevalence measures the existing burden of disease in a population\nIt refers to the total number of individuals with the disease at a defined point in time\nPrevalence reflects both new and existing cases\nIt is commonly used in cross-sectional studies to assess disease burden\n\nExplanation of other options:\n\nThe number of new cases in a population over a specific time period (Option A) defines incidence, not prevalence.\n\nThe proportion of the population at risk of developing a disease (Option C) refers to population risk or susceptibility and is not a direct measure of disease frequency.\n\nThe rate of mortality due to a disease (Option D) measures death rates and is distinct from prevalence.",
+"card": "B3-05",
+"results": {}
+},
+{
+"id": "DT1346875",
+"stem": "In a research study, what is the primary goal of \"randomization\" in experimental design?",
+"options": [
+"A) To ensure that the sample is large enough",
+"B) To eliminate the need for statistical analysis",
+"C) To ensure that each subject has an equal chance of being in any treatment group",
+"D) To guarantee that the study is double-blinded"
+],
+"key": "C",
+"explanation": "Randomization ensures that participants have an equal probability of assignment to any treatment arm\nIt helps balance known and unknown prognostic factors between treatment groups\nRandomization reduces selection bias, improving the internal validity of the trial\nThis process supports unbiased comparison of treatment effects in clinical trials\n\nExplanation of other options:\n\nTo ensure that the sample is large enough (Option A) relates to sample size determination, which is based on statistical power and effect size calculations, not randomization.\n\nTo eliminate the need for statistical analysis (Option B) is incorrect because randomized trials still require statistical analysis to evaluate treatment effects, variability, and significance.\n\nTo guarantee that the study is double-blinded (Option D) confuses randomization with blinding. While both reduce bias, blinding refers to masking treatment allocation, whereas randomization refers to how subjects are assigned to treatment groups.",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "DT1346894",
+"stem": "In a clinical trial, what is the purpose of randomization?",
+"options": [
+"A) To ensure that participants in both groups are identical",
+"B) To increase the sample size",
+"C) To make the study more convenient for participants",
+"D) To determine the order in which treatments are given"
+],
+"key": "A",
+"explanation": "Randomization aims to make treatment groups as comparable as possible at baseline\nIt helps distribute known and unknown confounding factors evenly between groups\nThis increases the internal validity of the clinical trial\nAlthough groups are not literally identical, randomization minimizes systematic differences between them\n\nExplanation of other options:\n\nTo increase the sample size (Option B) is incorrect because sample size is determined during study planning and is independent of the randomization process.\n\nTo make the study more convenient for participants (Option C) relates to study logistics and participant management, not to trial design methodology.\n\nTo determine the order in which treatments are given (Option D) describes treatment sequencing, which may apply to crossover designs but does not define the purpose of randomization itself.",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "DT1346886",
+"stem": "In a randomized controlled trial, participants are assigned to either a treatment group or a control group using a computer-generated random sequence. What type of randomization is this?",
+"options": [
+"A) Simple randomization",
+"B) Stratified randomization",
+"C) Blocked randomization",
+"D) Systematic randomization"
+],
+"key": "A",
+"explanation": "Simple randomization assigns participants to treatment groups using a random process, such as a computer-generated sequence\nEach participant has an equal and independent probability of being allocated to any study arm\nThis method minimizes selection bias and preserves the unpredictability of assignment\nIt is most effective in large trials, where group sizes tend to balance naturally\n\nExplanation of other options:\n\nStratified randomization (Option B) involves grouping participants based on prognostic factors (such as age or disease stage) before random assignment, which is not described in this scenario.\n\nBlocked randomization (Option C) ensures balance in group sizes at regular intervals using predefined block sizes, rather than purely random allocation across the entire study.\n\nSystematic randomization (Option D) assigns participants according to a fixed rule or sequence (such as every nth participant), which differs from true random assignment.",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "DT1346912",
+"stem": "What does \"blinding\" in a clinical trial refer to?",
+"options": [
+"A) Ensuring the participants are unaware of the study's objectives",
+"B) Ensuring the researchers are unaware of the participants' identities",
+"C) Ensuring the researchers and participants are unaware of group assignments",
+"D) Ensuring the participants are informed about potential risks"
+],
+"key": "C",
+"explanation": "Blinding (masking) prevents participants and/or investigators from knowing treatment group allocation\nIt minimizes performance bias and assessment bias during the trial\nBlinding helps ensure that outcomes are measured objectively\nCommon forms include single-blind, double-blind, and triple-blind trials\n\nExplanation of other options:\n\nEnsuring the participants are unaware of the study's objectives (Option A) relates to participant information disclosure but does not define blinding.\n\nEnsuring the researchers are unaware of the participants' identities (Option B) refers to confidentiality or anonymization, not blinding.\n\nEnsuring the participants are informed about potential risks (Option D) is part of the informed consent process, not blinding.",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "DT1346907",
+"stem": "In a clinical trial, what is the role of the placebo group?",
+"options": [
+"A) To ensure that the experimental group receives the treatment",
+"B) To provide a reference group for comparison with the treatment group",
+"C) To test the efficacy of the placebo",
+"D) To act as a control group"
+],
+"key": "B",
+"explanation": "The placebo group serves as a reference group against which the effects of the experimental treatment are compared\nParticipants receive an inactive substance, allowing assessment of the true treatment effect\nComparison with a placebo group helps distinguish pharmacologic effects from placebo responses\nThis approach improves the internal validity of randomized clinical trials\n\nExplanation of other options:\n\nTo ensure that the experimental group receives the treatment (Option A) is incorrect because the placebo group does not influence whether the treatment group receives the intervention.\n\nTo test the efficacy of the placebo (Option C) is incorrect, as the placebo itself has no therapeutic intent; it is used only for comparison.\n\nTo act as a control group (Option D) is partially true, but incomplete. While the placebo group is a type of control group, its specific role is to provide a comparison baseline, which is more precisely described in Option B.",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "DT1346879",
+"stem": "In a research study, what is the primary purpose of \"control group\"?",
+"options": [
+"A) To ensure that all subjects receive the treatment",
+"B) To compare the study group to the general population",
+"C) To provide a baseline for comparison with the experimental group",
+"D) To ensure that the study is double-blinded"
+],
+"key": "C",
+"explanation": "A control group serves as a reference standard against which the effects of the experimental intervention are evaluated\nIt allows investigators to distinguish treatment effects from natural disease progression or placebo effects\nComparison with a control group improves the internal validity of the study\nControl groups are essential for unbiased assessment of efficacy and safety in clinical trials\n\nExplanation of other options:\n\nTo ensure that all subjects receive the treatment (Option A) is incorrect because, by definition, subjects in the control group do not receive the experimental intervention and may receive placebo or standard therapy instead.\n\nTo compare the study group to the general population (Option B) is not the role of a control group. Controls are drawn from the same study population to ensure comparability, not from the general population.\n\nTo ensure that the study is double-blinded (Option D) confuses the concept of a control group with blinding. Blinding refers to masking treatment allocation, whereas a control group refers to the comparison arm of the study.",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "DT1347397",
+"stem": "In a randomized clinical trial comparing a new chemotherapy regimen with standard treatment, some patients discontinue therapy early or switch treatments due to adverse effects. During data analysis, the researchers include all participants in the groups to which they were originally randomized, regardless of treatment adherence or protocol deviations.\nThis approach represents which type of analysis?",
+"options": [
+"A) Analyzing only the data of participants who completed the study",
+"B) Evaluating participant's understanding of the study objectives",
+"C) Analyzing participants based on the treatment they received",
+"D) Analyzing participants according to their initial treatment assignment"
+],
+"key": "D",
+"explanation": "Intention-to-treat (ITT) analysis includes all randomized participants in the analysis\nParticipants are analyzed according to their original group assignment, irrespective of adherence or withdrawal\nITT preserves the benefits of randomization\nIt provides a conservative and unbiased estimate of treatment effect\n\nExplanation of other options:\n\nAnalyzing only the data of participants who completed the study (Option A) describes a per-protocol analysis, which may introduce bias.\n\nEvaluating participant's understanding of the study objectives (Option B) relates to informed consent and participant education, not data analysis.\n\nAnalyzing participants based on the treatment they received (Option C) corresponds to as-treated analysis, which can compromise randomization.",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "DT1347401",
+"stem": "What is the primary purpose of \"propensity score matching\" in observational studies?",
+"options": [
+"A) To increase the sample size",
+"B) To ensure that all participants are included in the analysis",
+"C) To match individuals with similar characteristics in different treatment groups",
+"D) To control for outliers in the dataset"
+],
+"key": "C",
+"explanation": "Propensity score matching is used in observational studies where randomization is absent\nIt creates groups with comparable baseline characteristics based on the probability of receiving a treatment\nThis approach reduces confounding and selection bias\nIt allows estimation of treatment effects that more closely resemble those from randomized studies\n\nExplanation of other options:\n\nTo increase the sample size (Option A) is incorrect, as propensity score matching often reduces the effective sample size due to unmatched subjects.\n\nTo ensure that all participants are included in the analysis (Option B) describes full-cohort or intention-to-treat approaches, not matching techniques.\n\nTo control for outliers in the dataset (Option D) is related to data cleaning or robust statistical methods, not propensity score analysis.",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "DT1347384",
+"stem": "In a research study, what is the primary goal of \"internal validity\"?",
+"options": [
+"A) To ensure that the findings can be generalized to other populations",
+"B) To determine the precision of the estimates",
+"C) To establish a causal relationship between variables",
+"D) To assess the degree to which observed effects are due to the manipulation of the independent variable"
+],
+"key": "D",
+"explanation": "Internal validity evaluates whether the observed outcomes can be attributed to the intervention or exposure under study\nIt assesses the extent to which confounding variables, bias, or chance have been minimized\nHigh internal validity strengthens confidence that the independent variable caused the observed effect\nRandomization, blinding, and control groups are key methods used to improve internal validity\n\nExplanation of other options:\n\nTo ensure that the findings can be generalized to other populations (Option A) refers to external validity, not internal validity.\n\nTo determine the precision of the estimates (Option B) is assessed using statistical measures such as confidence intervals and standard errors, not validity.\n\nTo establish a causal relationship between variables (Option C) is closely related but incomplete; internal validity specifically focuses on whether the study design and conduct justify causal inference.",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "TS385024",
+"stem": "A case-control study was conducted to determine the association between oral contraceptive use and thromboembolism. Women with thromboembolism (cases) were more likely to recall and report prior oral contraceptive use compared to healthy controls.\n\nWhich of the following types of bias is most likely present?",
+"options": [
+"A) Selection bias",
+"B) Recall bias",
+"C) Observer bias",
+"D) Confounding bias"
+],
+"key": "B",
+"explanation": "Recall bias occurs when there is a systematic difference in accuracy or completeness of recall of past exposure between cases and controls. It commonly occurs in case-control studies because cases tend to search their memory more thoroughly for possible causes of their illness compared to controls.\n\nIn this question, cases with thromboembolism remember oral contraceptive exposure more accurately than controls, leading to differential misclassification of exposure.\n\nOption A: Selection bias — Incorrect\n\nSelection bias occurs when the method of selecting study participants creates a systematic difference between comparison groups.\n\nExample: Selecting controls from hospitalized patients instead of the general population.\n\nIn this question, the issue is not selection but differential recall of exposure.\n\nOption C: Observer bias — Incorrect\n\nObserver bias occurs when the investigator's knowledge of exposure or disease status influences measurement or interpretation.\n\nExample: Researcher measuring blood pressure differently in cases vs controls.\n\nHere, the bias is from participant recall, not investigator observation.\n\nOption D: Confounding bias — Incorrect\n\nConfounding occurs when a third variable is associated with both exposure and outcome and distorts the true association.\n\nExample: Smoking confounding association between alcohol and heart disease.\n\nThis question involves inaccurate recall, not a third variable.\n\nRecall bias is most commonly seen in:\n\nCase-control studies\nRetro",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "DT1347406",
+"stem": "Cancer screened patients have a longer survival solely due to early diagnosis is known as:",
+"options": [
+"A) Lead time bias",
+"B) Overdiagnosis",
+"C) Length bias",
+"D) Selection bias"
+],
+"key": "A",
+"explanation": "Lead time bias arises when screening detects disease earlier than it would have been clinically diagnosed\nSurvival is calculated from the time of diagnosis, so earlier detection artificially prolongs measured survival\nThere is no alteration in the natural history of the disease\nTime of death remains unchanged unless effective treatment is available\nThis creates a false impression of improved outcomes due solely to earlier diagnosis\n\nExplanation of other options:\n\nOverdiagnosis (Option B) refers to detection of cancers that would never have become clinically significant or caused death during the patient's lifetime.\n\nLength bias (Option C) occurs because screening is more likely to detect slow-growing, indolent tumors, which naturally have a better prognosis.\n\nSelection bias (Option D) arises when individuals who undergo screening differ systematically from those who do not, often being healthier or more health-conscious.",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "DT1347407",
+"stem": "Which of the following statements regarding length bias in cancer screening are true?",
+"options": [
+"A) Depends upon biological behaviour of the cancer",
+"B) Slow growing cancers are more likely to be detected by screening test",
+"C) Overdiagnosis is extreme form of length bias",
+"D) All are correct statement"
+],
+"key": "D",
+"explanation": "Length bias is directly related to the biologic growth rate and aggressiveness of a cancer\nSlow-growing, indolent tumors remain in a detectable preclinical phase for longer periods, making them more likely to be identified during scheduled screening\nFast-growing cancers often present symptomatically between screening intervals and are under-represented\nOverdiagnosis is considered the extreme end of length bias, representing detection of cancers that would never cause morbidity or mortality\n\nKey Takeaways\n\nLength bias preferentially detects indolent cancers\nIt produces a false impression of improved survival\nOverdiagnosis represents pure harm, with no mortality benefit\nScreening benefit must be judged by cause-specific mortality, not survival\nLength bias often has a greater impact on survival statistics than lead-time bias",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "DT1347408",
+"stem": "Which of the coloured line graph represents overdiagnosis?",
+"options": [
+"A) Red line",
+"B) Blue line",
+"C) Green line",
+"D) Orange line"
+],
+"key": "D",
+"explanation": "The orange line represents a very slow-growing tumor\nSuch tumors remain in the preclinical detectable phase for a long duration\nThey are likely to be detected by screening but do not progress to cause symptoms or death\nDetection of these tumors leads to diagnosis without clinical benefit\nThis situation exemplifies overdiagnosis, where treatment is unnecessary despite detection\n\nExplanation of other options:\n\nRed line (Option A) represents a rapidly growing aggressive tumor that progresses quickly to death and is unlikely to be detected by routine screening.\n\nBlue line (Option B) represents a fast-growing tumor that may be detected either by screening or after symptom onset; outcome may improve with treatment.\n\nGreen line (Option C) represents a slow-growing but potentially lethal tumor that can be detected by screening or symptoms and may benefit from early treatment.",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "DT1347409",
+"stem": "Which of the following outcomes provides the most robust evidence for establishing the true efficacy of a cancer screening intervention?",
+"options": [
+"A) Reduction in mortality in a RCT",
+"B) By early detection of disease",
+"C) Overall survival",
+"D) All are equally important in efficacy of screening test"
+],
+"key": "A",
+"explanation": "The gold standard for demonstrating the efficacy of a screening test is a reduction in cause-specific mortality\nThis must be shown in a prospective randomized controlled trial\nEarly detection alone does not prove benefit because of lead-time and length biases\nOverall survival is not an appropriate endpoint for screening efficacy\nOnly a demonstrated mortality reduction confirms that screening improves meaningful clinical outcomes\n\nExplanation of other options:\n\nBy early detection of disease (Option B) is incorrect because early diagnosis may falsely improve survival statistics without reducing mortality.\n\nOverall survival (Option C) is not a reliable endpoint for screening efficacy due to competing causes of death and bias.\n\nAll are equally important in efficacy of screening test (Option D) is incorrect because mortality reduction is the decisive criterion.",
+"card": "B3-03",
+"results": {}
+},
+{
+"id": "DT1347402",
+"stem": "All of the following statements related to cancer screening are correct except?",
+"options": [
+"A) Cancer screening done on healthy people",
+"B) Opportunistic screening is an effective way of doing cancer screening",
+"C) A positive screening test triggers further diagnostic testing",
+"D) Cancer screening includes radiological testing, measurement of serum markers"
+],
+"key": "B",
+"explanation": "Opportunistic screening depends on individual clinician discretion during patient encounters\nIt lacks standardized protocols, recall systems, and uniform follow-up\nThere is no organized quality control or population-level monitoring\nProgrammatic screening, not opportunistic screening, has been shown to be more effective in reducing cause-specific mortality\n\nExplanation of other options:\n\nCancer screening is performed in individuals without symptoms (Option A) is correct because screening, by definition, is applied to apparently healthy, asymptomatic individuals to detect disease in a preclinical phase.\n\nA positive screening test necessitates further diagnostic evaluation (Option C) is correct, as screening tests are not diagnostic; a positive result must be followed by confirmatory diagnostic procedures.\n\nCancer screening modalities may include radiological tests and serum marker estimation (Option D) is correct, since modern screening strategies include radiologic imaging, serum tumor markers, and molecular testing, depending on the cancer type.",
+"card": "cut",
+"results": {}
+},
+{
+"id": "DT1347371",
+"stem": "What is the primary purpose of an odds ratio (OR) in epidemiology?",
+"options": [
+"A) To measure the strength of association between two continuous variables",
+"B) To calculate the mean of a set of values",
+"C) To compare the odds of an outcome between two groups",
+"D) To assess the normality of data"
+],
+"key": "C",
+"explanation": "The odds ratio (OR) compares the odds of an outcome occurring in an exposed group versus an unexposed (or comparison) group\nIt is a key measure of association in epidemiology, especially in case-control studies\nOR quantifies both the strength and direction of the association between exposure and outcome\nAn OR greater than 1 indicates increased odds, while an OR less than 1 indicates reduced odds\n\nExplanation of other options:\n\nTo measure the strength of association between two continuous variables (Option A) refers to correlation or regression coefficients, not odds ratios.\n\nTo calculate the mean of a set of values (Option B) is a descriptive statistical function and unrelated to epidemiologic association measures.\n\nTo assess the normality of data (Option D) involves distributional tests or graphical methods, not odds ratios.",
+"card": "B3-04",
+"results": {}
+},
+{
+"id": "DT1347377",
+"stem": "In epidemiology, what does \"relative risk\" measure?",
+"options": [
+"A) The precision of measurements",
+"B) The strength of a correlation between two variables",
+"C) The likelihood of an event occurring in one group compared to another",
+"D) The mean difference between two groups"
+],
+"key": "C",
+"explanation": "Relative risk (RR) compares the probability of an outcome in an exposed group with that in an unexposed group\nIt quantifies the strength of association between exposure and outcome\nRR is calculated as the incidence in the exposed group divided by the incidence in the unexposed group\nIt is most commonly used in cohort studies and randomized controlled trials\n\nExplanation of other options:\n\nThe precision of measurements (Option A) relates to variability or reliability of data and is not measured by relative risk.\n\nThe strength of a correlation between two variables (Option B) refers to correlation coefficients, which assess linear association between continuous variables.\n\nThe mean difference between two groups (Option D) is assessed using comparative statistics such as t-tests or ANOVA, not relative risk.",
+"card": "B3-04",
+"results": {}
+},
+{
+"id": "DT1346899",
+"stem": "Which of the following is a measure of association often used in case-control studies?",
+"options": [
+"A) Odds ratio (OR)",
+"B) Relative risk (RR)",
+"C) Hazard ratio (HR)",
+"D) Chi-squared statistic"
+],
+"key": "A",
+"explanation": "Odds ratio (OR) is the standard measure of association used in case-control studies\nIt compares the odds of exposure among cases to the odds of exposure among controls\nOR provides an estimate of the strength and direction of association between exposure and outcome\nIn rare diseases, the odds ratio approximates the relative risk\n\nExplanation of other options:\n\nRelative risk (RR) (Option B) is primarily used in cohort studies where incidence can be directly calculated, which is not possible in case-control designs.\n\nHazard ratio (HR) (Option C) is used in survival analysis to compare event rates over time between groups and is not specific to case-control studies.\n\nChi-squared statistic (Option D) is a statistical test used to assess association between categorical variables but is not itself a measure of association.",
+"card": "B3-04",
+"results": {}
+},
+{
+"id": "DT1346885",
+"stem": "Which of the following is not a measure of association in epidemiology?",
+"options": [
+"A) Odds ratio (OR)",
+"B) Relative risk (RR)",
+"C) Hazard ratio (HR)",
+"D) Standard deviation (SD)"
+],
+"key": "D",
+"explanation": "Standard deviation measures the variability or dispersion of data around the mean\nIt describes how spread out individual observations are within a dataset\nStandard deviation does not assess relationships between exposure and outcome\nTherefore, it is not a measure of association in epidemiology\n\nExplanation of other options:\n\nOdds ratio (OR) (Option A) is a measure of association commonly used in case-control studies to estimate the strength of association between an exposure and an outcome.\n\nRelative risk (RR) (Option B) compares the risk of an outcome occurring in an exposed group versus an unexposed group and is widely used in cohort studies.\n\nHazard ratio (HR) (Option C) is a measure of association used in survival analysis to compare the rate at which an event occurs between two groups over time.",
+"card": "cut",
+"results": {}
+},
+{
+"id": "TS385025",
+"stem": "A cohort study was conducted to evaluate the association between smoking and lung cancer. The incidence of lung cancer among smokers was 80 per 1,000 persons per year, and among non-smokers was 20 per 1,000 persons per year.\n\nWhat is the attributable risk of lung cancer due to smoking?",
+"options": [
+"A) 4",
+"B) 60 per 1,000 persons per year",
+"C) 0.25",
+"D) 75%"
+],
+"key": "B",
+"explanation": "Attributable Risk (AR) is defined as the difference in incidence between exposed and non-exposed groups.\n\nFormula:\n\nAttributable Risk = Incidence in exposed − Incidence in non-exposed\n\n= 80 − 20\n= 60 per 1,000 persons per year\n\nThis represents the amount of disease among the exposed group that can be attributed to the exposure (smoking).\n\nOption A: 4 — Incorrect\n\nThis represents Relative Risk (RR), not attributable risk.\n\nRelative Risk = 80 / 20 = 4\n\nRelative risk measures strength of association, not excess risk.\n\nOption C: 0.25 — Incorrect\n\nThis is the inverse of relative risk, not attributable risk.\n\nIt has no role in attributable risk calculation.\n\nOption D: 75% — Incorrect\n\nThis represents Attributable Risk Percent (AR%), not attributable risk.\n\nFormula:\n\nAR% = (AR / Incidence in exposed) × 100\n= (60 / 80) × 100\n= 75%\n\nThis indicates proportion of disease among exposed due to exposure.\n\nAttributable Risk tells:\n\nExcess risk due to exposure\nPublic health impact of exposure\nHow much disease can be prevented if exposure is eliminated\n\nFormula summary:\n\nAR = Ie − Io\nAR% = (Ie − Io) / Ie × 100\n\nKey Takeaways:\n\nAttributable risk measures the excess incidence of disease in exposed individuals that is due to the exposure and helps estimate potential benefit of removing the exposure.\n\nReference:\n\nGordis L. Epidemiology. 5th Edition. Saunders Elsevier; 2013. Page 168–172.",
+"card": "B3-04",
+"results": {}
+},
+{
+"id": "TS385026",
+"stem": "In a population, the incidence of coronary heart disease is 50 per 1,000 persons per year. Among non-smokers, the incidence is 20 per 1,000 persons per year.\n\nWhat is the Population Attributable Risk (PAR) of coronary heart disease due to smoking?",
+"options": [
+"A) 30 per 1,000 persons per year",
+"B) 2.5",
+"C) 60%",
+"D) 0.4"
+],
+"key": "A",
+"explanation": "Population Attributable Risk (PAR) is defined as the difference between the incidence of disease in the total population and the incidence in the non-exposed group.\n\nFormula:\n\nPAR = Incidence in total population − Incidence in non-exposed\n\n= 50 − 20\n= 30 per 1,000 persons per year\n\nThis represents the amount of disease in the total population that can be attributed to the exposure (smoking).\n\nIt reflects the public health impact of the exposure on the entire population, not just the exposed group.\n\nOption B: 2.5 — Incorrect\n\nThis represents Relative Risk (RR).\nRR = Incidence in exposed / Incidence in non-exposed\nThis measures strength of association, not population impact.\n\nOption C: 60% — Incorrect\n\nThis represents Population Attributable Risk Percent (PAR%), not PAR.\nFormula:\n\nPAR% = (PAR / Incidence in population) × 100\n\n= (30 / 50) × 100\n\n= 60%\n\nThis shows proportion of disease in population due to exposure.\n\nOption D: 0.4 — Incorrect\n\nThis is not a correct epidemiologic measure here.\n\nIt does not represent PAR, RR, AR, or PAR%.\n\nPopulation Attributable Risk helps estimate:\n\nDisease burden due to exposure in entire population\nImpact of removing exposure\nPublic health priority of risk factors\n\nFormula summary:\n\nPAR = Ip − Io\n\nPAR% = (Ip − Io) / Ip × 100\n\nWhere:\n\nIp = Incidence in population\nIo = Incidence in non-exposed\n\nKey Takeaways:\n\nPopulation Attributable Risk measures the excess disease incidence in the total population that is due to an exposure and is essential for",
+"card": "B3-04",
+"results": {}
+},
+{
+"id": "DT1346892",
+"stem": "What is the main purpose of meta-analysis in research?",
+"options": [
+"A) To conduct an in-depth literature review",
+"B) To combine and analyze results from multiple studies on the same topic",
+"C) To test a specific hypothesis",
+"D) To perform exploratory data analysis"
+],
+"key": "B",
+"explanation": "Meta-analysis is a statistical technique used to quantitatively combine results from multiple independent studies\nIt increases statistical power by pooling data across studies\nMeta-analysis provides a more precise estimate of treatment effect than individual studies alone\nIt helps resolve inconsistencies among study findings and supports evidence-based decision-making\n\nExplanation of other options:\n\nTo conduct an in-depth literature review (Option A) describes a systematic or narrative review, which summarizes studies qualitatively but does not statistically combine their results.\n\nTo test a specific hypothesis (Option C) may be done within individual studies; meta-analysis synthesizes existing evidence rather than testing a new primary hypothesis.\n\nTo perform exploratory data analysis (Option D) refers to preliminary analysis of raw datasets, whereas meta-analysis uses published summary data from completed studies.",
+"card": "B3-04",
+"results": {}
+},
+{
+"id": "TS426681",
+"stem": "What is the purpose of a forest plot in a meta-analysis?",
+"options": [
+"A)\n\nTo display the distribution of data in a sample",
+"B)\n\nTo compare different subgroups within a study",
+"C)\n\nTo summarize the overall effect of a treatment across multiple studies",
+"D)\n\nTo assess the normality of data"
+],
+"key": "C",
+"explanation": "This is exactly what a forest plot is built for. Each horizontal line represents a different study. The \"square\" on the line shows the effect size, and the \"width\" of the line represents the confidence interval.\n\nExplanation of other options:\n\nOption A: This describes a histogram or a box-and-whisker plot. These tools are used to show the spread of individual data points (like the ages or heights of people in a single study) to see if they follow a normal curve.\n\nOption B: While you can use a forest plot to show subgroup analyses (e.g., \"Results for Men\" vs. \"Results for Women\"), this is a secondary function\n\nOption D: Assessing normality is a prerequisite for many statistical tests, but you use tools like Q-Q plots, P-P plots, or the Shapiro-Wilk test for this.\n\nKey takeaway: The forest plot is the definitive tool for evidence-based medicine. It provides a visual synthesis of multiple trials, where the size of each square typically represents the weight (sample size/precision) given to that study in the final \"pooled\" calculation.\n\nReference: \"Meta-Analysis in Stata: An Updated Collection from the Stata Journal\" by Tom M. Palmer, J. Richard Jennings, and Jonathan A. C. Sterne, Chapter 1.",
+"card": "B3-04",
+"results": {
+"DocT GT9/ht": "rg:None"
+}
+},
+{
+"id": "DT1346898",
+"stem": "What is the primary purpose of a funnel plot in meta-analysis?",
+"options": [
+"A) To compare different subgroups within a study",
+"B) To assess the normality of data",
+"C) To display the distribution of data in a sample",
+"D) To detect publication bias"
+],
+"key": "D",
+"explanation": "A funnel plot is a graphical tool used in meta-analysis to assess publication bias\nIt plots study effect sizes against a measure of study precision (such as standard error or sample size)\nIn the absence of bias, the plot shows a symmetrical inverted funnel shape\nAsymmetry in the funnel plot suggests possible publication bias, especially missing small studies with negative or neutral results\n\nExplanation of other options:\n\nTo compare different subgroups within a study (Option A) refers to subgroup analysis, which is not the primary function of a funnel plot.\n\nTo assess the normality of data (Option B) is performed using tools such as Q-Q plots or statistical tests for normality, not funnel plots.\n\nTo display the distribution of data in a sample (Option C) is achieved using histograms or box plots, not funnel plots used in meta-analysis.",
+"card": "B3-04",
+"results": {}
+},
+{
+"id": "DT1346902",
+"stem": "What is the primary purpose of the CONSORT statement in clinical research?",
+"options": [
+"A) To guide the development of research questions",
+"B) To ensure the ethical conduct of clinical trials",
+"C) To improve the reporting of clinical trial results",
+"D) To provide funding for clinical trials"
+],
+"key": "C",
+"explanation": "The CONSORT (Consolidated Standards of Reporting Trials) statement provides standardized guidelines for reporting randomized controlled trials\nIts primary goal is to ensure transparent, complete, and accurate reporting of trial methods and results\nCONSORT improves the interpretability and reproducibility of clinical trial findings\nIt helps readers assess the validity and applicability of reported trial outcomes\n\nExplanation of other options:\n\nTo guide the development of research questions (Option A) pertains to the early planning phase of research and is not the focus of the CONSORT statement.\n\nTo ensure the ethical conduct of clinical trials (Option B) is addressed by ethical guidelines such as the Declaration of Helsinki and institutional review boards, not by CONSORT.\n\nTo provide funding for clinical trials (Option D) is unrelated to the CONSORT statement, which focuses solely on reporting standards.",
+"card": "cut",
+"results": {}
+},
+{
+"id": "DT1347378",
+"stem": "In statistical analysis, what does \"sensitivity\" measure?",
+"options": [
+"A) The proportion of true negatives",
+"B) The proportion of true positives",
+"C) The overall accuracy of a test",
+"D) The proportion of false positives"
+],
+"key": "B",
+"explanation": "Sensitivity measures a test’s ability to correctly identify individuals who have the disease or condition\nIt is defined as the proportion of true positives among all individuals who actually have the condition\nHigh sensitivity indicates a low false-negative rate\nSensitivity is especially important when missing a diagnosis has serious consequences\n\nExplanation of other options:\n\nThe proportion of true negatives (Option A) describes specificity, not sensitivity.\n\nThe overall accuracy of a test (Option C) depends on both sensitivity and specificity and does not represent sensitivity alone.\n\nThe proportion of false positives (Option D) is related to lack of specificity and does not define sensitivity.",
+"card": "B3-01",
+"results": {}
+},
+{
+"id": "DT1347403",
+"stem": "Proportion of individuals with a positive screening test who have the disease is known as?",
+"options": [
+"A) Sensitivity",
+"B) Specificity",
+"C) Positive predictive value",
+"D) Negative predictive value"
+],
+"key": "C",
+"explanation": "Positive predictive value (PPV) represents the probability that a person actually has the disease given that the screening test is positive\nIt answers the question: \"If the test is positive, how likely is it that the disease is present?\"\nMathematically, PPV is expressed as:\nTrue positives ÷ (True positives + False positives)\nPPV is influenced by disease prevalence in the screened population\n\nExplanation of other options:\n\nSensitivity (Option A) refers to the proportion of individuals with the disease who are correctly identified as positive by the screening test.\n\nSpecificity (Option B) represents the proportion of individuals without the disease who are correctly identified as negative.\n\nNegative predictive value (Option D) indicates the proportion of individuals who truly do not have the disease among those who test negative.",
+"card": "B3-01",
+"results": {}
+},
+{
+"id": "DT1347404",
+"stem": "Which of the following statements regarding Positive Predictive Value (PPV) of a screening test are true?",
+"options": [
+"A) Depends upon disease prevalence",
+"B) Change in specificity influence PPV more than sensitivity",
+"C) Both true",
+"D) All are false"
+],
+"key": "C",
+"explanation": "Positive Predictive Value (PPV) is dependent on disease prevalence, unlike sensitivity and specificity\nAs disease prevalence decreases, PPV decreases, even if sensitivity and specificity remain high\nSmall increases in specificity result in a disproportionately large increase in PPV, especially in low-prevalence settings\nChanges in sensitivity have a much smaller impact on PPV compared to changes in specificity",
+"card": "B3-01",
+"results": {}
+}
+]

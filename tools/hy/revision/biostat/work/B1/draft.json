@@ -1,0 +1,191 @@
+{
+ "section": {
+  "code": "B1",
+  "title": "Describing data and judging significance",
+  "short": "Data and significance",
+  "foundation": "Every study measures a sample to learn about a whole population. Statistics does two jobs: it describes what the sample looks like (its centre and its spread), and it judges how far the sample can be trusted to speak for the population (the p-value and the confidence interval). The larger and more representative the sample, the smaller the gap between the sample and the truth.",
+  "why_here": "Real NEET has not asked this section directly, but it is the base of every later card. The mocks asked it repeatedly: Naven missed power, the central limit theorem and the margin of error on Marrow GT 0, the sampling interval on Marrow GT 1, the median for skewed data on DocT GT 7, and read P = 0.008 as not significant on All India Mock 3.",
+  "inside": [
+   "Foundation: the sample and the population",
+   "Describing data: type, centre, spread and the normal curve",
+   "Sampling: how the sample is chosen",
+   "The p-value, the confidence interval, the two errors and power",
+   "Look-alike pairs"
+  ],
+  "facts_line": "0 real NEET items · 40 library questions · 9 answers lost or guessed"
+ },
+ "blocks": [
+  {
+   "title": "Describing data and judging significance",
+   "cards": [
+    {
+     "id": "B1-01",
+     "type": "foundation",
+     "verb": "READ FIRST",
+     "title": "The sample and the population",
+     "count": 0,
+     "q": "What is the idea behind every number in a statistics question?\na Sample and population\nb Describing compared with inferring\nc Where the error comes from",
+     "a": "a The **population** is everyone the result is meant for; the **sample** is the group actually measured. A number from the population is a **parameter**; a number from the sample is a **statistic**.\nb **Descriptive** statistics summarise the sample: its type of data, its centre (mean, median, mode) and its spread (range, standard deviation). **Inferential** statistics judge what the sample says about the population: the p-value, the confidence interval and the significance tests.\nc Two kinds of error separate the sample from the truth. **Random error** (chance) shrinks as the sample grows, and the standard error measures it. **Systematic error** (bias) comes from how the sample was chosen or measured, and a bigger sample does not remove it.",
+     "click": "Description tells you what you saw; inference tells you how much to trust it, and trust grows with the square root of the sample size."
+    },
+    {
+     "id": "B1-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Describing data: type, centre, spread and the normal curve",
+     "count": 5,
+     "anchor": "Pick the centre by the shape: symmetrical data use the mean, skewed data use the median, and the long tail drags the mean towards it.",
+     "q": "How do you describe a set of data?\na The four types of data\nb Which centre to use, and why\nc Reading skew from the mean, median and mode\nd The normal curve and its percentages\ne Two measures of spread",
+     "a": "a **Nominal** data are named categories with no order (blood group, sex). **Ordinal** data are ordered categories with unequal gaps (RASS, GCS, pain grades). **Interval** data have equal gaps but no true zero (temperature in Celsius). **Ratio** data have a true zero (weight, lactate). Nominal and ordinal are **qualitative**; interval and ratio are **quantitative**.\nb The **mean** suits symmetrical numerical data. The **median** is the middle value after ranking, so one extreme value barely moves it: it is the best centre for **skewed** data such as ICU length of stay. The **mode** is the commonest value and the only centre for nominal data.\nc In **right (positive) skew** the long tail is to the right and **mean > median > mode**. In **left (negative) skew** the order reverses: **mean < median < mode**. Worked: mean 20, median 24, mode 26, so the mean is smallest and the data are **left skewed**.\nd In a normal (Gaussian) curve the mean, median and mode are **equal**. About **68%** of values lie within 1 standard deviation of the mean, **95%** within 2 (exactly 1.96), and **99.7%** within 3.\ne The **standard deviation** describes the spread of individual values. The **coefficient of variation** is the standard deviation divided by the mean, times 100; it compares spread between variables measured in different units.",
+     "why": "A mean uses every value's size, so one 150-day stay pulls it up; the median uses only the order, so it stays with the typical patient.",
+     "trap": [
+      {
+       "text": "For ICU stays that are right skewed by one 150-day patient, Naven chose the mean. The median is the answer for any skewed data.",
+       "from": "DocT GT 7 TS460950 · Naven wrong (picked B, mean), guessed"
+      },
+      {
+       "text": "\"68% of values within one standard deviation\" describes a Gaussian (normal) distribution; Naven picked uniform, and HT was right only by guessing.",
+       "from": "DocT All India Mock 3 (2026) LB603603 · cohort 63% · Naven wrong (picked D), HT guessed right"
+      }
+     ],
+     "plus": false
+    },
+    {
+     "id": "B1-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Sampling: how the sample is chosen",
+     "count": 4,
+     "anchor": "Probability sampling gives every person a known chance of selection; that is what makes the sample stand for the population.",
+     "q": "How is a sample chosen?\na Why probability sampling is used\nb The four probability methods\nc The systematic sampling interval, worked\nd Non-probability methods and sampling bias",
+     "a": "a Probability sampling makes the sample **representative**, so results can be generalised and sampling error can be calculated. It **minimises** selection bias but does not eliminate it.\nb **Simple random** sampling gives everyone an equal chance, for example by computer-generated random numbers. **Systematic** sampling takes every kth person from a list. **Stratified** sampling divides the population into subgroups (strata, such as age bands) and samples from each, so every subgroup is represented. **Cluster** sampling randomly picks whole groups, such as villages or wards, and studies everyone in them.\nc The **sampling interval k = population size ÷ sample size**. Worked: a population of 1600 and a sample of 200 give **k = 1600 ÷ 200 = 8**. Pick a random start between 1 and 8, then take every 8th person.\nd Convenience, quota, purposive and snowball sampling are **non-probability** methods. **Sampling bias** is a systematic error in who gets selected; unlike chance error, it does **not** shrink with a bigger sample.",
+     "why": "The interval is how many people each chosen person stands for, so it is the population divided by the sample.",
+     "trap": {
+      "text": "Naven missed the systematic sampling interval although 82% of the cohort got it right. Divide the population by the sample size; the answer is never the sample size itself.",
+      "from": "Marrow NEET GT 1 Q58 · cohort 82% · Naven wrong, HT right"
+     },
+     "plus": false
+    },
+    {
+     "id": "B1-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The p-value, the confidence interval, the two errors and power",
+     "count": 6,
+     "anchor": "Start from the null hypothesis of no difference; the p-value asks how surprising the data would be if that were true, and every error and power figure is about wrongly keeping or wrongly rejecting it.",
+     "q": "How do you judge whether a result is real?\na What the p-value is, and how it is graded\nb Reading a confidence interval\nc Type I and type II error\nd Power, and what raises or lowers it\ne The central limit theorem\nf The margin of error and sample size",
+     "a": "a The **null hypothesis** says there is no effect. The p-value is the probability of data at least this extreme **if the null hypothesis were true**; it is evidence against the null, not the chance the result is due to luck. **p < 0.05** is significant and the null is rejected; **p < 0.01** is highly significant (so **P = 0.008** is highly significant); **p < 0.001** is very highly significant. A p of 0.09 is weak evidence: the null is **not rejected**, which is not the same as accepted.\nb A 95% confidence interval is the estimate **± 1.96 standard errors**; a 99% interval is **± 2.58**. If the interval for a **difference includes 0**, or for a **ratio (relative risk, odds ratio) includes 1**, the result is not significant.\nc A **type I (alpha) error** is a false positive: rejecting a true null. Alpha is usually set at **0.05**. A **type II (beta) error** is a false negative: missing a real effect. Beta is usually **0.2**.\nd **Power = 1 − beta**, usually **80%**: the chance of detecting a real effect. Power **rises** with a larger sample, a larger effect, a higher alpha and less variability, and **falls when the sample size falls**. Power analysis is done before a study to set the sample size. An underpowered study that still finds P < 0.001 has a real result.\ne The **central limit theorem** says the distribution of sample means (the random sampling distribution) is approximately normal once samples are large, whatever the shape of the population. That is why confidence intervals and many tests work.\nf The **standard error = standard deviation ÷ √n**. The margin of error shrinks as the sample grows, so the **largest sample has the narrowest curve and the smallest margin of error**.",
+     "why": "Every figure here depends on the standard error, which falls with the square root of n: a bigger sample gives narrower intervals, smaller p-values for the same effect and more power.",
+     "trap": [
+      {
+       "text": "Naven read P = 0.008 as not significant. Below 0.01 is highly significant; below 0.05 is significant.",
+       "from": "DocT All India Mock 3 (2026) LB603605 · cohort 73% · Naven wrong (picked B), guessed; HT right"
+      },
+      {
+       "text": "Naven missed that power falls when the sample size falls, that the central limit theorem is about the random sampling distribution, and that a larger sample gives a smaller margin of error.",
+       "from": "Marrow NEET GT 0 Q147 (cohort 28%), Q149 (cohort 13%), Q150 (cohort 64%) · Naven wrong on all three"
+      }
+     ],
+     "plus": false
+    },
+    {
+     "id": "B1-05",
+     "type": "compare",
+     "verb": "TELL APART",
+     "title": "Look-alike pairs: data and significance",
+     "count": 6,
+     "q": "How do you tell each pair apart?\na Standard deviation and standard error\nb Mean and median\nc Ordinal and interval data\nd Stratified and cluster sampling\ne Type I and type II error\nf Statistical and clinical significance",
+     "a": {
+      "cols": [
+       "",
+       "The first",
+       "The second"
+      ],
+      "same": "Say the difference in one sentence before you look.",
+      "rows": [
+       [
+        "a SD or SE",
+        "**Standard deviation** is the spread of individual values",
+        "**Standard error** is the precision of the mean: SD ÷ √n"
+       ],
+       [
+        "b Mean or median",
+        "**Mean** for symmetrical data; pulled by outliers",
+        "**Median** for skewed data; resists outliers"
+       ],
+       [
+        "c Ordinal or interval",
+        "**Ordinal**: ordered, gaps unequal (RASS, GCS)",
+        "**Interval**: equal gaps, no true zero (°C)"
+       ],
+       [
+        "d Stratified or cluster",
+        "**Stratified**: sample some people from every subgroup",
+        "**Cluster**: pick whole groups at random and take everyone in them"
+       ],
+       [
+        "e Type I or type II",
+        "**Type I (alpha)**: false positive, a true null rejected",
+        "**Type II (beta)**: false negative, a real effect missed"
+       ],
+       [
+        "f Statistical or clinical",
+        "**Statistical**: unlikely by chance (small p)",
+        "**Clinical**: big enough to matter to patients; a tiny p can go with a trivial effect"
+       ]
+      ]
+     },
+     "why": "Each pair differs on one axis: individual or mean, symmetrical or skewed, gaps equal or not, people or groups, false alarm or miss, chance or importance.",
+     "plus": false
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "DT1346873": "B1-01",
+  "DT1346904": "B1-02",
+  "TS460954": "B1-02",
+  "DT1347367": "B1-02",
+  "DT1346897": "B1-02",
+  "LB603603": "B1-02",
+  "TS460950": "B1-02",
+  "TS454480": "B1-02",
+  "DT1347380": "B1-02",
+  "DT1347369": "cut",
+  "GT0-145": "B1-02",
+  "DT1346888": "B1-03",
+  "DT1346890": "B1-03",
+  "DT1346908": "B1-03",
+  "DT1347385": "B1-03",
+  "DT1347398": "B1-03",
+  "GT1-58": "B1-03",
+  "DT1346874": "B1-04",
+  "DT1346891": "B1-04",
+  "DT1346900": "B1-04",
+  "DT1346906": "B1-04",
+  "DT1346911": "B1-04",
+  "DT1346876": "B1-04",
+  "DT1346895": "B1-04",
+  "DT1346903": "B1-04",
+  "DT1347375": "B1-04",
+  "DT1347386": "B1-04",
+  "DT1347372": "B1-04",
+  "DT1347392": "B1-04",
+  "DT1347395": "B1-04",
+  "DT1347396": "B1-05",
+  "TS426684": "B1-04",
+  "LB603605": "B1-04",
+  "TS262586": "B1-04",
+  "GT0-146": "B1-04",
+  "GT0-147": "B1-04",
+  "GT0-149": "B1-04",
+  "GT0-150": "B1-04"
+ },
+ "real_coverage": {},
+ "cut": [
+  "Coefficient of determination R squared: the share of the variation in the outcome explained by the predictor (taught on B2-04).",
+  "Heteroscedasticity: the spread of the data is not constant across its range.",
+  "Reliability is consistency on repeated measurement; validity is measuring the right thing. Content validity: experts judge that all relevant areas are covered."
+ ],
+ "notes": ""
+}

@@ -158,6 +158,7 @@ td.r,th.r{text-align:right}
     <button id="bDeckRenal">Load Revision Renal &amp; CRRT (32)</button>
     <button id="bDeckTox">Load Revision Toxicology (37)</button>
     <button id="bDeckGI">Load Revision GI &amp; Liver (31)</button>
+    <button id="bDeckBio">Load Revision Biostats &amp; Epi (15)</button>
     <button id="bNewSess2">▶ New session</button>
     <span class="hint" id="deckMsg"></span>
   </div>
@@ -211,7 +212,10 @@ const DECKS = {
   // Revision · GI & Liver (9 Dec): card IDs G1-01… match the printed PDF.
   gi: { label: 'Revision GI & Liver', deck: mkDeck([
     ['G1','1 Acute liver failure',3],['G2','2 Cirrhosis and HE',5],['G3','3 Portal hypertension',7],
-    ['G4','4 Pancreas',5],['G5','5 Nutrition',3],['G6','6 Bleeding and abdomen',8]]) }
+    ['G4','4 Pancreas',5],['G5','5 Nutrition',3],['G6','6 Bleeding and abdomen',8]]) },
+  // Revision · Biostats & Epi (10 Dec): card IDs B1-01… match the printed PDF.
+  biostat: { label: 'Revision Biostats & Epi', deck: mkDeck([
+    ['B1','1 Data and significance',5],['B2','2 Choosing the test',5],['B3','3 Epidemiology',5]]) }
 };
 const DEFAULT_DECK = DECKS.infection.deck;
 
@@ -557,6 +561,7 @@ $('bDeckCard').onclick = () => { $('deckIn').value = deckText(DECKS.cardiac.deck
 $('bDeckRenal').onclick = () => { $('deckIn').value = deckText(DECKS.renal.deck); saveDeck($('deckIn').value); };
 $('bDeckTox').onclick = () => { $('deckIn').value = deckText(DECKS.tox.deck); saveDeck($('deckIn').value); };
 $('bDeckGI').onclick = () => { $('deckIn').value = deckText(DECKS.gi.deck); saveDeck($('deckIn').value); };
+$('bDeckBio').onclick = () => { $('deckIn').value = deckText(DECKS.biostat.deck); saveDeck($('deckIn').value); };
 $('bGo').onclick = () => { jump({s:+$('goSec').value, c:+$('goCard').value || 1}); closeOv(); toast('→ ' + cardId(S.pos)); };
 $('stopIn').addEventListener('change', e => { S.stop = e.target.value; save(); tick(); });
 $('targetIn').addEventListener('change', e => { const v = parseFloat(e.target.value); if (v > 0) { S.target = v; save(); tick(); } else e.target.value = S.target; });

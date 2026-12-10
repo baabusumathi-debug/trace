@@ -1,0 +1,135 @@
+{
+ "verdict": "Sound overall: every formula, cut-off and worked number checked is correct (normal-curve 68/95/99.7 and 1.96/2.58, SE = SD/sqrt n, power = 1 - beta, p grading, df for 2x2, sens/spec/PPV/NPV and the 50% / about 8% PPV example, RR/OR/AR/PAR, ARR 5% to NNT 20 and RRR 12.5%, I-squared 25/50/75, forest/funnel, lead-time/length bias, ITT). One internal contradiction (chi-square worked table has an expected count of 4) and several coverage gaps where a mapped DocT question is not decided by its card. All three real NEET items are answered and bolded. Counts match lettered parts on all 15 cards.",
+ "fixes": [
+  {
+   "section": "B2",
+   "card": "B2-02",
+   "field": "a",
+   "find": "Both variables are yes-or-no, so this 2 × 2 table is tested with **chi-square**.",
+   "replace": "Both variables are yes-or-no, so this 2 × 2 table is a **chi-square** question, and chi-square is DocT's key. Strictly, the expected number intubated in the high-flow group is 40 × 10 ÷ 100 = 4, below 5, so by part c Fisher's exact test would be preferred; Fisher was not an option.",
+   "severity": "error",
+   "source": "Own calculation from TS262585 figures; https://imaging.mrc-cbu.cam.ac.uk/statswiki/FAQ/ChiExact (Cochran rule: 2x2 needs all expected >=5; larger tables <=20% of cells below 5, none below 1)",
+   "reason": "The worked table contradicts the card's own rule in b and c: expected cell count is 4 (<5), so a learner applying the card would pick Fisher. The key (chi-square) stands only because Fisher is not offered; the card must say so."
+  },
+  {
+   "section": "B2",
+   "card": "B2-02",
+   "field": "a",
+   "find": "the **expected count is at least 5** in each cell (at least 80% of cells)",
+   "replace": "the **expected count is at least 5** in every cell of a 2 × 2 table (in larger tables, in at least 80% of cells, with none below 1)",
+   "severity": "unclear",
+   "source": "https://imaging.mrc-cbu.cam.ac.uk/statswiki/FAQ/ChiExact (Cochran rule: 2x2 needs all expected >=5; larger tables <=20% of cells below 5, none below 1)",
+   "reason": "'in each cell (at least 80% of cells)' contradicts itself; the 80% allowance applies only to tables larger than 2 × 2."
+  },
+  {
+   "section": "B1",
+   "card": "B1-04",
+   "field": "a",
+   "find": "An underpowered study that still finds P < 0.001 has a real result.",
+   "replace": "An underpowered study that still finds a difference with P < 0.001 has not made a type II error, and a type I error is unlikely at that P, so the effect is judged real.",
+   "severity": "unclear",
+   "source": "TS262586 DocT explanation",
+   "reason": "'Has a real result' overstates; the DocT reasoning (key A) is that low power only risks a missed effect, and a type I error is unlikely at P < 0.001. Naming both errors lets the card decide options C and D."
+  },
+  {
+   "section": "B1",
+   "card": "B1-04",
+   "field": "a",
+   "find": "a 99% interval is **± 2.58**.",
+   "replace": "a 99% interval is **± 2.58**. It gives a range of plausible values for the population parameter: if the study were repeated many times, 95% of such intervals would contain the true value (DocT words this as the range that holds the population parameter with 95% probability).",
+   "severity": "unclear",
+   "source": "DT1346876, DT1346895, DT1346903 DocT explanations",
+   "reason": "Three mapped questions ask what a CI is for and what the 95% means; the card gives only the formula and the 0/1 rule, so it does not decide keys B, A, A."
+  },
+  {
+   "section": "B1",
+   "card": "B1-05",
+   "field": "a",
+   "find": "**Clinical**: big enough to matter to patients; a tiny p can go with a trivial effect",
+   "replace": "**Clinical**: judged by the **effect size** (the magnitude of the effect); a tiny p can go with a trivial effect",
+   "severity": "unclear",
+   "source": "DT1347396 DocT key C (effect size quantifies the magnitude of the observed effect)",
+   "reason": "DT1347396 is mapped to B1-05 but the term 'effect size' appears nowhere in the deck, so the card does not decide the key."
+  },
+  {
+   "section": "B3",
+   "card": "B3-01",
+   "field": "a",
+   "find": "At a prevalence of 1% the same test has a **PPV of about 8%**.",
+   "replace": "At a prevalence of 1% the same test has a **PPV of about 8%**. Raising specificity to 99% lifts that PPV to about 48%, while raising sensitivity to 99% lifts it only to about 9%: **specificity moves PPV more than sensitivity**.",
+   "severity": "unclear",
+   "source": "Own calculation (spec 99%: 9 ÷ 18.9 = 47.6%; sens 99%: 9.9 ÷ 108.9 = 9.1%); DT1347404 DocT explanation",
+   "reason": "DT1347404 (key C, both statements true) is mapped to B3-01, but statement B is only in a cut line; the worked numbers already on the card show it in one sentence."
+  },
+  {
+   "section": "B3",
+   "card": "B3-04",
+   "field": "a",
+   "find": "Worked: 50 − 20 = **30 per 1000 per year**.",
+   "replace": "Worked: if the whole population has 50 per 1000 per year and non-smokers 20, PAR = 50 − 20 = **30 per 1000 per year**.",
+   "severity": "unclear",
+   "source": "TS385026 stem and DocT explanation",
+   "reason": "The figure 50 is never introduced; following the smoker example (80 and 20) a reader cannot tell where 50 comes from."
+  },
+  {
+   "section": "B3",
+   "card": "B3-04",
+   "field": "trap.text",
+   "find": "The tempting wrong NNT comes from the relative reduction (12.5%, giving 8) or from a risk itself (35% or 40%). Only the absolute difference, 5%, gives 20.",
+   "replace": "The tempting wrong NNTs are 8 (from the relative reduction, 12.5%), 5 (the absolute reduction itself, not turned upside down) and 35 (a risk itself). Only 1 ÷ 0.05 gives 20.",
+   "severity": "unclear",
+   "source": "replay_q.json R:2025-M10-Q4 options (A 5, B 8, C 20, D 35)",
+   "reason": "The real item's distractors are 5, 8 and 35; the trap omits 5 (forgetting to invert the ARR), the most likely slip, and cites 40, which is not an option."
+  },
+  {
+   "section": "B2",
+   "card": "B2-03",
+   "field": "trap.0.from",
+   "find": "HT wrong (picked D), Naven guessed right",
+   "replace": "HT wrong (picked D), guessed; Naven guessed right",
+   "severity": "style",
+   "source": "questions_with_keys.json TS460957 results: ht 'wg:D'",
+   "reason": "Recorded result is wrong-and-guessed; the 'from' line drops 'guessed'."
+  },
+  {
+   "section": "B3",
+   "card": "B3-02",
+   "field": "trap.from",
+   "find": "and DocT GT 4 and GT 9 (HT guessed right)",
+   "replace": "and DocT GT 9 TS426686 (HT guessed right)",
+   "severity": "unclear",
+   "source": "questions_with_keys.json: crossover items are TS426686 (GT9, ht rg) and DT1347387 (library, no test label or result)",
+   "reason": "No crossover item from DocT GT 4 is recorded; the only recorded crossover result is GT 9 TS426686."
+  },
+  {
+   "section": "B2",
+   "card": "CUT",
+   "field": "cut",
+   "find": "Kruskal-Wallis compares three or more independent groups without assuming normality.",
+   "replace": "Kruskal-Wallis compares two or more independent groups (it extends Mann-Whitney U beyond two) without assuming normality.",
+   "severity": "unclear",
+   "source": "DT1347370 stem and DocT key C ('two or more independent groups')",
+   "reason": "The mapped question says 'two or more'; 'three or more' pushes a reader towards the Mann-Whitney distractor."
+  },
+  {
+   "section": "B1",
+   "card": "B1-02",
+   "field": "a",
+   "find": "**95%** within 2 (exactly 1.96)",
+   "replace": "**95%** within 1.96 (about 2)",
+   "severity": "style",
+   "source": "Standard normal table: ±1.96 SD = 95.0%, ±2 SD = 95.45%",
+   "reason": "'Within 2 (exactly 1.96)' reads as if 2 SD were exactly 95%; 1.96 is the exact value."
+  }
+ ],
+ "ok_cards": [
+  "B1-01",
+  "B1-03",
+  "B2-01",
+  "B2-04",
+  "B2-05",
+  "B3-03",
+  "B3-05"
+ ],
+ "notes": "Verified sources: Higgins et al, BMJ 2003 'Measuring inconsistency in meta-analyses' (I-squared 25/50/75 low/moderate/high, https://pmc.ncbi.nlm.nih.gov/articles/PMC192859); Cochran expected-count rule (CBU stats wiki). Spot-checked against card: TS460954, LB603603, TS460950, DT1346897, DT1347380, GT1-58, DT1347398, DT1346891, LB603605, TS262586, DT1346911, DT1346895/DT1346903 (gap, fixed), DT1347396 (gap, fixed), TS262585 (contradiction, fixed), TS469344, TS460957, LB603604, DT1347370 (cut wording, fixed), TS262587, GT1-69, GT1-126, TS426686 (loose key correctly explained), DT1347404 (gap, fixed), TS385025, TS385026, GT0-148, DT1347407, DT1347409, R:2025-M10-Q4/Q5/Q6. Traps: all DocT-recorded results match the text (option picked, who, guessed) except the two 'from' lines fixed. Marrow GT0/GT1 results and every 'cohort %' figure are not in questions_with_keys.json, so those could not be checked. facts_line counts do not reconcile with coverage maps (B1 says 40 library questions, coverage has 38 entries; B3 says 38, coverage has 41 non-real entries; B2 '9 lost or guessed' matches neither per-question 6 nor per-answer 11 from recorded data) - the pipeline should recompute them. No mnemonics, no arrows; every cut line carries its answer. Optional, not filed as a fix: B2-04 e calls Kaplan-Meier curves 'life tables'; strictly KM is the product-limit method and the actuarial life table is a separate method, though Marrow GT1 Q23 pairs them."
+}
