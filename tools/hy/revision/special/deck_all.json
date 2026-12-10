@@ -1,0 +1,1379 @@
+{
+ "deck": {
+  "title": "Special Topics Revision",
+  "short": "Revision · Special topics",
+  "cover_code": "S0",
+  "lead": "The last revision deck: every chapter no other deck covers. Obstetrics, bleeding and transfusion, trauma, cancer emergencies, burns and cold, ethics and Indian law, scores, anaphylaxis and the ultrasound extras. 45 cards in 8 sections, built from the real NEET 2024 and 2025 papers, the DocT library and your own misses.",
+  "sections": [
+   [
+    "Obstetrics in the ICU",
+    "9 cards · 14 real NEET items · about 150 library questions · you lost 5 and guessed 8 of 19"
+   ],
+   [
+    "Bleeding, clotting and transfusion",
+    "8 cards · 9 real NEET items · about 200 library questions · you lost 11 and guessed 15 of 35"
+   ],
+   [
+    "Trauma and polytrauma",
+    "8 cards · 9 real NEET items · about 180 library questions · you lost 7 and guessed 11 of 43"
+   ],
+   [
+    "Cancer in the ICU",
+    "6 cards · 4 real NEET items · about 65 library questions · you lost 5 and guessed 15 of 32"
+   ],
+   [
+    "Burns, cold and electrical injury",
+    "5 cards · 7 real NEET items · about 75 library questions · cold and electrical injury rarely answered so far"
+   ],
+   [
+    "Ethics, law and communication",
+    "4 cards · 2 real NEET items · about 40 library questions · you lost 1, guessed 5 and left 1 blank of 7"
+   ],
+   [
+    "Scores and outcome prediction",
+    "3 cards · 4 real NEET items · about 45 library questions · NUTRIC left blank by both of you"
+   ],
+   [
+    "Anaphylaxis and the ultrasound extras",
+    "2 cards · 6 real NEET items · about 45 library questions · you missed the glucagon dose"
+   ]
+  ],
+  "how": [
+   "Read the front and the line \"the way to hold it\", say every item aloud (the count is printed), then flip.",
+   "A miss, a guess or a slow answer reopens the whole card, not just that item.",
+   "The trap box is a question from your own papers or the real NEET paper.",
+   "Each page prints the deck name and the section number, so the colour is never the only cue."
+  ]
+ },
+ "sections": [
+  {
+   "section": {
+    "code": "S1",
+    "title": "Obstetrics in the ICU",
+    "short": "Obstetrics",
+    "foundation": "Pregnancy changes the baseline before anything goes wrong: more blood volume and cardiac output, lower resistance, a lower CO2, less lung reserve and more clotting factors. Most obstetric ICU questions are one of four things: a high blood pressure that has become an organ disease (pre-eclampsia), bleeding (PPH and DIC), a sudden collapse (amniotic fluid embolism, PE, arrest), or an ordinary ICU problem whose drugs or numbers change because she is pregnant.",
+    "why_here": "Obstetrics was the biggest single block of the real NEET 2025 paper: 12 questions, plus 2 in 2024. DocT has about 150 obstetric questions across its modules and papers. On the papers you sat you lost 5 and guessed 8 of 19 obstetric answers.",
+    "inside": [
+     "Pre-eclampsia: define, risk, prevent",
+     "Magnesium sulphate",
+     "Severe hypertension and when to deliver",
+     "HELLP, AFLP, TTP and aHUS",
+     "Postpartum haemorrhage",
+     "Amniotic fluid embolism",
+     "Pregnancy physiology, drugs and arrest",
+     "PE and the heart in pregnancy",
+     "The odd ones the exam asks"
+    ],
+    "facts_line": "14 real NEET items · about 150 library questions · you lost 5 and guessed 8 of 19"
+   },
+   "blocks": [
+    {
+     "title": "Pre-eclampsia",
+     "cards": [
+      {
+       "id": "S1-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Pre-eclampsia: define it, rank the risks, prevent it",
+       "count": 5,
+       "anchor": "Pre-eclampsia is a placental disease that shows itself as high blood pressure after 20 weeks with damage to an organ, so the definition, the risks and the prevention all come back to the placenta.",
+       "q": "What is pre-eclampsia, who gets it, and how is it prevented?\na The definition\nb The severe features\nc The strongest risk factor, and the one that is not a risk\nd Why it happens\ne Aspirin: dose, start and stop",
+       "a": "a Blood pressure of **140/90 or more on two readings at least 4 hours apart after 20 weeks**, plus **proteinuria of 300 mg or more in 24 hours** (or protein:creatinine ratio 0.3 or more). Without proteinuria, new organ damage also qualifies.\nb Severe features are any of these:\n- blood pressure **160/110 or more**\n- platelets **below 100,000**\n- transaminases twice normal, or right upper quadrant pain\n- creatinine above **1.1 mg/dL** or doubled\n- **pulmonary oedema**\n- new headache or visual symptoms\nc The strongest single risk is **previous pre-eclampsia** (about 8 times). Other high risks are chronic hypertension, **pre-existing diabetes**, kidney disease, lupus or antiphospholipid syndrome and twins. **Nulliparity** is a risk; **multiparity is not**.\nd The trophoblast fails to remodel the spiral arteries, so the placenta is starved of blood. It releases **sFlt-1 and soluble endoglin** and less PlGF, which injure the endothelium everywhere.\ne **Low-dose aspirin 75–150 mg at night**, started at **12–16 weeks (before 16; ACOG allows up to 28)** in high-risk women. FIGO and the ASPRE trial (150 mg) stop at **36 weeks**; ACOG and NICE continue until birth.",
+       "why": "The organ damage comes from injured endothelium all over the body, which is why the kidney, liver, platelets, brain and lungs can all be the organ that defines it.",
+       "trap": {
+        "text": "Prevention in a high-risk woman is aspirin 150 mg a day, started early (before 16 weeks). Vitamins C and E, metformin and omega-3 do not prevent pre-eclampsia.",
+        "from": "DocT GT8 Q112 · HT guessed it right"
+       },
+       "plus": false
+      },
+      {
+       "id": "S1-02",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Magnesium sulphate: dose, levels, toxicity, antidote",
+       "count": 5,
+       "anchor": "Magnesium stops and prevents eclamptic fits, leaves only through the kidney, and kills by stopping breathing, so every dose is checked against reflexes, breathing and urine.",
+       "q": "How is magnesium given in pre-eclampsia, and how do you catch toxicity?\na The loading and maintenance doses (two regimens)\nb The therapeutic level and the toxicity ladder\nc The three checks before each dose\nd Toxicity: what you do\ne A fit while on magnesium",
+       "a": "a **Pritchard**: **4 g IV** over 5–15 minutes plus **10 g IM** (5 g in each buttock), then **5 g IM every 4 hours**. **Zuspan**: **4 g IV** over 5–10 minutes, then **1 g per hour** by infusion (Sibai's version: 6 g, then 2 g per hour). Either continues for **24 hours** after delivery or the last fit.\nb The target level is **4–7 mEq/L** (about 5–8 mg/dL). The signs appear in order as the level rises:\n- loss of the **patellar reflex** at about **10 mEq/L**\n- **respiratory depression** at about **12–15**\n- **cardiac arrest** above about **25**\nc Before each dose: the **knee jerk is present**, the **respiratory rate is at least 16**, and **urine output is at least 30 mL per hour** (100 mL in 4 hours).\nd **Stop the magnesium** and give **calcium gluconate 10%, 10 mL (1 g) IV over 10 minutes**. Support breathing; dialysis removes magnesium if the kidneys have failed.\ne Give a further **2 g IV** bolus (4 g if heavier). Magnesium is not an antihypertensive, so the blood pressure is still treated separately.",
+       "why": "Magnesium is cleared only by the kidneys, so oliguria turns a safe dose into a toxic one, and it blocks calcium at the neuromuscular junction, which is why calcium reverses it.",
+       "trap": {
+        "text": "On magnesium with lost reflexes and slow breathing, you do not raise the rate or give fluid first. You stop the infusion and give 1 g of calcium gluconate.",
+        "from": "DocT GT9 Q28 · HT guessed it right"
+       },
+       "plus": false
+      },
+      {
+       "id": "S1-03",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Severe hypertension in pregnancy, and when to deliver",
+       "count": 5,
+       "anchor": "Bring a pressure of 160/110 down within the hour with a fast drug that is safe for the baby, then let the gestation and the mother's state decide the delivery.",
+       "q": "How do you treat severe hypertension in pregnancy, and when do you deliver?\na The threshold, speed and target\nb The three first-line drugs\nc Which drug when labetalol is wrong\nd Drugs to avoid\ne Timing of delivery",
+       "a": "a Treat **160/110 or more within 30–60 minutes**. Aim for about **140–150 / 90–100**, not lower, to protect placental flow.\nb The first-line drugs are:\n- **IV labetalol** 20 mg, then 40 and 80 mg every 10 minutes, to 300 mg in total\n- **IV hydralazine** 5–10 mg\n- **oral immediate-release nifedipine** 10–20 mg\n**Methyldopa** is for chronic control; it is too slow for an emergency.\nc In **asthma, bradycardia or heart failure** labetalol is avoided, so **hydralazine** (or nifedipine) is used.\nd **ACE inhibitors and ARBs** are contraindicated (fetal kidney damage). Nitroprusside is a last resort because of cyanide. Atenolol restricts fetal growth.\ne **Eclampsia** means delivery once she is stable, at **any gestation**. Pre-eclampsia with severe features is delivered at **34 weeks or more**; before 34 weeks a stable mother may wait with steroids. Without severe features, delivery is at **37 weeks**.",
+       "why": "Delivering the placenta is the only cure, so drugs only buy time; the gestation decides how much time is worth buying.",
+       "trap": {
+        "text": "A pregnant woman with severe hypertension and a slow heart rate should not get a beta-blocker. The keyed drug is hydralazine.",
+        "from": "DocT GT8 Q91 · HT guessed it right"
+       },
+       "plus": false
+      },
+      {
+       "id": "S1-04",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "HELLP, AFLP, TTP and aHUS in pregnancy",
+       "count": 5,
+       "anchor": "All four can drop the platelets and break red cells; the clotting tests, the sugar and the timing split them, and only some are cured by delivery.",
+       "q": "Tell apart the four causes of low platelets and haemolysis in late pregnancy.\na The timing and the clue of each\nb Clotting and glucose\nc The treatment\nd Which ones delivery cures\ne The complication on the exam image",
+       "a": {
+        "cols": [
+         "",
+         "Timing and clue",
+         "Clotting and glucose",
+         "Treatment"
+        ],
+        "same": "HELLP, TTP and aHUS show microangiopathic haemolysis with schistocytes and low platelets; in AFLP liver failure and clotting failure dominate. **Delivery cures HELLP and AFLP, not TTP or aHUS.** HELLP with hypotension and a falling haemoglobin on CT is a **subcapsular liver haematoma**.",
+        "rows": [
+         [
+          "HELLP",
+          "Third trimester or within 48 hours of birth; haemolysis, high liver enzymes, **platelets below 100,000**",
+          "Normal until DIC sets in; glucose normal",
+          "**Deliver**, magnesium, blood pressure control"
+         ],
+         [
+          "Acute fatty liver",
+          "About **35 weeks**; vomiting, jaundice, **encephalopathy**, kidney injury",
+          "**Low glucose**, long PT, **low fibrinogen**",
+          "**Deliver now**, give glucose, correct clotting"
+         ],
+         [
+          "TTP",
+          "Any trimester; fever, neurological signs; **ADAMTS13 below 10%**",
+          "PT and fibrinogen **normal**",
+          "**Plasma exchange plus steroids**; no platelets"
+         ],
+         [
+          "aHUS",
+          "Usually **after delivery**; **kidney failure** dominates",
+          "Clotting normal",
+          "**Eculizumab** (complement blocker)"
+         ]
+        ]
+       },
+       "why": "HELLP and AFLP come from the placenta, so delivery removes the cause; TTP and aHUS come from the mother's own enzyme or complement, so delivery changes nothing.",
+       "trap": {
+        "text": "Catastrophic antiphospholipid syndrome in pregnancy that keeps clotting despite anticoagulation, steroids and plasma exchange is not treated by ending the pregnancy. The keyed next step is eculizumab (rituximab is the other option).",
+        "from": "DocT GT8 Q116 · you and HT both picked termination of pregnancy"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Bleeding and collapse",
+     "cards": [
+      {
+       "id": "S1-05",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Postpartum haemorrhage: causes, drugs in order, what each must avoid",
+       "count": 6,
+       "anchor": "Most PPH is a uterus that will not contract, so you give the contracting drugs in order, check what each one is forbidden in, and add tranexamic acid early.",
+       "q": "How do you manage postpartum haemorrhage?\na The definition\nb The four causes and the commonest\nc The uterotonics in order, with doses\nd The contraindication of each\ne Tranexamic acid\nf When the drugs fail",
+       "a": "a Blood loss of **500 mL or more after vaginal birth** or **1,000 mL after caesarean** (ACOG now uses 1,000 mL for both). Primary PPH is within 24 hours; secondary is up to 12 weeks.\nb The four Ts: **tone** (about 70%), trauma, tissue and thrombin. Atony follows **twins, a long oxytocin-driven labour, magnesium** and infection.\nc The drugs, in order:\n- **oxytocin 10 units IM**, or by infusion\n- **methylergometrine 0.2 mg IM**, repeated every 2–4 hours\n- **carboprost (15-methyl PGF2-alpha) 250 mcg IM**, every 15–90 minutes, **maximum 8 doses (2 mg)**\n- **misoprostol 800–1,000 mcg**\nd **Methylergometrine** is avoided in **hypertension, pre-eclampsia and heart disease**. **Carboprost** is avoided in **asthma** (bronchospasm). In an asthmatic, the keyed drug is methylergometrine.\ne **Tranexamic acid 1 g IV within 3 hours of birth** (WOMAN trial), with a second 1 g after 30 minutes if bleeding continues.\nf Bimanual compression, **balloon tamponade**, B-Lynch suture, uterine or **internal iliac artery ligation** or embolisation, then hysterectomy. An obstetric **shock index above 1** predicts the need for blood.",
+       "why": "After delivery the open spiral arteries are closed only by the uterine muscle squeezing them, so loss of tone is both the commonest cause and the first target.",
+       "trap": {
+        "text": "In an asthmatic with atonic PPH, the drug to give is methylergometrine. Carboprost (a PGF2-alpha) is the one that causes bronchospasm.",
+        "from": "DocT GT7 Q126 · you and HT both picked a prostaglandin"
+       },
+       "plus": false
+      },
+      {
+       "id": "S1-06",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Amniotic fluid embolism",
+       "count": 5,
+       "anchor": "Fetal material in the mother's blood sets off a sudden immune storm: the lung vessels clamp, the right heart fails, then the left, and the blood stops clotting.",
+       "q": "How do you recognise and treat amniotic fluid embolism?\na When it happens\nb The picture\nc The mechanism\nd How it is diagnosed\ne The treatment",
+       "a": "a During **labour, caesarean or within 30 minutes of the placenta** delivering.\nb A sudden collapse with three features:\n- **hypoxia**\n- **hypotension** or arrest\n- **coagulopathy (DIC)**, often with heavy bleeding\nSeizures and fetal distress are common.\nc It is an **anaphylactoid, complement-driven reaction**. Pulmonary vasospasm gives **acute right heart failure first**, then left heart failure; consumptive DIC follows.\nd It is a **clinical diagnosis of exclusion**. Fetal squames in pulmonary artery blood are **not diagnostic**. The research criteria need sudden collapse, **overt DIC**, onset in labour or within 30 minutes of the placenta, and **no fever**.\ne Support:\n- CPR with **left uterine displacement**, and delivery if no return of circulation\n- support the right heart: **inhaled nitric oxide** or prostacyclin, dobutamine or milrinone, noradrenaline\n- give **fibrinogen early (cryoprecipitate)** with plasma, platelets and red cells\n- **VA-ECMO** for refractory collapse",
+       "why": "The early killer is right heart failure from pulmonary vasoconstriction, so fluids alone make it worse while pulmonary vasodilators and inotropes help.",
+       "trap": {
+        "text": "Collapse with profuse bleeding at 35 weeks: the keyed treatment is fibrinogen replacement with cryoprecipitate, because fibrinogen falls first and furthest in this DIC.",
+        "from": "Real NEET 2025 recall (DocT Recall25)"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "The pregnant patient in the ICU",
+     "cards": [
+      {
+       "id": "S1-07",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Pregnancy physiology, pressors and the arrest",
+       "count": 5,
+       "anchor": "Pregnancy raises flow and clotting and lowers reserve, so the normal numbers shift, the airway is harder, and in arrest the uterus must be moved off the vena cava.",
+       "q": "What changes in the pregnant ICU patient?\na The normal values that shift\nb The airway\nc The vasopressor (two answers the exam keys)\nd Cardiac arrest: what changes\ne The diabetic emergency that hides",
+       "a": "a The baseline shifts:\n- cardiac output up **40–50%**, systemic resistance down\n- plasma volume rises more than red cells (dilutional anaemia)\n- **PaCO2 about 30 mmHg**, bicarbonate **18–21** (compensated respiratory alkalosis)\n- functional residual capacity down about **20%**, so she desaturates fast\n- **fibrinogen rises**; a fall is abnormal\n- **TSH falls** in early pregnancy because hCG stimulates the thyroid\nb The mucosa is swollen and friable, so use a **smaller tube (6.0–7.0)** and expect a difficult airway and aspiration.\nc In **septic shock** the first pressor is **noradrenaline**. For **hypotension after spinal anaesthesia** it is **phenylephrine**; a DocT recall item keyed phenylephrine as the pressor of choice in pregnancy.\nd A **second rescuer keeps continuous manual left uterine displacement**. IV access goes above the diaphragm. If there is no return of circulation by **4 minutes**, start the **perimortem caesarean**, aiming to deliver by **5 minutes** (uterus at or above the umbilicus).\ne **Euglycaemic DKA**: ketoacidosis with only mild hyperglycaemia, because pregnancy lowers the glucose threshold and the alkalosis leaves less buffer.",
+       "why": "The gravid uterus compresses the vena cava when she lies flat, so chest compressions move little blood until it is pushed aside or emptied.",
+       "trap": {
+        "text": "A pregnant diabetic with vomiting, fast breathing and ketones but only mild hyperglycaemia has euglycaemic DKA, not starvation ketosis.",
+        "from": "DocT 1 Dec paper (Mock 3) Q101 · you guessed hyperosmolar syndrome"
+       },
+       "plus": false
+      },
+      {
+       "id": "S1-08",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "PE and the heart in pregnancy",
+       "count": 5,
+       "anchor": "Heparin does not cross the placenta and warfarin does, so heparin carries pregnancy, and the treatment ladder for PE is otherwise the same as outside it.",
+       "q": "How do you manage PE and heart failure in pregnancy?\na Suspected PE: the first step\nb The anticoagulant and how long\nc PE with shock\nd Peripartum cardiomyopathy\ne Pulmonary oedema before term",
+       "a": "a Start **therapeutic heparin immediately** while imaging is arranged. Leg symptoms go to compression ultrasound first; otherwise CTPA or V/Q scan.\nb **LMWH by weight** for the rest of pregnancy and **at least 6 weeks after delivery** (3 months in total at minimum). Stop it **24 hours before neuraxial block**. **Warfarin** (embryopathy at 6–12 weeks) and **DOACs** are avoided.\nc High-risk PE with hypotension in pregnancy gets **systemic thrombolysis**; catheter or surgical embolectomy and ECMO are the alternatives.\nd **Peripartum cardiomyopathy**: **LVEF below 45%** in the **last month of pregnancy or the first 5 months after**, with no other cause. Treat heart failure; before delivery use **hydralazine with nitrate instead of ACE inhibitors**. **Bromocriptine** blocks prolactin, whose fragment harms the heart; anticoagulate with it.\ne Hypertensive pink frothy oedema **before the last month** is **pre-eclampsia** (a severe feature), not peripartum cardiomyopathy.",
+       "why": "Pregnancy is itself a clotting state, with more fibrinogen and factors and venous stasis from the uterus, so VTE is a leading direct cause of maternal death.",
+       "trap": {
+        "text": "A pregnant woman with unstable PE gets thrombolysis. Choosing LMWH or UFH alone for a hypotensive PE is the wrong answer.",
+        "from": "Real NEET 2024 · M7-Q1"
+       },
+       "plus": false
+      },
+      {
+       "id": "S1-09",
+       "type": "ifthen",
+       "verb": "RECALL ALL",
+       "title": "The odd obstetric questions the exam asks",
+       "count": 7,
+       "anchor": "Each of these is one clue that gives away one diagnosis, so learn the clue and the first action together.",
+       "q": "Give the diagnosis or action for each clue.\na Hyperemesis, hypotensive, no intake for days\nb Coma or failure to lactate after PPH with hypotension\nc A negative hCG with a huge molar pregnancy\nd The pregnant trauma patient\ne Fever days after delivery with a tender uterus\nf Chest drain at 34 weeks\ng Episodic severe hypertension with sweating in pregnancy",
+       "a": {
+        "rows": [
+         [
+          "a If she has hyperemesis, is hypotensive and has not eaten",
+          "Then give **0.9% saline with potassium** and **thiamine before any dextrose**, to prevent Wernicke encephalopathy."
+         ],
+         [
+          "b If coma, ophthalmoplegia or failure to lactate follows PPH with hypotension",
+          "Then think **pituitary apoplexy or Sheehan syndrome**. Give **hydrocortisone** first."
+         ],
+         [
+          "c If the hCG is negative or low despite a large molar pregnancy or choriocarcinoma",
+          "Then it is the **hook effect**: antigen excess saturates the sandwich assay. **Dilute the sample** and repeat."
+         ],
+         [
+          "d If she is pregnant and injured",
+          "Then the ATLS order is unchanged. Displace the uterus from **20 weeks**, give **anti-D** if Rh-negative (Kleihauer test), and monitor the fetus for at least 4 hours."
+         ],
+         [
+          "e If fever and a tender uterus appear days after delivery",
+          "Then it is **endometritis**; **fever is the key criterion**. Treat with **clindamycin plus gentamicin**."
+         ],
+         [
+          "f If a drain is needed late in pregnancy",
+          "Then insert it **one or two spaces higher (3rd–4th space)**, because the diaphragm is pushed up."
+         ],
+         [
+          "g If episodic severe hypertension comes with sweating, palpitations and headache",
+          "Then suspect **phaeochromocytoma**, which mimics pre-eclampsia. Give **alpha-blockade before any beta-blocker**."
+         ]
+        ]
+       },
+       "why": "Pregnancy enlarges the pituitary, raises the diaphragm and floods the blood with hCG, so ordinary tests and landmarks behave differently.",
+       "trap": {
+        "text": "Coma with ophthalmoplegia after PPH and hypotension, with a sellar mass on imaging, is pituitary apoplexy, not an aneurysmal bleed.",
+        "from": "DocT 1 Dec paper (Mock 3) Q51 · you guessed aneurysmal haemorrhage"
+       },
+       "plus": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "S2",
+    "title": "Bleeding, clotting and transfusion",
+    "short": "Haematology",
+    "foundation": "A clot needs three things: platelets to plug, factors to make thrombin, and fibrinogen to turn into the mesh; then fibrinolysis breaks it down. Each bleeding question asks which part has failed, and each test points at one part: platelet count and MA for platelets, PT and the R time for factors, fibrinogen and the alpha angle for fibrinogen, LY30 for fibrinolysis. The treatment replaces only what is missing.",
+    "why_here": "Haematology is where you lost the most on the papers you sat: 11 wrong and 15 guessed of 35 answers, and HT 14 wrong and 14 guessed of 42. Real NEET 2025 asked 8 questions here (DIC vs HIT, heparin timing, VTE duration, rifampicin with warfarin, platelet increments, TRALI vs TACO, cryoprecipitate). DocT has about 200 library questions on it. Anticoagulant reversal is in tox T13-01 and is not repeated here.",
+    "inside": [
+     "DIC: score, cause, treatment",
+     "Heparin-induced thrombocytopenia",
+     "TTP and the other microangiopathies",
+     "Blood products: contents and numbers",
+     "Transfusion reactions",
+     "Reading TEG and ROTEM",
+     "Haemophilia, vWD and the acquired forms",
+     "VTE: prevent, treat, how long"
+    ],
+    "facts_line": "9 real NEET items · about 200 library questions · you lost 11 and guessed 15 of 35"
+   },
+   "blocks": [
+    {
+     "title": "Consumption and microangiopathy",
+     "cards": [
+      {
+       "id": "S2-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "DIC: score it, explain it, treat it",
+       "count": 5,
+       "anchor": "In DIC clotting runs everywhere at once, so platelets and fibrinogen are used up while D-dimer piles up; the score adds those four numbers and the treatment fixes the cause.",
+       "q": "How do you diagnose and manage DIC?\na The ISTH overt DIC score and its cut-off\nb The common causes\nc What drives clotting in sepsis\nd Treatment: what and when\ne DIC or HIT",
+       "a": "a The ISTH score adds four items; **5 or more is overt DIC**:\n- platelets: above 100 scores 0, **50–100 scores 1**, **below 50 scores 2**\n- D-dimer: no rise 0, moderate **2**, strong **3**\n- PT prolonged: under 3 s 0, **3–6 s 1**, over 6 s **2**\n- fibrinogen: above 1 g/L 0, **below 1 g/L 1**\nPlatelets 42, a strong D-dimer and PT up 5 s already score **6**.\nb Sepsis, major trauma, obstetric disasters (abruption, amniotic fluid embolism), **acute promyelocytic leukaemia**, snake bite and ECMO. A recall item keyed **ATRA** as the drug 'most associated' with DIC; in fact ATRA corrects the DIC of APL.\nc **Neutrophil extracellular traps (NETs)**: activated neutrophils throw out DNA nets that trap platelets and damage endothelium (immunothrombosis).\nd **Treat the cause.** Give blood products only for bleeding or a procedure:\n- **platelets** if bleeding with a count **below 50,000** (below 10,000–20,000 if not bleeding)\n- **plasma 15–30 mL/kg** if bleeding with long PT or aPTT\n- **cryoprecipitate or fibrinogen** if fibrinogen is **below 1.5 g/L**\nHeparin is for the clotting-dominant form; tranexamic acid is generally avoided.\ne **DIC bleeds**, with long PT and aPTT, low fibrinogen and high D-dimer. **HIT clots**, with normal PT and fibrinogen.",
+       "why": "The same thrombin that makes the clots also uses up the platelets and fibrinogen, so a patient can bleed and clot at the same time.",
+       "trap": {
+        "text": "The neutrophil product that drives endothelial injury and coagulopathy in sepsis is neutrophil extracellular traps, not myeloperoxidase granules.",
+        "from": "DocT GT8 Q130 · you picked myeloperoxidase granules (asked again on the 1 Dec paper)"
+       },
+       "plus": false
+      },
+      {
+       "id": "S2-02",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Heparin-induced thrombocytopenia",
+       "count": 5,
+       "anchor": "HIT is an antibody against heparin bound to platelet factor 4 that activates platelets, so it causes clots, not bleeding, and every heparin must stop.",
+       "q": "How do you recognise and treat HIT?\na Timing and the platelet fall\nb The 4Ts score and the tests\nc The replacement anticoagulant, by situation\nd What not to do\ne Switching to warfarin from argatroban",
+       "a": "a Platelets fall by **more than 50%** to a nadir of about **20,000–100,000**, **5–10 days** after heparin starts (within a day if heparin was given in the last 100 days). The danger is **thrombosis**, venous more than arterial.\nb **4Ts**: thrombocytopenia, timing, thrombosis, other causes, each 0–2. A score of **3 or less** makes HIT unlikely, so no test is needed. Otherwise send the **PF4–heparin ELISA** (sensitive); the **serotonin release assay** confirms.\nc Stop **all heparin**, including flushes and LMWH, and start a non-heparin anticoagulant even without a clot:\n- **argatroban** is cleared by the liver, so it is the choice in **kidney failure or dialysis**\n- **bivalirudin** has a short half-life, so it is used on **ECMO, PCI and cardiac surgery**\n- **fondaparinux** is cleared by the kidney, so it is avoided in kidney failure\nd **No platelet transfusion** unless bleeding. **No warfarin** until platelets are above **150,000** (venous limb gangrene), then overlap for **5 days**.\ne **Argatroban raises the INR** by itself. Overlap with warfarin, and stop argatroban only when the **INR is above 4** on both drugs, then recheck.",
+       "why": "The antibody activates platelets, so the low count comes from platelets being used up in clots, which is why it causes thrombosis instead of bleeding.",
+       "trap": {
+        "text": "HIT with kidney failure on dialysis: the keyed anticoagulant is argatroban, because it is cleared by the liver. Fondaparinux is cleared by the kidney and builds up.",
+        "from": "DocT GT7 Q70 · you guessed fondaparinux, HT picked bivalirudin"
+       },
+       "plus": false
+      },
+      {
+       "id": "S2-03",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "TTP and the other microangiopathies",
+       "count": 4,
+       "anchor": "Broken red cells with low platelets means a microangiopathy; the enzyme, the kidney and the clotting tests tell you which, and each has its own rescue.",
+       "q": "Tell apart TTP, STEC-HUS, atypical HUS and DIC.\na The cause\nb The clue\nc The clotting tests\nd The treatment",
+       "a": {
+        "cols": [
+         "",
+         "Cause and clue",
+         "Clotting tests",
+         "Treatment"
+        ],
+        "same": "TTP, STEC-HUS and aHUS all show schistocytes, low platelets and a high LDH with **normal clotting tests**; only DIC prolongs the PT and lowers the fibrinogen.",
+        "rows": [
+         [
+          "TTP",
+          "Antibody against **ADAMTS13 (below 10%)**; fever, confusion, mild kidney injury. **PLASMIC score 6 or more** is high risk",
+          "Normal",
+          "**Plasma exchange urgently plus steroids**; caplacizumab, rituximab. **No platelet transfusion** unless bleeding"
+         ],
+         [
+          "STEC-HUS",
+          "Shiga toxin from **E. coli O157:H7** after bloody diarrhoea, often a child; **kidney failure**",
+          "Normal",
+          "Supportive; **no antibiotics or antimotility drugs**"
+         ],
+         [
+          "Atypical HUS",
+          "**Complement** out of control; kidney failure dominates, often postpartum",
+          "Normal",
+          "**Eculizumab**"
+         ],
+         [
+          "DIC",
+          "Sepsis, trauma, obstetric causes; consumption of factors",
+          "**Long PT and aPTT, low fibrinogen**",
+          "Treat the cause; replace if bleeding"
+         ]
+        ]
+       },
+       "why": "Without ADAMTS13 the huge von Willebrand multimers are not cut, so platelets stick in small vessels; plasma exchange removes the antibody and replaces the enzyme.",
+       "trap": {
+        "text": "TTP in pregnancy is treated with plasma exchange plus steroids. Steroids alone, platelets or delivering the baby are wrong; delivery does not cure TTP.",
+        "from": "DocT GT8 Q115 · HT guessed steroids without plasma exchange"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Blood and its reactions",
+     "cards": [
+      {
+       "id": "S2-04",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Blood products: what is in them and what they do",
+       "count": 5,
+       "anchor": "Each product replaces one part of the clot or the oxygen supply, so know what it contains, how much it raises the number, and when it is needed.",
+       "q": "What does each blood product give, and when?\na Red cells: rise per unit and threshold\nb Platelets: RDP vs SDP, and the thresholds\nc Plasma and cryoprecipitate\nd Emergency blood before the group is known\ne Irradiated blood: why",
+       "a": "a One unit raises haemoglobin by about **1 g/dL**. Transfuse at **7 g/dL** in most ICU patients (TRICC), and in upper GI bleeding; use **8 g/dL** with heart disease or after cardiac surgery.\nb One **random-donor unit (RDP)** raises platelets by **5,000–10,000/µL**; one **single-donor apheresis unit (SDP)** by **30,000–60,000**. Give below **10,000** without bleeding, below **50,000** for bleeding or major surgery, and below **100,000** for neurosurgery. The exam keys **20,000** for a central line and **50,000** for lumbar puncture; AABB/ICTMG 2025 says **10,000** for a compressible central line and **20,000** for lumbar puncture.\nc **Plasma 10–15 mL/kg** contains all the factors; the universal plasma donor is **group AB**. **Cryoprecipitate** contains **fibrinogen, factor VIII, von Willebrand factor, factor XIII and fibronectin**. It needs **no crossmatch** (ABO-compatible is preferred).\nd **Group O**: **O negative** for girls and women of child-bearing age, **O positive** is acceptable for men.\ne Irradiation stops **donor T cells** dividing, which prevents **transfusion-associated graft-versus-host disease**. It is needed for blood from **relatives** (shared HLA), for the profoundly immunosuppressed and for HLA-matched platelets. **Leucodepletion does not prevent it.**",
+       "why": "Donor lymphocytes that share an HLA type with the recipient are not recognised as foreign, so they survive and attack the host.",
+       "trap": {
+        "text": "TA-GVHD after blood from a sibling is caused by donor T cells proliferating in the recipient, not by recipient antibodies. It is nearly always fatal and is prevented by irradiation.",
+        "from": "DocT GT8 Q50 · you picked recipient antibody activation"
+       },
+       "plus": false
+      },
+      {
+       "id": "S2-05",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "Transfusion reactions side by side",
+       "count": 4,
+       "anchor": "Lungs that fill during a transfusion are either leaky (TRALI) or overloaded (TACO); the blood pressure, the neck veins and the BNP tell you which.",
+       "q": "Tell apart TRALI, TACO, acute haemolysis and anaphylaxis.\na When it starts and the clue\nb Blood pressure and neck veins\nc The cause\nd The treatment",
+       "a": {
+        "cols": [
+         "",
+         "Onset and clue",
+         "BP, JVP, BNP",
+         "Cause and treatment"
+        ],
+        "same": "Stop the transfusion in all four, keep the line open and report it. **TRALI type I** has no ARDS risk factor; **type II** has an ARDS risk factor but stable breathing in the 12 hours before.",
+        "rows": [
+         [
+          "TRALI",
+          "Within **6 hours**; hypoxia, **fever**, bilateral infiltrates",
+          "**Low BP**, normal JVP, BNP normal",
+          "Donor **anti-HLA or anti-neutrophil antibodies** (plasma, platelets, multiparous donors). Supportive; **no diuretic**"
+         ],
+         [
+          "TACO",
+          "Within **12 hours**; hypoxia after large or fast volume",
+          "**High BP**, raised JVP, **high BNP**",
+          "Volume overload. **Diuretic**, slow the rate"
+         ],
+         [
+          "Acute haemolysis",
+          "**Minutes**; fever, flank pain, red urine, DIC",
+          "Low BP",
+          "**ABO mismatch**, usually a clerical error. Fluids, keep urine flowing, check the direct antiglobulin test"
+         ],
+         [
+          "Anaphylaxis",
+          "**Minutes**; wheeze, angioedema, no fever",
+          "Low BP",
+          "**IgA deficiency with anti-IgA**. Adrenaline; future products washed or IgA-deficient"
+         ]
+        ]
+       },
+       "why": "TRALI is a capillary leak from antibodies attacking the recipient's neutrophils in the lung, so the heart is normal and diuretics only lower the pressure further.",
+       "trap": {
+        "text": "Acute lung injury 3 hours after plasma in a trauma patient with no ARDS risk factors is TRALI type I. Type II needs an ARDS risk factor to be present.",
+        "from": "DocT GT9 Q44 · HT guessed it right"
+       },
+       "plus": false
+      },
+      {
+       "id": "S2-06",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Reading TEG and ROTEM",
+       "count": 5,
+       "anchor": "The trace reads the clot in the order it forms: how long until it starts, how fast it builds, how strong it gets and how quickly it breaks down, and each step has one product.",
+       "q": "What does each part of the trace mean, and what do you give?\na A long R time (ROTEM CT)\nb A low alpha angle, or low FIBTEM\nc A low MA (ROTEM MCF)\nd A high LY30\ne Why use it at all",
+       "a": "a The **R time** (ROTEM clotting time) measures the **clotting factors**. A long R time needs **plasma or prothrombin complex concentrate**.\nb The **alpha angle** and K time measure how fast the clot builds, which depends on **fibrinogen**. A low angle, or a low FIBTEM A5 or A10, needs **cryoprecipitate or fibrinogen concentrate**.\nc The **MA** (maximum amplitude; ROTEM MCF) is clot strength, about **80% from platelets**. A low MA with a normal FIBTEM needs **platelets**.\nd **LY30 above 3%** (ROTEM lysis above 15%) means **hyperfibrinolysis**, so give **tranexamic acid**.\ne It is fast (10–20 minutes) and shows fibrinolysis and platelet function, which routine tests miss. **Low clot strength** is the finding most linked to death in trauma coagulopathy. Standard tests are warmed to 37 °C, so they hide the coagulopathy of a cold patient.",
+       "why": "Thrombin is made in a burst on the activated platelet surface (the propagation phase of the cell-based model), which is why a clot can fail even when factor levels look adequate.",
+       "trap": {
+        "text": "A long R time with a normal angle, MA and lysis is a factor problem: give plasma or PCC. Tranexamic acid treats only a high LY30.",
+        "from": "DocT GT7 Q65 · HT picked tranexamic acid"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Inherited and long-term problems",
+     "cards": [
+      {
+       "id": "S2-07",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Haemophilia, vWD and their acquired forms",
+       "count": 5,
+       "anchor": "A factor that is missing is replaced; a factor blocked by an antibody is bypassed; and in von Willebrand disease the type decides whether desmopressin helps or harms.",
+       "q": "How do you treat bleeding in these disorders?\na Haemophilia with head injury\nb von Willebrand disease by type\nc Acquired haemophilia A\nd Acquired von Willebrand disease\ne Vitamin K deficiency or liver failure",
+       "a": "a Give **factor concentrate first**, to about 100%, **before** the CT or the factor assay returns. Plasma is not enough. With inhibitors use a bypassing agent (rFVIIa or FEIBA).\nb The response to **desmopressin (DDAVP 0.3 µg/kg)** depends on the type:\n- **type 1** (and many 2A): desmopressin works\n- **type 2B**: desmopressin is **relatively contraindicated** because it worsens the thrombocytopenia\n- **type 3**: no response, so give **vWF/FVIII concentrate**\nc **Acquired haemophilia A**: an older or postpartum patient with **no past bleeding**, large bruises and muscle haematomas, an **isolated long aPTT that a mixing study does not correct**. Treat with a **bypassing agent** (rFVIIa, aPCC) or porcine FVIII, plus **steroids with cyclophosphamide or rituximab**.\nd **Acquired vWD** happens with very high platelets (**essential thrombocythaemia**), aortic stenosis, LVAD and ECMO. In thrombocythaemia, **lower the platelets** (platelet apheresis, cytoreduction); desmopressin does not fix it.\ne **Factor V** is not vitamin K-dependent: it is **normal in vitamin K deficiency** and **low in liver failure**. Factor VIII is high in liver disease and low in DIC.",
+       "why": "Very high platelet counts and high shear both strip the largest vWF multimers, so the bleeding is cured by removing the platelets or the shear, not by giving more vWF.",
+       "trap": {
+        "text": "An older woman with no bleeding history, new large haematomas and an isolated long aPTT has acquired haemophilia A, not lupus anticoagulant. Lupus anticoagulant causes clots, not bleeding.",
+        "from": "DocT GT7 Q88 · you and HT both guessed lupus anticoagulant"
+       },
+       "plus": false
+      },
+      {
+       "id": "S2-08",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "VTE: prevent it, treat it, and for how long",
+       "count": 5,
+       "anchor": "Choose the heparin by kidney function and bleeding risk, treat for as long as the cause lasts, and watch for the drugs and states that make heparin or warfarin fail.",
+       "q": "How do you prevent and treat VTE in the ICU?\na Prophylaxis: which heparin and when\nb Treatment duration by cause\nc Rifampicin and warfarin\nd Heparin resistance\ne Inherited or acquired thrombophilia",
+       "a": "a **LMWH** is preferred for most ICU patients at high clot and low bleeding risk. **UFH** is used in **severe kidney failure** and after surgery when it may need reversing: it can start **earliest**, has a short half-life, is reversed by protamine and is not cleared by the kidney. Use mechanical compression if bleeding. In trauma, **enoxaparin 30 mg twice daily** once bleeding is controlled. Hip or knee replacement, hip fracture surgery and major trauma carry the **highest** risk.\nb **Provoked by a passing cause** (surgery, fracture): **3 months**. **Unprovoked**: at least 3 months, then consider long-term. **Cancer**: at least **6 months**, and while the cancer is active.\nc **Rifampicin induces CYP2C9 and 3A4**, so warfarin drops below range and the clot recurs. Switch to LMWH or monitor the INR closely.\nd **Antithrombin deficiency** (nephrotic syndrome, ECMO, sepsis) stops heparin working. Measure antithrombin; give **antithrombin concentrate or plasma**, or switch to **argatroban or bivalirudin**.\ne Inherited: **factor V Leiden** (commonest), prothrombin mutation, protein C, protein S and antithrombin deficiency. Acquired: **antiphospholipid syndrome**, **PNH** (an acquired PIGA mutation), cancer, nephrotic syndrome. A real NEET question keyed **PNH** as the answer.",
+       "why": "Heparin works only by speeding up antithrombin, so when antithrombin is lost or consumed, more heparin does nothing.",
+       "trap": {
+        "text": "A TB patient on rifampicin who dies of PE a week after starting warfarin had a drug interaction: rifampicin induced warfarin's metabolism and the INR never reached range.",
+        "from": "Real NEET 2025 · M6-Q4"
+       },
+       "plus": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "S3",
+    "title": "Trauma and polytrauma",
+    "short": "Trauma",
+    "foundation": "Trauma kills in a known order: blocked airway, failed breathing, then bleeding. So the primary survey treats in that order, and every bleeding patient is pushed towards the lethal triad of cold, acid and coagulopathy. Damage control means stopping that spiral: accept a lower blood pressure, give blood in the ratio it was lost, warm and give calcium, add tranexamic acid early, and stop the bleeding with the quickest procedure, not the definitive one.",
+    "why_here": "Real NEET asked 6 trauma questions in 2024 (Battle sign, massive transfusion, fibrinogen, REBOA, FAST, airway first) and 3 in 2025 (lethal triad, shock index, citrate). DocT has about 180 trauma questions. You lost 7 and guessed 11 of 43 trauma answers; HT lost 11 and guessed 13 of 42.",
+    "inside": [
+     "Primary survey and the trauma airway",
+     "Haemorrhagic shock: class and shock index",
+     "Lethal triad, damage control and TXA",
+     "Massive transfusion",
+     "FAST, REBOA and the bleeding pelvis",
+     "Chest, airway and great vessel injury",
+     "Spinal cord injury",
+     "Limbs, solid organs and the spleen"
+    ],
+    "facts_line": "9 real NEET items · about 180 library questions · you lost 7 and guessed 11 of 43"
+   },
+   "blocks": [
+    {
+     "title": "First hour",
+     "cards": [
+      {
+       "id": "S3-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "The primary survey and the trauma airway",
+       "count": 5,
+       "anchor": "Treat what kills first: stop catastrophic bleeding, then airway with the neck held, then breathing, circulation, disability and exposure, fixing each before moving on.",
+       "q": "How do you run the first minutes of a trauma?\na The order of the primary survey\nb The airway with cervical spine control\nc Who needs neck imaging\nd Intraosseous access in an awake patient\ne Signs of a base of skull fracture",
+       "a": "a **Catastrophic haemorrhage, Airway with cervical spine control, Breathing, Circulation, Disability, Exposure.** A patient with a low GCS, breathing distress and shock gets the **airway secured first**.\nb Suction and clear, then **jaw thrust** (no head tilt), then an adjunct, then a definitive airway. **GCS 8 or less** needs intubation: **rapid sequence induction with manual in-line stabilisation**, the front of the collar opened.\nc **Canadian C-spine rule**: any high-risk factor means imaging. These are **age 65 or more**, **paraesthesia in the limbs**, or a **dangerous mechanism**: ejection, a fall from 1 metre or 5 stairs, an axial load, a high-speed or rollover crash. **NEXUS** clears the neck only if there is no midline tenderness, intoxication, altered alertness, focal deficit or distracting injury.\nd Infusion into the bone marrow hurts. Give **40 mg of preservative-free lidocaine (2%) slowly through the needle** before flushing.\ne **Battle sign** (mastoid bruising), **raccoon eyes**, **CSF from the nose or ear**, and blood behind the eardrum. No nasal tubes.",
+       "why": "The order follows how fast each problem kills: an obstructed airway in minutes, failed breathing a little later, bleeding over the first hour.",
+       "trap": {
+        "text": "An awake patient with severe pain on intraosseous infusion needs 40 mg of preservative-free lidocaine injected through the needle. Removing the needle or repositioning it is wrong.",
+        "from": "DocT GT8 Q2 · you guessed stop and remove it; HT picked reposition"
+       },
+       "plus": false
+      },
+      {
+       "id": "S3-02",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "Haemorrhagic shock: the four classes",
+       "count": 4,
+       "anchor": "The body defends the blood pressure until about a third of the blood is gone, so the pulse, pulse pressure and mind change first and the systolic pressure falls only in class III.",
+       "q": "Place a bleeding patient in an ATLS class.\na Blood lost\nb Heart rate and blood pressure\nc Breathing, urine and mind\nd What blood they need",
+       "a": {
+        "cols": [
+         "",
+         "Class I",
+         "Class II",
+         "Class III",
+         "Class IV"
+        ],
+        "same": "**Shock index = heart rate ÷ systolic pressure**; normal is **0.5–0.7**. Above **0.9–1.0** is shock; one recall item keyed **1.33 as severe**. A beta-blocker hides the tachycardia, so look at the narrow pulse pressure and cold skin.",
+        "rows": [
+         [
+          "a Blood lost",
+          "Below 15%",
+          "15–30%",
+          "31–40%",
+          "Above 40%"
+         ],
+         [
+          "b Pulse, systolic",
+          "Normal, normal",
+          "Raised, normal",
+          "**Raised, falls**",
+          "Very high, very low"
+         ],
+         [
+          "Pulse pressure",
+          "Normal",
+          "Narrow",
+          "Narrow",
+          "Narrow"
+         ],
+         [
+          "c Breathing",
+          "Normal",
+          "Normal",
+          "Raised",
+          "Very raised"
+         ],
+         [
+          "Urine",
+          "Normal",
+          "Normal",
+          "Falls",
+          "Almost none"
+         ],
+         [
+          "Mind",
+          "Slightly anxious",
+          "Anxious",
+          "**Anxious, confused**",
+          "Lethargic"
+         ],
+         [
+          "d Blood",
+          "Monitor",
+          "Possible",
+          "**Yes**",
+          "**Massive transfusion**"
+         ]
+        ]
+       },
+       "why": "Vasoconstriction keeps the systolic pressure up while the pulse pressure narrows and the brain gets less flow, so confusion with a fast pulse means class III even before the pressure falls.",
+       "trap": {
+        "text": "An anxious, confused patient with a pulse of 130 after a crash is class III, not class II. Class II patients are anxious but not confused and keep their systolic pressure.",
+        "from": "Real NEET 2025 recall (DocT Recall25)"
+       },
+       "plus": false
+      },
+      {
+       "id": "S3-03",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Lethal triad, damage control and tranexamic acid",
+       "count": 5,
+       "anchor": "Cold, acid and coagulopathy each make the others worse, so damage control resuscitation warms, buffers with blood, replaces calcium and accepts a lower pressure until the bleeding stops.",
+       "q": "What drives trauma coagulopathy and how do you stop it?\na The lethal triad and the fourth member\nb What injury does to the endothelium\nc Damage control resuscitation\nd Tranexamic acid: dose and window\ne Citrate from transfusion",
+       "a": "a **Hypothermia, acidosis and coagulopathy.** The **lethal diamond** adds **hypocalcaemia** (ionised calcium below 1.1 mmol/L). The first factor to reach a critical level is **fibrinogen**.\nb Shock sheds the **endothelial glycocalyx**. That causes capillary leak and auto-anticoagulation, and activated protein C drives **hyperfibrinolysis**.\nc Damage control resuscitation means:\n- **permissive hypotension**, systolic **80–90** until bleeding is controlled, but **not in head injury** (keep systolic 100–110)\n- early **balanced blood**, little crystalloid\n- warming, calcium, tranexamic acid\n- damage control surgery\nd **1 g over 10 minutes within 3 hours of injury, then 1 g over 8 hours** (CRASH-2). Given **after 3 hours it raises bleeding deaths**. CRASH-3 showed benefit in mild to moderate head injury.\ne Citrate binds calcium, giving **hypocalcaemia** during transfusion; treat with calcium. Later the liver turns citrate into **bicarbonate**, giving a **metabolic alkalosis**.",
+       "why": "Coagulation enzymes slow by about 10% per degree of cooling, and at 33 °C platelets stop sticking well; the laboratory warms the sample to 37 °C, so routine tests miss it.",
+       "trap": {
+        "text": "Metabolic alkalosis after massive transfusion comes from the liver converting citrate into bicarbonate, not from distal hydrogen retention.",
+        "from": "DocT 1 Dec paper (Mock 3) Q132 · you picked distal hydrogen retention"
+       },
+       "plus": false
+      },
+      {
+       "id": "S3-04",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Massive transfusion",
+       "count": 5,
+       "anchor": "Predict who will need it before the counts fall, then give blood in the ratio whole blood was lost and keep fibrinogen, calcium and temperature up while you do.",
+       "q": "How do you run a massive transfusion?\na The definitions\nb Predicting the need\nc The ratio and the trial\nd The targets while it runs\ne When to stop",
+       "a": "a The classic definition is **10 or more units of red cells in 24 hours**. Others are **4 or more units in 1 hour**, or replacing half the blood volume in 3 hours.\nb The **ABC score** gives 1 point each for a **penetrating injury**, **systolic 90 or less**, **heart rate 120 or more** and a **positive FAST**. **2 or more activates the protocol.**\nc **Plasma, platelets and red cells 1:1:1** (PROPPR): no difference in 24-hour or 30-day mortality versus 1:1:2, but **fewer deaths from bleeding at 24 hours**.\nd The targets are:\n- fibrinogen **above 1.5–2 g/L** (cryoprecipitate or fibrinogen concentrate)\n- ionised calcium **above 1.1 mmol/L**\n- platelets **above 50,000** (100,000 in head injury)\n- temperature above 35 °C, pH above 7.2\ne When bleeding is controlled; follow **lactate clearance** and repeat it during ongoing resuscitation.",
+       "why": "Blood is lost as whole blood, so replacing it with red cells and crystalloid alone dilutes the factors and platelets and deepens the coagulopathy.",
+       "trap": {
+        "text": "The tool that predicts the need for massive transfusion is the ABC score. TEG and ROTEM guide products once bleeding is under way; they do not predict who needs the protocol.",
+        "from": "DocT GT9 Q43 · HT guessed TEG (asked in 6 papers)"
+       },
+       "plus": false
+      },
+      {
+       "id": "S3-05",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "FAST, REBOA and the bleeding pelvis",
+       "count": 5,
+       "anchor": "FAST tells you whether the blood is in the belly; if it is not, look at the pelvis, chest and long bones, and stop pelvic bleeding with a binder, packing or a balloon.",
+       "q": "Where is the blood, and how do you stop it?\na The FAST windows, and what eFAST adds\nb What a positive or negative FAST means\nc REBOA: the three zones\nd The pelvic binder\ne An unstable pelvic fracture despite the binder",
+       "a": "a Four windows: **right upper quadrant** (hepatorenal, Morison pouch), **left upper quadrant** (splenorenal), **pelvis** and **subxiphoid pericardium**. eFAST adds both **pleural spaces** for pneumothorax. The **brain is never part of FAST**. FAST misses the retroperitoneum and hollow viscus injury.\nb **Unstable with a positive FAST** goes to **laparotomy**. **Stable** goes to **CT**. Unstable with a negative FAST: look for bleeding in the **pelvis, chest and long bones**.\nc **REBOA** goes in through the **common femoral artery**:\n- **zone 1**, the descending thoracic aorta to the coeliac trunk, for **abdominal bleeding**\n- **zone 2**, coeliac to the renal arteries, is the **no-occlusion zone**\n- **zone 3**, below the renal arteries, for **pelvic bleeding**\nd Centre the binder over the **greater trochanters**, not the iliac crests.\ne **Preperitoneal pelvic packing** (venous bleeding) or **angioembolisation** (arterial bleeding). Laparotomy is only for a positive FAST.",
+       "why": "Most pelvic bleeding is venous from the sacral plexus, which a binder or packing can compress; only the arterial part needs embolisation.",
+       "trap": {
+        "text": "A pelvic binder is placed at the level of the greater trochanters. On the iliac crests it does not close the pelvic ring.",
+        "from": "DocT 1 Dec paper (Mock 3) Q43 · HT guessed it right"
+       },
+       "plus": false
+      },
+      {
+       "id": "S3-06",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Chest, airway and great vessel injury",
+       "count": 5,
+       "anchor": "Most chest trauma needs only a drain and pain relief; the exam asks the few that need a needle, a scope or the theatre, and the blood pressure targets for the aorta.",
+       "q": "How do you manage each chest injury?\na Tension pneumothorax\nb Flail chest\nc Penetrating injury with shock and raised JVP\nd An air leak that will not stop\ne Blunt aortic injury, and stab wounds near the sternum",
+       "a": "a A **clinical diagnosis**: hypotension, absent breath sounds, rising airway pressure. Decompress with a needle at the **4th–5th space, just anterior to the midaxillary line** in adults (2nd space midclavicular in children), then insert a chest drain.\nb **Two or more adjacent ribs (ATLS; some texts say three), each broken in two or more places.** The harm comes from the **underlying contusion and pain**, so **analgesia (epidural or regional block)** is the main treatment; ventilate only for respiratory failure.\nc **Beck triad** (hypotension, raised JVP, muffled heart sounds) after penetrating injury means **tamponade**: emergency **thoracotomy or sternotomy** is definitive; pericardiocentesis buys time.\nd A large continuous air leak with a lung that will not re-expand means **tracheobronchial injury**: **bronchoscopy**.\ne **Blunt aortic injury**: control the heart rate first with **esmolol**, then keep the **systolic below 100** (heart rate below 80). A **stab wound over the upper sternum** with great vessel injury is opened by **median sternotomy**.",
+       "why": "In aortic injury the force on the torn wall depends on the rate of rise of pressure, so a beta-blocker goes first and a vasodilator alone, which causes reflex tachycardia, is wrong.",
+       "trap": {
+        "text": "Stable grade I blunt aortic injury: esmolol to a systolic below 100. Nicardipine to 120 is the wrong drug and the wrong target.",
+        "from": "DocT Mock 2 Q132 · you picked nicardipine with a target below 120"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Later problems",
+     "cards": [
+      {
+       "id": "S3-07",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Spinal cord injury",
+       "count": 5,
+       "anchor": "A high cord injury cuts the sympathetic outflow and the breathing muscles below it, so the patient is hypotensive with a slow pulse and breathes with the diaphragm alone.",
+       "q": "How do you manage an acute spinal cord injury?\na Neurogenic shock and its pressure target\nb Spinal shock\nc Breathing after a cervical injury\nd The cord syndromes\ne Steroids, suxamethonium and children",
+       "a": "a An injury **above T6** loses sympathetic tone: **hypotension with bradycardia and warm skin**. Give fluid, then a pressor with heart-rate support (**noradrenaline**), atropine for bradycardia. Keep the **MAP at 85–90 mmHg for 7 days**: the exam keys this (AANS/CNS 2013); current guidance (AO Spine 2024) suggests **75–80 up to 90–95 mmHg for 3–7 days**.\nb **Spinal shock** is loss of all reflexes below the lesion, flaccid and areflexic, for days to weeks. The **bulbocavernosus reflex** returns first.\nc The phrenic nerve is **C3–5**, so an injury above C3 stops breathing. Below that the diaphragm works but the intercostals are lost, giving paradoxical breathing. Intubate if the vital capacity falls below about **15 mL/kg** or keeps falling.\nd The syndromes:\n- **central cord**: older person, neck hyperextension; arms weaker than legs\n- **anterior cord**: motor, pain and temperature lost; position sense kept\n- **Brown-Séquard**: same-side motor and position loss, **opposite-side pain and temperature** loss\ne **High-dose methylprednisolone is not recommended.** **Suxamethonium** is avoided from about **72 hours** (hyperkalaemia). **SCIWORA** (cord injury without X-ray change) is a childhood injury; do an MRI.",
+       "why": "With the intercostals paralysed, the parasternal intercostals and accessory muscles cannot stiffen the chest wall, so the diaphragm sucks the chest in and tidal volume falls even with the phrenic nerve intact.",
+       "trap": {
+        "text": "After an isolated spinal cord injury with neurogenic shock, the MAP target is 85–90 mmHg, not 70–75.",
+        "from": "DocT 1 Dec paper (Mock 3) Q5 · you and HT both guessed (you picked 70–75)"
+       },
+       "plus": false
+      },
+      {
+       "id": "S3-08",
+       "type": "ifthen",
+       "verb": "RECALL ALL",
+       "title": "Limbs, solid organs and the spleen",
+       "count": 5,
+       "anchor": "After the first day, trauma kills through swelling, leaking ducts and lost immunity, so each late problem has one sign that gives it away.",
+       "q": "Give the diagnosis or action for each.\na A tense leg after a tibial fracture\nb A crushed limb with dark urine\nc Jaundice, fever and pain after a managed liver injury\nd Suspected pancreatic duct injury in a stable patient\ne Overwhelming sepsis years after splenectomy",
+       "a": {
+        "rows": [
+         [
+          "a If a leg is tense and painful after a fracture or crush",
+          "Then measure the compartment. **Delta pressure (diastolic minus compartment) below 30 mmHg** means **fasciotomy**. Pain on passive stretch comes first; lost pulses come last."
+         ],
+         [
+          "b If a crushed limb gives dark urine and a CK in the tens of thousands",
+          "Then it is **rhabdomyolysis**. Give fluid early, aiming for **urine output of 200–300 mL per hour**, and treat the potassium."
+         ],
+         [
+          "c If bilirubin, fever and abdominal pain rise after non-operative liver injury",
+          "Then think **biloma** (bile leak). Pain, jaundice and GI bleeding together is **haemobilia**."
+         ],
+         [
+          "d If the pancreatic duct may be injured in a stable patient",
+          "Then **ERCP** both diagnoses and treats it (stent)."
+         ],
+         [
+          "e If fulminant sepsis with Howell-Jolly bodies follows splenectomy",
+          "Then it is overwhelming post-splenectomy infection from **lost filtering of blood**, mostly **pneumococcus**. Vaccinate against pneumococcus, Hib and meningococcus **at least 14 days after** surgery."
+         ]
+        ]
+       },
+       "why": "The spleen filters encapsulated bacteria out of the blood and makes the antibodies against them, so without it the bacteria multiply unchecked.",
+       "trap": {
+        "text": "Fulminant sepsis after splenectomy with Howell-Jolly bodies is explained by impaired filtration of blood by the spleen, not by reduced complement synthesis or neutrophil chemotaxis.",
+        "from": "DocT 1 Dec paper (Mock 3) Q69 · you and HT both got it wrong"
+       },
+       "plus": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "S4",
+    "title": "Cancer in the ICU",
+    "short": "Cancer emergencies",
+    "foundation": "Oncological emergencies come from three sources: the tumour breaking down (tumour lysis), the tumour or its cells blocking or thickening something (hyperviscosity, leukostasis, SVC obstruction, cord compression), and the tumour's hormones or treatment (hypercalcaemia, differentiation syndrome, chemotherapy and immunotherapy toxicity). Stem cell transplant and CAR-T complications are in the transplant deck (X1-03, X1-04) and are not repeated here.",
+    "why_here": "This is where you guessed most: on the papers you sat you got only 12 of 32 cancer answers right without a guess (5 wrong, 15 guessed), and HT lost or guessed 20 of 28. Real NEET 2025 asked tumour lysis twice, chemotherapy cardiotoxicity, morphine vs tramadol and respiratory failure in cancer. DocT has about 65 questions.",
+    "inside": [
+     "Tumour lysis syndrome",
+     "Hypercalcaemia of malignancy",
+     "Hyperviscosity and leukostasis",
+     "SVC syndrome and cord compression",
+     "APL and differentiation syndrome",
+     "Chemotherapy and immunotherapy toxicity"
+    ],
+    "facts_line": "4 real NEET items · about 65 library questions · you lost 5 and guessed 15 of 32"
+   },
+   "blocks": [
+    {
+     "title": "Metabolic emergencies",
+     "cards": [
+      {
+       "id": "S4-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Tumour lysis syndrome",
+       "count": 5,
+       "anchor": "Dying tumour cells spill potassium, phosphate and nucleic acids; phosphate drags calcium down and uric acid crystallises in the kidney.",
+       "q": "How do you diagnose, prevent and treat tumour lysis?\na The Cairo-Bishop laboratory criteria\nb Who is at high risk\nc Prevention: fluids, allopurinol, rasburicase\nd Low calcium: when to treat\ne A potassium of 8.8 with a normal ECG",
+       "a": "a **Two or more**, from 3 days before to 7 days after treatment:\n- uric acid **8 mg/dL or more**\n- potassium **6 or more**\n- phosphate **4.5 mg/dL or more**\n- calcium **7 mg/dL or less**\nClinical TLS adds **kidney injury, arrhythmia or seizure**.\nb Bulky, fast tumours: **Burkitt lymphoma**, ALL or AML with a high white count, and **CLL on venetoclax**.\nc Hydrate to a high urine output. **Allopurinol** blocks new uric acid but does not remove what is there. **Rasburicase** breaks existing uric acid down, so it is used for high risk or a rising uric acid; it is **contraindicated in G6PD deficiency** (haemolysis, methaemoglobinaemia). **Do not alkalinise the urine**: calcium phosphate then precipitates.\nd Treat only **symptoms** (tingling, tetany, seizures, long QT) with **IV calcium gluconate**. Giving calcium without symptoms deposits calcium phosphate in tissues.\ne **Pseudohyperkalaemia**: very high white cells or platelets break in the tube and release potassium. Repeat as a carefully handled plasma or whole-blood sample before treating.",
+       "why": "Phosphate binds calcium, so the low calcium is secondary; giving calcium while phosphate is high only makes more calcium phosphate crystals in the kidney.",
+       "trap": {
+        "text": "An asymptomatic leukaemia patient with potassium 8.8, a normal ECG and normal kidneys has pseudohyperkalaemia, not tumour lysis.",
+        "from": "DocT 1 Dec paper (Mock 3) Q42 · you guessed tumour lysis syndrome"
+       },
+       "plus": false
+      },
+      {
+       "id": "S4-02",
+       "type": "ladder",
+       "verb": "RECALL IN ORDER",
+       "title": "Hypercalcaemia of malignancy",
+       "count": 5,
+       "anchor": "Most cancer hypercalcaemia is from PTHrP or bone metastases, so fill the tank first, then block bone resorption with a fast drug and a lasting one.",
+       "q": "Treat severe hypercalcaemia of malignancy, step by step.\na The cause in most patients\nb The first step\nc The fast drug and its limit\nd The lasting drug, and the one for kidney failure\ne The long-term risk",
+       "a": {
+        "steps": [
+         "a Most is from **PTHrP** (squamous cancers); bone metastases (breast, **myeloma**) and **calcitriol** made by lymphoma cause the rest.",
+         "b **IV 0.9% saline**, about 200–300 mL per hour, for a urine output of 100–150 mL per hour. A loop diuretic only after the volume is restored, if overloaded.",
+         "c **Calcitonin 4 IU/kg** IM or SC every 12 hours works in hours, but **stops working within 48 hours (tachyphylaxis)**.",
+         "d **Zoledronic acid 4 mg IV** over 15 minutes, acting in 2–4 days; the Endocrine Society 2023 guideline suggests **denosumab over a bisphosphonate** in general. In **severe kidney failure** use **denosumab**, which is not cleared by the kidney (watch for low calcium). Steroids for lymphoma; dialysis for refractory cases with kidney failure.",
+         "e Both bisphosphonates and denosumab carry a risk of **osteonecrosis of the jaw**."
+        ]
+       },
+       "why": "Calcitonin acts on osteoclast receptors that quickly down-regulate, so it bridges the 2–4 days until the bisphosphonate starts working.",
+       "trap": {
+        "text": "Refractory hypercalcaemia with severe kidney failure: the keyed drug is denosumab. Pamidronate and zoledronic acid are bisphosphonates that need kidney clearance.",
+        "from": "DocT 1 Dec paper (Mock 3) Q19 · you guessed pamidronate"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Thick blood and blocked veins",
+     "cards": [
+      {
+       "id": "S4-03",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "Hyperviscosity and leukostasis",
+       "count": 4,
+       "anchor": "Too much protein or too many white cells makes the blood too thick to pass small vessels; remove the excess quickly and avoid adding red cells.",
+       "q": "Tell apart hyperviscosity and leukostasis.\na The cause and threshold\nb The picture\nc The treatment\nd What to avoid",
+       "a": {
+        "cols": [
+         "",
+         "Hyperviscosity",
+         "Leukostasis"
+        ],
+        "same": "Both are emergencies of thick blood in small vessels; both are made worse by **red cell transfusion**, which raises viscosity further.",
+        "rows": [
+         [
+          "a Cause",
+          "Paraprotein: **IgM in Waldenström** most often, then IgA or IgG3 myeloma; serum viscosity above 4–5 cP",
+          "Blasts above **100,000** (usually AML)"
+         ],
+         [
+          "b Picture",
+          "**Mucosal bleeding**, blurred vision with sausage-shaped retinal veins, headache, confusion, heart failure",
+          "**Hypoxia** with infiltrates, confusion, retinal haemorrhage; falsely low PaO2 and high potassium in the tube"
+         ],
+         [
+          "c Treatment",
+          "**Plasmapheresis**, then treat the clone",
+          "**Cytoreduction**: hydroxyurea, induction chemotherapy; leukapheresis (**not in APL**)"
+         ],
+         [
+          "d Avoid",
+          "Transfusion before the viscosity falls; plasmapheresis citrate lowers calcium",
+          "Transfusion; diuretics"
+         ]
+        ]
+       },
+       "why": "Viscosity rises steeply once the protein or cell mass passes a threshold, so small vessels sludge suddenly and removing even part of the excess helps fast.",
+       "trap": {
+        "text": "Distal skin necrosis, blurred vision and dizziness in a paraprotein disorder come from luminal stasis because the blood is too thick, not from an IgE-mediated reaction.",
+        "from": "DocT Mock 2 Q28 · you picked direct IgE-mediated histamine release"
+       },
+       "plus": false
+      },
+      {
+       "id": "S4-04",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "SVC syndrome and spinal cord compression",
+       "count": 4,
+       "anchor": "Both are a tumour pressing on something that cannot move; the danger is the brain and airway in SVC obstruction and permanent paralysis in cord compression.",
+       "q": "Compare SVC syndrome and malignant cord compression.\na The usual causes\nb The first sign and the dangerous sign\nc The test\nd The treatment",
+       "a": {
+        "cols": [
+         "",
+         "SVC syndrome",
+         "Cord compression"
+        ],
+        "rows": [
+         [
+          "a Cause",
+          "**Lung cancer** (most), **lymphoma**, germ cell tumour; also catheter thrombosis",
+          "Spinal metastases: breast, lung, prostate, myeloma"
+         ],
+         [
+          "b Signs",
+          "Face and arm swelling, distended neck veins, breathlessness. **Danger: cerebral oedema** (headache, drowsiness) and laryngeal oedema with stridor",
+          "**Back pain first** (about 90%), then weakness, a sensory level, and bladder and bowel loss late"
+         ],
+         [
+          "c Test",
+          "CT with contrast; get **tissue first** if stable, because steroids or radiotherapy can spoil the diagnosis",
+          "**MRI of the whole spine** within 24 hours"
+         ],
+         [
+          "d Treatment",
+          "Head up; **endovascular stent** for severe symptoms; radiotherapy or chemotherapy; steroids for lymphoma",
+          "**Dexamethasone 10 mg IV**, then about 16 mg a day; **surgery plus radiotherapy** for a single level in a fit patient, radiotherapy otherwise"
+         ]
+        ]
+       },
+       "why": "In SVC obstruction the venous pressure rises in the head, so the brain and larynx swell; the swelling of the face and arm is visible but is not what kills.",
+       "trap": {
+        "text": "A lymphoma patient with SVC syndrome who becomes drowsy and stridulous: the most serious feature is cerebral oedema, not the face or arm swelling.",
+        "from": "DocT GT8 Q122 · you picked facial swelling (asked again on the 1 Dec paper)"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Treatment that harms",
+     "cards": [
+      {
+       "id": "S4-05",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "APL and differentiation syndrome",
+       "count": 4,
+       "anchor": "In APL the promyelocytes cause a bleeding DIC, so ATRA starts the moment it is suspected; the same drug can then flood the lungs with maturing cells.",
+       "q": "How do you manage acute promyelocytic leukaemia in the ICU?\na The first action when APL is suspected\nb Supporting the coagulopathy\nc Differentiation syndrome: picture and treatment\nd Arsenic trioxide and the ECG",
+       "a": "a Start **ATRA immediately on suspicion**, before the PML-RARA result. The coagulopathy kills early from **brain and lung haemorrhage**.\nb Keep **platelets above 30,000–50,000** and **fibrinogen above 1.5 g/L** (cryoprecipitate). Avoid leukapheresis, central line insertion and lumbar puncture if possible.\nc **Differentiation syndrome** usually starts in the first 2 weeks of ATRA or arsenic: **fever, weight gain, oedema, hypoxaemia with pulmonary infiltrates**, pleural or pericardial effusion, hypotension and kidney injury. Give **dexamethasone 10 mg IV twice a day**; pause ATRA if it is severe.\nd **Arsenic trioxide prolongs the QT.** Keep **potassium above 4** and **magnesium above 1.8 mg/dL**, and check the ECG.",
+       "why": "The promyelocyte granules release procoagulants and activate fibrinolysis together, so APL bleeds more than other DIC, and ATRA removes the cause by maturing the cells.",
+       "trap": {
+        "text": "New leukaemia with DIC and abnormal promyelocytes: start ATRA immediately. Waiting for PML-RARA testing or starting leukapheresis is wrong.",
+        "from": "DocT GT7 Q138 · HT picked leukapheresis"
+       },
+       "plus": false
+      },
+      {
+       "id": "S4-06",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Chemotherapy and immunotherapy toxicity",
+       "count": 5,
+       "anchor": "Each drug harms one organ in a typical way, so learn the drug–organ pair and its rescue.",
+       "q": "Name the toxicity and the action for each drug group.\na Anthracyclines vs trastuzumab\nb Bleomycin\nc Checkpoint inhibitors\nd Ifosfamide, cisplatin, methotrexate\ne Pain relief and breathing failure in cancer",
+       "a": "a **Type I cardiotoxicity**, from **anthracyclines** (doxorubicin): dose-dependent and **irreversible** myocyte death; dexrazoxane protects. **Type II**, from **trastuzumab**: not dose-related and **reversible**. High-dose cyclophosphamide causes haemorrhagic myocarditis; 5-fluorouracil causes coronary spasm.\nb **Delayed pulmonary fibrosis or pneumonitis**, months later. High oxygen worsens it, so keep the **FiO2 low (SpO2 88–92%)**.\nc They cause immune inflammation of any organ. **Hypophysitis** (ipilimumab) gives **secondary adrenal insufficiency** with low ACTH and cortisol: give **hydrocortisone**. Others are colitis, pneumonitis, hepatitis and myocarditis; treat with **steroids 1–2 mg/kg**.\nd **Ifosfamide** encephalopathy: **methylene blue**. **Cisplatin**: kidney injury and **low magnesium**. **Methotrexate**: **glucarpidase** and leucovorin.\ne The exam keys **tramadol** over morphine when immunity matters, because **morphine suppresses NK and T cells** in laboratory studies; current cancer pain guidance (WHO, ESMO) still uses morphine as the standard strong opioid. The commonest cause of respiratory failure in cancer patients in the ICU is **infection (pneumonia)**.",
+       "why": "Checkpoint inhibitors release the brakes on T cells everywhere, so any organ can become inflamed and steroids are the common treatment.",
+       "trap": {
+        "text": "Fatigue, hypotension and nausea on a checkpoint inhibitor are from drug-induced hypophysitis causing secondary adrenal insufficiency, not direct adrenal damage.",
+        "from": "DocT GT9 Q22 · HT guessed it wrong"
+       },
+       "plus": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "S5",
+    "title": "Burns, cold and electrical injury",
+    "short": "Burns and environment",
+    "foundation": "Heat, cold and current all injure by energy. A burn leaks fluid through damaged capillaries in proportion to its area, so the fluid formula is built on area and weight. Cold slows every enzyme and the heart's conduction, so the danger rises in steps as the core cools and rewarming must match the depth of cold. Electrical current heats tissue along its path, so the small skin wound hides deep muscle damage. Heat stroke is in tox T12, and arrest from cold, water or current is in cardio C1-06.",
+    "why_here": "Real NEET 2024 asked hypothermia three times (Osborn wave, rewarming route, core temperature site) and hydrofluoric acid, and 2025 asked silo-filler's gas. DocT has about 25 burns questions and about 50 on cold, drowning and electrical injury. You and HT both missed the brain area injured after drowning.",
+    "inside": [
+     "Burn size and fluids",
+     "Inhalation injury and chemical burns",
+     "Accidental hypothermia",
+     "Drowning and frostbite",
+     "Electrical and lightning injury"
+    ],
+    "facts_line": "7 real NEET items · about 75 library questions · cold and electrical injury rarely answered so far"
+   },
+   "blocks": [
+    {
+     "title": "Burns",
+     "cards": [
+      {
+       "id": "S5-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Burn size, fluids and the burn patient's drugs",
+       "count": 6,
+       "anchor": "Fluid need follows the area of partial and full thickness burn and the weight, and urine output tells you whether you gave enough.",
+       "q": "How do you size and resuscitate a major burn?\na The rule of nines, adult and child\nb Who needs formal fluid\nc The Parkland formula and its timing\nd The end points\ne Too much fluid\nf Drugs that change in burns",
+       "a": "a Adult: **head 9, each arm 9, front of trunk 18, back 18, each leg 18, perineum 1**. A child has a bigger head (**18**) and smaller legs (**14** each); the Lund–Browder chart is more exact. The patient's palm with fingers is about **1%**. Count **partial and full thickness only**, never simple redness.\nb The exam keys above **15% in adults** and **10% in children**; current ABA and ATLS guidance uses **20% or more** in adults.\nc **Parkland: 4 mL × kg × % burn of Ringer's lactate over 24 hours**, timed **from the burn**, not from arrival: **half in the first 8 hours**, half in the next 16. A 70 kg adult with 40% gets 11,200 mL, 5,600 mL by 8 hours. ATLS now starts adults at **2 mL** (3 in children, 4 in electrical burns).\nd Urine **0.5 mL/kg/h** in adults, **1 mL/kg/h** in children, **1–1.5 mL/kg/h** with myoglobinuria. A DocT key named **lactate below 2** as the sign of adequate resuscitation.\ne **Fluid creep** causes **abdominal compartment syndrome** (decompress) and swelling under circumferential eschar (**escharotomy**).\nf **No suxamethonium from about 24–48 hours** (hyperkalaemia); larger doses of non-depolarising blockers are needed. **Propranolol** blunts the hypermetabolism; **oxandrolone** preserves lean mass; feed early, through theatre by a post-pyloric tube.",
+       "why": "Burned capillaries leak plasma for about 24 hours, most in the first 8, which is why half the fluid goes in early and the clock starts at the burn.",
+       "trap": {
+        "text": "The exam keys formal burn fluid above 15% of body surface in adults and 10% in children (ABA and ATLS use 20% in adults); superficial redness is not counted in the area.",
+        "from": "DocT library question on fluid thresholds"
+       },
+       "plus": false
+      },
+      {
+       "id": "S5-02",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Inhalation injury and chemical burns",
+       "count": 4,
+       "anchor": "Smoke burns the upper airway with heat and poisons the cells with CO and cyanide; chemicals keep burning until they are washed off or, for fluoride, bound.",
+       "q": "How do you manage inhalation and chemical injury?\na Signs of airway burn, and when to intubate\nb CO, cyanide and silo-filler's gas\nc Hydrofluoric acid\nd Other chemical burns",
+       "a": "a Facial burns, **singed nasal hair**, **carbonaceous sputum**, hoarseness, stridor, a closed-space fire. **Intubate early** with a **large tube (7.5–8)**, before swelling closes the airway; **bronchoscopy** confirms the injury.\nb **Carbon monoxide** is in tox T7. It makes the skin cherry red and **masks central cyanosis**, and the **pulse oximeter reads falsely normal**. A smoke victim with a **very high lactate** has **cyanide** poisoning too: give **hydroxocobalamin**. **Silo-filler's disease** is **nitrogen dioxide** from fresh silage: it barely irritates the upper airway, so exposure is long, then pulmonary oedema follows hours later and **bronchiolitis obliterans** weeks later.\nc **Fluoride binds calcium and magnesium**, giving **low calcium**, low magnesium, **high potassium**, a long QT and VF. Treat with **calcium gluconate**: gel on the skin, injected under it, **intra-arterially** for hand burns, or IV. Monitor the ECG and calcium.\nd **Irrigate with large volumes of water**, for longer with **alkali**, which penetrate deeper (liquefactive necrosis). **Never neutralise.** Elemental sodium or potassium is the exception to water: brush it off and cover with oil.",
+       "why": "Hydrofluoric acid causes deep pain and systemic toxicity beyond what the skin shows, because the fluoride ion travels into tissue and binds calcium wherever it goes.",
+       "trap": {
+        "text": "Intra-arterial calcium gluconate is the treatment for hydrofluoric acid burns.",
+        "from": "Real NEET 2024 · M9-Q3"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Cold and current",
+     "cards": [
+      {
+       "id": "S5-03",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Accidental hypothermia: grade, ECG, rewarm, measure",
+       "count": 5,
+       "anchor": "Each step down in core temperature adds a danger: shivering stops, consciousness goes, then the heart fibrillates, so rewarming gets more invasive as the grade worsens.",
+       "q": "How do you grade and rewarm accidental hypothermia?\na The grades\nb The ECG\nc Rewarming by grade\nd Where to measure core temperature\ne Other traps",
+       "a": "a The grades by core temperature:\n- **mild 32–35 °C**: shivering\n- **moderate 28–32 °C**: shivering stops, consciousness falls\n- **severe below 28 °C**: unconscious, **VF risk**\n- profound below about 24 °C: arrest likely\nShivering begins at about **35.5 °C**.\nb The **Osborn (J) wave**, sinus bradycardia, **prolonged PR, QRS and QT**, atrial fibrillation, then VF. A **short QT** is the finding that does not fit.\nc Rewarming by grade:\n- mild: **passive external** (blankets)\n- moderate: **active external** (forced air), **warm IV fluid 38–42 °C**, warm humidified oxygen\n- severe or unstable: **active internal** (oesophageal warming, peritoneal or pleural lavage) or **ECMO**, which is first choice in arrest or when arrest is imminent (core below 30 °C, ventricular arrhythmia or systolic below 90 mmHg)\nd The best sites are the **pulmonary artery** and the **lower third of the oesophagus**; a tympanic thermistor in a non-intubated patient. Bladder and rectal temperatures lag. The **femoral artery is not a core site**.\ne **Hypotension during rewarming** is rewarming shock (vasodilation); give fluid. Hypothermia moves potassium into cells, with rebound hyperkalaemia on rewarming. **Myxoedema coma** is a cause: give **hydrocortisone** with the thyroid hormone.",
+       "why": "A cold myocardium is irritable and conducts slowly, so rough handling or a wire in the heart can trigger VF, and drugs work poorly until it is warm.",
+       "trap": {
+        "text": "Core temperature cannot be measured at the femoral artery. The pulmonary artery and the distal oesophagus are true core sites.",
+        "from": "Real NEET 2024 · M10-Q5"
+       },
+       "plus": false
+      },
+      {
+       "id": "S5-04",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Drowning and frostbite",
+       "count": 4,
+       "anchor": "Drowning is a hypoxic injury, so the brain areas most sensitive to hypoxia are hit and the time under water predicts the outcome; frostbite is rewarmed fast and amputated late.",
+       "q": "What does the exam ask on drowning and frostbite?\na The one validated predictor in drowning\nb Fresh vs salt water\nc The brain area injured\nd Frostbite: grades and treatment",
+       "a": "a **Duration of submersion** is the strongest and most consistent predictor of outcome (ILCOR). Ventilation and resuscitation are covered in resp R6-06 and cardio C1-06.\nb The difference **does not matter clinically**. Both wash out or dilute **surfactant** and cause shunt; fresh water was the classic surfactant-washout answer. **Brain temperature can exceed core temperature**, so fever worsens the hypoxic injury.\nc Hypoxic brain injury hits the most oxygen-hungry neurones: the **hippocampus**, basal ganglia and cortex (watershed areas).\nd Frostbite grades:\n- first: numbness and redness\n- second: **clear blisters**\n- third: **blood-filled blisters**, full-thickness skin loss\n- fourth: muscle and bone, necrosis\nRewarm fast in **water at 37–39 °C** once there is no risk of refreezing. Give **ibuprofen** and tetanus cover; **tPA** for deep injury within **24 hours** of thawing, or **iloprost** within **72 hours**. **Delay amputation** until the line of demarcation is clear.",
+       "why": "Refreezing after thawing destroys far more tissue than staying frozen, so thawing waits until the patient can be kept warm.",
+       "trap": {
+        "text": "After a drowning arrest in a child, MRI shows injury in the hippocampus, the region most sensitive to hypoxia, not the cerebellar vermis or corpus callosum.",
+        "from": "DocT GT8 Q20 · you picked cerebellar vermis, HT corpus callosum"
+       },
+       "plus": false
+      },
+      {
+       "id": "S5-05",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "Electrical and lightning injury",
+       "count": 4,
+       "anchor": "Amperage decides how much damage, the pathway decides which organs, and resistance decides where the heat builds up.",
+       "q": "Compare low-voltage, high-voltage and lightning injury.\na How each injures\nb The heart\nc Muscle and kidney\nd The odd signs",
+       "a": {
+        "cols": [
+         "",
+         "Low voltage (below 1,000 V)",
+         "High voltage",
+         "Lightning"
+        ],
+        "same": "**Make the scene safe first.** Damage is set by the **current (amperage)** and its **pathway**; bone has the highest resistance, nerves the lowest. The skin wound is the tip of the iceberg; tissue shows coagulative necrosis. At an arc-flash or electrical burn, **remove rings, watches and metal** at once: they hold heat and tighten as the limb swells.",
+        "rows": [
+         [
+          "a Mechanism",
+          "Household AC; **tetany** grips the source (cannot let go)",
+          "Deep muscle destruction along the path",
+          "Huge direct current for milliseconds; mostly flashes over the skin; **fern-like Lichtenberg marks**"
+         ],
+         [
+          "b Heart",
+          "**VF**",
+          "VF or asystole; monitor if the ECG is abnormal or there was loss of consciousness",
+          "**Asystole and respiratory arrest**; treat the apparently dead first (reverse triage)"
+         ],
+         [
+          "c Muscle, kidney",
+          "Usually minor",
+          "**Rhabdomyolysis** (myoglobin AKI), **compartment syndrome** needing fasciotomy, high potassium; urine 1–1.5 mL/kg/h",
+          "Less common"
+         ],
+         [
+          "d Odd signs",
+          "Mouth burns in children chewing cords",
+          "Late nerve injury and cataract",
+          "**Keraunoparalysis** (temporary limb paralysis from vasospasm), **fixed dilated pupils** that are not a sign of death, cataract, ruptured eardrum"
+         ]
+        ]
+       },
+       "why": "Current through a limb is concentrated in a small cross-section, so the heat is greatest in the forearm and leg muscles, which swell inside their fascia.",
+       "trap": {
+        "text": "A lightning victim with fixed dilated pupils is not brain dead from the pupils alone: transient autonomic disturbance causes them, so resuscitation continues.",
+        "from": "DocT library question on lightning injury"
+       },
+       "plus": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "S6",
+    "title": "Ethics, law and communication",
+    "short": "Ethics and law",
+    "foundation": "End-of-life decisions in the ICU rest on four principles and one distinction. The principles are autonomy, beneficence, non-maleficence and justice. The distinction is between letting a disease take its course (withholding or withdrawing treatment, which is lawful in India through a defined process) and actively causing death (active euthanasia, which is not). Good communication is what turns those principles into a decision the family can live with: shared decisions, structured family meetings and clear handovers.",
+    "why_here": "Real NEET 2025 asked the VALUE family-meeting tool and SBAR handover. DocT has about 40 ethics and end-of-life questions. On the papers you sat you lost 1, guessed 5 and left 1 blank of 7, including the doctrine of double effect.",
+    "inside": [
+     "Principles, double effect and futility",
+     "End-of-life law in India",
+     "Shared decisions, family meetings, palliative care",
+     "Handover, consent and safety tools"
+    ],
+    "facts_line": "2 real NEET items · about 40 library questions · you lost 1, guessed 5 and left 1 blank of 7"
+   },
+   "blocks": [
+    {
+     "title": "Ethics and law",
+     "cards": [
+      {
+       "id": "S6-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "The principles, double effect and futility",
+       "count": 5,
+       "anchor": "Most ICU ethics questions name one principle or doctrine from a scenario, so match the scenario's key word to the principle.",
+       "q": "Name the principle or doctrine behind each.\na The four principles\nb Advance directives and surrogates\nc Sedation that may shorten life\nd Futility\ne Withholding vs withdrawing, and euthanasia",
+       "a": "a **Autonomy** (the patient decides), **beneficence** (do good), **non-maleficence** (do no harm) and **justice** (fair use of resources, such as ICU beds; distributive justice).\nb Advance directives and surrogate decision-makers both rest on **autonomy**: they carry the patient's own wishes into a time when the patient cannot speak.\nc The **doctrine of double effect**. A drug given to relieve suffering is acceptable even if it may hasten death when:\n- the act itself is good or neutral\n- only the good effect is intended\n- the bad effect is not the means to the good effect\n- there is a proportionate reason\nd **Futility** means treatment that cannot achieve its goal: quantitative (a very small chance of success) or qualitative (it cannot restore a quality of life the patient would accept).\ne **Withholding and withdrawing** a treatment are ethically the **same**. **Passive euthanasia** (withholding or withdrawal) is lawful in India; **active euthanasia** (giving a drug to cause death) and physician-assisted suicide are **not**.",
+       "why": "Double effect separates what you intend from what you foresee, which is why titrated morphine for pain at the end of life is ethical even when it may shorten life.",
+       "trap": {
+        "text": "Giving sedatives for severe pain in comfort care despite a foreseeable chance of shortening life is justified by the doctrine of double effect, not by autonomy.",
+        "from": "DocT GT8 Q118 · you left it blank"
+       },
+       "plus": false
+      },
+      {
+       "id": "S6-02",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "End-of-life law in India",
+       "count": 5,
+       "anchor": "India allows withdrawing or withholding life support through two medical boards, with or without a written advance directive, and forbids active euthanasia.",
+       "q": "What does Indian law say about ending life support?\na Aruna Shanbaug, 2011\nb Common Cause, 2018\nc The 2023 simplification\nd Active euthanasia and attempted suicide\ne Donation when brain death is not met",
+       "a": "a The Supreme Court held for the first time that **passive euthanasia** is permissible for a patient in a persistent vegetative state, with permission from a **High Court**; it refused withdrawal for Aruna herself.\nb A five-judge Constitution Bench (9 March 2018) held that the **right to die with dignity** is part of the **right to life under Article 21**. It recognised **advance medical directives (living wills)** and laid down the process for withdrawing life support.\nc The process was made simpler:\n- the directive is signed before two witnesses and attested by a **notary or gazetted officer**, no longer countersigned by a Judicial Magistrate First Class\n- a **primary medical board** at the hospital (the treating doctor and at least two experts with **5 years'** experience, not 20) decides, preferably within **48 hours**\n- a **secondary board** (a doctor nominated by the **district Chief Medical Officer** and two experts not on the first board) confirms it, also within **48 hours**\n- the **magistrate's visit and approval are no longer needed**; the hospital informs the Judicial Magistrate First Class before withdrawal, and a refusal goes to the **High Court**\nd **Active euthanasia is illegal.** The **Mental Healthcare Act 2017 (section 115)** presumes that someone who attempts suicide is under severe stress, so they are not punished.\ne A patient who does not meet brain death can still donate after **controlled circulatory death** (Maastricht III), once support is withdrawn. Maastricht **I** is dead on arrival, **II** failed resuscitation, **IV** arrest after brain death.",
+       "why": "The courts treat withdrawal as allowing the illness to take its course, which respects dignity, whereas active euthanasia is an act that causes death.",
+       "trap": {
+        "text": "A catastrophic brain injury patient who does not meet brain death criteria can donate as a circulatory death donor, not as an expanded criteria donor.",
+        "from": "DocT GT8 Q60 · you guessed expanded criteria donor"
+       },
+       "plus": false
+      }
+     ]
+    },
+    {
+     "title": "Talking and handing over",
+     "cards": [
+      {
+       "id": "S6-03",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Shared decisions, family meetings and palliative care",
+       "count": 5,
+       "anchor": "When the patient cannot decide, the team and family decide together by the patient's values, and a structured meeting and early palliative care make that easier on the family.",
+       "q": "How do you run end-of-life communication in the ICU?\na Who decides when the family disagrees\nb The VALUE tool\nc Breaking bad news\nd What palliative care improves\ne Triggers for palliative care",
+       "a": "a **Shared decision-making**: doctors giv The main barrier to it in the ICU is clinicians' **deficient communication training**.\ne the prognosis and options, the family gives the patient's values, and the decision is reached together. Neither doctor-only nor family-only.\nb **VALUE** for family meetings (Lautrette, 2007):\n- **V**alue what the family says\n- **A**cknowledge their emotions\n- **L**isten\n- **U**nderstand the patient as a person\n- **E**licit questions\nWith a bereavement leaflet, it reduced anxiety, depression and PTSD symptoms in relatives.\nc **SPIKES**: Setting, Perception, Invitation, Knowledge, Emotions (with empathy), Strategy and summary.\nd It improves **family satisfaction**, reduces non-beneficial treatment, ICU length of stay and readmission. It does **not raise mortality**.\ne Advanced frailty or dementia with multiorgan failure, prolonged ventilation, and decisions about **tracheostomy and PEG**, which should prompt a palliative consultation.",
+       "why": "Families asked only to choose carry guilt for the outcome; letting them speak for the patient's values, while the team owns the medical judgment, lightens that burden.",
+       "trap": {
+        "text": "An incapacitated patient with no advance directive and a family who disagree: the keyed approach is shared decision-making, not a physician-only or family-only decision or an immediate ethics referral.",
+        "from": "DocT GT7 Q132 · you guessed it right"
+       },
+       "plus": false
+      },
+      {
+       "id": "S6-04",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Handover, consent and safety tools",
+       "count": 4,
+       "anchor": "Each tool fits one job: SBAR to hand over, SOAP to write notes, the WHO checklist for theatre, and informed consent to make the patient's decision valid.",
+       "q": "Name the tool or rule for each job.\na Handing over a patient\nb Writing a note, and closing the loop\nc The WHO surgical safety checklist\nd A valid consent",
+       "a": "a **SBAR**: **Situation, Background, Assessment, Recommendation**. **ISBAR** adds **Identify** yourself and the patient first.\nb **SOAP** (Subjective, Objective, Assessment, Plan) is for **documentation**, not handover. **Closed-loop communication**: the receiver repeats the instruction back and confirms when it is done.\nc Three pauses: **sign in** (before anaesthesia), **time out** (before the incision) and **sign out** (before the patient leaves theatre).\nd It needs **capacity, disclosure, understanding and voluntariness**. In an emergency with no one to consent, treatment needed to save life may go ahead. For an unconscious patient, the next of kin gives consent for planned procedures.",
+       "why": "Most handover errors are missing or misheard information, so a fixed order and a read-back catch them.",
+       "trap": {
+        "text": "SBAR stands for Situation, Background, Assessment and Recommendation. SOAP is a documentation format, not a handover tool.",
+        "from": "Real NEET 2025 · M10-Q11"
+       },
+       "plus": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "S7",
+    "title": "Scores and outcome prediction",
+    "short": "Scores",
+    "foundation": "ICU scores answer one of three questions: how likely is death for a group like this (APACHE, SAPS, MPM), how many organs are failing and how is that changing (SOFA), or who on the ward is deteriorating (qSOFA, NEWS). They predict for groups, not for one patient. Each is measured at a fixed time with fixed variables, and the exam asks the variables, the range and the version.",
+    "why_here": "Real NEET asked APACHE in both 2024 (the versions) and 2025, and the qSOFA items in 2024. DocT has about 45 scoring questions. You and HT both left the NUTRIC score blank on the 1 Dec paper; that score is taught on GI card G5-02 with the same worked example.",
+    "inside": [
+     "APACHE II, III and IV",
+     "SOFA, qSOFA, SAPS, MPM and NEWS",
+     "Using scores well, and where the others live"
+    ],
+    "facts_line": "4 real NEET items · about 45 library questions · NUTRIC left blank by both of you"
+   },
+   "blocks": [
+    {
+     "title": "Scores",
+     "cards": [
+      {
+       "id": "S7-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "APACHE II, III and IV",
+       "count": 5,
+       "anchor": "APACHE adds the worst physiology of the first 24 hours to age and chronic health; each new version added variables and finally the admitting diagnosis.",
+       "q": "What does each APACHE version contain?\na APACHE II: the three parts and the range\nb The 12 physiological variables\nc What APACHE II does not contain\nd APACHE III and IV\ne What a high score means",
+       "a": "a **APACHE II** (Knaus, 1985) is the **acute physiology score** (worst values in the **first 24 hours**) plus **age points** plus **chronic health points** (5 for a non-operative or emergency surgical patient, 2 after elective surgery). The range is **0–71**.\nb The 12 variables:\n- temperature, **mean arterial pressure**, heart rate, respiratory rate\n- oxygenation (**A–a gradient** if FiO2 is 0.5 or more, otherwise PaO2)\n- arterial pH, sodium, potassium, **creatinine** (points doubled in acute kidney injury)\n- haematocrit, white cell count\n- **GCS** (15 minus the GCS)\nc **Glucose, bilirubin, albumin, urine output, lactate and frailty** are **not** in APACHE II.\nd **APACHE III** (1991) ranges **0–299** and adds glucose, albumin, bilirubin, urea and urine output. **APACHE IV** (2006) adds the **admitting diagnosis** (over 100 groups) and ventilation, and is the most accurate for mortality.\ne A **higher score means higher mortality**. APACHE II of **8 or more** marks severe acute pancreatitis.",
+       "why": "Physiology in the first day reflects how sick the patient is before treatment has changed the numbers, so the score is fixed at 24 hours.",
+       "trap": {
+        "text": "Blood glucose is not one of the APACHE II variables (it entered in APACHE III), and neither is frailty.",
+        "from": "DocT library questions on APACHE II; real NEET asked APACHE in 2024 and 2025"
+       },
+       "plus": false
+      },
+      {
+       "id": "S7-02",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "SOFA, qSOFA, SAPS, MPM and NEWS",
+       "count": 4,
+       "anchor": "SOFA follows organ failure day by day; SAPS and MPM predict death at admission; qSOFA and NEWS find the deteriorating patient outside the ICU.",
+       "q": "For each score, say what it measures, when, and with what.\na SOFA\nb qSOFA\nc SAPS and MPM\nd NEWS",
+       "a": {
+        "cols": [
+         "",
+         "What it measures",
+         "Items and cut-off"
+        ],
+        "same": "APACHE, **SAPS and MPM** are the mortality-prediction scores; **SOFA** tracks organ dysfunction; qSOFA and NEWS are bedside early-warning tools. A SOFA that **stays high or rises over the first 48 hours** marks persistent organ failure, with mortality **above 50%**.",
+        "rows": [
+         [
+          "a SOFA",
+          "**Organ dysfunction**, repeated daily; a rise of **2 or more** with infection defines sepsis",
+          "Six organs scored 0–4 (total 0–24): **PaO2/FiO2, platelets, bilirubin, MAP or pressors, GCS, creatinine or urine output**"
+         ],
+         [
+          "b qSOFA",
+          "Risk of poor outcome in suspected infection outside the ICU",
+          "**Respiratory rate 22 or more, altered mentation, systolic 100 or less**; 2 or more is high risk. Lactate and procalcitonin are **not** items. **Not recommended alone for screening**"
+         ],
+         [
+          "c SAPS II, MPM0",
+          "**Mortality risk**",
+          "SAPS II: 17 variables in the first 24 hours, including admission type and AIDS, metastatic cancer and blood cancer; SAPS 3 within 1 hour. **MPM0 at admission**, before treatment changes the values"
+         ],
+         [
+          "d NEWS2",
+          "**Ward deterioration**; preferred over qSOFA for screening",
+          "Respiratory rate, SpO2, oxygen use, temperature, systolic, heart rate, consciousness; **5 or more** urgent review, **7 or more** emergency"
+         ]
+        ]
+       },
+       "why": "qSOFA was built to predict death, not to find sepsis early, so it misses many septic patients; NEWS, MEWS or SIRS are better screens.",
+       "trap": {
+        "text": "To screen an ED patient for sepsis, the 2021 guideline prefers NEWS or MEWS over qSOFA alone. qSOFA is specific but not sensitive.",
+        "from": "DocT GT9 Q103 · HT guessed it right"
+       },
+       "plus": false
+      },
+      {
+       "id": "S7-03",
+       "type": "ifthen",
+       "verb": "RECALL ALL",
+       "title": "Using scores well, and where the others live",
+       "count": 5,
+       "anchor": "A score predicts for a group of patients like this one, and is only as good as its discrimination and its calibration in your unit.",
+       "q": "What does each scoring idea mean, and where are the other scores taught?\na Discrimination\nb Calibration\nc Applying a score to one patient\nd Workload and other organ scores\ne The scores taught in other decks",
+       "a": {
+        "rows": [
+         [
+          "a If the question asks how well a score separates survivors from non-survivors",
+          "Then it is **discrimination**, measured by the **area under the ROC curve** (0.5 is chance, above 0.8 good)."
+         ],
+         [
+          "b If it asks whether predicted deaths match observed deaths",
+          "Then it is **calibration** (Hosmer–Lemeshow test); the observed-to-expected ratio is the **standardised mortality ratio**."
+         ],
+         [
+          "c If you are asked to apply a score to one patient",
+          "Then remember it predicts for **groups**; it must not alone decide to withhold treatment."
+         ],
+         [
+          "d If the score measures nursing workload or organ failure",
+          "Then **TISS** and NAS measure **workload**; **MODS** (Marshall) and **LODS** score organ dysfunction."
+         ],
+         [
+          "e If it is a disease score",
+          "Then **NUTRIC** is on G5-02, Child-Pugh and MELD on G2-01, **CURB-65** in the infection deck, **GCS** in the neuro deck, BISAP and Ranson on G4-02."
+         ]
+        ]
+       },
+       "why": "A score built in one population can rank patients well yet predict the wrong number of deaths in another, so discrimination and calibration are judged separately.",
+       "trap": {
+        "text": "CURB-65 uses confusion, urea above 7 mmol/L, respiratory rate 30 or more, systolic BP below 90 or diastolic 60 or less and age 65 or more. Heart rate is not one of its items.",
+        "from": "Real NEET 2025 · M4-Q22"
+       },
+       "plus": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "S8",
+    "title": "Anaphylaxis and the ultrasound extras",
+    "short": "Anaphylaxis and ultrasound",
+    "foundation": "Anaphylaxis is a mast cell release that dilates vessels, leaks plasma and narrows airways within minutes, so adrenaline into muscle comes first and everything else is support. The ultrasound card collects the points the other decks leave out: when transoesophageal echo is forbidden or needed, the signs of fluid in the pleura, and the rules for ultrasound during cardiac arrest. Lung ultrasound for pneumothorax and B-lines is in resp R6-04, and bedside echo in cardio C5-06.",
+    "why_here": "Real NEET 2024 asked the IM adrenaline site and the refractory IV dose, and 2025 asked the IM dose; anaphylaxis is not on any other card. Real NEET also asked the sinusoid sign, a TEE contraindication and B-line patterns. You missed the glucagon dose in a patient on a beta-blocker.",
+    "inside": [
+     "The anaphylaxis ladder",
+     "TEE, pleural signs and ultrasound in arrest"
+    ],
+    "facts_line": "6 real NEET items · about 45 library questions · you missed the glucagon dose"
+   },
+   "blocks": [
+    {
+     "title": "Two loose ends",
+     "cards": [
+      {
+       "id": "S8-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Anaphylaxis: the ladder",
+       "count": 6,
+       "anchor": "Adrenaline into the thigh muscle first and again every 5 minutes; then fluid, then IV adrenaline by infusion, and glucagon if a beta-blocker blocks it.",
+       "q": "How do you treat anaphylaxis step by step?\na The IM dose and site\nb Fluids\nc Refractory: IV adrenaline\nd On a beta-blocker\ne What antihistamines and steroids do\nf Tryptase and observation",
+       "a": "a **Adrenaline 1 mg/mL (1:1,000), 0.5 mg IM** in an adult (0.01 mg/kg, maximum 0.5 mg; 0.3 mg by auto-injector) into the **anterolateral thigh**, repeated **every 5 minutes** if needed.\nb Lie the patient flat, legs raised, and give **1–2 litres of crystalloid** fast.\nc After two IM doses without response, start **IV adrenaline**. Give a **50–100 µg bolus** slowly in peri-arrest, or better an **infusion of 0.05–0.1 µg/kg/min**, titrated.\nd A beta-blocker blunts adrenaline, so give **glucagon 1–5 mg IV over 5 minutes**, then an infusion of 5–15 µg/min. It raises cAMP without the beta-receptor.\ne **H1 antihistamines** treat only the skin and itch; **steroids** may shorten a protracted reaction. Neither treats airway obstruction or shock.\nf **Mast cell tryptase** peaks at **1–2 hours**; take the first sample once resuscitation has started and repeat it within about 2 hours, with a baseline after 24 hours. Watch for a **biphasic reaction**, usually within 12 hours. Observe **2 hours** after resolution if one IM dose worked, **6 hours** if two were needed, and **12 hours** if more than two were needed or the airway or breathing was severely affected.",
+       "why": "The thigh muscle has a rich blood supply, so adrenaline there reaches its peak level faster and more reliably than under the skin or into the deltoid.",
+       "trap": {
+        "text": "Anaphylaxis on a beta-blocker that is refractory to adrenaline: glucagon 1–5 mg IV. 0.5–0.8 mg is too small a dose.",
+        "from": "DocT Mock 2 Q30 · you picked 0.5–0.8 mg"
+       },
+       "plus": false
+      },
+      {
+       "id": "S8-02",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "TEE, pleural signs and ultrasound in arrest",
+       "count": 4,
+       "anchor": "Use TEE when the chest view fails and the oesophagus is safe; read pleural fluid by its moving lung; and in arrest, look only within the pulse check.",
+       "q": "What does the exam ask on these ultrasound points?\na TEE: contraindications\nb TEE: when it is needed after TTE\nc Pleural effusion signs, and new B-lines after drainage\nd Ultrasound in cardiac arrest (AHA 2025)",
+       "a": "a **Absolute**: oesophageal **stricture, tumour, perforation or tear, diverticulum**, active upper GI bleeding, recent oesophageal or gastric surgery. **Relative**: varices, Barrett oesophagus, cervical spine disease, previous chest radiotherapy.\nb TTE is not enough for **prosthetic valve endocarditis**, *Staphylococcus aureus* bacteraemia, aortic dissection, left atrial appendage clot and valve abscess.\nc **Quad sign**: fluid bounded by the pleura, the lung, the ribs and the diaphragm. **Sinusoid sign**: on M-mode the lung line moves towards the pleural line with each breath. The fluid may contain floating debris (plankton sign) and an atelectatic lung tongue (jellyfish sign). **New one-sided B-lines** after draining a large effusion mean **re-expansion pulmonary oedema**.\nd Ultrasound **may be used to look for reversible causes if it does not lengthen pauses** (within the 10-second pulse check). It is **not used alone to stop resuscitation**.",
+       "why": "TEE puts the probe right behind the heart, so it sees prosthetic valves and the aorta that the chest wall hides, but it can tear a damaged oesophagus.",
+       "trap": {
+        "text": "Sudden hypoxaemia with one-sided B-lines 2 hours after draining a large effusion is re-expansion pulmonary oedema, not a post-procedure haemothorax.",
+        "from": "DocT GT9 Q77 · HT guessed it right"
+       },
+       "plus": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

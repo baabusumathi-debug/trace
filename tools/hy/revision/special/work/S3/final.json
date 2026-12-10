@@ -1,0 +1,243 @@
+{
+ "section": {
+  "code": "S3",
+  "title": "Trauma and polytrauma",
+  "short": "Trauma",
+  "foundation": "Trauma kills in a known order: blocked airway, failed breathing, then bleeding. So the primary survey treats in that order, and every bleeding patient is pushed towards the lethal triad of cold, acid and coagulopathy. Damage control means stopping that spiral: accept a lower blood pressure, give blood in the ratio it was lost, warm and give calcium, add tranexamic acid early, and stop the bleeding with the quickest procedure, not the definitive one.",
+  "why_here": "Real NEET asked 6 trauma questions in 2024 (Battle sign, massive transfusion, fibrinogen, REBOA, FAST, airway first) and 3 in 2025 (lethal triad, shock index, citrate). DocT has about 180 trauma questions. You lost 7 and guessed 11 of 43 trauma answers; HT lost 11 and guessed 13 of 42.",
+  "inside": [
+   "Primary survey and the trauma airway",
+   "Haemorrhagic shock: class and shock index",
+   "Lethal triad, damage control and TXA",
+   "Massive transfusion",
+   "FAST, REBOA and the bleeding pelvis",
+   "Chest, airway and great vessel injury",
+   "Spinal cord injury",
+   "Limbs, solid organs and the spleen"
+  ],
+  "facts_line": "9 real NEET items · about 180 library questions · you lost 7 and guessed 11 of 43"
+ },
+ "blocks": [
+  {
+   "title": "First hour",
+   "cards": [
+    {
+     "id": "S3-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The primary survey and the trauma airway",
+     "count": 5,
+     "anchor": "Treat what kills first: stop catastrophic bleeding, then airway with the neck held, then breathing, circulation, disability and exposure, fixing each before moving on.",
+     "q": "How do you run the first minutes of a trauma?\na The order of the primary survey\nb The airway with cervical spine control\nc Who needs neck imaging\nd Intraosseous access in an awake patient\ne Signs of a base of skull fracture",
+     "a": "a **Catastrophic haemorrhage, Airway with cervical spine control, Breathing, Circulation, Disability, Exposure.** A patient with a low GCS, breathing distress and shock gets the **airway secured first**.\nb Suction and clear, then **jaw thrust** (no head tilt), then an adjunct, then a definitive airway. **GCS 8 or less** needs intubation: **rapid sequence induction with manual in-line stabilisation**, the front of the collar opened.\nc **Canadian C-spine rule**: any high-risk factor means imaging. These are **age 65 or more**, **paraesthesia in the limbs**, or a **dangerous mechanism**: ejection, a fall from 1 metre or 5 stairs, an axial load, a high-speed or rollover crash. **NEXUS** clears the neck only if there is no midline tenderness, intoxication, altered alertness, focal deficit or distracting injury.\nd Infusion into the bone marrow hurts. Give **40 mg of preservative-free lidocaine (2%) slowly through the needle** before flushing.\ne **Battle sign** (mastoid bruising), **raccoon eyes**, **CSF from the nose or ear**, and blood behind the eardrum. No nasal tubes.",
+     "why": "The order follows how fast each problem kills: an obstructed airway in minutes, failed breathing a little later, bleeding over the first hour.",
+     "trap": {
+      "text": "An awake patient with severe pain on intraosseous infusion needs 40 mg of preservative-free lidocaine injected through the needle. Removing the needle or repositioning it is wrong.",
+      "from": "DocT GT8 Q2 · you guessed stop and remove it; HT picked reposition"
+     },
+     "plus": false
+    },
+    {
+     "id": "S3-02",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Haemorrhagic shock: the four classes",
+     "count": 4,
+     "anchor": "The body defends the blood pressure until about a third of the blood is gone, so the pulse, pulse pressure and mind change first and the systolic pressure falls only in class III.",
+     "q": "Place a bleeding patient in an ATLS class.\na Blood lost\nb Heart rate and blood pressure\nc Breathing, urine and mind\nd What blood they need",
+     "a": {
+      "cols": [
+       "",
+       "Class I",
+       "Class II",
+       "Class III",
+       "Class IV"
+      ],
+      "same": "**Shock index = heart rate ÷ systolic pressure**; normal is **0.5–0.7**. Above **0.9–1.0** is shock; one recall item keyed **1.33 as severe**. A beta-blocker hides the tachycardia, so look at the narrow pulse pressure and cold skin.",
+      "rows": [
+       [
+        "a Blood lost",
+        "Below 15%",
+        "15–30%",
+        "31–40%",
+        "Above 40%"
+       ],
+       [
+        "b Pulse, systolic",
+        "Normal, normal",
+        "Raised, normal",
+        "**Raised, falls**",
+        "Very high, very low"
+       ],
+       [
+        "Pulse pressure",
+        "Normal",
+        "Narrow",
+        "Narrow",
+        "Narrow"
+       ],
+       [
+        "c Breathing",
+        "Normal",
+        "Normal",
+        "Raised",
+        "Very raised"
+       ],
+       [
+        "Urine",
+        "Normal",
+        "Normal",
+        "Falls",
+        "Almost none"
+       ],
+       [
+        "Mind",
+        "Slightly anxious",
+        "Anxious",
+        "**Anxious, confused**",
+        "Lethargic"
+       ],
+       [
+        "d Blood",
+        "Monitor",
+        "Possible",
+        "**Yes**",
+        "**Massive transfusion**"
+       ]
+      ]
+     },
+     "why": "Vasoconstriction keeps the systolic pressure up while the pulse pressure narrows and the brain gets less flow, so confusion with a fast pulse means class III even before the pressure falls.",
+     "trap": {
+      "text": "An anxious, confused patient with a pulse of 130 after a crash is class III, not class II. Class II patients are anxious but not confused and keep their systolic pressure.",
+      "from": "Real NEET 2025 recall (DocT Recall25)"
+     },
+     "plus": false
+    },
+    {
+     "id": "S3-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Lethal triad, damage control and tranexamic acid",
+     "count": 5,
+     "anchor": "Cold, acid and coagulopathy each make the others worse, so damage control resuscitation warms, buffers with blood, replaces calcium and accepts a lower pressure until the bleeding stops.",
+     "q": "What drives trauma coagulopathy and how do you stop it?\na The lethal triad and the fourth member\nb What injury does to the endothelium\nc Damage control resuscitation\nd Tranexamic acid: dose and window\ne Citrate from transfusion",
+     "a": "a **Hypothermia, acidosis and coagulopathy.** The **lethal diamond** adds **hypocalcaemia** (ionised calcium below 1.1 mmol/L). The first factor to reach a critical level is **fibrinogen**.\nb Shock sheds the **endothelial glycocalyx**. That causes capillary leak and auto-anticoagulation, and activated protein C drives **hyperfibrinolysis**.\nc Damage control resuscitation means:\n- **permissive hypotension**, systolic **80–90** until bleeding is controlled, but **not in head injury** (keep systolic 100–110)\n- early **balanced blood**, little crystalloid\n- warming, calcium, tranexamic acid\n- damage control surgery\nd **1 g over 10 minutes within 3 hours of injury, then 1 g over 8 hours** (CRASH-2). Given **after 3 hours it raises bleeding deaths**. CRASH-3 showed benefit in mild to moderate head injury.\ne Citrate binds calcium, giving **hypocalcaemia** during transfusion; treat with calcium. Later the liver turns citrate into **bicarbonate**, giving a **metabolic alkalosis**.",
+     "why": "Coagulation enzymes slow by about 10% per degree of cooling, and at 33 °C platelets stop sticking well; the laboratory warms the sample to 37 °C, so routine tests miss it.",
+     "trap": {
+      "text": "Metabolic alkalosis after massive transfusion comes from the liver converting citrate into bicarbonate, not from distal hydrogen retention.",
+      "from": "DocT 1 Dec paper (Mock 3) Q132 · you picked distal hydrogen retention"
+     },
+     "plus": false
+    },
+    {
+     "id": "S3-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Massive transfusion",
+     "count": 5,
+     "anchor": "Predict who will need it before the counts fall, then give blood in the ratio whole blood was lost and keep fibrinogen, calcium and temperature up while you do.",
+     "q": "How do you run a massive transfusion?\na The definitions\nb Predicting the need\nc The ratio and the trial\nd The targets while it runs\ne When to stop",
+     "a": "a The classic definition is **10 or more units of red cells in 24 hours**. Others are **4 or more units in 1 hour**, or replacing half the blood volume in 3 hours.\nb The **ABC score** gives 1 point each for a **penetrating injury**, **systolic 90 or less**, **heart rate 120 or more** and a **positive FAST**. **2 or more activates the protocol.**\nc **Plasma, platelets and red cells 1:1:1** (PROPPR): no difference in 24-hour or 30-day mortality versus 1:1:2, but **fewer deaths from bleeding at 24 hours**.\nd The targets are:\n- fibrinogen **above 1.5–2 g/L** (cryoprecipitate or fibrinogen concentrate)\n- ionised calcium **above 1.1 mmol/L**\n- platelets **above 50,000** (100,000 in head injury)\n- temperature above 35 °C, pH above 7.2\ne When bleeding is controlled; follow **lactate clearance** and repeat it during ongoing resuscitation.",
+     "why": "Blood is lost as whole blood, so replacing it with red cells and crystalloid alone dilutes the factors and platelets and deepens the coagulopathy.",
+     "trap": {
+      "text": "The tool that predicts the need for massive transfusion is the ABC score. TEG and ROTEM guide products once bleeding is under way; they do not predict who needs the protocol.",
+      "from": "DocT GT9 Q43 · HT guessed TEG (asked in 6 papers)"
+     },
+     "plus": false
+    },
+    {
+     "id": "S3-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "FAST, REBOA and the bleeding pelvis",
+     "count": 5,
+     "anchor": "FAST tells you whether the blood is in the belly; if it is not, look at the pelvis, chest and long bones, and stop pelvic bleeding with a binder, packing or a balloon.",
+     "q": "Where is the blood, and how do you stop it?\na The FAST windows, and what eFAST adds\nb What a positive or negative FAST means\nc REBOA: the three zones\nd The pelvic binder\ne An unstable pelvic fracture despite the binder",
+     "a": "a Four windows: **right upper quadrant** (hepatorenal, Morison pouch), **left upper quadrant** (splenorenal), **pelvis** and **subxiphoid pericardium**. eFAST adds both **pleural spaces** for pneumothorax. The **brain is never part of FAST**. FAST misses the retroperitoneum and hollow viscus injury.\nb **Unstable with a positive FAST** goes to **laparotomy**. **Stable** goes to **CT**. Unstable with a negative FAST: look for bleeding in the **pelvis, chest and long bones**.\nc **REBOA** goes in through the **common femoral artery**:\n- **zone 1**, the descending thoracic aorta to the coeliac trunk, for **abdominal bleeding**\n- **zone 2**, coeliac to the renal arteries, is the **no-occlusion zone**\n- **zone 3**, below the renal arteries, for **pelvic bleeding**\nd Centre the binder over the **greater trochanters**, not the iliac crests.\ne **Preperitoneal pelvic packing** (venous bleeding) or **angioembolisation** (arterial bleeding). Laparotomy is only for a positive FAST.",
+     "why": "Most pelvic bleeding is venous from the sacral plexus, which a binder or packing can compress; only the arterial part needs embolisation.",
+     "trap": {
+      "text": "A pelvic binder is placed at the level of the greater trochanters. On the iliac crests it does not close the pelvic ring.",
+      "from": "DocT 1 Dec paper (Mock 3) Q43 · HT guessed it right"
+     },
+     "plus": false
+    },
+    {
+     "id": "S3-06",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Chest, airway and great vessel injury",
+     "count": 5,
+     "anchor": "Most chest trauma needs only a drain and pain relief; the exam asks the few that need a needle, a scope or the theatre, and the blood pressure targets for the aorta.",
+     "q": "How do you manage each chest injury?\na Tension pneumothorax\nb Flail chest\nc Penetrating injury with shock and raised JVP\nd An air leak that will not stop\ne Blunt aortic injury, and stab wounds near the sternum",
+     "a": "a A **clinical diagnosis**: hypotension, absent breath sounds, rising airway pressure. Decompress with a needle at the **4th–5th space, just anterior to the midaxillary line** in adults (2nd space midclavicular in children), then insert a chest drain.\nb **Two or more adjacent ribs (ATLS; some texts say three), each broken in two or more places.** The harm comes from the **underlying contusion and pain**, so **analgesia (epidural or regional block)** is the main treatment; ventilate only for respiratory failure.\nc **Beck triad** (hypotension, raised JVP, muffled heart sounds) after penetrating injury means **tamponade**: emergency **thoracotomy or sternotomy** is definitive; pericardiocentesis buys time.\nd A large continuous air leak with a lung that will not re-expand means **tracheobronchial injury**: **bronchoscopy**.\ne **Blunt aortic injury**: control the heart rate first with **esmolol**, then keep the **systolic below 100** (heart rate below 80). A **stab wound over the upper sternum** with great vessel injury is opened by **median sternotomy**.",
+     "why": "In aortic injury the force on the torn wall depends on the rate of rise of pressure, so a beta-blocker goes first and a vasodilator alone, which causes reflex tachycardia, is wrong.",
+     "trap": {
+      "text": "Stable grade I blunt aortic injury: esmolol to a systolic below 100. Nicardipine to 120 is the wrong drug and the wrong target.",
+      "from": "DocT Mock 2 Q132 · you picked nicardipine with a target below 120"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Later problems",
+   "cards": [
+    {
+     "id": "S3-07",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Spinal cord injury",
+     "count": 5,
+     "anchor": "A high cord injury cuts the sympathetic outflow and the breathing muscles below it, so the patient is hypotensive with a slow pulse and breathes with the diaphragm alone.",
+     "q": "How do you manage an acute spinal cord injury?\na Neurogenic shock and its pressure target\nb Spinal shock\nc Breathing after a cervical injury\nd The cord syndromes\ne Steroids, suxamethonium and children",
+     "a": "a An injury **above T6** loses sympathetic tone: **hypotension with bradycardia and warm skin**. Give fluid, then a pressor with heart-rate support (**noradrenaline**), atropine for bradycardia. Keep the **MAP at 85–90 mmHg for 7 days**: the exam keys this (AANS/CNS 2013); current guidance (AO Spine 2024) suggests **75–80 up to 90–95 mmHg for 3–7 days**.\nb **Spinal shock** is loss of all reflexes below the lesion, flaccid and areflexic, for days to weeks. The **bulbocavernosus reflex** returns first.\nc The phrenic nerve is **C3–5**, so an injury above C3 stops breathing. Below that the diaphragm works but the intercostals are lost, giving paradoxical breathing. Intubate if the vital capacity falls below about **15 mL/kg** or keeps falling.\nd The syndromes:\n- **central cord**: older person, neck hyperextension; arms weaker than legs\n- **anterior cord**: motor, pain and temperature lost; position sense kept\n- **Brown-Séquard**: same-side motor and position loss, **opposite-side pain and temperature** loss\ne **High-dose methylprednisolone is not recommended.** **Suxamethonium** is avoided from about **72 hours** (hyperkalaemia). **SCIWORA** (cord injury without X-ray change) is a childhood injury; do an MRI.",
+     "why": "With the intercostals paralysed, the parasternal intercostals and accessory muscles cannot stiffen the chest wall, so the diaphragm sucks the chest in and tidal volume falls even with the phrenic nerve intact.",
+     "trap": {
+      "text": "After an isolated spinal cord injury with neurogenic shock, the MAP target is 85–90 mmHg, not 70–75.",
+      "from": "DocT 1 Dec paper (Mock 3) Q5 · you and HT both guessed (you picked 70–75)"
+     },
+     "plus": false
+    },
+    {
+     "id": "S3-08",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "Limbs, solid organs and the spleen",
+     "count": 5,
+     "anchor": "After the first day, trauma kills through swelling, leaking ducts and lost immunity, so each late problem has one sign that gives it away.",
+     "q": "Give the diagnosis or action for each.\na A tense leg after a tibial fracture\nb A crushed limb with dark urine\nc Jaundice, fever and pain after a managed liver injury\nd Suspected pancreatic duct injury in a stable patient\ne Overwhelming sepsis years after splenectomy",
+     "a": {
+      "rows": [
+       [
+        "a If a leg is tense and painful after a fracture or crush",
+        "Then measure the compartment. **Delta pressure (diastolic minus compartment) below 30 mmHg** means **fasciotomy**. Pain on passive stretch comes first; lost pulses come last."
+       ],
+       [
+        "b If a crushed limb gives dark urine and a CK in the tens of thousands",
+        "Then it is **rhabdomyolysis**. Give fluid early, aiming for **urine output of 200–300 mL per hour**, and treat the potassium."
+       ],
+       [
+        "c If bilirubin, fever and abdominal pain rise after non-operative liver injury",
+        "Then think **biloma** (bile leak). Pain, jaundice and GI bleeding together is **haemobilia**."
+       ],
+       [
+        "d If the pancreatic duct may be injured in a stable patient",
+        "Then **ERCP** both diagnoses and treats it (stent)."
+       ],
+       [
+        "e If fulminant sepsis with Howell-Jolly bodies follows splenectomy",
+        "Then it is overwhelming post-splenectomy infection from **lost filtering of blood**, mostly **pneumococcus**. Vaccinate against pneumococcus, Hib and meningococcus **at least 14 days after** surgery."
+       ]
+      ]
+     },
+     "why": "The spleen filters encapsulated bacteria out of the blood and makes the antibodies against them, so without it the bacteria multiply unchecked.",
+     "trap": {
+      "text": "Fulminant sepsis after splenectomy with Howell-Jolly bodies is explained by impaired filtration of blood by the spleen, not by reduced complement synthesis or neutrophil chemotaxis.",
+      "from": "DocT 1 Dec paper (Mock 3) Q69 · you and HT both got it wrong"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ]
+}

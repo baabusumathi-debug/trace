@@ -1,0 +1,196 @@
+{
+ "section": {
+  "code": "S4",
+  "title": "Cancer in the ICU",
+  "short": "Cancer emergencies",
+  "foundation": "Oncological emergencies come from three sources: the tumour breaking down (tumour lysis), the tumour or its cells blocking or thickening something (hyperviscosity, leukostasis, SVC obstruction, cord compression), and the tumour's hormones or treatment (hypercalcaemia, differentiation syndrome, chemotherapy and immunotherapy toxicity). Stem cell transplant and CAR-T complications are in the transplant deck (X1-03, X1-04) and are not repeated here.",
+  "why_here": "This is where you guessed most: on the papers you sat you got only 12 of 32 cancer answers right without a guess (5 wrong, 15 guessed), and HT lost or guessed 20 of 28. Real NEET 2025 asked tumour lysis twice, chemotherapy cardiotoxicity, morphine vs tramadol and respiratory failure in cancer. DocT has about 65 questions.",
+  "inside": [
+   "Tumour lysis syndrome",
+   "Hypercalcaemia of malignancy",
+   "Hyperviscosity and leukostasis",
+   "SVC syndrome and cord compression",
+   "APL and differentiation syndrome",
+   "Chemotherapy and immunotherapy toxicity"
+  ],
+  "facts_line": "4 real NEET items · about 65 library questions · you lost 5 and guessed 15 of 32"
+ },
+ "blocks": [
+  {
+   "title": "Metabolic emergencies",
+   "cards": [
+    {
+     "id": "S4-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Tumour lysis syndrome",
+     "count": 5,
+     "anchor": "Dying tumour cells spill potassium, phosphate and nucleic acids; phosphate drags calcium down and uric acid crystallises in the kidney.",
+     "q": "How do you diagnose, prevent and treat tumour lysis?\na The Cairo-Bishop laboratory criteria\nb Who is at high risk\nc Prevention: fluids, allopurinol, rasburicase\nd Low calcium: when to treat\ne A potassium of 8.8 with a normal ECG",
+     "a": "a **Two or more**, from 3 days before to 7 days after treatment:\n- uric acid **8 mg/dL or more**\n- potassium **6 or more**\n- phosphate **4.5 mg/dL or more**\n- calcium **7 mg/dL or less**\nClinical TLS adds **kidney injury, arrhythmia or seizure**.\nb Bulky, fast tumours: **Burkitt lymphoma**, ALL or AML with a high white count, and **CLL on venetoclax**.\nc Hydrate to a high urine output. **Allopurinol** blocks new uric acid but does not remove what is there. **Rasburicase** breaks existing uric acid down, so it is used for high risk or a rising uric acid; it is **contraindicated in G6PD deficiency** (haemolysis, methaemoglobinaemia). **Do not alkalinise the urine**: calcium phosphate then precipitates.\nd Treat only **symptoms** (tingling, tetany, seizures, long QT) with **IV calcium gluconate**. Giving calcium without symptoms deposits calcium phosphate in tissues.\ne **Pseudohyperkalaemia**: very high white cells or platelets break in the tube and release potassium. Repeat as a carefully handled plasma or whole-blood sample before treating.",
+     "why": "Phosphate binds calcium, so the low calcium is secondary; giving calcium while phosphate is high only makes more calcium phosphate crystals in the kidney.",
+     "trap": {
+      "text": "An asymptomatic leukaemia patient with potassium 8.8, a normal ECG and normal kidneys has pseudohyperkalaemia, not tumour lysis.",
+      "from": "DocT 1 Dec paper (Mock 3) Q42 · you guessed tumour lysis syndrome"
+     },
+     "plus": false
+    },
+    {
+     "id": "S4-02",
+     "type": "ladder",
+     "verb": "RECALL IN ORDER",
+     "title": "Hypercalcaemia of malignancy",
+     "count": 5,
+     "anchor": "Most cancer hypercalcaemia is from PTHrP or bone metastases, so fill the tank first, then block bone resorption with a fast drug and a lasting one.",
+     "q": "Treat severe hypercalcaemia of malignancy, step by step.\na The cause in most patients\nb The first step\nc The fast drug and its limit\nd The lasting drug, and the one for kidney failure\ne The long-term risk",
+     "a": {
+      "steps": [
+       "a Most is from **PTHrP** (squamous cancers); bone metastases (breast, **myeloma**) and **calcitriol** made by lymphoma cause the rest.",
+       "b **IV 0.9% saline**, about 200–300 mL per hour, for a urine output of 100–150 mL per hour. A loop diuretic only after the volume is restored, if overloaded.",
+       "c **Calcitonin 4 IU/kg** IM or SC every 12 hours works in hours, but **stops working within 48 hours (tachyphylaxis)**.",
+       "d **Zoledronic acid 4 mg IV** over 15 minutes, acting in 2–4 days; the Endocrine Society 2023 guideline suggests **denosumab over a bisphosphonate** in general. In **severe kidney failure** use **denosumab**, which is not cleared by the kidney (watch for low calcium). Steroids for lymphoma; dialysis for refractory cases with kidney failure.",
+       "e Both bisphosphonates and denosumab carry a risk of **osteonecrosis of the jaw**."
+      ]
+     },
+     "why": "Calcitonin acts on osteoclast receptors that quickly down-regulate, so it bridges the 2–4 days until the bisphosphonate starts working.",
+     "trap": {
+      "text": "Refractory hypercalcaemia with severe kidney failure: the keyed drug is denosumab. Pamidronate and zoledronic acid are bisphosphonates that need kidney clearance.",
+      "from": "DocT 1 Dec paper (Mock 3) Q19 · you guessed pamidronate"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Thick blood and blocked veins",
+   "cards": [
+    {
+     "id": "S4-03",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Hyperviscosity and leukostasis",
+     "count": 4,
+     "anchor": "Too much protein or too many white cells makes the blood too thick to pass small vessels; remove the excess quickly and avoid adding red cells.",
+     "q": "Tell apart hyperviscosity and leukostasis.\na The cause and threshold\nb The picture\nc The treatment\nd What to avoid",
+     "a": {
+      "cols": [
+       "",
+       "Hyperviscosity",
+       "Leukostasis"
+      ],
+      "same": "Both are emergencies of thick blood in small vessels; both are made worse by **red cell transfusion**, which raises viscosity further.",
+      "rows": [
+       [
+        "a Cause",
+        "Paraprotein: **IgM in Waldenström** most often, then IgA or IgG3 myeloma; serum viscosity above 4–5 cP",
+        "Blasts above **100,000** (usually AML)"
+       ],
+       [
+        "b Picture",
+        "**Mucosal bleeding**, blurred vision with sausage-shaped retinal veins, headache, confusion, heart failure",
+        "**Hypoxia** with infiltrates, confusion, retinal haemorrhage; falsely low PaO2 and high potassium in the tube"
+       ],
+       [
+        "c Treatment",
+        "**Plasmapheresis**, then treat the clone",
+        "**Cytoreduction**: hydroxyurea, induction chemotherapy; leukapheresis (**not in APL**)"
+       ],
+       [
+        "d Avoid",
+        "Transfusion before the viscosity falls; plasmapheresis citrate lowers calcium",
+        "Transfusion; diuretics"
+       ]
+      ]
+     },
+     "why": "Viscosity rises steeply once the protein or cell mass passes a threshold, so small vessels sludge suddenly and removing even part of the excess helps fast.",
+     "trap": {
+      "text": "Distal skin necrosis, blurred vision and dizziness in a paraprotein disorder come from luminal stasis because the blood is too thick, not from an IgE-mediated reaction.",
+      "from": "DocT Mock 2 Q28 · you picked direct IgE-mediated histamine release"
+     },
+     "plus": false
+    },
+    {
+     "id": "S4-04",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "SVC syndrome and spinal cord compression",
+     "count": 4,
+     "anchor": "Both are a tumour pressing on something that cannot move; the danger is the brain and airway in SVC obstruction and permanent paralysis in cord compression.",
+     "q": "Compare SVC syndrome and malignant cord compression.\na The usual causes\nb The first sign and the dangerous sign\nc The test\nd The treatment",
+     "a": {
+      "cols": [
+       "",
+       "SVC syndrome",
+       "Cord compression"
+      ],
+      "rows": [
+       [
+        "a Cause",
+        "**Lung cancer** (most), **lymphoma**, germ cell tumour; also catheter thrombosis",
+        "Spinal metastases: breast, lung, prostate, myeloma"
+       ],
+       [
+        "b Signs",
+        "Face and arm swelling, distended neck veins, breathlessness. **Danger: cerebral oedema** (headache, drowsiness) and laryngeal oedema with stridor",
+        "**Back pain first** (about 90%), then weakness, a sensory level, and bladder and bowel loss late"
+       ],
+       [
+        "c Test",
+        "CT with contrast; get **tissue first** if stable, because steroids or radiotherapy can spoil the diagnosis",
+        "**MRI of the whole spine** within 24 hours"
+       ],
+       [
+        "d Treatment",
+        "Head up; **endovascular stent** for severe symptoms; radiotherapy or chemotherapy; steroids for lymphoma",
+        "**Dexamethasone 10 mg IV**, then about 16 mg a day; **surgery plus radiotherapy** for a single level in a fit patient, radiotherapy otherwise"
+       ]
+      ]
+     },
+     "why": "In SVC obstruction the venous pressure rises in the head, so the brain and larynx swell; the swelling of the face and arm is visible but is not what kills.",
+     "trap": {
+      "text": "A lymphoma patient with SVC syndrome who becomes drowsy and stridulous: the most serious feature is cerebral oedema, not the face or arm swelling.",
+      "from": "DocT GT8 Q122 · you picked facial swelling (asked again on the 1 Dec paper)"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Treatment that harms",
+   "cards": [
+    {
+     "id": "S4-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "APL and differentiation syndrome",
+     "count": 4,
+     "anchor": "In APL the promyelocytes cause a bleeding DIC, so ATRA starts the moment it is suspected; the same drug can then flood the lungs with maturing cells.",
+     "q": "How do you manage acute promyelocytic leukaemia in the ICU?\na The first action when APL is suspected\nb Supporting the coagulopathy\nc Differentiation syndrome: picture and treatment\nd Arsenic trioxide and the ECG",
+     "a": "a Start **ATRA immediately on suspicion**, before the PML-RARA result. The coagulopathy kills early from **brain and lung haemorrhage**.\nb Keep **platelets above 30,000–50,000** and **fibrinogen above 1.5 g/L** (cryoprecipitate). Avoid leukapheresis, central line insertion and lumbar puncture if possible.\nc **Differentiation syndrome** usually starts in the first 2 weeks of ATRA or arsenic: **fever, weight gain, oedema, hypoxaemia with pulmonary infiltrates**, pleural or pericardial effusion, hypotension and kidney injury. Give **dexamethasone 10 mg IV twice a day**; pause ATRA if it is severe.\nd **Arsenic trioxide prolongs the QT.** Keep **potassium above 4** and **magnesium above 1.8 mg/dL**, and check the ECG.",
+     "why": "The promyelocyte granules release procoagulants and activate fibrinolysis together, so APL bleeds more than other DIC, and ATRA removes the cause by maturing the cells.",
+     "trap": {
+      "text": "New leukaemia with DIC and abnormal promyelocytes: start ATRA immediately. Waiting for PML-RARA testing or starting leukapheresis is wrong.",
+      "from": "DocT GT7 Q138 · HT picked leukapheresis"
+     },
+     "plus": false
+    },
+    {
+     "id": "S4-06",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Chemotherapy and immunotherapy toxicity",
+     "count": 5,
+     "anchor": "Each drug harms one organ in a typical way, so learn the drug–organ pair and its rescue.",
+     "q": "Name the toxicity and the action for each drug group.\na Anthracyclines vs trastuzumab\nb Bleomycin\nc Checkpoint inhibitors\nd Ifosfamide, cisplatin, methotrexate\ne Pain relief and breathing failure in cancer",
+     "a": "a **Type I cardiotoxicity**, from **anthracyclines** (doxorubicin): dose-dependent and **irreversible** myocyte death; dexrazoxane protects. **Type II**, from **trastuzumab**: not dose-related and **reversible**. High-dose cyclophosphamide causes haemorrhagic myocarditis; 5-fluorouracil causes coronary spasm.\nb **Delayed pulmonary fibrosis or pneumonitis**, months later. High oxygen worsens it, so keep the **FiO2 low (SpO2 88–92%)**.\nc They cause immune inflammation of any organ. **Hypophysitis** (ipilimumab) gives **secondary adrenal insufficiency** with low ACTH and cortisol: give **hydrocortisone**. Others are colitis, pneumonitis, hepatitis and myocarditis; treat with **steroids 1–2 mg/kg**.\nd **Ifosfamide** encephalopathy: **methylene blue**. **Cisplatin**: kidney injury and **low magnesium**. **Methotrexate**: **glucarpidase** and leucovorin.\ne The exam keys **tramadol** over morphine when immunity matters, because **morphine suppresses NK and T cells** in laboratory studies; current cancer pain guidance (WHO, ESMO) still uses morphine as the standard strong opioid. The commonest cause of respiratory failure in cancer patients in the ICU is **infection (pneumonia)**.",
+     "why": "Checkpoint inhibitors release the brakes on T cells everywhere, so any organ can become inflamed and steroids are the common treatment.",
+     "trap": {
+      "text": "Fatigue, hypotension and nausea on a checkpoint inhibitor are from drug-induced hypophysitis causing secondary adrenal insufficiency, not direct adrenal damage.",
+      "from": "DocT GT9 Q22 · HT guessed it wrong"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "verdict": "Sound overall. Thresholds for pre-eclampsia, magnesium, PPH drugs, AFE criteria, PMCD timing and trauma in pregnancy check out. Fixes: aspirin start/stop windows differ by guideline, the Zuspan regimen was blended with Sibai's, and AFLP was wrongly said to show schistocytes like the other three.",
+ "fixes": [
+  {
+   "card": "S1-01",
+   "field": "a",
+   "find": "started at **12–16 weeks (before 16)** in high-risk women and continued to **36 weeks**. The ASPRE trial used 150 mg.",
+   "replace": "started at **12–16 weeks (before 16; ACOG allows up to 28)** in high-risk women. FIGO and the ASPRE trial (150 mg) stop at **36 weeks**; ACOG and NICE continue until birth.",
+   "severity": "unclear",
+   "source": "ACOG CO 743 (2018, reaffirmed): 81 mg initiated 12-28 weeks, optimally before 16, continued daily until delivery; ASPRE (Rolnik NEJM 2017): 150 mg from 11-14 to 36 weeks",
+   "reason": "The card gave one stop point as if universal; guidelines differ on start window and stop point, and an MCQ may key either."
+  },
+  {
+   "card": "S1-02",
+   "field": "a",
+   "find": "**Zuspan**: **4–6 g IV** over 15–20 minutes, then **1–2 g per hour** by infusion.",
+   "replace": "**Zuspan**: **4 g IV** over 5–10 minutes, then **1 g per hour** by infusion (Sibai's version: 6 g, then 2 g per hour).",
+   "severity": "unclear",
+   "source": "Standard regimens: Zuspan 4 g IV + 1 g/h; Sibai 6 g IV over 15-20 min + 2 g/h (Williams Obstetrics; ACOG PB 222)",
+   "reason": "The draft blended Zuspan and Sibai into one range; the exam asks the named regimen."
+  },
+  {
+   "card": "S1-04",
+   "field": "anchor",
+   "find": "All four break red cells and drop the platelets;",
+   "replace": "All four can drop the platelets and break red cells;",
+   "severity": "unclear",
+   "source": "AFLP: liver failure with coagulopathy; MAHA with schistocytes is not a defining feature (Swansea criteria)",
+   "reason": "AFLP is not a schistocytic microangiopathy; softened so the anchor is not wrong."
+  },
+  {
+   "card": "S1-04",
+   "field": "a",
+   "find": "All four show microangiopathic haemolysis with schistocytes and low platelets.",
+   "replace": "HELLP, TTP and aHUS show microangiopathic haemolysis with schistocytes and low platelets; in AFLP liver failure and clotting failure dominate.",
+   "severity": "error",
+   "source": "Swansea criteria for AFLP (no schistocyte criterion); ACOG PB 222 for HELLP",
+   "reason": "AFLP does not characteristically show schistocytic MAHA; stating all four do is wrong and could mislead a differentiating question."
+  }
+ ],
+ "ok_cards": [
+  "S1-03",
+  "S1-05",
+  "S1-06",
+  "S1-07",
+  "S1-08",
+  "S1-09"
+ ],
+ "notes": "Checked: ACOG severe features (160/110, platelets <100k, creatinine >1.1, transaminases x2); Pritchard 4 g IV + 10 g IM then 5 g IM q4h; Mg 4-7 mEq/L, reflexes lost ~10; calcium gluconate 1 g; labetalol 20/40/80 to 300 mg; delivery 34/37 weeks; carboprost 250 mcg max 8 doses; TXA 1 g within 3 h (WOMAN); SMFM AFE research criteria (collapse, overt DIC, onset in labour or within 30 min of placenta, no fever); AHA 2025 pregnancy arrest algorithm (continuous LUD when fundus at or above umbilicus, IV above diaphragm, resuscitative delivery by 5 minutes; the explicit 4-minute start is from earlier versions but is still consistent); trauma in pregnancy fetal monitoring at least 4 hours (AAFP 2014), chest drain 1-2 spaces higher (ATLS). Previous pre-eclampsia ~8x is from Bartsch BMJ 2016; older Duckitt 2005 data put antiphospholipid antibodies highest (~9.7x), so an exam could key APS; left as is because the card names APS among the high risks."
+}

@@ -1,0 +1,41 @@
+{
+ "verdict": "Largely correct: ATLS classes, ABC score, PROPPR, CRASH-2/3, REBOA zones, binder position, Canadian C-spine, IO lidocaine and compartment/OPSI items check out. Fixes: the spinal cord MAP target now has a newer 2024 guideline, needle decompression site wording, and the flail chest rib count.",
+ "fixes": [
+  {
+   "card": "S3-07",
+   "field": "a",
+   "find": "Keep the **MAP at 85–90 mmHg for 7 days**.",
+   "replace": "Keep the **MAP at 85–90 mmHg for 7 days**: the exam keys this (AANS/CNS 2013); current guidance (AO Spine 2024) suggests **75–80 up to 90–95 mmHg for 3–7 days**.",
+   "severity": "outdated",
+   "source": "Kwon BK et al. AO Spine/Praxis guideline on haemodynamic management in acute SCI, Global Spine J 2024 (PMC10964896): MAP 75-80 to 90-95 mmHg for 3-7 days",
+   "reason": "The 2013 target is still the usual exam key but is no longer the current recommendation; the conflict must be explicit. The trap (85-90, not 70-75) remains right under both."
+  },
+  {
+   "card": "S3-06",
+   "field": "a",
+   "find": "**4th–5th space, anterior axillary line**",
+   "replace": "**4th–5th space, just anterior to the midaxillary line**",
+   "severity": "error",
+   "source": "ATLS 10th edition: needle decompression in adults at the 4th/5th intercostal space just anterior to the midaxillary line; MSD Manual (4th or 5th ICS, midaxillary line)",
+   "reason": "ATLS 10th places the adult site at the midaxillary line, not the anterior axillary line."
+  },
+  {
+   "card": "S3-06",
+   "field": "a",
+   "find": "**Three or more adjacent ribs, each broken in two or more places.**",
+   "replace": "**Two or more adjacent ribs (ATLS; some texts say three), each broken in two or more places.**",
+   "severity": "unclear",
+   "source": "ATLS 10th edition (two or more adjacent ribs fractured in two or more places); MSD Manual uses three or more",
+   "reason": "Definitions differ; ATLS, which the exam follows for trauma, says two or more."
+  }
+ ],
+ "ok_cards": [
+  "S3-01",
+  "S3-02",
+  "S3-03",
+  "S3-04",
+  "S3-05",
+  "S3-08"
+ ],
+ "notes": "Blunt aortic injury targets vary by source (MSD: HR 60-80, SBP <=100; some protocols SBP <120, HR <90-100); the card's systolic below 100 with heart rate below 80 matches MSD and the exam key, so left. ATLS classes in S3-02 use the 9th-edition mental-state wording; the 10th edition uses GCS and adds base deficit, but the class boundaries and the class III systolic fall are correct. Methylprednisolone: AANS/CNS 2013 says not recommended; AO Spine 2017 allows a 24-hour course within 8 hours as an option. Card wording kept as the exam key."
+}

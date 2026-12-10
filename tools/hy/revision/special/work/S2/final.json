@@ -1,0 +1,233 @@
+{
+ "section": {
+  "code": "S2",
+  "title": "Bleeding, clotting and transfusion",
+  "short": "Haematology",
+  "foundation": "A clot needs three things: platelets to plug, factors to make thrombin, and fibrinogen to turn into the mesh; then fibrinolysis breaks it down. Each bleeding question asks which part has failed, and each test points at one part: platelet count and MA for platelets, PT and the R time for factors, fibrinogen and the alpha angle for fibrinogen, LY30 for fibrinolysis. The treatment replaces only what is missing.",
+  "why_here": "Haematology is where you lost the most on the papers you sat: 11 wrong and 15 guessed of 35 answers, and HT 14 wrong and 14 guessed of 42. Real NEET 2025 asked 8 questions here (DIC vs HIT, heparin timing, VTE duration, rifampicin with warfarin, platelet increments, TRALI vs TACO, cryoprecipitate). DocT has about 200 library questions on it. Anticoagulant reversal is in tox T13-01 and is not repeated here.",
+  "inside": [
+   "DIC: score, cause, treatment",
+   "Heparin-induced thrombocytopenia",
+   "TTP and the other microangiopathies",
+   "Blood products: contents and numbers",
+   "Transfusion reactions",
+   "Reading TEG and ROTEM",
+   "Haemophilia, vWD and the acquired forms",
+   "VTE: prevent, treat, how long"
+  ],
+  "facts_line": "9 real NEET items · about 200 library questions · you lost 11 and guessed 15 of 35"
+ },
+ "blocks": [
+  {
+   "title": "Consumption and microangiopathy",
+   "cards": [
+    {
+     "id": "S2-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "DIC: score it, explain it, treat it",
+     "count": 5,
+     "anchor": "In DIC clotting runs everywhere at once, so platelets and fibrinogen are used up while D-dimer piles up; the score adds those four numbers and the treatment fixes the cause.",
+     "q": "How do you diagnose and manage DIC?\na The ISTH overt DIC score and its cut-off\nb The common causes\nc What drives clotting in sepsis\nd Treatment: what and when\ne DIC or HIT",
+     "a": "a The ISTH score adds four items; **5 or more is overt DIC**:\n- platelets: above 100 scores 0, **50–100 scores 1**, **below 50 scores 2**\n- D-dimer: no rise 0, moderate **2**, strong **3**\n- PT prolonged: under 3 s 0, **3–6 s 1**, over 6 s **2**\n- fibrinogen: above 1 g/L 0, **below 1 g/L 1**\nPlatelets 42, a strong D-dimer and PT up 5 s already score **6**.\nb Sepsis, major trauma, obstetric disasters (abruption, amniotic fluid embolism), **acute promyelocytic leukaemia**, snake bite and ECMO. A recall item keyed **ATRA** as the drug 'most associated' with DIC; in fact ATRA corrects the DIC of APL.\nc **Neutrophil extracellular traps (NETs)**: activated neutrophils throw out DNA nets that trap platelets and damage endothelium (immunothrombosis).\nd **Treat the cause.** Give blood products only for bleeding or a procedure:\n- **platelets** if bleeding with a count **below 50,000** (below 10,000–20,000 if not bleeding)\n- **plasma 15–30 mL/kg** if bleeding with long PT or aPTT\n- **cryoprecipitate or fibrinogen** if fibrinogen is **below 1.5 g/L**\nHeparin is for the clotting-dominant form; tranexamic acid is generally avoided.\ne **DIC bleeds**, with long PT and aPTT, low fibrinogen and high D-dimer. **HIT clots**, with normal PT and fibrinogen.",
+     "why": "The same thrombin that makes the clots also uses up the platelets and fibrinogen, so a patient can bleed and clot at the same time.",
+     "trap": {
+      "text": "The neutrophil product that drives endothelial injury and coagulopathy in sepsis is neutrophil extracellular traps, not myeloperoxidase granules.",
+      "from": "DocT GT8 Q130 · you picked myeloperoxidase granules (asked again on the 1 Dec paper)"
+     },
+     "plus": false
+    },
+    {
+     "id": "S2-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Heparin-induced thrombocytopenia",
+     "count": 5,
+     "anchor": "HIT is an antibody against heparin bound to platelet factor 4 that activates platelets, so it causes clots, not bleeding, and every heparin must stop.",
+     "q": "How do you recognise and treat HIT?\na Timing and the platelet fall\nb The 4Ts score and the tests\nc The replacement anticoagulant, by situation\nd What not to do\ne Switching to warfarin from argatroban",
+     "a": "a Platelets fall by **more than 50%** to a nadir of about **20,000–100,000**, **5–10 days** after heparin starts (within a day if heparin was given in the last 100 days). The danger is **thrombosis**, venous more than arterial.\nb **4Ts**: thrombocytopenia, timing, thrombosis, other causes, each 0–2. A score of **3 or less** makes HIT unlikely, so no test is needed. Otherwise send the **PF4–heparin ELISA** (sensitive); the **serotonin release assay** confirms.\nc Stop **all heparin**, including flushes and LMWH, and start a non-heparin anticoagulant even without a clot:\n- **argatroban** is cleared by the liver, so it is the choice in **kidney failure or dialysis**\n- **bivalirudin** has a short half-life, so it is used on **ECMO, PCI and cardiac surgery**\n- **fondaparinux** is cleared by the kidney, so it is avoided in kidney failure\nd **No platelet transfusion** unless bleeding. **No warfarin** until platelets are above **150,000** (venous limb gangrene), then overlap for **5 days**.\ne **Argatroban raises the INR** by itself. Overlap with warfarin, and stop argatroban only when the **INR is above 4** on both drugs, then recheck.",
+     "why": "The antibody activates platelets, so the low count comes from platelets being used up in clots, which is why it causes thrombosis instead of bleeding.",
+     "trap": {
+      "text": "HIT with kidney failure on dialysis: the keyed anticoagulant is argatroban, because it is cleared by the liver. Fondaparinux is cleared by the kidney and builds up.",
+      "from": "DocT GT7 Q70 · you guessed fondaparinux, HT picked bivalirudin"
+     },
+     "plus": false
+    },
+    {
+     "id": "S2-03",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "TTP and the other microangiopathies",
+     "count": 4,
+     "anchor": "Broken red cells with low platelets means a microangiopathy; the enzyme, the kidney and the clotting tests tell you which, and each has its own rescue.",
+     "q": "Tell apart TTP, STEC-HUS, atypical HUS and DIC.\na The cause\nb The clue\nc The clotting tests\nd The treatment",
+     "a": {
+      "cols": [
+       "",
+       "Cause and clue",
+       "Clotting tests",
+       "Treatment"
+      ],
+      "same": "TTP, STEC-HUS and aHUS all show schistocytes, low platelets and a high LDH with **normal clotting tests**; only DIC prolongs the PT and lowers the fibrinogen.",
+      "rows": [
+       [
+        "TTP",
+        "Antibody against **ADAMTS13 (below 10%)**; fever, confusion, mild kidney injury. **PLASMIC score 6 or more** is high risk",
+        "Normal",
+        "**Plasma exchange urgently plus steroids**; caplacizumab, rituximab. **No platelet transfusion** unless bleeding"
+       ],
+       [
+        "STEC-HUS",
+        "Shiga toxin from **E. coli O157:H7** after bloody diarrhoea, often a child; **kidney failure**",
+        "Normal",
+        "Supportive; **no antibiotics or antimotility drugs**"
+       ],
+       [
+        "Atypical HUS",
+        "**Complement** out of control; kidney failure dominates, often postpartum",
+        "Normal",
+        "**Eculizumab**"
+       ],
+       [
+        "DIC",
+        "Sepsis, trauma, obstetric causes; consumption of factors",
+        "**Long PT and aPTT, low fibrinogen**",
+        "Treat the cause; replace if bleeding"
+       ]
+      ]
+     },
+     "why": "Without ADAMTS13 the huge von Willebrand multimers are not cut, so platelets stick in small vessels; plasma exchange removes the antibody and replaces the enzyme.",
+     "trap": {
+      "text": "TTP in pregnancy is treated with plasma exchange plus steroids. Steroids alone, platelets or delivering the baby are wrong; delivery does not cure TTP.",
+      "from": "DocT GT8 Q115 · HT guessed steroids without plasma exchange"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Blood and its reactions",
+   "cards": [
+    {
+     "id": "S2-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Blood products: what is in them and what they do",
+     "count": 5,
+     "anchor": "Each product replaces one part of the clot or the oxygen supply, so know what it contains, how much it raises the number, and when it is needed.",
+     "q": "What does each blood product give, and when?\na Red cells: rise per unit and threshold\nb Platelets: RDP vs SDP, and the thresholds\nc Plasma and cryoprecipitate\nd Emergency blood before the group is known\ne Irradiated blood: why",
+     "a": "a One unit raises haemoglobin by about **1 g/dL**. Transfuse at **7 g/dL** in most ICU patients (TRICC), and in upper GI bleeding; use **8 g/dL** with heart disease or after cardiac surgery.\nb One **random-donor unit (RDP)** raises platelets by **5,000–10,000/µL**; one **single-donor apheresis unit (SDP)** by **30,000–60,000**. Give below **10,000** without bleeding, below **50,000** for bleeding or major surgery, and below **100,000** for neurosurgery. The exam keys **20,000** for a central line and **50,000** for lumbar puncture; AABB/ICTMG 2025 says **10,000** for a compressible central line and **20,000** for lumbar puncture.\nc **Plasma 10–15 mL/kg** contains all the factors; the universal plasma donor is **group AB**. **Cryoprecipitate** contains **fibrinogen, factor VIII, von Willebrand factor, factor XIII and fibronectin**. It needs **no crossmatch** (ABO-compatible is preferred).\nd **Group O**: **O negative** for girls and women of child-bearing age, **O positive** is acceptable for men.\ne Irradiation stops **donor T cells** dividing, which prevents **transfusion-associated graft-versus-host disease**. It is needed for blood from **relatives** (shared HLA), for the profoundly immunosuppressed and for HLA-matched platelets. **Leucodepletion does not prevent it.**",
+     "why": "Donor lymphocytes that share an HLA type with the recipient are not recognised as foreign, so they survive and attack the host.",
+     "trap": {
+      "text": "TA-GVHD after blood from a sibling is caused by donor T cells proliferating in the recipient, not by recipient antibodies. It is nearly always fatal and is prevented by irradiation.",
+      "from": "DocT GT8 Q50 · you picked recipient antibody activation"
+     },
+     "plus": false
+    },
+    {
+     "id": "S2-05",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Transfusion reactions side by side",
+     "count": 4,
+     "anchor": "Lungs that fill during a transfusion are either leaky (TRALI) or overloaded (TACO); the blood pressure, the neck veins and the BNP tell you which.",
+     "q": "Tell apart TRALI, TACO, acute haemolysis and anaphylaxis.\na When it starts and the clue\nb Blood pressure and neck veins\nc The cause\nd The treatment",
+     "a": {
+      "cols": [
+       "",
+       "Onset and clue",
+       "BP, JVP, BNP",
+       "Cause and treatment"
+      ],
+      "same": "Stop the transfusion in all four, keep the line open and report it. **TRALI type I** has no ARDS risk factor; **type II** has an ARDS risk factor but stable breathing in the 12 hours before.",
+      "rows": [
+       [
+        "TRALI",
+        "Within **6 hours**; hypoxia, **fever**, bilateral infiltrates",
+        "**Low BP**, normal JVP, BNP normal",
+        "Donor **anti-HLA or anti-neutrophil antibodies** (plasma, platelets, multiparous donors). Supportive; **no diuretic**"
+       ],
+       [
+        "TACO",
+        "Within **12 hours**; hypoxia after large or fast volume",
+        "**High BP**, raised JVP, **high BNP**",
+        "Volume overload. **Diuretic**, slow the rate"
+       ],
+       [
+        "Acute haemolysis",
+        "**Minutes**; fever, flank pain, red urine, DIC",
+        "Low BP",
+        "**ABO mismatch**, usually a clerical error. Fluids, keep urine flowing, check the direct antiglobulin test"
+       ],
+       [
+        "Anaphylaxis",
+        "**Minutes**; wheeze, angioedema, no fever",
+        "Low BP",
+        "**IgA deficiency with anti-IgA**. Adrenaline; future products washed or IgA-deficient"
+       ]
+      ]
+     },
+     "why": "TRALI is a capillary leak from antibodies attacking the recipient's neutrophils in the lung, so the heart is normal and diuretics only lower the pressure further.",
+     "trap": {
+      "text": "Acute lung injury 3 hours after plasma in a trauma patient with no ARDS risk factors is TRALI type I. Type II needs an ARDS risk factor to be present.",
+      "from": "DocT GT9 Q44 · HT guessed it right"
+     },
+     "plus": false
+    },
+    {
+     "id": "S2-06",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Reading TEG and ROTEM",
+     "count": 5,
+     "anchor": "The trace reads the clot in the order it forms: how long until it starts, how fast it builds, how strong it gets and how quickly it breaks down, and each step has one product.",
+     "q": "What does each part of the trace mean, and what do you give?\na A long R time (ROTEM CT)\nb A low alpha angle, or low FIBTEM\nc A low MA (ROTEM MCF)\nd A high LY30\ne Why use it at all",
+     "a": "a The **R time** (ROTEM clotting time) measures the **clotting factors**. A long R time needs **plasma or prothrombin complex concentrate**.\nb The **alpha angle** and K time measure how fast the clot builds, which depends on **fibrinogen**. A low angle, or a low FIBTEM A5 or A10, needs **cryoprecipitate or fibrinogen concentrate**.\nc The **MA** (maximum amplitude; ROTEM MCF) is clot strength, about **80% from platelets**. A low MA with a normal FIBTEM needs **platelets**.\nd **LY30 above 3%** (ROTEM lysis above 15%) means **hyperfibrinolysis**, so give **tranexamic acid**.\ne It is fast (10–20 minutes) and shows fibrinolysis and platelet function, which routine tests miss. **Low clot strength** is the finding most linked to death in trauma coagulopathy. Standard tests are warmed to 37 °C, so they hide the coagulopathy of a cold patient.",
+     "why": "Thrombin is made in a burst on the activated platelet surface (the propagation phase of the cell-based model), which is why a clot can fail even when factor levels look adequate.",
+     "trap": {
+      "text": "A long R time with a normal angle, MA and lysis is a factor problem: give plasma or PCC. Tranexamic acid treats only a high LY30.",
+      "from": "DocT GT7 Q65 · HT picked tranexamic acid"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Inherited and long-term problems",
+   "cards": [
+    {
+     "id": "S2-07",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Haemophilia, vWD and their acquired forms",
+     "count": 5,
+     "anchor": "A factor that is missing is replaced; a factor blocked by an antibody is bypassed; and in von Willebrand disease the type decides whether desmopressin helps or harms.",
+     "q": "How do you treat bleeding in these disorders?\na Haemophilia with head injury\nb von Willebrand disease by type\nc Acquired haemophilia A\nd Acquired von Willebrand disease\ne Vitamin K deficiency or liver failure",
+     "a": "a Give **factor concentrate first**, to about 100%, **before** the CT or the factor assay returns. Plasma is not enough. With inhibitors use a bypassing agent (rFVIIa or FEIBA).\nb The response to **desmopressin (DDAVP 0.3 µg/kg)** depends on the type:\n- **type 1** (and many 2A): desmopressin works\n- **type 2B**: desmopressin is **relatively contraindicated** because it worsens the thrombocytopenia\n- **type 3**: no response, so give **vWF/FVIII concentrate**\nc **Acquired haemophilia A**: an older or postpartum patient with **no past bleeding**, large bruises and muscle haematomas, an **isolated long aPTT that a mixing study does not correct**. Treat with a **bypassing agent** (rFVIIa, aPCC) or porcine FVIII, plus **steroids with cyclophosphamide or rituximab**.\nd **Acquired vWD** happens with very high platelets (**essential thrombocythaemia**), aortic stenosis, LVAD and ECMO. In thrombocythaemia, **lower the platelets** (platelet apheresis, cytoreduction); desmopressin does not fix it.\ne **Factor V** is not vitamin K-dependent: it is **normal in vitamin K deficiency** and **low in liver failure**. Factor VIII is high in liver disease and low in DIC.",
+     "why": "Very high platelet counts and high shear both strip the largest vWF multimers, so the bleeding is cured by removing the platelets or the shear, not by giving more vWF.",
+     "trap": {
+      "text": "An older woman with no bleeding history, new large haematomas and an isolated long aPTT has acquired haemophilia A, not lupus anticoagulant. Lupus anticoagulant causes clots, not bleeding.",
+      "from": "DocT GT7 Q88 · you and HT both guessed lupus anticoagulant"
+     },
+     "plus": false
+    },
+    {
+     "id": "S2-08",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "VTE: prevent it, treat it, and for how long",
+     "count": 5,
+     "anchor": "Choose the heparin by kidney function and bleeding risk, treat for as long as the cause lasts, and watch for the drugs and states that make heparin or warfarin fail.",
+     "q": "How do you prevent and treat VTE in the ICU?\na Prophylaxis: which heparin and when\nb Treatment duration by cause\nc Rifampicin and warfarin\nd Heparin resistance\ne Inherited or acquired thrombophilia",
+     "a": "a **LMWH** is preferred for most ICU patients at high clot and low bleeding risk. **UFH** is used in **severe kidney failure** and after surgery when it may need reversing: it can start **earliest**, has a short half-life, is reversed by protamine and is not cleared by the kidney. Use mechanical compression if bleeding. In trauma, **enoxaparin 30 mg twice daily** once bleeding is controlled. Hip or knee replacement, hip fracture surgery and major trauma carry the **highest** risk.\nb **Provoked by a passing cause** (surgery, fracture): **3 months**. **Unprovoked**: at least 3 months, then consider long-term. **Cancer**: at least **6 months**, and while the cancer is active.\nc **Rifampicin induces CYP2C9 and 3A4**, so warfarin drops below range and the clot recurs. Switch to LMWH or monitor the INR closely.\nd **Antithrombin deficiency** (nephrotic syndrome, ECMO, sepsis) stops heparin working. Measure antithrombin; give **antithrombin concentrate or plasma**, or switch to **argatroban or bivalirudin**.\ne Inherited: **factor V Leiden** (commonest), prothrombin mutation, protein C, protein S and antithrombin deficiency. Acquired: **antiphospholipid syndrome**, **PNH** (an acquired PIGA mutation), cancer, nephrotic syndrome. A real NEET question keyed **PNH** as the answer.",
+     "why": "Heparin works only by speeding up antithrombin, so when antithrombin is lost or consumed, more heparin does nothing.",
+     "trap": {
+      "text": "A TB patient on rifampicin who dies of PE a week after starting warfarin had a drug interaction: rifampicin induced warfarin's metabolism and the INR never reached range.",
+      "from": "Real NEET 2025 · M6-Q4"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ]
+}

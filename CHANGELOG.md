@@ -2,9 +2,9 @@
 
 Changelog format: 2 (stable entry IDs `T-NNN`, newest first). The rules for reading and writing this file are in `AGENTS.md` §11–§12.
 
-In progress: Claude — Special topics revision deck (tools/hy/revision/special, timer preset) — claimed 2026-12-10 12:30 IST
+In progress: none
 
-## State (as of entry T-205; timer row as of T-219)
+## State (as of entry T-205; timer row as of T-220)
 
 This summary helps you orient. It **does not prove** that content is unchanged; only a verified commit or content fingerprint does (`AGENTS.md` §12).
 
@@ -18,10 +18,16 @@ This summary helps you orient. It **does not prove** that content is unchanged; 
 | Meditation | Test build only. Sample scripts are read by the device voice, and **one Journal pilot recording** (`Trace › meditation › …_trace_pilot….mp3`) is loaded through the existing bridge. Real file verified in Naven's Chrome on 31 Oct: found, downloaded (6,381,340 bytes), decoded (531.72 s), and actually played to 0:12. Pause held and resume advanced. Not yet checked: offline playback, and whether the sound was actually heard. Nothing is automated or scheduled, and the producer's capabilities are unverified. |
 | Flow message pilot | Test build only. The route `#/pilot` sends **one** request, `req-<id>.json`, to `Trace › flowmsg` on the first Next after Reveal, and shows **one** plain-text reply from Journal, `res-<id>.json`, within 5 minutes. **One real round trip passed on 31 Oct (T-015)**, as an active-session pilot. Journal's watch was started by hand in chat, so that was **not** unattended automation. Since T-016, the test build also asks bridge v4 to wake Journal's webhook routine. **Two automatic wakes passed on 1 Nov with no chat watch** (request/reply pairs `fm-20261101-160706-k5qi7c` and `fm-20261101-161241-a2n8vw` are in Drive). Each took about 37–61 s from request to reply, nearly all of it on Journal's side. Naven then paused Journal work. **The current `JOURNAL_ENABLED` value is unconfirmed.** |
 | QBank/GT layer | Test 1.3.8 only. `test/data/qbank.json` (version in the file) holds, per card: bank chips (NEET 25 recall · Marrow · DocT · DocT GT), Top-up lines, Crossfire lines and checked corrections; plus 242 Top-up cards in 94 decks and 5 Top-up decks (80 cards: TU-NEURO 24, TU-IE 15, TU-TX 15, TU-AIR 13, TU-SAFE 13). Built by Claude from the DocT QBank, 20 DocT GTs and the Marrow map; every item was approved by Naven on 2 Nov. Source of truth for its content: the CCM project files `claude/QMap_FINAL_*.csv`. |
-| Study timer | **Live** · `timer/` (T-210, same files as `test/timer/`, T-209): shared-laptop wall clock + per-card timer; decks HY Infection (default since T-211), HY Neuro and Revision Resp & MV (T-213), Revision Cardiac (T-215), Revision Renal & CRRT (T-216), Revision Toxicology (T-217), Revision GI & Liver (T-218), Revision Biostats & Epi (T-219). Standalone page; not part of the app shell or its versions. Live and test keep separate saved sessions. |
+| Study timer | **Live** · `timer/` (T-210, same files as `test/timer/`, T-209): shared-laptop wall clock + per-card timer; decks HY Infection (default since T-211), HY Neuro and Revision Resp & MV (T-213), Revision Cardiac (T-215), Revision Renal & CRRT (T-216), Revision Toxicology (T-217), Revision GI & Liver (T-218), Revision Biostats & Epi (T-219), Revision Special Topics (T-220). Standalone page; not part of the app shell or its versions. Live and test keep separate saved sessions. |
 | Waiting on Naven | Device check of live 1.4.0 · meditation producer, times and input source · sign-off after the visual pilot |
 
 ---
+
+## T-220 — 2026-12-10 — Claude — live + test — timer (standalone, no app version) + tools
+- New deck preset **Revision Special Topics (45)** in `test/timer/` then `timer/` (same file): sections S1–S8 (9, 8, 8, 6, 5, 4, 3, 2 cards), card IDs S1-01… matching `tools/hy/revision/special/Special Topics Revision.pdf` (104 pages).
+- Special topics deck built in `tools/hy/revision/special/` by `SPECIAL_TOPICS_PROMPT.md`: gap map first (`GAP_MAP.md`; library and attempts read from Drive via Naven's Mac, counts only kept), then obstetrics, haematology and transfusion, trauma, cancer emergencies, burns/cold/electrical, ethics and Indian end-of-life law, scores, anaphylaxis and ultrasound. Cut as already covered: airway (R6), nutrition (G5), brain death (X1-05), PK (K5), ECMO and monitoring (R1, C4, C5), SCT and CAR-T (X1-03/04). Shock/sepsis and biostats left out at Naven's request.
+- Independent fact-check by two agents (28 fixes, all applied; e.g. Common Cause 2023 modification, frostbite iloprost 72 h, CURB-65 BP item, AABB 2025 platelet thresholds, ATLS needle site, observation after anaphylaxis); blind replay of 144 library questions: 106 pass, 0 wrong, 13 gaps, 8 patched (see the deck's README).
+- `render.py`: dark magenta S0–S8 (kept darker than the biostats fuchsia; deck name and section number on every page); `SUBJ`/`KIND` gain `S` and `E` (the endocrine cover had printed "hy rapid-fire · neuro"); S uses the "way to hold it" label and the two-page answer like C, K, G, B.
 
 ## T-219 — 2026-12-10 — Claude — live + test — timer (standalone, no app version) + tools
 - New deck preset **Revision Biostats & Epi (15)** in `timer/` and `test/timer/` (same file): sections B1–B3 (5 cards each), card IDs B1-01… matching `tools/hy/revision/biostat/Biostats Epi Revision.pdf` (40 pages, 12 cut lines).

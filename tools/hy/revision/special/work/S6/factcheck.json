@@ -1,0 +1,55 @@
+{
+ "verdict": "Principles, communication and handover cards are correct. S6-02 had a misleading Aruna Shanbaug line and the 2023 modification details needed correcting (secondary board nominated by the district Chief Medical Officer, 5-year expert experience, JMFC informed before withdrawal).",
+ "fixes": [
+  {
+   "card": "S6-02",
+   "field": "anchor",
+   "find": "through a medical board and a written advance directive",
+   "replace": "through two medical boards, with or without a written advance directive",
+   "severity": "unclear",
+   "source": "Common Cause v Union of India, SC order 24 Jan 2023 (paras 198 and 199; SCC Online summary 3 Feb 2023)",
+   "reason": "The process applies also to patients without a directive (para 199), and two boards are required."
+  },
+  {
+   "card": "S6-02",
+   "field": "a",
+   "find": "a The Supreme Court allowed **passive euthanasia** for the first time, with permission from a **High Court**, in a patient in a persistent vegetative state.",
+   "replace": "a The Supreme Court held for the first time that **passive euthanasia** is permissible for a patient in a persistent vegetative state, with permission from a **High Court**; it refused withdrawal for Aruna herself.",
+   "severity": "error",
+   "source": "Aruna Ramchandra Shanbaug v Union of India, (2011) 4 SCC 454, 7 March 2011",
+   "reason": "Draft implied withdrawal was allowed in her case; the plea was dismissed and only guidelines were laid down."
+  },
+  {
+   "card": "S6-02",
+   "field": "a",
+   "find": "b The Supreme Court held",
+   "replace": "b A five-judge Constitution Bench (9 March 2018) held",
+   "severity": "style",
+   "source": "Common Cause v Union of India, (2018) 5 SCC 1",
+   "reason": "Adds the date and bench, commonly asked."
+  },
+  {
+   "card": "S6-02",
+   "field": "a",
+   "find": "- the directive is signed before two witnesses and attested by a **notary or gazetted officer**\n- a **primary medical board** at the hospital (the treating doctor and two experts) decides, ideally within **48 hours**\n- a **secondary board** with a doctor nominated by the district health officer confirms it\n- the **magistrate's approval is no longer needed**; the magistrate is only informed",
+   "replace": "- the directive is signed before two witnesses and attested by a **notary or gazetted officer**, no longer countersigned by a Judicial Magistrate First Class\n- a **primary medical board** at the hospital (the treating doctor and at least two experts with **5 years'** experience, not 20) decides, preferably within **48 hours**\n- a **secondary board** (a doctor nominated by the **district Chief Medical Officer** and two experts not on the first board) confirms it, also within **48 hours**\n- the **magistrate's visit and approval are no longer needed**; the hospital informs the Judicial Magistrate First Class before withdrawal, and a refusal goes to the **High Court**",
+   "severity": "error",
+   "source": "SC order 24 Jan 2023 in Common Cause (main.sci.gov.in/supremecourt/2019/25360/25360_2019_3_504_41295_Order_24-Jan-2023.pdf); SCC Online explainer 3 Feb 2023",
+   "reason": "Secondary board nominee is from the district Chief Medical Officer (previously Collector), not a 'district health officer'; expert experience reduced 20 to 5 years; secondary board also 48 h; JMFC countersignature removed; refusal goes to High Court under Article 226."
+  },
+  {
+   "card": "S6-01",
+   "field": "a",
+   "find": "**Passive euthanasia** (withdrawal)",
+   "replace": "**Passive euthanasia** (withholding or withdrawal)",
+   "severity": "style",
+   "source": "Common Cause 2018",
+   "reason": "Passive euthanasia covers withholding as well."
+  }
+ ],
+ "ok_cards": [
+  "S6-03",
+  "S6-04"
+ ],
+ "notes": "Verified VALUE (Lautrette NEJM 2007, reduced anxiety, depression and PTSD symptoms), SPIKES, double-effect conditions, MHCA 2017 s115, SBAR/ISBAR, WHO checklist phases. Card a length after fixes stays under 1,600 characters."
+}

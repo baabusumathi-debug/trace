@@ -1,0 +1,19 @@
+{
+ "verdict": "Accurate. Only the CURB-65 blood pressure item in the trap was imprecise.",
+ "fixes": [
+  {
+   "card": "S7-03",
+   "field": "trap.text",
+   "find": "BP below 90/60",
+   "replace": "systolic BP below 90 or diastolic 60 or less",
+   "severity": "error",
+   "source": "Lim et al., Thorax 2003 (CURB-65 derivation); BTS CAP guideline",
+   "reason": "CURB-65 uses SBP <90 OR DBP <=60, not a combined 'below 90/60'."
+  }
+ ],
+ "ok_cards": [
+  "S7-01",
+  "S7-02"
+ ],
+ "notes": "Verified APACHE II (Knaus 1985, 0-71, 12 variables, A-a gradient at FiO2 >=0.5, creatinine doubled in ARF, chronic health 5/2), APACHE III 0-299 (1991), APACHE IV 2006, SOFA, qSOFA items, SSC 2021 recommendation against qSOFA alone, SAPS II 17 variables, SAPS 3 within 1 h, MPM0, NEWS2 5/7 triggers, discrimination vs calibration."
+}

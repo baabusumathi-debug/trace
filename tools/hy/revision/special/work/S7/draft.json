@@ -1,0 +1,87 @@
+{
+ "section": {
+  "code": "S7",
+  "title": "Scores and outcome prediction",
+  "short": "Scores",
+  "foundation": "ICU scores answer one of three questions: how likely is death for a group like this (APACHE, SAPS, MPM), how many organs are failing and how is that changing (SOFA), or who on the ward is deteriorating (qSOFA, NEWS). They predict for groups, not for one patient. Each is measured at a fixed time with fixed variables, and the exam asks the variables, the range and the version.",
+  "why_here": "Real NEET asked APACHE in both 2024 (the versions) and 2025, and the qSOFA items in 2024. DocT has about 45 scoring questions. You and HT both left the NUTRIC score blank on the 1 Dec paper; that score is taught on GI card G5-02 with the same worked example.",
+  "inside": [
+   "APACHE II, III and IV",
+   "SOFA, qSOFA, SAPS, MPM and NEWS",
+   "Using scores well, and where the others live"
+  ],
+  "facts_line": "4 real NEET items · about 45 library questions · NUTRIC left blank by both of you"
+ },
+ "blocks": [
+  {
+   "title": "Scores",
+   "cards": [
+    {
+     "id": "S7-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "APACHE II, III and IV",
+     "count": 5,
+     "anchor": "APACHE adds the worst physiology of the first 24 hours to age and chronic health; each new version added variables and finally the admitting diagnosis.",
+     "q": "What does each APACHE version contain?\na APACHE II: the three parts and the range\nb The 12 physiological variables\nc What APACHE II does not contain\nd APACHE III and IV\ne What a high score means",
+     "a": "a **APACHE II** (Knaus, 1985) is the **acute physiology score** (worst values in the **first 24 hours**) plus **age points** plus **chronic health points** (5 for a non-operative or emergency surgical patient, 2 after elective surgery). The range is **0–71**.\nb The 12 variables:\n- temperature, **mean arterial pressure**, heart rate, respiratory rate\n- oxygenation (**A–a gradient** if FiO2 is 0.5 or more, otherwise PaO2)\n- arterial pH, sodium, potassium, **creatinine** (points doubled in acute kidney injury)\n- haematocrit, white cell count\n- **GCS** (15 minus the GCS)\nc **Glucose, bilirubin, albumin, urine output, lactate and frailty** are **not** in APACHE II.\nd **APACHE III** (1991) ranges **0–299** and adds glucose, albumin, bilirubin, urea and urine output. **APACHE IV** (2006) adds the **admitting diagnosis** (over 100 groups) and ventilation, and is the most accurate for mortality.\ne A **higher score means higher mortality**. APACHE II of **8 or more** marks severe acute pancreatitis.",
+     "why": "Physiology in the first day reflects how sick the patient is before treatment has changed the numbers, so the score is fixed at 24 hours.",
+     "trap": {
+      "text": "Blood glucose is not one of the APACHE II variables (it entered in APACHE III), and neither is frailty.",
+      "from": "DocT library questions on APACHE II; real NEET asked APACHE in 2024 and 2025"
+     },
+     "plus": false
+    },
+    {
+     "id": "S7-02",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "SOFA, qSOFA, SAPS, MPM and NEWS",
+     "count": 4,
+     "anchor": "SOFA follows organ failure day by day; SAPS and MPM predict death at admission; qSOFA and NEWS find the deteriorating patient outside the ICU.",
+     "q": "For each score, say what it measures, when, and with what.\na SOFA\nb qSOFA\nc SAPS and MPM\nd NEWS",
+     "a": {
+      "cols": ["", "What it measures", "Items and cut-off"],
+      "same": "APACHE, **SAPS and MPM** are the mortality-prediction scores; **SOFA** tracks organ dysfunction; qSOFA and NEWS are bedside early-warning tools.",
+      "rows": [
+       ["a SOFA", "**Organ dysfunction**, repeated daily; a rise of **2 or more** with infection defines sepsis", "Six organs scored 0–4 (total 0–24): **PaO2/FiO2, platelets, bilirubin, MAP or pressors, GCS, creatinine or urine output**"],
+       ["b qSOFA", "Risk of poor outcome in suspected infection outside the ICU", "**Respiratory rate 22 or more, altered mentation, systolic 100 or less**; 2 or more is high risk. Lactate and procalcitonin are **not** items. **Not recommended alone for screening**"],
+       ["c SAPS II, MPM0", "**Mortality risk**", "SAPS II: 17 variables in the first 24 hours, including admission type and AIDS, metastatic cancer and blood cancer; SAPS 3 within 1 hour. **MPM0 at admission**, before treatment changes the values"],
+       ["d NEWS2", "**Ward deterioration**; preferred over qSOFA for screening", "Respiratory rate, SpO2, oxygen use, temperature, systolic, heart rate, consciousness; **5 or more** urgent review, **7 or more** emergency"]
+      ]
+     },
+     "why": "qSOFA was built to predict death, not to find sepsis early, so it misses many septic patients; NEWS, MEWS or SIRS are better screens.",
+     "trap": {
+      "text": "To screen an ED patient for sepsis, the 2021 guideline prefers NEWS or MEWS over qSOFA alone. qSOFA is specific but not sensitive.",
+      "from": "DocT GT9 Q103 · HT guessed it right"
+     },
+     "plus": false
+    },
+    {
+     "id": "S7-03",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "Using scores well, and where the others live",
+     "count": 5,
+     "anchor": "A score predicts for a group of patients like this one, and is only as good as its discrimination and its calibration in your unit.",
+     "q": "What does each scoring idea mean, and where are the other scores taught?\na Discrimination\nb Calibration\nc Applying a score to one patient\nd Workload and other organ scores\ne The scores taught in other decks",
+     "a": {
+      "rows": [
+       ["a If the question asks how well a score separates survivors from non-survivors", "Then it is **discrimination**, measured by the **area under the ROC curve** (0.5 is chance, above 0.8 good)."],
+       ["b If it asks whether predicted deaths match observed deaths", "Then it is **calibration** (Hosmer–Lemeshow test); the observed-to-expected ratio is the **standardised mortality ratio**."],
+       ["c If you are asked to apply a score to one patient", "Then remember it predicts for **groups**; it must not alone decide to withhold treatment."],
+       ["d If the score measures nursing workload or organ failure", "Then **TISS** and NAS measure **workload**; **MODS** (Marshall) and **LODS** score organ dysfunction."],
+       ["e If it is a disease score", "Then **NUTRIC** is on G5-02, Child-Pugh and MELD on G2-01, **CURB-65** in the infection deck, **GCS** in the neuro deck, BISAP and Ranson on G4-02."]
+      ]
+     },
+     "why": "A score built in one population can rank patients well yet predict the wrong number of deaths in another, so discrimination and calibration are judged separately.",
+     "trap": {
+      "text": "CURB-65 uses confusion, urea above 7 mmol/L, respiratory rate 30 or more, BP below 90/60 and age 65 or more. Heart rate is not one of its items.",
+      "from": "Real NEET 2025 · M4-Q22"
+     },
+     "plus": true
+    }
+   ]
+  }
+ ]
+}

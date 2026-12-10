@@ -1,0 +1,88 @@
+{
+ "verdict": "Accurate overall; burn-fluid threshold needed the exam-vs-guideline conflict made explicit, the frostbite iloprost window was wrong, and silo-filler's gas (asked in real NEET 2025) was missing.",
+ "fixes": [
+  {
+   "card": "S5-01",
+   "field": "a",
+   "find": "b Above **15% in adults** and **10% in children**.",
+   "replace": "b The exam keys above **15% in adults** and **10% in children**; current ABA and ATLS guidance uses **20% or more** in adults.",
+   "severity": "outdated",
+   "source": "ABA Burn Resuscitation guideline 2023 (AAFP summary 2025, aafp.org/afp/2025/0800/practice-guidelines-resuscitation-patients-burns); ATLS 10th ed.",
+   "reason": "ABA/ATLS threshold for formal resuscitation in adults is 20% TBSA; 15% is UK/textbook practice and the exam key. Conflict must be explicit."
+  },
+  {
+   "card": "S5-01",
+   "field": "trap.text",
+   "find": "Formal burn fluid starts above 15% of body surface in adults and 10% in children;",
+   "replace": "The exam keys formal burn fluid above 15% of body surface in adults and 10% in children (ABA and ATLS use 20% in adults);",
+   "severity": "outdated",
+   "source": "ABA 2023; ATLS 10th ed.",
+   "reason": "Same conflict as part b."
+  },
+  {
+   "card": "S5-02",
+   "field": "q",
+   "find": "b CO and cyanide in smoke",
+   "replace": "b CO, cyanide and silo-filler's gas",
+   "severity": "unclear",
+   "source": "Section why_here (real NEET 2025 asked silo-filler's gas); standard toxicology texts",
+   "reason": "Section says real NEET 2025 asked silo-filler's gas but no card taught it."
+  },
+  {
+   "card": "S5-02",
+   "field": "a",
+   "find": "give **hydroxocobalamin**.\nc",
+   "replace": "give **hydroxocobalamin**. **Silo-filler's disease** is **nitrogen dioxide** from fresh silage: it barely irritates the upper airway, so exposure is long, then pulmonary oedema follows hours later and **bronchiolitis obliterans** weeks later.\nc",
+   "severity": "unclear",
+   "source": "Standard toxicology (NO2, low water solubility, delayed pulmonary oedema, bronchiolitis obliterans at 2-6 weeks)",
+   "reason": "Adds the missing exam-asked item to match the edited q part b."
+  },
+  {
+   "card": "S5-02",
+   "field": "a",
+   "find": "**Never neutralise.**",
+   "replace": "**Never neutralise.** Elemental sodium or potassium is the exception to water: brush it off and cover with oil.",
+   "severity": "unclear",
+   "source": "Standard burn texts (elemental metals react with water)",
+   "reason": "'Irrigate with water' stated as universal; elemental metals are the classic exception."
+  },
+  {
+   "card": "S5-03",
+   "field": "a",
+   "find": "or **ECMO**, which is first choice in arrest or below 28 °C with instability",
+   "replace": "or **ECMO**, which is first choice in arrest or when arrest is imminent (core below 30 °C, ventricular arrhythmia or systolic below 90 mmHg)",
+   "severity": "unclear",
+   "source": "ERC Guidelines 2021, Special circumstances (accidental hypothermia): transfer to an ECLS centre for arrest or risk factors for imminent arrest (core <30 C, ventricular arrhythmia, SBP <90 mmHg)",
+   "reason": "ERC criteria for ECLS are arrest or risk factors for imminent arrest, not 'below 28 C with instability'."
+  },
+  {
+   "card": "S5-04",
+   "field": "a",
+   "find": "is the only validated predictor of outcome.",
+   "replace": "is the strongest and most consistent predictor of outcome (ILCOR).",
+   "severity": "unclear",
+   "source": "ILCOR CoSTR drowning prognostic review (submersion duration the only factor consistently associated with outcome)",
+   "reason": "'Only validated' overstates; ILCOR found it the most consistent factor."
+  },
+  {
+   "card": "S5-04",
+   "field": "a",
+   "find": "**tPA or iloprost** for deep injury within 24 hours.",
+   "replace": "**tPA** for deep injury within **24 hours** of thawing, or **iloprost** within **72 hours**.",
+   "severity": "error",
+   "source": "Wilderness Medical Society frostbite guidelines (AAFP 2020 summary, aafp.org/pubs/afp/issues/2020/0401/p440.html; 2024 update PMID 38577729)",
+   "reason": "Iloprost window is up to 72 h, not 24 h."
+  },
+  {
+   "card": "S5-05",
+   "field": "trap.text",
+   "find": "catecholamine-induced vasospasm causes them",
+   "replace": "transient autonomic disturbance causes them",
+   "severity": "unclear",
+   "source": "Lightning injury reviews (fixed dilated pupils from autonomic dysfunction; keraunoparalysis from catecholamine vasospasm)",
+   "reason": "Vasospasm explains keraunoparalysis; dilated pupils are attributed to autonomic disturbance."
+  }
+ ],
+ "ok_cards": [],
+ "notes": "Verified: rule of nines, Parkland arithmetic (11,200/5,600 mL), ATLS 2/3/4 mL starts, urine targets, HF electrolyte picture, hypothermia grades and ECG, rewarming fluid 38-42 C, core sites, frostbite grades and 37-39 C water, electrical/lightning table. Real NEET hypothermia keys (femoral not core) retained."
+}

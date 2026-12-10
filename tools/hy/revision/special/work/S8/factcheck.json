@@ -1,0 +1,18 @@
+{
+ "verdict": "Doses correct. The observation period after anaphylaxis was outdated (RCUK 2021 / NICE NG258 tiered 2/6/12 h), and tryptase lacked the baseline sample.",
+ "fixes": [
+  {
+   "card": "S8-01",
+   "field": "a",
+   "find": "repeat it within about 2 hours. Watch for a **biphasic reaction**, usually within 12 hours; observe at least 6 hours, longer if severe.",
+   "replace": "repeat it within about 2 hours, with a baseline after 24 hours. Watch for a **biphasic reaction**, usually within 12 hours. Observe **2 hours** after resolution if one IM dose worked, **6 hours** if two were needed, and **12 hours** if more than two were needed or the airway or breathing was severely affected.",
+   "severity": "outdated",
+   "source": "Resuscitation Council UK 2021 Emergency treatment of anaphylaxis; NICE NG258 (2026) Period of observation, nice.org.uk/guidance/NG258/chapter/period-of-observation",
+   "reason": "Current guidance is tiered 2/6/12 h, not a flat minimum of 6 h; third tryptase sample is a baseline at 24 h or later."
+  }
+ ],
+ "ok_cards": [
+  "S8-02"
+ ],
+ "notes": "Verified IM adrenaline 0.5 mg (0.01 mg/kg) anterolateral thigh every 5 min, refractory after two IM doses, glucagon 1-5 mg IV over 5 min then 5-15 ug/min, tryptase peak 1-2 h, TEE contraindications and indications, quad and sinusoid signs, re-expansion oedema, AHA 2025 POCUS in arrest (COR 2b, not for prognosis alone, must not interrupt CPR)."
+}

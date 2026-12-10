@@ -1,0 +1,243 @@
+{
+ "section": {
+  "code": "S1",
+  "title": "Obstetrics in the ICU",
+  "short": "Obstetrics",
+  "foundation": "Pregnancy changes the baseline before anything goes wrong: more blood volume and cardiac output, lower resistance, a lower CO2, less lung reserve and more clotting factors. Most obstetric ICU questions are one of four things: a high blood pressure that has become an organ disease (pre-eclampsia), bleeding (PPH and DIC), a sudden collapse (amniotic fluid embolism, PE, arrest), or an ordinary ICU problem whose drugs or numbers change because she is pregnant.",
+  "why_here": "Obstetrics was the biggest single block of the real NEET 2025 paper: 12 questions, plus 2 in 2024. DocT has about 150 obstetric questions across its modules and papers. On the papers you sat you lost 5 and guessed 8 of 19 obstetric answers.",
+  "inside": [
+   "Pre-eclampsia: define, risk, prevent",
+   "Magnesium sulphate",
+   "Severe hypertension and when to deliver",
+   "HELLP, AFLP, TTP and aHUS",
+   "Postpartum haemorrhage",
+   "Amniotic fluid embolism",
+   "Pregnancy physiology, drugs and arrest",
+   "PE and the heart in pregnancy",
+   "The odd ones the exam asks"
+  ],
+  "facts_line": "14 real NEET items · about 150 library questions · you lost 5 and guessed 8 of 19"
+ },
+ "blocks": [
+  {
+   "title": "Pre-eclampsia",
+   "cards": [
+    {
+     "id": "S1-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Pre-eclampsia: define it, rank the risks, prevent it",
+     "count": 5,
+     "anchor": "Pre-eclampsia is a placental disease that shows itself as high blood pressure after 20 weeks with damage to an organ, so the definition, the risks and the prevention all come back to the placenta.",
+     "q": "What is pre-eclampsia, who gets it, and how is it prevented?\na The definition\nb The severe features\nc The strongest risk factor, and the one that is not a risk\nd Why it happens\ne Aspirin: dose, start and stop",
+     "a": "a Blood pressure of **140/90 or more on two readings at least 4 hours apart after 20 weeks**, plus **proteinuria of 300 mg or more in 24 hours** (or protein:creatinine ratio 0.3 or more). Without proteinuria, new organ damage also qualifies.\nb Severe features are any of these:\n- blood pressure **160/110 or more**\n- platelets **below 100,000**\n- transaminases twice normal, or right upper quadrant pain\n- creatinine above **1.1 mg/dL** or doubled\n- **pulmonary oedema**\n- new headache or visual symptoms\nc The strongest single risk is **previous pre-eclampsia** (about 8 times). Other high risks are chronic hypertension, **pre-existing diabetes**, kidney disease, lupus or antiphospholipid syndrome and twins. **Nulliparity** is a risk; **multiparity is not**.\nd The trophoblast fails to remodel the spiral arteries, so the placenta is starved of blood. It releases **sFlt-1 and soluble endoglin** and less PlGF, which injure the endothelium everywhere.\ne **Low-dose aspirin 75–150 mg at night**, started at **12–16 weeks (before 16)** in high-risk women and continued to **36 weeks**. The ASPRE trial used 150 mg.",
+     "why": "The organ damage comes from injured endothelium all over the body, which is why the kidney, liver, platelets, brain and lungs can all be the organ that defines it.",
+     "trap": {
+      "text": "Prevention in a high-risk woman is aspirin 150 mg a day, started early (before 16 weeks). Vitamins C and E, metformin and omega-3 do not prevent pre-eclampsia.",
+      "from": "DocT GT8 Q112 · HT guessed it right"
+     },
+     "plus": false
+    },
+    {
+     "id": "S1-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Magnesium sulphate: dose, levels, toxicity, antidote",
+     "count": 5,
+     "anchor": "Magnesium stops and prevents eclamptic fits, leaves only through the kidney, and kills by stopping breathing, so every dose is checked against reflexes, breathing and urine.",
+     "q": "How is magnesium given in pre-eclampsia, and how do you catch toxicity?\na The loading and maintenance doses (two regimens)\nb The therapeutic level and the toxicity ladder\nc The three checks before each dose\nd Toxicity: what you do\ne A fit while on magnesium",
+     "a": "a **Pritchard**: **4 g IV** over 5–15 minutes plus **10 g IM** (5 g in each buttock), then **5 g IM every 4 hours**. **Zuspan**: **4–6 g IV** over 15–20 minutes, then **1–2 g per hour** by infusion. Either continues for **24 hours** after delivery or the last fit.\nb The target level is **4–7 mEq/L** (about 5–8 mg/dL). The signs appear in order as the level rises:\n- loss of the **patellar reflex** at about **10 mEq/L**\n- **respiratory depression** at about **12–15**\n- **cardiac arrest** above about **25**\nc Before each dose: the **knee jerk is present**, the **respiratory rate is at least 16**, and **urine output is at least 30 mL per hour** (100 mL in 4 hours).\nd **Stop the magnesium** and give **calcium gluconate 10%, 10 mL (1 g) IV over 10 minutes**. Support breathing; dialysis removes magnesium if the kidneys have failed.\ne Give a further **2 g IV** bolus (4 g if heavier). Magnesium is not an antihypertensive, so the blood pressure is still treated separately.",
+     "why": "Magnesium is cleared only by the kidneys, so oliguria turns a safe dose into a toxic one, and it blocks calcium at the neuromuscular junction, which is why calcium reverses it.",
+     "trap": {
+      "text": "On magnesium with lost reflexes and slow breathing, you do not raise the rate or give fluid first. You stop the infusion and give 1 g of calcium gluconate.",
+      "from": "DocT GT9 Q28 · HT guessed it right"
+     },
+     "plus": false
+    },
+    {
+     "id": "S1-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Severe hypertension in pregnancy, and when to deliver",
+     "count": 5,
+     "anchor": "Bring a pressure of 160/110 down within the hour with a fast drug that is safe for the baby, then let the gestation and the mother's state decide the delivery.",
+     "q": "How do you treat severe hypertension in pregnancy, and when do you deliver?\na The threshold, speed and target\nb The three first-line drugs\nc Which drug when labetalol is wrong\nd Drugs to avoid\ne Timing of delivery",
+     "a": "a Treat **160/110 or more within 30–60 minutes**. Aim for about **140–150 / 90–100**, not lower, to protect placental flow.\nb The first-line drugs are:\n- **IV labetalol** 20 mg, then 40 and 80 mg every 10 minutes, to 300 mg in total\n- **IV hydralazine** 5–10 mg\n- **oral immediate-release nifedipine** 10–20 mg\n**Methyldopa** is for chronic control; it is too slow for an emergency.\nc In **asthma, bradycardia or heart failure** labetalol is avoided, so **hydralazine** (or nifedipine) is used.\nd **ACE inhibitors and ARBs** are contraindicated (fetal kidney damage). Nitroprusside is a last resort because of cyanide. Atenolol restricts fetal growth.\ne **Eclampsia** means delivery once she is stable, at **any gestation**. Pre-eclampsia with severe features is delivered at **34 weeks or more**; before 34 weeks a stable mother may wait with steroids. Without severe features, delivery is at **37 weeks**.",
+     "why": "Delivering the placenta is the only cure, so drugs only buy time; the gestation decides how much time is worth buying.",
+     "trap": {
+      "text": "A pregnant woman with severe hypertension and a slow heart rate should not get a beta-blocker. The keyed drug is hydralazine.",
+      "from": "DocT GT8 Q91 · HT guessed it right"
+     },
+     "plus": false
+    },
+    {
+     "id": "S1-04",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "HELLP, AFLP, TTP and aHUS in pregnancy",
+     "count": 5,
+     "anchor": "All four break red cells and drop the platelets; the clotting tests, the sugar and the timing split them, and only some are cured by delivery.",
+     "q": "Tell apart the four causes of low platelets and haemolysis in late pregnancy.\na The timing and the clue of each\nb Clotting and glucose\nc The treatment\nd Which ones delivery cures\ne The complication on the exam image",
+     "a": {
+      "cols": [
+       "",
+       "Timing and clue",
+       "Clotting and glucose",
+       "Treatment"
+      ],
+      "same": "All four show microangiopathic haemolysis with schistocytes and low platelets. **Delivery cures HELLP and AFLP, not TTP or aHUS.** HELLP with hypotension and a falling haemoglobin on CT is a **subcapsular liver haematoma**.",
+      "rows": [
+       [
+        "HELLP",
+        "Third trimester or within 48 hours of birth; haemolysis, high liver enzymes, **platelets below 100,000**",
+        "Normal until DIC sets in; glucose normal",
+        "**Deliver**, magnesium, blood pressure control"
+       ],
+       [
+        "Acute fatty liver",
+        "About **35 weeks**; vomiting, jaundice, **encephalopathy**, kidney injury",
+        "**Low glucose**, long PT, **low fibrinogen**",
+        "**Deliver now**, give glucose, correct clotting"
+       ],
+       [
+        "TTP",
+        "Any trimester; fever, neurological signs; **ADAMTS13 below 10%**",
+        "PT and fibrinogen **normal**",
+        "**Plasma exchange plus steroids**; no platelets"
+       ],
+       [
+        "aHUS",
+        "Usually **after delivery**; **kidney failure** dominates",
+        "Clotting normal",
+        "**Eculizumab** (complement blocker)"
+       ]
+      ]
+     },
+     "why": "HELLP and AFLP come from the placenta, so delivery removes the cause; TTP and aHUS come from the mother's own enzyme or complement, so delivery changes nothing.",
+     "trap": {
+      "text": "Catastrophic antiphospholipid syndrome in pregnancy that keeps clotting despite anticoagulation, steroids and plasma exchange is not treated by ending the pregnancy. The keyed next step is eculizumab (rituximab is the other option).",
+      "from": "DocT GT8 Q116 · you and HT both picked termination of pregnancy"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Bleeding and collapse",
+   "cards": [
+    {
+     "id": "S1-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Postpartum haemorrhage: causes, drugs in order, what each must avoid",
+     "count": 6,
+     "anchor": "Most PPH is a uterus that will not contract, so you give the contracting drugs in order, check what each one is forbidden in, and add tranexamic acid early.",
+     "q": "How do you manage postpartum haemorrhage?\na The definition\nb The four causes and the commonest\nc The uterotonics in order, with doses\nd The contraindication of each\ne Tranexamic acid\nf When the drugs fail",
+     "a": "a Blood loss of **500 mL or more after vaginal birth** or **1,000 mL after caesarean** (ACOG now uses 1,000 mL for both). Primary PPH is within 24 hours; secondary is up to 12 weeks.\nb The four Ts: **tone** (about 70%), trauma, tissue and thrombin. Atony follows **twins, a long oxytocin-driven labour, magnesium** and infection.\nc The drugs, in order:\n- **oxytocin 10 units IM**, or by infusion\n- **methylergometrine 0.2 mg IM**, repeated every 2–4 hours\n- **carboprost (15-methyl PGF2-alpha) 250 mcg IM**, every 15–90 minutes, **maximum 8 doses (2 mg)**\n- **misoprostol 800–1,000 mcg**\nd **Methylergometrine** is avoided in **hypertension, pre-eclampsia and heart disease**. **Carboprost** is avoided in **asthma** (bronchospasm). In an asthmatic, the keyed drug is methylergometrine.\ne **Tranexamic acid 1 g IV within 3 hours of birth** (WOMAN trial), with a second 1 g after 30 minutes if bleeding continues.\nf Bimanual compression, **balloon tamponade**, B-Lynch suture, uterine or **internal iliac artery ligation** or embolisation, then hysterectomy. An obstetric **shock index above 1** predicts the need for blood.",
+     "why": "After delivery the open spiral arteries are closed only by the uterine muscle squeezing them, so loss of tone is both the commonest cause and the first target.",
+     "trap": {
+      "text": "In an asthmatic with atonic PPH, the drug to give is methylergometrine. Carboprost (a PGF2-alpha) is the one that causes bronchospasm.",
+      "from": "DocT GT7 Q126 · you and HT both picked a prostaglandin"
+     },
+     "plus": false
+    },
+    {
+     "id": "S1-06",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Amniotic fluid embolism",
+     "count": 5,
+     "anchor": "Fetal material in the mother's blood sets off a sudden immune storm: the lung vessels clamp, the right heart fails, then the left, and the blood stops clotting.",
+     "q": "How do you recognise and treat amniotic fluid embolism?\na When it happens\nb The picture\nc The mechanism\nd How it is diagnosed\ne The treatment",
+     "a": "a During **labour, caesarean or within 30 minutes of the placenta** delivering.\nb A sudden collapse with three features:\n- **hypoxia**\n- **hypotension** or arrest\n- **coagulopathy (DIC)**, often with heavy bleeding\nSeizures and fetal distress are common.\nc It is an **anaphylactoid, complement-driven reaction**. Pulmonary vasospasm gives **acute right heart failure first**, then left heart failure; consumptive DIC follows.\nd It is a **clinical diagnosis of exclusion**. Fetal squames in pulmonary artery blood are **not diagnostic**. The research criteria need sudden collapse, **overt DIC**, onset in labour or within 30 minutes of the placenta, and **no fever**.\ne Support:\n- CPR with **left uterine displacement**, and delivery if no return of circulation\n- support the right heart: **inhaled nitric oxide** or prostacyclin, dobutamine or milrinone, noradrenaline\n- give **fibrinogen early (cryoprecipitate)** with plasma, platelets and red cells\n- **VA-ECMO** for refractory collapse",
+     "why": "The early killer is right heart failure from pulmonary vasoconstriction, so fluids alone make it worse while pulmonary vasodilators and inotropes help.",
+     "trap": {
+      "text": "Collapse with profuse bleeding at 35 weeks: the keyed treatment is fibrinogen replacement with cryoprecipitate, because fibrinogen falls first and furthest in this DIC.",
+      "from": "Real NEET 2025 recall (DocT Recall25)"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "The pregnant patient in the ICU",
+   "cards": [
+    {
+     "id": "S1-07",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Pregnancy physiology, pressors and the arrest",
+     "count": 5,
+     "anchor": "Pregnancy raises flow and clotting and lowers reserve, so the normal numbers shift, the airway is harder, and in arrest the uterus must be moved off the vena cava.",
+     "q": "What changes in the pregnant ICU patient?\na The normal values that shift\nb The airway\nc The vasopressor (two answers the exam keys)\nd Cardiac arrest: what changes\ne The diabetic emergency that hides",
+     "a": "a The baseline shifts:\n- cardiac output up **40–50%**, systemic resistance down\n- plasma volume rises more than red cells (dilutional anaemia)\n- **PaCO2 about 30 mmHg**, bicarbonate **18–21** (compensated respiratory alkalosis)\n- functional residual capacity down about **20%**, so she desaturates fast\n- **fibrinogen rises**; a fall is abnormal\n- **TSH falls** in early pregnancy because hCG stimulates the thyroid\nb The mucosa is swollen and friable, so use a **smaller tube (6.0–7.0)** and expect a difficult airway and aspiration.\nc In **septic shock** the first pressor is **noradrenaline**. For **hypotension after spinal anaesthesia** it is **phenylephrine**; a DocT recall item keyed phenylephrine as the pressor of choice in pregnancy.\nd A **second rescuer keeps continuous manual left uterine displacement**. IV access goes above the diaphragm. If there is no return of circulation by **4 minutes**, start the **perimortem caesarean**, aiming to deliver by **5 minutes** (uterus at or above the umbilicus).\ne **Euglycaemic DKA**: ketoacidosis with only mild hyperglycaemia, because pregnancy lowers the glucose threshold and the alkalosis leaves less buffer.",
+     "why": "The gravid uterus compresses the vena cava when she lies flat, so chest compressions move little blood until it is pushed aside or emptied.",
+     "trap": {
+      "text": "A pregnant diabetic with vomiting, fast breathing and ketones but only mild hyperglycaemia has euglycaemic DKA, not starvation ketosis.",
+      "from": "DocT 1 Dec paper (Mock 3) Q101 · you guessed hyperosmolar syndrome"
+     },
+     "plus": false
+    },
+    {
+     "id": "S1-08",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "PE and the heart in pregnancy",
+     "count": 5,
+     "anchor": "Heparin does not cross the placenta and warfarin does, so heparin carries pregnancy, and the treatment ladder for PE is otherwise the same as outside it.",
+     "q": "How do you manage PE and heart failure in pregnancy?\na Suspected PE: the first step\nb The anticoagulant and how long\nc PE with shock\nd Peripartum cardiomyopathy\ne Pulmonary oedema before term",
+     "a": "a Start **therapeutic heparin immediately** while imaging is arranged. Leg symptoms go to compression ultrasound first; otherwise CTPA or V/Q scan.\nb **LMWH by weight** for the rest of pregnancy and **at least 6 weeks after delivery** (3 months in total at minimum). Stop it **24 hours before neuraxial block**. **Warfarin** (embryopathy at 6–12 weeks) and **DOACs** are avoided.\nc High-risk PE with hypotension in pregnancy gets **systemic thrombolysis**; catheter or surgical embolectomy and ECMO are the alternatives.\nd **Peripartum cardiomyopathy**: **LVEF below 45%** in the **last month of pregnancy or the first 5 months after**, with no other cause. Treat heart failure; before delivery use **hydralazine with nitrate instead of ACE inhibitors**. **Bromocriptine** blocks prolactin, whose fragment harms the heart; anticoagulate with it.\ne Hypertensive pink frothy oedema **before the last month** is **pre-eclampsia** (a severe feature), not peripartum cardiomyopathy.",
+     "why": "Pregnancy is itself a clotting state, with more fibrinogen and factors and venous stasis from the uterus, so VTE is a leading direct cause of maternal death.",
+     "trap": {
+      "text": "A pregnant woman with unstable PE gets thrombolysis. Choosing LMWH or UFH alone for a hypotensive PE is the wrong answer.",
+      "from": "Real NEET 2024 · M7-Q1"
+     },
+     "plus": false
+    },
+    {
+     "id": "S1-09",
+     "type": "ifthen",
+     "verb": "RECALL ALL",
+     "title": "The odd obstetric questions the exam asks",
+     "count": 6,
+     "anchor": "Each of these is one clue that gives away one diagnosis, so learn the clue and the first action together.",
+     "q": "Give the diagnosis or action for each clue.\na Hyperemesis, hypotensive, no intake for days\nb Coma or failure to lactate after PPH with hypotension\nc A negative hCG with a huge molar pregnancy\nd The pregnant trauma patient\ne Fever days after delivery with a tender uterus\nf Chest drain at 34 weeks",
+     "a": {
+      "rows": [
+       [
+        "a If she has hyperemesis, is hypotensive and has not eaten",
+        "Then give **0.9% saline with potassium** and **thiamine before any dextrose**, to prevent Wernicke encephalopathy."
+       ],
+       [
+        "b If coma, ophthalmoplegia or failure to lactate follows PPH with hypotension",
+        "Then think **pituitary apoplexy or Sheehan syndrome**. Give **hydrocortisone** first."
+       ],
+       [
+        "c If the hCG is negative or low despite a large molar pregnancy or choriocarcinoma",
+        "Then it is the **hook effect**: antigen excess saturates the sandwich assay. **Dilute the sample** and repeat."
+       ],
+       [
+        "d If she is pregnant and injured",
+        "Then the ATLS order is unchanged. Displace the uterus from **20 weeks**, give **anti-D** if Rh-negative (Kleihauer test), and monitor the fetus for at least 4 hours."
+       ],
+       [
+        "e If fever and a tender uterus appear days after delivery",
+        "Then it is **endometritis**; **fever is the key criterion**. Treat with **clindamycin plus gentamicin**."
+       ],
+       [
+        "f If a drain is needed late in pregnancy",
+        "Then insert it **one or two spaces higher (3rd–4th space)**, because the diaphragm is pushed up."
+       ]
+      ]
+     },
+     "why": "Pregnancy enlarges the pituitary, raises the diaphragm and floods the blood with hCG, so ordinary tests and landmarks behave differently.",
+     "trap": {
+      "text": "Coma with ophthalmoplegia after PPH and hypotension, with a sellar mass on imaging, is pituitary apoplexy, not an aneurysmal bleed.",
+      "from": "DocT 1 Dec paper (Mock 3) Q51 · you guessed aneurysmal haemorrhage"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ]
+}

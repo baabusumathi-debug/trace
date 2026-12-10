@@ -1,0 +1,24 @@
+{
+ "verdict": "Accurate on the scored items: ISTH overt DIC score (items, points, cut-off 5 and the worked example), HIT (4Ts, argatroban/warfarin INR >4 rule, platelets 150,000 before warfarin), 2019 TRALI type I/II, TEG targets and VTE durations all check out. One outdated block: platelet thresholds for central lines and lumbar puncture changed in the 2025 AABB/ICTMG guideline.",
+ "fixes": [
+  {
+   "card": "S2-04",
+   "field": "a",
+   "find": "Give below **10,000** without bleeding, below **20,000** for a central line, below **50,000** for bleeding, surgery or lumbar puncture, and below **100,000** for neurosurgery.",
+   "replace": "Give below **10,000** without bleeding, below **50,000** for bleeding or major surgery, and below **100,000** for neurosurgery. The exam keys **20,000** for a central line and **50,000** for lumbar puncture; AABB/ICTMG 2025 says **10,000** for a compressible central line and **20,000** for lumbar puncture.",
+   "severity": "outdated",
+   "source": "Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines (JAMA 2025); AABB news 29 May 2025",
+   "reason": "Older AABB 2015 thresholds were given as current; the 2025 guideline lowered the CVC threshold to 10 and the LP threshold to 20 (strong recommendation)."
+  }
+ ],
+ "ok_cards": [
+  "S2-01",
+  "S2-02",
+  "S2-03",
+  "S2-05",
+  "S2-06",
+  "S2-07",
+  "S2-08"
+ ],
+ "notes": "Verified ISTH overt DIC score against the 2025 ISTH calculator (platelets <50 = 2, 50-100 = 1; D-dimer moderate 2, strong 3; PT 3-6 s = 1, >6 s = 2; fibrinogen <1 g/L = 1; >=5 overt) and the worked example (2+3+1 = 6). TRALI 2019 redefinition: type I no ARDS risk factor, within 6 h; type II ARDS risk factor or mild ARDS with stable respiratory status in the 12 h before (Vlaar, Transfusion 2019). TACO 12 h (ISBT 2018). HIT: ASH 2018. Plasma dose 15-30 mL/kg in S2-01 vs 10-15 mL/kg in S2-04 are both used (ISTH vs general); left as is. Anaphylaxis from anti-IgA in IgA deficiency is the classic exam key though rarer in practice; left."
+}

@@ -1,0 +1,118 @@
+{
+ "section": {
+  "code": "S5",
+  "title": "Burns, cold and electrical injury",
+  "short": "Burns and environment",
+  "foundation": "Heat, cold and current all injure by energy. A burn leaks fluid through damaged capillaries in proportion to its area, so the fluid formula is built on area and weight. Cold slows every enzyme and the heart's conduction, so the danger rises in steps as the core cools and rewarming must match the depth of cold. Electrical current heats tissue along its path, so the small skin wound hides deep muscle damage. Heat stroke is in tox T12, and arrest from cold, water or current is in cardio C1-06.",
+  "why_here": "Real NEET 2024 asked hypothermia three times (Osborn wave, rewarming route, core temperature site) and hydrofluoric acid, and 2025 asked silo-filler's gas. DocT has about 25 burns questions and about 50 on cold, drowning and electrical injury. You and HT both missed the brain area injured after drowning.",
+  "inside": [
+   "Burn size and fluids",
+   "Inhalation injury and chemical burns",
+   "Accidental hypothermia",
+   "Drowning and frostbite",
+   "Electrical and lightning injury"
+  ],
+  "facts_line": "7 real NEET items · about 75 library questions · cold and electrical injury rarely answered so far"
+ },
+ "blocks": [
+  {
+   "title": "Burns",
+   "cards": [
+    {
+     "id": "S5-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Burn size, fluids and the burn patient's drugs",
+     "count": 6,
+     "anchor": "Fluid need follows the area of partial and full thickness burn and the weight, and urine output tells you whether you gave enough.",
+     "q": "How do you size and resuscitate a major burn?\na The rule of nines, adult and child\nb Who needs formal fluid\nc The Parkland formula and its timing\nd The end points\ne Too much fluid\nf Drugs that change in burns",
+     "a": "a Adult: **head 9, each arm 9, front of trunk 18, back 18, each leg 18, perineum 1**. A child has a bigger head (**18**) and smaller legs (**14** each); the Lund–Browder chart is more exact. The patient's palm with fingers is about **1%**. Count **partial and full thickness only**, never simple redness.\nb Above **15% in adults** and **10% in children**.\nc **Parkland: 4 mL × kg × % burn of Ringer's lactate over 24 hours**, timed **from the burn**, not from arrival: **half in the first 8 hours**, half in the next 16. A 70 kg adult with 40% gets 11,200 mL, 5,600 mL by 8 hours. ATLS now starts adults at **2 mL** (3 in children, 4 in electrical burns).\nd Urine **0.5 mL/kg/h** in adults, **1 mL/kg/h** in children, **1–1.5 mL/kg/h** with myoglobinuria. A DocT key named **lactate below 2** as the sign of adequate resuscitation.\ne **Fluid creep** causes **abdominal compartment syndrome** (decompress) and swelling under circumferential eschar (**escharotomy**).\nf **No suxamethonium from about 24–48 hours** (hyperkalaemia); larger doses of non-depolarising blockers are needed. **Propranolol** blunts the hypermetabolism; **oxandrolone** preserves lean mass; feed early, through theatre by a post-pyloric tube.",
+     "why": "Burned capillaries leak plasma for about 24 hours, most in the first 8, which is why half the fluid goes in early and the clock starts at the burn.",
+     "trap": {
+      "text": "Formal burn fluid starts above 15% of body surface in adults and 10% in children; superficial redness is not counted in the area.",
+      "from": "DocT library question on fluid thresholds"
+     },
+     "plus": false
+    },
+    {
+     "id": "S5-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Inhalation injury and chemical burns",
+     "count": 4,
+     "anchor": "Smoke burns the upper airway with heat and poisons the cells with CO and cyanide; chemicals keep burning until they are washed off or, for fluoride, bound.",
+     "q": "How do you manage inhalation and chemical injury?\na Signs of airway burn, and when to intubate\nb CO and cyanide in smoke\nc Hydrofluoric acid\nd Other chemical burns",
+     "a": "a Facial burns, **singed nasal hair**, **carbonaceous sputum**, hoarseness, stridor, a closed-space fire. **Intubate early** with a **large tube (7.5–8)**, before swelling closes the airway; **bronchoscopy** confirms the injury.\nb **Carbon monoxide** is in tox T7. It makes the skin cherry red and **masks central cyanosis**, and the **pulse oximeter reads falsely normal**. A smoke victim with a **very high lactate** has **cyanide** poisoning too: give **hydroxocobalamin**.\nc **Fluoride binds calcium and magnesium**, giving **low calcium**, low magnesium, **high potassium**, a long QT and VF. Treat with **calcium gluconate**: gel on the skin, injected under it, **intra-arterially** for hand burns, or IV. Monitor the ECG and calcium.\nd **Irrigate with large volumes of water**, for longer with **alkali**, which penetrate deeper (liquefactive necrosis). **Never neutralise.**",
+     "why": "Hydrofluoric acid causes deep pain and systemic toxicity beyond what the skin shows, because the fluoride ion travels into tissue and binds calcium wherever it goes.",
+     "trap": {
+      "text": "Intra-arterial calcium gluconate is the treatment for hydrofluoric acid burns.",
+      "from": "Real NEET 2024 · M9-Q3"
+     },
+     "plus": false
+    }
+   ]
+  },
+  {
+   "title": "Cold and current",
+   "cards": [
+    {
+     "id": "S5-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Accidental hypothermia: grade, ECG, rewarm, measure",
+     "count": 5,
+     "anchor": "Each step down in core temperature adds a danger: shivering stops, consciousness goes, then the heart fibrillates, so rewarming gets more invasive as the grade worsens.",
+     "q": "How do you grade and rewarm accidental hypothermia?\na The grades\nb The ECG\nc Rewarming by grade\nd Where to measure core temperature\ne Other traps",
+     "a": "a The grades by core temperature:\n- **mild 32–35 °C**: shivering\n- **moderate 28–32 °C**: shivering stops, consciousness falls\n- **severe below 28 °C**: unconscious, **VF risk**\n- profound below about 24 °C: arrest likely\nShivering begins at about **35.5 °C**.\nb The **Osborn (J) wave**, sinus bradycardia, **prolonged PR, QRS and QT**, atrial fibrillation, then VF. A **short QT** is the finding that does not fit.\nc Rewarming by grade:\n- mild: **passive external** (blankets)\n- moderate: **active external** (forced air), **warm IV fluid 38–42 °C**, warm humidified oxygen\n- severe or unstable: **active internal** (oesophageal warming, peritoneal or pleural lavage) or **ECMO**, which is first choice in arrest or below 28 °C with instability\nd The best sites are the **pulmonary artery** and the **lower third of the oesophagus**; a tympanic thermistor in a non-intubated patient. Bladder and rectal temperatures lag. The **femoral artery is not a core site**.\ne **Hypotension during rewarming** is rewarming shock (vasodilation); give fluid. Hypothermia moves potassium into cells, with rebound hyperkalaemia on rewarming. **Myxoedema coma** is a cause: give **hydrocortisone** with the thyroid hormone.",
+     "why": "A cold myocardium is irritable and conducts slowly, so rough handling or a wire in the heart can trigger VF, and drugs work poorly until it is warm.",
+     "trap": {
+      "text": "Core temperature cannot be measured at the femoral artery. The pulmonary artery and the distal oesophagus are true core sites.",
+      "from": "Real NEET 2024 · M10-Q5"
+     },
+     "plus": false
+    },
+    {
+     "id": "S5-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Drowning and frostbite",
+     "count": 4,
+     "anchor": "Drowning is a hypoxic injury, so the brain areas most sensitive to hypoxia are hit and the time under water predicts the outcome; frostbite is rewarmed fast and amputated late.",
+     "q": "What does the exam ask on drowning and frostbite?\na The one validated predictor in drowning\nb Fresh vs salt water\nc The brain area injured\nd Frostbite: grades and treatment",
+     "a": "a **Duration of submersion** is the only validated predictor of outcome. Ventilation and resuscitation are covered in resp R6-06 and cardio C1-06.\nb The difference **does not matter clinically**. Both wash out or dilute **surfactant** and cause shunt; fresh water was the classic surfactant-washout answer.\nc Hypoxic brain injury hits the most oxygen-hungry neurones: the **hippocampus**, basal ganglia and cortex (watershed areas).\nd Frostbite grades:\n- first: numbness and redness\n- second: **clear blisters**\n- third: **blood-filled blisters**, full-thickness skin loss\n- fourth: muscle and bone, necrosis\nRewarm fast in **water at 37–39 °C** once there is no risk of refreezing. Give **ibuprofen** and tetanus cover; **tPA or iloprost** for deep injury within 24 hours. **Delay amputation** until the line of demarcation is clear.",
+     "why": "Refreezing after thawing destroys far more tissue than staying frozen, so thawing waits until the patient can be kept warm.",
+     "trap": {
+      "text": "After a drowning arrest in a child, MRI shows injury in the hippocampus, the region most sensitive to hypoxia, not the cerebellar vermis or corpus callosum.",
+      "from": "DocT GT8 Q20 · you picked cerebellar vermis, HT corpus callosum"
+     },
+     "plus": false
+    },
+    {
+     "id": "S5-05",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Electrical and lightning injury",
+     "count": 4,
+     "anchor": "Amperage decides how much damage, the pathway decides which organs, and resistance decides where the heat builds up.",
+     "q": "Compare low-voltage, high-voltage and lightning injury.\na How each injures\nb The heart\nc Muscle and kidney\nd The odd signs",
+     "a": {
+      "cols": ["", "Low voltage (below 1,000 V)", "High voltage", "Lightning"],
+      "same": "**Make the scene safe first.** Damage is set by the **current (amperage)** and its **pathway**; bone has the highest resistance, nerves the lowest. The skin wound is the tip of the iceberg; tissue shows coagulative necrosis.",
+      "rows": [
+       ["a Mechanism", "Household AC; **tetany** grips the source (cannot let go)", "Deep muscle destruction along the path", "Huge direct current for milliseconds; mostly flashes over the skin; **fern-like Lichtenberg marks**"],
+       ["b Heart", "**VF**", "VF or asystole; monitor if the ECG is abnormal or there was loss of consciousness", "**Asystole and respiratory arrest**; treat the apparently dead first (reverse triage)"],
+       ["c Muscle, kidney", "Usually minor", "**Rhabdomyolysis** (myoglobin AKI), **compartment syndrome** needing fasciotomy, high potassium; urine 1–1.5 mL/kg/h", "Less common"],
+       ["d Odd signs", "Mouth burns in children chewing cords", "Late nerve injury and cataract", "**Keraunoparalysis** (temporary limb paralysis from vasospasm), **fixed dilated pupils** that are not a sign of death, cataract, ruptured eardrum"]
+      ]
+     },
+     "why": "Current through a limb is concentrated in a small cross-section, so the heat is greatest in the forearm and leg muscles, which swell inside their fascia.",
+     "trap": {
+      "text": "A lightning victim with fixed dilated pupils is not brain dead from the pupils alone: catecholamine-induced vasospasm causes them, so resuscitation continues.",
+      "from": "DocT library question on lightning injury"
+     },
+     "plus": false
+    }
+   ]
+  }
+ ]
+}

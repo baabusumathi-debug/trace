@@ -1,0 +1,38 @@
+{
+ "verdict": "Accurate on Cairo-Bishop criteria, rasburicase/G6PD, calcitonin tachyphylaxis, zoledronic acid dose, leukostasis threshold, MSCC dexamethasone and ELN APL steps. Fixes: the Endocrine Society 2023 preference for denosumab, the ELN magnesium target for arsenic, and the tramadol-over-morphine key, which is an exam key not guidance.",
+ "fixes": [
+  {
+   "card": "S4-02",
+   "field": "a",
+   "find": "**Zoledronic acid 4 mg IV** over 15 minutes, acting in 2–4 days.",
+   "replace": "**Zoledronic acid 4 mg IV** over 15 minutes, acting in 2–4 days; the Endocrine Society 2023 guideline suggests **denosumab over a bisphosphonate** in general.",
+   "severity": "outdated",
+   "source": "El-Hajj Fuleihan G et al. Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline, JCEM 2023; Endocrine News summary",
+   "reason": "Current guidance prefers denosumab overall (and for recurrence on bisphosphonate), not only in kidney failure."
+  },
+  {
+   "card": "S4-05",
+   "field": "a",
+   "find": "**magnesium above 2**",
+   "replace": "**magnesium above 1.8 mg/dL**",
+   "severity": "error",
+   "source": "Sanz MA et al. ELN APL recommendations, Blood 2019;133:1630 (rec 1.18: K >4.0 mEq/L, Mg >1.8 mg/dL)",
+   "reason": "ELN target is 1.8 mg/dL and the unit was missing."
+  },
+  {
+   "card": "S4-06",
+   "field": "a",
+   "find": "e **Tramadol** is preferred to morphine when immunity matters: **morphine suppresses NK and T cells**.",
+   "replace": "e The exam keys **tramadol** over morphine when immunity matters, because **morphine suppresses NK and T cells** in laboratory studies; current cancer pain guidance (WHO, ESMO) still uses morphine as the standard strong opioid.",
+   "severity": "outdated",
+   "source": "WHO 2018 cancer pain guideline; ESMO 2018 cancer pain guideline (morphine as first-choice strong opioid)",
+   "reason": "Immune-based preference for tramadol comes from experimental data, not guidance; the card must show the conflict."
+  }
+ ],
+ "ok_cards": [
+  "S4-01",
+  "S4-03",
+  "S4-04"
+ ],
+ "notes": "Cairo-Bishop verified (uric acid >=8, K >=6, phosphate >=4.5 adults/6.5 children, calcium <=7 mg/dL or 25% change; 3 days before to 7 days after). ELN 2019 also verified: ATRA on suspicion, fibrinogen >100-150 mg/dL, platelets >30-50, dexamethasone 10 mg IV twice daily for differentiation syndrome. NICE MSCC: MRI within 24 h with neurological signs, dexamethasone 16 mg/day."
+}
