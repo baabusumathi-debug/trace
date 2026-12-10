@@ -2,7 +2,7 @@
 
 Changelog format: 2 (stable entry IDs `T-NNN`, newest first). The rules for reading and writing this file are in `AGENTS.md` §11–§12.
 
-In progress: none
+In progress: Claude — Special topics revision deck (tools/hy/revision/special, timer preset) — claimed 2026-12-10 12:30 IST
 
 ## State (as of entry T-205; timer row as of T-219)
 
