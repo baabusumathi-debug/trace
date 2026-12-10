@@ -1,0 +1,76 @@
+{
+ "section": {
+  "code": "V3",
+  "title": "Perfusion: lactate, venous saturation and the target pressure",
+  "short": "Perfusion targets",
+  "foundation": "Blood pressure is only the driving force; what matters is whether the tissues get enough oxygen. Lactate, venous saturation, the venous-to-arterial CO2 gap and capillary refill each look at that from a different side, and each misleads in a known way, so they are read together against a MAP of 65.",
+  "why_here": "Real NEET 2025 asked ScvO2 against SvO2, serial lactate clearance and the SEPSISPAM finding that a higher MAP brings atrial fibrillation. About 40 library questions test lactate, venous saturation, MAP and transfusion. HT guessed capillary refill, the higher-MAP rule and left the masked anion gap blank.",
+  "inside": [
+   "Lactate and its traps",
+   "Venous saturation, the CO2 gap and capillary refill",
+   "The MAP target and the transfusion trigger"
+  ],
+  "facts_line": "3 real NEET items · about 40 library questions · HT lost three on GT9"
+ },
+ "blocks": [
+  {
+   "title": "Is the tissue getting enough?",
+   "cards": [
+    {
+     "id": "V3-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Lactate: what it means and where it misleads",
+     "count": 6,
+     "anchor": "Lactate rises when pyruvate cannot enter the mitochondria, from too little oxygen or from adrenaline, drugs and a failing liver, so a falling lactate is reassuring but a stuck one is not always hypoxia.",
+     "q": "How do you use lactate in sepsis?\na Normal, high and the trigger value\nb Clearance and serial measurement\nc Type A and type B, with examples\nd The chemistry\ne Where it misleads\nf The anion gap that hides it",
+     "a": "a Normal **below 2 mmol/L**; **4 or more** triggers 30 mL/kg. Lactate above 2 with a pressor defines shock.\nb **Serial lactate** is the best global marker of response: aim for a **clearance of 10–20% in 2 hours**. SSC 2026 suggests serial lactate, but stop chasing a normal value with fluid alone. A lactate stuck high after 12 hours of resuscitation predicts death.\nc **Type A** is hypoperfusion (shock, hypoxia, anaemia). **Type B** is without hypoperfusion: B1 disease (liver failure, cancer; **thiamine deficiency** in DocT's key), **B2 drugs** (**metformin**, adrenaline, propofol, linezolid, cyanide, salicylate), B3 inborn errors.\nd Without oxygen, **NADH reduces pyruvate to lactate** (lactate dehydrogenase) so glycolysis can continue.\ne **Adrenaline** raises it through beta-2 aerobic glycolysis; the **cirrhotic liver** clears it slowly; metformin with AKI needs **haemodialysis**.\nf Albumin lowers the anion gap: **add 2.5 for each 1 g/dL below 4**. Lactate 8.5 with albumin 1.8 and a gap of 10 is a hidden high gap of about 15.5.",
+     "why": "Lactate is both made and cleared, mostly by the liver and kidney, so its level reflects the balance, not oxygen debt alone.",
+     "plus": false,
+     "trap": {
+      "text": "In septic shock with SBP, albumin 1.5 g/dL and an anion gap that looks normal, the gap is a high-anion-gap acidosis masked by hypoalbuminaemia. Correct the gap before calling it normal.",
+      "from": "DocT GT9 Q119 · HT left it blank; GT6 Q121"
+     }
+    },
+    {
+     "id": "V3-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Venous saturation, the CO2 gap and capillary refill",
+     "count": 5,
+     "anchor": "Venous saturation shows how much oxygen the tissues took, the CO2 gap shows whether flow is enough to wash out what they made, and capillary refill shows the skin's share; read all three.",
+     "q": "How else do you judge flow and perfusion?\na Normal SvO2 and ScvO2, and how they differ\nb A low and a high value\nc The CO2 gap\nd Capillary refill and its trial\ne Why oxygen does not fix it",
+     "a": "a **SvO2 (pulmonary artery) 65–75%.** In health **ScvO2** (superior vena cava) is **2–3% lower**: a DocT key gives **SvO2 70–75%, ScvO2 65–70%**. In shock it reverses: **ScvO2 is about 5% higher** than SvO2, because gut and kidney flow is cut; the 2025 recall answer was **ScvO2 70–75%, SvO2 about 65%**.\nb **Low** = high **oxygen extraction** because delivery is too low; it falls **before lactate rises**. **High** (above 75–80%) in septic shock means the cells cannot extract: shunting and mitochondrial failure.\nc **Normal 2–6 mmHg.** A gap **above 6** means flow is inadequate even when MAP and ScvO2 look fine.\nd **Capillary refill**: press a fingertip 10 s, normal **3 s or less**. **ANDROMEDA-SHOCK**: resuscitation targeted to capillary refill against lactate gave no significant mortality difference, but less organ failure at 72 h. SSC 2026 suggests it as an adjunct. **ANDROMEDA-SHOCK-2** (2025, 1,467 patients): a personalised protocol targeting capillary refill beat usual care on a combined outcome of death, organ support and stay (win ratio 1.16); it came after the guideline evidence was closed. When lactate stays high but refill is normal, **stop pushing fluid**.\ne Oxygen delivery is cardiac output × **1.34 × Hb × SaO2**; a high PaO2 adds almost nothing without haemoglobin (C5-05).",
+     "why": "A normal or high ScvO2 in sepsis can hide poor flow because the cells have stopped taking oxygen, which is why the CO2 gap and capillary refill are read alongside it.",
+     "plus": false,
+     "trap": {
+      "text": "With lactate stuck at 4.3 but warm skin and a capillary refill of 2 seconds after fluid and pressors, use capillary refill to guide resuscitation rather than giving more fluid to chase the lactate.",
+      "from": "DocT GT9 Q107 · HT guessed it right"
+     }
+    },
+    {
+     "id": "V3-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The MAP target and the transfusion trigger",
+     "count": 5,
+     "anchor": "Keep MAP at 65 because higher targets add arrhythmia without saving lives, and keep haemoglobin above 7 because more blood adds risk without adding oxygen use.",
+     "q": "What do you aim for?\na The MAP target\nb SEPSISPAM\nc The older patient: the 65 trial\nd The transfusion trigger and its trial\ne Why stored blood does not raise oxygen use at once",
+     "a": "a **MAP 65 mmHg** (SSC 2026 strong, within about 5 mmHg). Go higher **only if hypoperfusion persists** despite 65, and come back down if nothing improves. Resuscitation is adequate when MAP holds, **urine is 0.5 mL/kg/h or more**, mentation and capillary refill recover and lactate falls.\nb **SEPSISPAM**: MAP **80–85 vs 65–70**: **no mortality difference**, **more atrial fibrillation**. In chronic hypertension the higher target meant less RRT.\nc **65 trial** (age 65 or more, vasodilatory shock): permissive **60–65** vs usual care: 90-day mortality 41.0% vs 43.8%, not significant, with less pressor. SSC 2026 suggests **60–65 mmHg at 65 years or older**.\nd **Transfuse below Hb 7 g/dL** (restrictive, strong). **TRISS**: 7 vs 9 g/dL in septic shock, same 90-day mortality, half the blood. Exceptions: acute myocardial ischaemia, active bleeding.\ne Stored red cells have **low 2,3-DPG**, so their haemoglobin holds oxygen tightly (curve shifted left) and releases little until it regenerates over about a day.",
+     "why": "Raising pressure above the autoregulation range does not raise flow to most organs but does raise catecholamine dose, which is where the arrhythmias come from.",
+     "plus": false,
+     "trap": [
+      {
+       "text": "SEPSISPAM: a higher MAP (80–85) in septic shock did not lower mortality but raised atrial fibrillation.",
+       "from": "Real NEET 2025 M10-Q10"
+      },
+      {
+       "text": "In an 80-year-old hypertensive at MAP 65 who is still oliguric, target a higher MAP only if there is evidence of ongoing hypoperfusion; not routinely.",
+       "from": "DocT GT9 Q109 · HT guessed it right"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

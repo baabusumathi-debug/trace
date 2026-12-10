@@ -1,0 +1,99 @@
+{
+ "section": {
+  "code": "V1",
+  "title": "Recognising sepsis and the first hour",
+  "short": "Recognising sepsis",
+  "foundation": "Sepsis is organ failure caused by the body's response to infection, not the infection itself. So it is defined by organ scores, found early by screening tools that look at vital signs, and treated against the clock: antibiotics, fluid and pressure in the first hour, and the source removed within hours.",
+  "why_here": "Real NEET asked qSOFA twice in 2024 (prognostic, not a screen; procalcitonin is not an item) and the hour-1 bundle, urosepsis with shock and rapid molecular diagnostics in 2025. About 30 library questions test definitions, scores and timing. HT lost or guessed the antibiotic window and the screening tool on GT9.",
+  "inside": [
+   "Sepsis-3 and septic shock",
+   "SOFA, qSOFA and the screening tools",
+   "The first hour, the antibiotic clock and source control"
+  ],
+  "facts_line": "5 real NEET items · about 30 library questions · HT lost the antibiotic window"
+ },
+ "blocks": [
+  {
+   "title": "What it is and how to find it",
+   "cards": [
+    {
+     "id": "V1-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Sepsis and septic shock: the definitions",
+     "count": 5,
+     "anchor": "Sepsis is infection plus organ failure, scored as a SOFA rise of 2; septic shock adds a pressor for MAP 65 and a lactate above 2 after fluid.",
+     "q": "What do sepsis and septic shock mean today?\na The Sepsis-3 definition of sepsis\nb The three criteria for septic shock\nc What was dropped from the old system\nd Possible, probable and definite sepsis\ne The commonest source",
+     "a": "a **Life-threatening organ dysfunction caused by a dysregulated host response to infection.** Organ dysfunction means a **rise in SOFA of 2 or more** points from baseline.\nb **Septic shock** is sepsis with all three:\n- a **vasopressor needed to keep MAP at 65 mmHg or more**\n- **lactate above 2 mmol/L**\n- **despite adequate fluid resuscitation**\nHospital mortality is **above 40%**. A lactate above 5 is not a criterion. Lactate 3.8 without a pressor is **sepsis without shock**.\nc **'Severe sepsis' no longer exists.** SIRS (temperature above 38 or below 36 °C, pulse above 90, breathing above 20 or PaCO2 below 32, white cells above 12,000 or below 4,000) is kept only as a **screening** tool.\nd The Surviving Sepsis Campaign grades certainty: **possible** sepsis (infection is one of several explanations), **probable** and **definite**. The grade sets the antibiotic clock (V1-03). Fever, pyuria and pancreatitis on CT together are possible sepsis.\ne **Pneumonia** is the commonest source, then the abdomen and the urinary tract.",
+     "why": "SIRS measured inflammation, which most ward patients meet; Sepsis-3 measures organ failure, which is what kills.",
+     "plus": false,
+     "trap": {
+      "text": "\"Criteria for septic shock include all except\": the odd one out is a lactate above 5 before fluids. The criterion is a lactate above 2 after adequate fluid, with a pressor needed for MAP 65.",
+      "from": "DocT Shock module Q21 · cohort 67%"
+     }
+    },
+    {
+     "id": "V1-02",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "SOFA, qSOFA and the screening tools",
+     "count": 4,
+     "anchor": "SOFA scores organ failure in the ICU; qSOFA predicts death outside it but misses too many to screen with; NEWS, MEWS or SIRS find sepsis early.",
+     "q": "For each score, say what it measures, with what, and what it is for.\na SOFA\nb qSOFA\nc NEWS2, MEWS and SIRS\nd What a high or rising SOFA means",
+     "a": {
+      "cols": [
+       "",
+       "What it measures",
+       "Items and cut-off"
+      ],
+      "same": "SSC 2021 and 2026 **recommend NEWS, NEWS2, MEWS or SIRS over qSOFA** as a single screening tool. **qSOFA is prognostic, not a screen**: specific but not sensitive.",
+      "rows": [
+       [
+        "a SOFA",
+        "**Organ dysfunction**, repeated daily; a rise of **2 or more** with infection is sepsis",
+        "Six organs scored 0–4 (total 0–24): **PaO2/FiO2, platelets, bilirubin, MAP or pressors, GCS, creatinine or urine**"
+       ],
+       [
+        "b qSOFA",
+        "**Risk of death** in suspected infection outside the ICU",
+        "**Respiratory rate 22 or more, altered mentation, systolic 100 or less**; 2 or more is high risk. **Lactate and procalcitonin are not items.** Rate 26 and systolic 94 with GCS 15 scores **2**"
+       ],
+       [
+        "c NEWS2, MEWS, SIRS",
+        "**Screening**: the deteriorating or septic ward patient",
+        "NEWS2: rate, SpO2, oxygen, temperature, systolic, pulse, consciousness; **5 or more** urgent review, **7 or more** emergency"
+       ],
+       [
+        "d A high SOFA",
+        "Prognosis",
+        "A SOFA that **stays high or rises over 48 hours** is persistent organ failure, mortality **above 50%**; a daily rise means progression"
+       ]
+      ]
+     },
+     "why": "qSOFA was derived to predict death, so it flags patients late; a screen must be sensitive, which is why NEWS or SIRS is used to find sepsis.",
+     "plus": false,
+     "trap": {
+      "text": "qSOFA is a prognostic marker of poor outcome, not a screening tool, and procalcitonin is not one of its three items. To screen an ED patient, the guideline prefers NEWS or MEWS.",
+      "from": "Real NEET 2024 M4-Q1 and S-Q9; DocT GT9 Q103 · HT guessed NEWS right"
+     }
+    },
+    {
+     "id": "V1-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The first hour: bundle, antibiotic clock, source control",
+     "count": 6,
+     "anchor": "Measure lactate, culture, give antibiotics, give fluid and start a pressor within the hour; the antibiotic clock depends on how sure you are, and the source comes out within 6 hours.",
+     "q": "What must happen in the first hours of sepsis?\na The hour-1 bundle (5)\nb The antibiotic clock: shock, probable and possible sepsis\nc Cultures before antibiotics: when and why\nd Rapid diagnostics\ne Source control: when and how\nf Urosepsis with shock",
+     "a": "a **Hour-1 bundle**: measure **lactate** (repeat if above 2); **blood cultures before antibiotics**; **broad-spectrum antibiotics**; **30 mL/kg crystalloid** for hypotension or lactate 4 or more; a **vasopressor** if MAP stays below 65 during or after fluid.\nb **Shock, or probable or definite sepsis: immediately, ideally within 1 hour.** **Possible sepsis without shock**: rapid investigation, and antibiotics **within 3 hours** if the concern persists (SSC 2021, kept in 2026). Each hour of delay in shock raises mortality.\nc Take cultures first **only if there is no meaningful delay**; they let you **narrow later**, and prolonged blind broad cover selects resistant organisms.\nd **Multiplex PCR** panels and digital PCR or nanotechnology detect pathogen DNA in **hours**, against **48–72 hours** for culture, so targeted therapy starts sooner.\ne **Ideally within 6 hours** (SSC 2026; 2021 said 6–12), by the least invasive route: **percutaneous drainage** first, device removal. Emphysematous pyelonephritis: antibiotics plus percutaneous drainage. Re-laparotomy **on demand**, not planned (G6).\nf Full bundle, cover **Enterobacterales** (third-generation cephalosporin or piperacillin-tazobactam; carbapenem if ESBL risk) and image for **obstruction**.",
+     "why": "A delay costs more lives in shock than in stable sepsis, so the guideline accepts some overtreatment there and asks for a short work-up only when the diagnosis is genuinely uncertain.",
+     "plus": false,
+     "trap": {
+      "text": "A stable patient with possible sepsis and an unclear source does not need antibiotics within the hour: investigate rapidly and give them within 3 hours if concern persists. The 1-hour rule is for shock or probable sepsis.",
+      "from": "DocT GT9 Q105 · HT guessed wrong"
+     }
+    }
+   ]
+  }
+ ]
+}

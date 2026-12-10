@@ -1,0 +1,273 @@
+{
+ "section": {
+  "code": "V5",
+  "title": "Every other shock",
+  "short": "Every shock",
+  "foundation": "Every shock is one of four faults: an empty tank, a failed pump, a blocked pipe or loose vessels. The numbers follow from the fault, and so does the treatment: blood and haemorrhage control for the bleeding patient, pressure with heart-rate support for the cut cord, adrenaline for the allergic one.",
+  "why_here": "Real NEET asked the hypovolaemic profile, hypovolaemic against cardiogenic numbers, the shock index (also in pregnancy), traumatic tamponade, massive transfusion, fibrinogen, REBOA, the lethal triad, cryoprecipitate and three anaphylaxis items. These cards replace Special Topics S3-02 to S3-05, S3-07 and S8-01, so skip those there.",
+  "inside": [
+   "Shock profiles by the numbers",
+   "Haemorrhagic shock: the classes",
+   "Lethal triad, damage control and TXA",
+   "Massive transfusion",
+   "FAST, REBOA, the pelvis and IO access",
+   "Neurogenic shock",
+   "Anaphylaxis"
+  ],
+  "facts_line": "17 real NEET items · about 120 library questions · you both lost IO lidocaine and the cord MAP"
+ },
+ "blocks": [
+  {
+   "title": "Which shock is it?",
+   "cards": [
+    {
+     "id": "V5-01",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Shock profiles by the numbers",
+     "count": 5,
+     "anchor": "Find the one primary fault and let the other numbers follow: an empty tank, a failed pump and a blocked pipe all cut output so the vessels clamp down; only loose vessels give high output.",
+     "q": "**How do filling pressures, cardiac output, SvO2 and SVR differ?**\na Hypovolaemic\nb Cardiogenic (LV)\nc Obstructive\nd Distributive\ne The shock index",
+     "a": {
+      "cols": [
+       "",
+       "Filling pressures (CVP, PCWP)",
+       "Output and SvO2",
+       "SVR"
+      ],
+      "same": "Three shocks have low output with high SVR, so the filling pressures separate them. **CVP equal to the diastolic pressures** after an arrest means **tamponade or massive PE**. Full table with RV failure on cardio C5-01.",
+      "rows": [
+       [
+        "a Hypovolaemic",
+        "Both **low**: CVP below 5, PCWP below 8",
+        "**Low**",
+        "**High**"
+       ],
+       [
+        "b Cardiogenic",
+        "Both **high**: CVP above 15, PCWP above 18",
+        "**Low**; cardiac index below 2.2",
+        "**High**"
+       ],
+       [
+        "c Obstructive",
+        "CVP **high**; tamponade equalises it with PCWP; PE and tension pneumothorax leave PCWP low",
+        "**Low**",
+        "**High**"
+       ],
+       [
+        "d Distributive",
+        "Low or normal",
+        "**High**; SvO2 can reach 80%",
+        "**Low**: warm skin, wide pulse pressure"
+       ],
+       [
+        "e Shock index",
+        "**Heart rate ÷ systolic**: normal **0.5–0.7**; above **0.9–1** is shock; 120/90 = **1.33, severe**",
+        "Obstetric: above **0.9–1** predicts transfusion; BP falls late",
+        "Raised before the BP falls"
+       ]
+      ]
+     },
+     "why": "Cardiogenic shock is the only low-output state where the wedge is high without the two sides being equal, because blood dams up behind the left ventricle.",
+     "plus": false,
+     "trap": {
+      "text": "After blunt chest trauma with equal air entry and hypotension that does not respond to fluid, think cardiac tamponade (obstructive shock), not haemorrhage.",
+      "from": "Real NEET 2024 M3-Q1; 2025 M3-Q2, Q3, Q4, Q19 and M7-Q8"
+     }
+    },
+    {
+     "id": "V5-02",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "Haemorrhagic shock: the four classes",
+     "count": 4,
+     "anchor": "The body defends the pressure until about a third of the blood is gone, so the pulse, pulse pressure and mind change first and the systolic falls only in class III.",
+     "q": "Place a bleeding patient in an ATLS class.\na Blood lost\nb Heart rate and blood pressure\nc Breathing, urine and mind\nd Base deficit and blood needed",
+     "a": {
+      "cols": [
+       "",
+       "Class I",
+       "Class II",
+       "Class III",
+       "Class IV"
+      ],
+      "same": "A **beta-blocker hides the tachycardia**, so look for a **narrow pulse pressure** and cold skin: a normal pulse with BP 126/98 is compensated shock.",
+      "rows": [
+       [
+        "a Blood lost",
+        "Below 15%",
+        "15–30%",
+        "31–40%",
+        "Above 40%"
+       ],
+       [
+        "b Pulse, systolic",
+        "Normal, normal",
+        "Raised, normal",
+        "**Raised, falls**",
+        "Very high, very low"
+       ],
+       [
+        "Pulse pressure",
+        "Normal",
+        "Narrow",
+        "Narrow",
+        "Narrow"
+       ],
+       [
+        "c Breathing",
+        "Normal",
+        "Normal",
+        "Raised",
+        "Very raised"
+       ],
+       [
+        "Urine",
+        "Normal",
+        "Normal",
+        "Falls",
+        "Almost none"
+       ],
+       [
+        "Mind",
+        "Slightly anxious",
+        "Anxious",
+        "**Anxious, confused**",
+        "Lethargic"
+       ],
+       [
+        "d Base deficit",
+        "0 to −2",
+        "−2 to −6",
+        "**−6 to −10**",
+        "Beyond −10"
+       ],
+       [
+        "Blood",
+        "Monitor",
+        "Possible",
+        "**Yes**",
+        "**Massive transfusion**"
+       ]
+      ]
+     },
+     "why": "Vasoconstriction keeps the systolic up while the pulse pressure narrows and the brain gets less flow, so confusion with a fast pulse means class III before the pressure falls.",
+     "plus": false,
+     "trap": {
+      "text": "An anxious, confused patient with a pulse of 130, breathing 30 and urine 10 mL/h after a crash is class III, not class II.",
+      "from": "Real NEET 2025 recall (DocT Recall25)"
+     }
+    }
+   ]
+  },
+  {
+   "title": "The bleeding patient",
+   "cards": [
+    {
+     "id": "V5-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Lethal triad, damage control and tranexamic acid",
+     "count": 5,
+     "anchor": "Cold, acid and coagulopathy each worsen the others, so damage control warms, buffers with blood, replaces calcium and accepts a lower pressure until the bleeding stops.",
+     "q": "What drives trauma coagulopathy, and how do you stop it?\na The lethal triad, the fourth member and the first factor to fall\nb What shock does to the endothelium\nc Damage control resuscitation\nd Tranexamic acid: dose and window\ne Citrate from transfusion",
+     "a": "a **Hypothermia, acidosis and coagulopathy.** The **lethal diamond** adds **hypocalcaemia** (ionised calcium below 1.1 mmol/L). The first factor to reach a critical level is **fibrinogen**.\nb Shock sheds the **endothelial glycocalyx**: capillary leak and auto-anticoagulation; **activated protein C** drives **hyperfibrinolysis**. This coagulopathy is present on arrival, before much crystalloid.\nc Damage control resuscitation:\n- **permissive hypotension**, systolic **80–90** until bleeding is controlled, **not in head injury** (systolic 100–110)\n- early **balanced blood**, little crystalloid\n- warming, calcium, tranexamic acid\n- damage control surgery\nd **1 g over 10 minutes within 3 hours of injury, then 1 g over 8 hours** (CRASH-2). **After 3 hours it raises bleeding deaths.** CRASH-3: benefit in mild to moderate head injury.\ne Citrate binds calcium (**hypocalcaemia**, give calcium); later the liver turns it into **bicarbonate** (**metabolic alkalosis**).",
+     "why": "Clotting enzymes slow about 10% per degree of cooling, and the laboratory warms the sample to 37 °C, so routine tests miss it.",
+     "plus": false,
+     "trap": {
+      "text": "The lethal triad is hypothermia, acidosis and coagulopathy, and the first factor to fall to a critical level in trauma is fibrinogen.",
+      "from": "Real NEET 2025 M6-Q9 and 2024 M6-Q3"
+     }
+    },
+    {
+     "id": "V5-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Massive transfusion",
+     "count": 6,
+     "anchor": "Predict who needs it before the counts fall, then give blood in the ratio it was lost and keep fibrinogen, calcium and temperature up while you do.",
+     "q": "How do you run a massive transfusion?\na The definitions\nb Predicting the need\nc The ratio and the trial\nd The targets while it runs\ne Cryoprecipitate and emergency blood\nf When to stop",
+     "a": "a Classic: **10 or more units of red cells in 24 hours**. Others: **4 or more in 1 hour**, or half the blood volume in 3 hours.\nb **ABC score**: 1 point each for a **penetrating injury**, **systolic 90 or less**, **pulse 120 or more** and a **positive FAST**; **2 or more activates the protocol.**\nc **Plasma, platelets and red cells 1:1:1** (PROPPR): no difference in 24-hour or 30-day mortality against 1:1:2, but **fewer deaths from bleeding at 24 hours**.\nd Fibrinogen **above 1.5–2 g/L**; ionised calcium **above 1.1 mmol/L**; platelets **above 50,000** (100,000 in head injury); temperature above 35 °C, pH above 7.2. A low FIBTEM on ROTEM means **fibrinogen concentrate or cryoprecipitate**.\ne **Cryoprecipitate needs no crossmatch** (ABO-compatible preferred): fibrinogen, VIII, von Willebrand factor, XIII. Uncrossmatched **O-negative** (O-positive acceptable in men); once group O has been given in large amounts, carry on with O rather than switch.\nf When bleeding is controlled; follow **lactate clearance**.",
+     "why": "Blood is lost as whole blood, so replacing it with red cells and crystalloid alone dilutes factors and platelets and deepens the coagulopathy.",
+     "plus": false,
+     "trap": [
+      {
+       "text": "Massive transfusion is classically 10 or more units of red cells in 24 hours, and cryoprecipitate needs no crossmatch.",
+       "from": "Real NEET 2024 M6-Q2 and 2025 M6-Q8"
+      },
+      {
+       "text": "The tool that predicts the need for massive transfusion is the ABC score. TEG and ROTEM guide products once bleeding is under way.",
+       "from": "DocT GT9 Q43 · HT guessed TEG (asked in 6 papers)"
+      }
+     ]
+    },
+    {
+     "id": "V5-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "FAST, REBOA, the pelvis and IO access",
+     "count": 6,
+     "anchor": "FAST tells you whether the blood is in the belly; if not, look at the pelvis, chest and long bones, and stop pelvic bleeding with a binder, packing or a balloon.",
+     "q": "Where is the blood, and how do you reach and stop it?\na The FAST windows and what eFAST adds\nb What a positive or negative FAST means\nc REBOA: the zones\nd The pelvic binder and the unstable pelvis\ne Access when veins fail\nf Pain during IO infusion",
+     "a": "a **Right upper quadrant** (Morison pouch), **left upper quadrant** (splenorenal), **pelvis**, **subxiphoid pericardium**. eFAST adds both **pleural spaces**. The **brain is never in FAST**; it misses the retroperitoneum.\nb **Unstable with a positive FAST: laparotomy.** Stable: CT. Unstable with a negative FAST: pelvis, chest, long bones.\nc **REBOA** through the **common femoral artery**: **zone 1** (thoracic aorta to coeliac) for **abdominal** bleeding; **zone 2** (coeliac to renals) is the **no-occlusion zone**; **zone 3** (below the renals) for **pelvic** bleeding, the best zone in the recall item.\nd Binder over the **greater trochanters**. Still unstable: **preperitoneal packing** (venous) or **angioembolisation** (arterial, internal iliac).\ne Two failed peripheral attempts: **intraosseous** needle (proximal tibia or humerus).\nf In an awake patient give **40 mg of preservative-free 2% lidocaine slowly through the IO needle** before flushing.",
+     "why": "Most pelvic bleeding is venous from the sacral plexus, which a binder or packing can compress; only the arterial part needs embolisation.",
+     "plus": false,
+     "trap": [
+      {
+       "text": "The best REBOA deployment zone for pelvic bleeding is zone 3, below the renal arteries.",
+       "from": "Real NEET 2024 M6-Q5"
+      },
+      {
+       "text": "An awake patient with severe pain on IO infusion needs 40 mg of preservative-free lidocaine through the needle; do not remove or reposition it.",
+       "from": "DocT GT8 Q2 · you guessed stop and remove; HT picked reposition"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The cord and the allergy",
+   "cards": [
+    {
+     "id": "V5-06",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Neurogenic shock",
+     "count": 4,
+     "anchor": "A cord injury above T6 cuts the sympathetic outflow, so the patient is hypotensive with a slow pulse and warm skin, and needs a pressor with heart-rate support.",
+     "q": "How do you recognise and treat neurogenic shock?\na The picture\nb Treatment and the MAP target\nc Neurogenic shock against spinal shock\nd What not to give",
+     "a": "a Injury **above T6**: **hypotension with bradycardia and warm, dry skin** (vasodilated below the lesion). Haemorrhage must be excluded first: bradycardia does not rule it out.\nb Fluid, then **noradrenaline** (alpha with some beta-1), **atropine** for bradycardia. **MAP 85–90 mmHg for 7 days**: the exam keys this (AANS/CNS 2013); current guidance (AO Spine 2024) suggests **75–80 up to 90–95 mmHg for 3–7 days**.\nc **Spinal shock** is loss of all reflexes below the lesion, flaccid and areflexic, for days to weeks; the **bulbocavernosus reflex** returns first. It is not a circulatory state.\nd **High-dose methylprednisolone is not recommended.** Avoid **suxamethonium** from about **72 hours** (hyperkalaemia). Full cord care on Special S3-07.",
+     "why": "The cord carries the sympathetic chain from T1 to L2; cut it high and the heart loses its accelerator while the vagus still brakes it.",
+     "plus": false,
+     "trap": {
+      "text": "After an isolated spinal cord injury with neurogenic shock, the MAP target is 85–90 mmHg, not 70–75.",
+      "from": "DocT 1 Dec paper (Mock 3) Q5 · you and HT both guessed (you picked 70–75)"
+     }
+    },
+    {
+     "id": "V5-07",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Anaphylaxis: the ladder",
+     "count": 6,
+     "anchor": "Adrenaline into the thigh first and again every 5 minutes; then fluid, then IV adrenaline by infusion, and glucagon if a beta-blocker blocks it.",
+     "q": "How do you treat anaphylaxis step by step?\na The IM dose and site\nb Fluids\nc Refractory: IV adrenaline\nd On a beta-blocker\ne Antihistamines and steroids\nf Tryptase and observation",
+     "a": "a **Adrenaline 1 mg/mL (1:1,000), 0.5 mg IM** in an adult (0.01 mg/kg, maximum 0.5 mg; 0.3 mg auto-injector) into the **anterolateral thigh**, repeated **every 5 minutes**.\nb Lie flat, legs raised, **1–2 L of crystalloid** fast.\nc After two IM doses without response, **IV adrenaline**: **50–100 µg bolus** slowly in peri-arrest, or better an **infusion of 0.05–0.1 µg/kg/min**, titrated.\nd **Glucagon 1–5 mg IV over 5 minutes**, then 5–15 µg/min. It raises cAMP without the beta receptor.\ne **H1 antihistamines** treat skin and itch only; **steroids** may shorten a protracted reaction. Neither treats airway or shock.\nf **Tryptase** peaks at **1–2 hours**: sample after resuscitation starts, again within 2 hours, baseline after 24 hours. **Biphasic reaction** usually within 12 hours. Observe **2 h** after one IM dose, **6 h** after two, **12 h** if more or the airway was involved.",
+     "why": "The thigh muscle has a rich blood supply, so adrenaline there peaks faster and more reliably than under the skin or in the deltoid.",
+     "plus": false,
+     "trap": [
+      {
+       "text": "IM adrenaline 0.3–0.5 mg of 1:1,000 into the anterolateral thigh; refractory: IV 50–100 µg slowly or an infusion.",
+       "from": "Real NEET 2024 M1-Q6, M1-Q7 and 2025 M1-Q12"
+      },
+      {
+       "text": "Anaphylaxis on a beta-blocker refractory to adrenaline: glucagon 1–5 mg IV. 0.5–0.8 mg is too small.",
+       "from": "DocT Mock 2 Q30 · you picked 0.5–0.8 mg"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

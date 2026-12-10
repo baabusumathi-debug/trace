@@ -2,9 +2,9 @@
 
 Changelog format: 2 (stable entry IDs `T-NNN`, newest first). The rules for reading and writing this file are in `AGENTS.md` §11–§12.
 
-In progress: Claude — Sepsis and Shock revision deck (tools/hy/revision/sepsis, timer preset) — 2026-12-10 12:40 IST
+In progress: none
 
-## State (as of entry T-205; timer row as of T-220)
+## State (as of entry T-205; timer row as of T-221)
 
 This summary helps you orient. It **does not prove** that content is unchanged; only a verified commit or content fingerprint does (`AGENTS.md` §12).
 
@@ -18,10 +18,16 @@ This summary helps you orient. It **does not prove** that content is unchanged; 
 | Meditation | Test build only. Sample scripts are read by the device voice, and **one Journal pilot recording** (`Trace › meditation › …_trace_pilot….mp3`) is loaded through the existing bridge. Real file verified in Naven's Chrome on 31 Oct: found, downloaded (6,381,340 bytes), decoded (531.72 s), and actually played to 0:12. Pause held and resume advanced. Not yet checked: offline playback, and whether the sound was actually heard. Nothing is automated or scheduled, and the producer's capabilities are unverified. |
 | Flow message pilot | Test build only. The route `#/pilot` sends **one** request, `req-<id>.json`, to `Trace › flowmsg` on the first Next after Reveal, and shows **one** plain-text reply from Journal, `res-<id>.json`, within 5 minutes. **One real round trip passed on 31 Oct (T-015)**, as an active-session pilot. Journal's watch was started by hand in chat, so that was **not** unattended automation. Since T-016, the test build also asks bridge v4 to wake Journal's webhook routine. **Two automatic wakes passed on 1 Nov with no chat watch** (request/reply pairs `fm-20261101-160706-k5qi7c` and `fm-20261101-161241-a2n8vw` are in Drive). Each took about 37–61 s from request to reply, nearly all of it on Journal's side. Naven then paused Journal work. **The current `JOURNAL_ENABLED` value is unconfirmed.** |
 | QBank/GT layer | Test 1.3.8 only. `test/data/qbank.json` (version in the file) holds, per card: bank chips (NEET 25 recall · Marrow · DocT · DocT GT), Top-up lines, Crossfire lines and checked corrections; plus 242 Top-up cards in 94 decks and 5 Top-up decks (80 cards: TU-NEURO 24, TU-IE 15, TU-TX 15, TU-AIR 13, TU-SAFE 13). Built by Claude from the DocT QBank, 20 DocT GTs and the Marrow map; every item was approved by Naven on 2 Nov. Source of truth for its content: the CCM project files `claude/QMap_FINAL_*.csv`. |
-| Study timer | **Live** · `timer/` (T-210, same files as `test/timer/`, T-209): shared-laptop wall clock + per-card timer; decks HY Infection (default since T-211), HY Neuro and Revision Resp & MV (T-213), Revision Cardiac (T-215), Revision Renal & CRRT (T-216), Revision Toxicology (T-217), Revision GI & Liver (T-218), Revision Biostats & Epi (T-219), Revision Special Topics (T-220). Standalone page; not part of the app shell or its versions. Live and test keep separate saved sessions. |
+| Study timer | **Live** · `timer/` (T-210, same files as `test/timer/`, T-209): shared-laptop wall clock + per-card timer; decks HY Infection (default since T-211), HY Neuro and Revision Resp & MV (T-213), Revision Cardiac (T-215), Revision Renal & CRRT (T-216), Revision Toxicology (T-217), Revision GI & Liver (T-218), Revision Biostats & Epi (T-219), Revision Special Topics (T-220), Revision Sepsis & Shock (T-221). Standalone page; not part of the app shell or its versions. Live and test keep separate saved sessions. |
 | Waiting on Naven | Device check of live 1.4.0 · meditation producer, times and input source · sign-off after the visual pilot |
 
 ---
+
+## T-221 — 2026-12-10 — Claude — live + test — timer (standalone, no app version) + tools
+- New deck preset **Revision Sepsis & Shock (25)** in `timer/` and `test/timer/` (same file): sections V1–V6 (3, 4, 3, 5, 7, 3 cards), card IDs V1-01… matching `tools/hy/revision/sepsis/Sepsis and Shock Revision.pdf`.
+- Sepsis and shock deck built in `tools/hy/revision/sepsis/` by `SEPSIS_SHOCK_PROMPT.md`: step 1 analysis (`ANALYSIS.md`) from the 2024/2025 recall maps (38 items), the DocT library (187 questions kept by hand) and `attempts.json`; then Naven chose, by voice, one self-contained deck within 25 cards. Haemorrhagic shock, neurogenic shock, anaphylaxis and SOFA/qSOFA are carried in full from Special Topics (skip S3-02 to S3-05, S3-07, S8-01 there); cardio and renal points come back as short recaps with pointers. Current guidance is SSC 2026.
+- Independent fact-check (web-verified, SSC 2026 full text): 7 fixes, 0 wrong. Blind replay of all 187 library questions: 159 of 161 answered match the key, 21 gaps; both misses and 14 gaps patched.
+- `render.py`: coral and salmon shades V0–V6 (none of the earlier deck colours; kept pinker than cardiac red and tox orange); `SUBJ`/`KIND` gain `V`; V answers run to a second page rather than shrinking, as for C, K, G, B and S.
 
 ## T-220 — 2026-12-10 — Claude — live + test — timer (standalone, no app version) + tools
 - New deck preset **Revision Special Topics (45)** in `test/timer/` then `timer/` (same file): sections S1–S8 (9, 8, 8, 6, 5, 4, 3, 2 cards), card IDs S1-01… matching `tools/hy/revision/special/Special Topics Revision.pdf` (104 pages).

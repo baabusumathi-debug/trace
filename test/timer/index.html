@@ -160,6 +160,7 @@ td.r,th.r{text-align:right}
     <button id="bDeckGI">Load Revision GI &amp; Liver (31)</button>
     <button id="bDeckBio">Load Revision Biostats &amp; Epi (15)</button>
     <button id="bDeckSpecial">Load Revision Special Topics (45)</button>
+    <button id="bDeckSepsis">Load Revision Sepsis &amp; Shock (25)</button>
     <button id="bNewSess2">▶ New session</button>
     <span class="hint" id="deckMsg"></span>
   </div>
@@ -221,7 +222,11 @@ const DECKS = {
   special: { label: 'Revision Special Topics', deck: mkDeck([
     ['S1','1 Obstetrics',9],['S2','2 Haematology',8],['S3','3 Trauma',8],
     ['S4','4 Cancer emergencies',6],['S5','5 Burns and environment',5],['S6','6 Ethics and law',4],
-    ['S7','7 Scores',3],['S8','8 Anaphylaxis and ultrasound',2]]) }
+    ['S7','7 Scores',3],['S8','8 Anaphylaxis and ultrasound',2]]) },
+  // Revision · Sepsis and shock (10 Dec): card IDs V1-01… match the printed PDF.
+  sepsis: { label: 'Revision Sepsis & Shock', deck: mkDeck([
+    ['V1','1 Recognising sepsis',3],['V2','2 Fluids',4],['V3','3 Perfusion targets',3],
+    ['V4','4 Pressors and steroids',5],['V5','5 Every shock',7],['V6','6 Mechanisms and trials',3]]) }
 };
 const DEFAULT_DECK = DECKS.infection.deck;
 
@@ -569,6 +574,7 @@ $('bDeckTox').onclick = () => { $('deckIn').value = deckText(DECKS.tox.deck); sa
 $('bDeckGI').onclick = () => { $('deckIn').value = deckText(DECKS.gi.deck); saveDeck($('deckIn').value); };
 $('bDeckBio').onclick = () => { $('deckIn').value = deckText(DECKS.biostat.deck); saveDeck($('deckIn').value); };
 $('bDeckSpecial').onclick = () => { $('deckIn').value = deckText(DECKS.special.deck); saveDeck($('deckIn').value); };
+$('bDeckSepsis').onclick = () => { $('deckIn').value = deckText(DECKS.sepsis.deck); saveDeck($('deckIn').value); };
 $('bGo').onclick = () => { jump({s:+$('goSec').value, c:+$('goCard').value || 1}); closeOv(); toast('→ ' + cardId(S.pos)); };
 $('stopIn').addEventListener('change', e => { S.stop = e.target.value; save(); tick(); });
 $('targetIn').addEventListener('change', e => { const v = parseFloat(e.target.value); if (v > 0) { S.target = v; save(); tick(); } else e.target.value = S.target; });

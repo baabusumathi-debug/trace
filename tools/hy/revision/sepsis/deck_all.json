@@ -1,0 +1,829 @@
+{
+ "deck": {
+  "title": "Sepsis and Shock Revision",
+  "short": "Revision · Sepsis and shock",
+  "cover_code": "V0",
+  "lead": "Everything on sepsis and shock in one deck: recognition and the first hour, fluids and fluid responsiveness, perfusion targets, pressors and steroids, every other shock (haemorrhagic, neurogenic, anaphylactic), and the mechanisms and trials. 25 cards in 6 sections, built from the real NEET 2024 and 2025 papers, the DocT library and your own misses. Section V5 replaces Special Topics S3-02 to S3-05, S3-07 and S8-01.",
+  "sections": [
+   [
+    "Recognising sepsis and the first hour",
+    "3 cards · 5 real NEET items · about 30 library questions · HT lost the antibiotic window"
+   ],
+   [
+    "Fluids: how much, which, and will it help",
+    "4 cards · 5 real NEET items · about 40 library questions · both lost the PLR question"
+   ],
+   [
+    "Perfusion: lactate, venous saturation and the target pressure",
+    "3 cards · 3 real NEET items · about 40 library questions · HT lost three on GT9"
+   ],
+   [
+    "The drugs: pressors, inotropes and steroids",
+    "5 cards · 6 real NEET items · about 35 library questions · you lost 4 receptor questions"
+   ],
+   [
+    "Every other shock",
+    "7 cards · 17 real NEET items · about 120 library questions · you both lost IO lidocaine and the cord MAP"
+   ],
+   [
+    "Why sepsis does this, and what failed",
+    "3 cards · 0 real NEET items · about 40 library questions · you lost 5, HT lost 8"
+   ]
+  ],
+  "how": [
+   "Read the front and the line \"the way to hold it\", say every item aloud (the count is printed), then flip.",
+   "A miss, a guess or a slow answer reopens the whole card, not just that item.",
+   "The trap box is a question from your own papers or the real NEET paper.",
+   "Each page prints the deck name and the section number, so the colour is never the only cue."
+  ]
+ },
+ "sections": [
+  {
+   "section": {
+    "code": "V1",
+    "title": "Recognising sepsis and the first hour",
+    "short": "Recognising sepsis",
+    "foundation": "Sepsis is organ failure caused by the body's response to infection, not the infection itself. So it is defined by organ scores, found early by screening tools that look at vital signs, and treated against the clock: antibiotics, fluid and pressure in the first hour, and the source removed within hours.",
+    "why_here": "Real NEET asked qSOFA twice in 2024 (prognostic, not a screen; procalcitonin is not an item) and the hour-1 bundle, urosepsis with shock and rapid molecular diagnostics in 2025. About 30 library questions test definitions, scores and timing. HT lost or guessed the antibiotic window and the screening tool on GT9.",
+    "inside": [
+     "Sepsis-3 and septic shock",
+     "SOFA, qSOFA and the screening tools",
+     "The first hour, the antibiotic clock and source control"
+    ],
+    "facts_line": "5 real NEET items · about 30 library questions · HT lost the antibiotic window"
+   },
+   "blocks": [
+    {
+     "title": "What it is and how to find it",
+     "cards": [
+      {
+       "id": "V1-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Sepsis and septic shock: the definitions",
+       "count": 5,
+       "anchor": "Sepsis is infection plus organ failure, scored as a SOFA rise of 2; septic shock adds a pressor for MAP 65 and a lactate above 2 after fluid.",
+       "q": "What do sepsis and septic shock mean today?\na The Sepsis-3 definition of sepsis\nb The three criteria for septic shock\nc What was dropped from the old system\nd Possible, probable and definite sepsis\ne The commonest source",
+       "a": "a **Life-threatening organ dysfunction caused by a dysregulated host response to infection.** Organ dysfunction means a **rise in SOFA of 2 or more** points from baseline.\nb **Septic shock** is sepsis with all three:\n- a **vasopressor needed to keep MAP at 65 mmHg or more**\n- **lactate above 2 mmol/L**\n- **despite adequate fluid resuscitation**\nHospital mortality is **above 40%**. A lactate above 5 is not a criterion. Lactate 3.8 without a pressor is **sepsis without shock**.\nc **'Severe sepsis' no longer exists.** SIRS (temperature above 38 or below 36 °C, pulse above 90, breathing above 20 or PaCO2 below 32, white cells above 12,000 or below 4,000) is kept only as a **screening** tool.\nd The Surviving Sepsis Campaign grades certainty: **possible** sepsis (infection is one of several explanations), **probable** and **definite**. The grade sets the antibiotic clock (V1-03). Fever, pyuria and pancreatitis on CT together are possible sepsis.\ne **Pneumonia** is the commonest source, then the abdomen and the urinary tract.",
+       "why": "SIRS measured inflammation, which most ward patients meet; Sepsis-3 measures organ failure, which is what kills.",
+       "plus": false,
+       "trap": {
+        "text": "\"Criteria for septic shock include all except\": the odd one out is a lactate above 5 before fluids. The criterion is a lactate above 2 after adequate fluid, with a pressor needed for MAP 65.",
+        "from": "DocT Shock module Q21 · cohort 67%"
+       }
+      },
+      {
+       "id": "V1-02",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "SOFA, qSOFA and the screening tools",
+       "count": 4,
+       "anchor": "SOFA scores organ failure in the ICU; qSOFA predicts death outside it but misses too many to screen with; NEWS, MEWS or SIRS find sepsis early.",
+       "q": "For each score, say what it measures, with what, and what it is for.\na SOFA\nb qSOFA\nc NEWS2, MEWS and SIRS\nd What a high or rising SOFA means",
+       "a": {
+        "cols": [
+         "",
+         "What it measures",
+         "Items and cut-off"
+        ],
+        "same": "SSC 2021 and 2026 **recommend NEWS, NEWS2, MEWS or SIRS over qSOFA** as a single screening tool. **qSOFA is prognostic, not a screen**: specific but not sensitive.",
+        "rows": [
+         [
+          "a SOFA",
+          "**Organ dysfunction**, repeated daily; a rise of **2 or more** with infection is sepsis",
+          "Six organs scored 0–4 (total 0–24): **PaO2/FiO2, platelets, bilirubin, MAP or pressors, GCS, creatinine or urine**"
+         ],
+         [
+          "b qSOFA",
+          "**Risk of death** in suspected infection outside the ICU",
+          "**Respiratory rate 22 or more, altered mentation, systolic 100 or less**; 2 or more is high risk. **Lactate and procalcitonin are not items.** Rate 26 and systolic 94 with GCS 15 scores **2**"
+         ],
+         [
+          "c NEWS2, MEWS, SIRS",
+          "**Screening**: the deteriorating or septic ward patient",
+          "NEWS2: rate, SpO2, oxygen, temperature, systolic, pulse, consciousness; **5 or more** urgent review, **7 or more** emergency"
+         ],
+         [
+          "d A high SOFA",
+          "Prognosis",
+          "A SOFA that **stays high or rises over 48 hours** is persistent organ failure, mortality **above 50%**; a daily rise means progression"
+         ]
+        ]
+       },
+       "why": "qSOFA was derived to predict death, so it flags patients late; a screen must be sensitive, which is why NEWS or SIRS is used to find sepsis.",
+       "plus": false,
+       "trap": {
+        "text": "qSOFA is a prognostic marker of poor outcome, not a screening tool, and procalcitonin is not one of its three items. To screen an ED patient, the guideline prefers NEWS or MEWS.",
+        "from": "Real NEET 2024 M4-Q1 and S-Q9; DocT GT9 Q103 · HT guessed NEWS right"
+       }
+      },
+      {
+       "id": "V1-03",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "The first hour: bundle, antibiotic clock, source control",
+       "count": 6,
+       "anchor": "Measure lactate, culture, give antibiotics, give fluid and start a pressor within the hour; the antibiotic clock depends on how sure you are, and the source comes out within 6 hours.",
+       "q": "What must happen in the first hours of sepsis?\na The hour-1 bundle (5)\nb The antibiotic clock: shock, probable and possible sepsis\nc Cultures before antibiotics: when and why\nd Rapid diagnostics\ne Source control: when and how\nf Urosepsis with shock",
+       "a": "a **Hour-1 bundle**, all at once, antibiotics never waiting for fluids: measure **lactate** (repeat if above 2); **blood cultures before antibiotics**; **broad-spectrum antibiotics**; **30 mL/kg crystalloid** for hypotension or lactate 4 or more; a **vasopressor** if MAP stays below 65 during or after fluid. Then **reassess perfusion**: repeat examination, dynamic tests, bedside echo, lactate, capillary refill.\nb **Shock, or probable or definite sepsis: immediately, ideally within 1 hour.** **Possible sepsis without shock**: rapid investigation, and antibiotics **within 3 hours** if the concern persists (SSC 2021, kept in 2026). Each hour of delay in shock raises mortality.\nc Take cultures first **only if there is no meaningful delay**; they let you **narrow later**, and prolonged blind broad cover selects resistant organisms.\nd **Multiplex PCR** panels and digital PCR or nanotechnology detect pathogen DNA in **hours**, against **48–72 hours** for culture, so targeted therapy starts sooner.\ne **Ideally within 6 hours** (SSC 2026; 2021 said 6–12), by the least invasive route: **percutaneous drainage** first, device removal. Emphysematous pyelonephritis: antibiotics plus percutaneous drainage. Re-laparotomy **on demand**, not planned (G6).\nf Full bundle, cover **Enterobacterales** (third-generation cephalosporin or piperacillin-tazobactam; carbapenem if ESBL risk) and image for **obstruction**.",
+       "why": "A delay costs more lives in shock than in stable sepsis, so the guideline accepts some overtreatment there and asks for a short work-up only when the diagnosis is genuinely uncertain.",
+       "plus": false,
+       "trap": {
+        "text": "A stable patient with possible sepsis and an unclear source does not need antibiotics within the hour: investigate rapidly and give them within 3 hours if concern persists. The 1-hour rule is for shock or probable sepsis.",
+        "from": "DocT GT9 Q105 · HT guessed wrong"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "V2",
+    "title": "Fluids: how much, which, and will it help",
+    "short": "Fluids",
+    "foundation": "Fluid helps only while the heart is on the steep part of its Frank-Starling curve; beyond that it adds oedema, not output. So give a measured first bolus, test before each further one with a dynamic measure, choose a balanced crystalloid, and take the fluid off again once the shock is over.",
+    "why_here": "Real NEET 2024 asked fluids for oliguric septic shock, fluids without a pressor in sepsis without shock, the passive leg raise and the next step when it fails; 2025 asked Ringer's lactate for low potassium with acidosis. About 40 library questions test fluids and fluid responsiveness. You and HT both lost GT8 Q3 (a 13% rise in stroke volume) and you lost 4% albumin.",
+    "inside": [
+     "How much, and when to stop",
+     "Which fluid: crystalloid, albumin, starch",
+     "The passive leg raise",
+     "The other dynamic tests"
+    ],
+    "facts_line": "5 real NEET items · about 40 library questions · both lost the PLR question"
+   },
+   "blocks": [
+    {
+     "title": "Giving fluid",
+     "cards": [
+      {
+       "id": "V2-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "How much fluid, and when to stop",
+       "count": 5,
+       "anchor": "Give 30 mL/kg in the first 3 hours to the hypotensive or hypoperfused, then give more only if a dynamic test says it will help, and remove it once shock resolves.",
+       "q": "How much fluid does a septic patient get?\na The first bolus and its weight\nb Sepsis without shock\nc After the first 30 mL/kg\nd After the shock is over\ne Where 30 mL/kg does not apply",
+       "a": "a **At least 30 mL/kg of crystalloid in the first 3 hours** for hypotension or lactate 4 or more: **2.4 L for 80 kg**. With a BMI above 30 use **adjusted or ideal weight**. Then pressors if MAP stays below 65; in profound shock both can start together.\nb **Sepsis without shock that is fluid responsive gets fluid, not a vasopressor.** Septic shock with oliguria: fluids first.\nc Reassess before each bolus with a **dynamic test** (V2-03, V2-04). Liberal and restrictive strategies after the first 30 mL/kg gave **the same mortality** (CLOVERS, CLASSIC), so either is acceptable.\nd **De-resuscitation**: once shock resolves, **actively remove fluid**, diuretics first, then ultrafiltration (SSC 2026). A positive balance means more ventilator days; in ARDS a conservative strategy gives more ventilator-free days without a mortality difference (FACTT).\ne 30 mL/kg is a **sepsis** rule: not for pancreatitis (G4-03), heart failure or burns (Parkland). In TBI use **0.9% saline**.",
+       "why": "Fluid that does not raise stroke volume still raises venous pressure and capillary leak, so every litre beyond the responsive phase moves into the lungs, gut and kidney.",
+       "plus": false,
+       "trap": {
+        "text": "Sepsis from cholecystitis without shock that is volume responsive needs fluid, not a vasopressor; septic shock with oliguria also starts with fluid.",
+        "from": "Real NEET 2024 M4-Q7 and M4-Q8"
+       }
+      },
+      {
+       "id": "V2-02",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Which fluid: balanced, saline, albumin, starch",
+       "count": 5,
+       "anchor": "Use a balanced crystalloid; saline only when chloride is low or the brain is injured; albumin only after large volumes or in cirrhosis; never starch.",
+       "q": "Which fluid, and which not?\na Balanced crystalloid against saline, and the trials\nb When saline is right\nc Albumin: strengths, trials, guideline\nd Starch and gelatin\ne Low potassium with acidosis",
+       "a": "a **Balanced crystalloids** (Ringer's lactate, Plasma-Lyte) are suggested over **0.9% saline** (SSC 2026, moderate certainty). Saline's chloride of 154 causes **hyperchloraemic metabolic acidosis** and renal vasoconstriction. SMART: fewer major kidney events with balanced fluid; BaSICS and PLUS: no mortality difference.\nb **Head injury** (Ringer's is slightly hypotonic) and **chloride depletion** after days of vomiting (hypochloraemic alkalosis).\nc **4–5% albumin is iso-oncotic**: it expands the plasma by about its own volume. 20% is hyperoncotic and pulls water in. **SAFE**: 4% albumin equal to saline overall, **worse in TBI**. **ALBIOS**: albumin to 30 g/L no better at 90 days. SSC 2026 suggests **crystalloid alone**; albumin may fit after large volumes or in **cirrhosis**.\nd **Hydroxyethyl starch: recommended against** (6S, CHEST: more AKI, RRT and death). Gelatin: suggested against.\ne **Ringer's lactate**: it carries potassium 4 and its lactate becomes bicarbonate, while saline deepens the acidosis.",
+       "why": "Saline's chloride is 50% above plasma, and every litre lowers the strong ion difference, which is why the acidosis follows the volume given.",
+       "plus": false,
+       "trap": {
+        "text": "4% albumin expands volume because it is iso-oncotic with plasma. It is not a hypertonic crystalloid effect, and it draws no extra water in.",
+        "from": "DocT GT8 Q86 · you picked hypertonic crystalloid effect; HT guessed"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Will fluid help?",
+     "cards": [
+      {
+       "id": "V2-03",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "The passive leg raise",
+       "count": 6,
+       "anchor": "Raising the legs gives a reversible 300 mL bolus from the legs and gut; if stroke volume rises 10% within a minute, the heart is on the steep part of the curve.",
+       "q": "How do you do and read a passive leg raise?\na The positions\nb What it does\nc What you measure and the cut-off\nd The timing\ne Its advantages and limits\nf No response but still in shock",
+       "a": "a Start **semi-recumbent at 45°**; tilt the bed so the **trunk is flat and the legs rise to 45°**. Do not lift the legs alone or press on the abdomen.\nb About **300 mL** of venous blood returns from the legs and splanchnic bed: a **reversible, self-made fluid challenge**.\nc Measure **cardiac output or stroke volume in real time** (LVOT VTI on echo, pulse contour, end-tidal CO2), not blood pressure alone. **A rise of 10% or more = fluid responsive.** Stroke volume **60 to 68 mL is 13%: responsive.**\nd The peak comes within **30–90 seconds**, and the effect fades in a few minutes.\ne It works with **spontaneous breathing, arrhythmia and low tidal volume**, unlike pulse pressure variation. It fails with **intra-abdominal hypertension**, and pain or coughing can give a false rise.\nf **Negative or uncertain with ongoing shock: bedside echo** for LV and RV function, the IVC and tamponade, before more fluid.",
+       "why": "The test borrows the patient's own blood and gives it back, so it answers the fluid question without leaving a litre behind if the answer is no.",
+       "plus": false,
+       "trap": [
+        {
+         "text": "Stroke volume rising from 60 to 68 mL after a leg raise is a 13% rise: fluid responsive. It is not a tachycardia artefact and not unresponsiveness.",
+         "from": "DocT GT8 Q3 · you picked tachycardia artefact; HT picked fluid unresponsive"
+        },
+        {
+         "text": "The passive leg raise is the best way to guide a fluid bolus; a CVP that does not respond is followed by bedside echo.",
+         "from": "Real NEET 2024 M3-Q16 and M3-Q17"
+        }
+       ]
+      },
+      {
+       "id": "V2-04",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "The other dynamic tests, and the static ones that mislead",
+       "count": 6,
+       "anchor": "A breath on the ventilator is a small preload test: if stroke volume swings with each breath, the heart is preload dependent, but only when the breath is big, passive and regular.",
+       "q": "How else do you test for fluid responsiveness?\na Pulse pressure and stroke volume variation\nb When they cannot be used\nc Tidal volume challenge\nd End-expiratory occlusion test\ne The IVC and the echo signs\nf Wasted preload and the CVP",
+       "a": "a **Pulse pressure variation above 12–13%** or **stroke volume variation above 10–12%** predicts a response.\nb Only with **controlled ventilation, tidal volume 8 mL/kg or more, sinus rhythm, no breathing effort and a closed chest**; low compliance, raised abdominal pressure and right heart failure mislead.\nc **Tidal volume challenge**: raise tidal volume from 6 to **8 mL/kg for 1 minute**; a rise in PPV of **3.5% or more** (absolute) means responsive. It rescues PPV at low tidal volume.\nd **End-expiratory occlusion**: hold at end-expiration for **15 seconds**; a rise in cardiac output of **5% or more** means responsive. Mini-fluid challenge: 100 mL over 1 minute, VTI up 10%.\ne An **IVC above 2.1 cm that collapses less than 50%** means a high right atrial pressure. A small collapsing IVC with a **hyperdynamic LV and kissing papillary muscles** is hypovolaemia.\nf CVP and wedge pressure do **not** predict a response. **CVP rising (8 to 10) with no rise in output** after a bolus is **wasted preload**: the heart is on the flat part of the curve, so stop.",
+       "why": "Each test changes preload by a small known amount and watches output, which is the definition of preload responsiveness; a static pressure says nothing about the slope of the curve.",
+       "plus": false,
+       "trap": {
+        "text": "A 500 mL bolus that raises CVP from 8 to 10 without raising cardiac output is wasted preload: the ventricle is on the flat part of the Frank-Starling curve, so more fluid will not help.",
+        "from": "DocT GT9 Q131 · HT guessed it right; GT8 Q94"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "V3",
+    "title": "Perfusion: lactate, venous saturation and the target pressure",
+    "short": "Perfusion targets",
+    "foundation": "Blood pressure is only the driving force; what matters is whether the tissues get enough oxygen. Lactate, venous saturation, the venous-to-arterial CO2 gap and capillary refill each look at that from a different side, and each misleads in a known way, so they are read together against a MAP of 65.",
+    "why_here": "Real NEET 2025 asked ScvO2 against SvO2, serial lactate clearance and the SEPSISPAM finding that a higher MAP brings atrial fibrillation. About 40 library questions test lactate, venous saturation, MAP and transfusion. HT guessed capillary refill, the higher-MAP rule and left the masked anion gap blank.",
+    "inside": [
+     "Lactate and its traps",
+     "Venous saturation, the CO2 gap and capillary refill",
+     "The MAP target and the transfusion trigger"
+    ],
+    "facts_line": "3 real NEET items · about 40 library questions · HT lost three on GT9"
+   },
+   "blocks": [
+    {
+     "title": "Is the tissue getting enough?",
+     "cards": [
+      {
+       "id": "V3-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Lactate: what it means and where it misleads",
+       "count": 6,
+       "anchor": "Lactate rises when pyruvate cannot enter the mitochondria, from too little oxygen or from adrenaline, drugs and a failing liver, so a falling lactate is reassuring but a stuck one is not always hypoxia.",
+       "q": "How do you use lactate in sepsis?\na Normal, high and the trigger value\nb Clearance and serial measurement\nc Type A and type B, with examples\nd The chemistry\ne Where it misleads\nf The anion gap that hides it",
+       "a": "a Normal **below 2 mmol/L**; **4 or more** triggers 30 mL/kg. Lactate above 2 with a pressor defines shock.\nb **Serial lactate** is the best global marker of response: aim for a **clearance of 10–20% in 2 hours**. SSC 2026 suggests serial lactate, but stop chasing a normal value with fluid alone. A lactate stuck high after 12 hours of resuscitation predicts death.\nc **Type A** is hypoperfusion (shock, hypoxia, anaemia). **Type B** is without hypoperfusion: B1 disease (liver failure, cancer; **thiamine deficiency** in DocT's key), **B2 drugs** (**metformin**, adrenaline, propofol, linezolid, cyanide, salicylate), B3 inborn errors.\nd Without oxygen, **NADH reduces pyruvate to lactate** (lactate dehydrogenase) so glycolysis can continue.\ne **Adrenaline** raises it through beta-2 aerobic glycolysis; the **cirrhotic liver** clears it slowly; metformin with AKI needs **haemodialysis**.\nf Albumin lowers the anion gap: **add 2.5 for each 1 g/dL below 4**. Lactate 8.5 with albumin 1.8 and a gap of 10 is a hidden high gap of about 15.5.",
+       "why": "Lactate is both made and cleared, mostly by the liver and kidney, so its level reflects the balance, not oxygen debt alone.",
+       "plus": false,
+       "trap": {
+        "text": "In septic shock with SBP, albumin 1.5 g/dL and an anion gap that looks normal, the gap is a high-anion-gap acidosis masked by hypoalbuminaemia. Correct the gap before calling it normal.",
+        "from": "DocT GT9 Q119 · HT left it blank; GT6 Q121"
+       }
+      },
+      {
+       "id": "V3-02",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Venous saturation, the CO2 gap and capillary refill",
+       "count": 5,
+       "anchor": "Venous saturation shows how much oxygen the tissues took, the CO2 gap shows whether flow is enough to wash out what they made, and capillary refill shows the skin's share; read all three.",
+       "q": "How else do you judge flow and perfusion?\na Normal SvO2 and ScvO2, and how they differ\nb A low and a high value\nc The CO2 gap\nd Capillary refill and its trial\ne Why oxygen does not fix it",
+       "a": "a **SvO2 (pulmonary artery) 65–75%.** In health **ScvO2** (superior vena cava) is **2–3% lower**: a DocT key gives **SvO2 70–75%, ScvO2 65–70%**. In shock it reverses: **ScvO2 is about 5% higher** than SvO2, because gut and kidney flow is cut; the 2025 recall answer was **ScvO2 70–75%, SvO2 about 65%**.\nb **Low** = high **oxygen extraction** because delivery is too low; it falls **before lactate rises**. **High** (above 75–80%) in septic shock means the cells cannot extract: shunting and mitochondrial failure.\nc **Normal 2–6 mmHg.** A gap **above 6** means flow is inadequate even when MAP and ScvO2 look fine.\nd **Capillary refill**: press a fingertip 10 s, normal **3 s or less**. **ANDROMEDA-SHOCK**: resuscitation targeted to capillary refill against lactate gave no significant mortality difference, but less organ failure at 72 h. SSC 2026 suggests it as an adjunct. **ANDROMEDA-SHOCK-2** (2025, 1,467 patients): a personalised protocol targeting capillary refill beat usual care on a combined outcome of death, organ support and stay (win ratio 1.16); it came after the guideline evidence was closed. When lactate stays high but refill is normal, **stop pushing fluid**.\ne Oxygen delivery is cardiac output × **1.34 × Hb × SaO2**; a high PaO2 adds almost nothing without haemoglobin (C5-05).",
+       "why": "A normal or high ScvO2 in sepsis can hide poor flow because the cells have stopped taking oxygen, which is why the CO2 gap and capillary refill are read alongside it.",
+       "plus": false,
+       "trap": {
+        "text": "With lactate stuck at 4.3 but warm skin and a capillary refill of 2 seconds after fluid and pressors, use capillary refill to guide resuscitation rather than giving more fluid to chase the lactate.",
+        "from": "DocT GT9 Q107 · HT guessed it right"
+       }
+      },
+      {
+       "id": "V3-03",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "The MAP target and the transfusion trigger",
+       "count": 5,
+       "anchor": "Keep MAP at 65 because higher targets add arrhythmia without saving lives, and keep haemoglobin above 7 because more blood adds risk without adding oxygen use.",
+       "q": "What do you aim for?\na The MAP target\nb SEPSISPAM\nc The older patient: the 65 trial\nd The transfusion trigger and its trial\ne Why stored blood does not raise oxygen use at once",
+       "a": "a **MAP 65 mmHg** (SSC 2026 strong, within about 5 mmHg). Go higher **only if hypoperfusion persists** despite 65, and come back down if nothing improves. Resuscitation is adequate when MAP holds, **urine is 0.5 mL/kg/h or more**, mentation and capillary refill recover and lactate falls.\nb **SEPSISPAM**: MAP **80–85 vs 65–70**: **no mortality difference**, **more atrial fibrillation**. In chronic hypertension the higher target meant less RRT.\nc **65 trial** (age 65 or more, vasodilatory shock): permissive **60–65** vs usual care: 90-day mortality 41.0% vs 43.8%, not significant, with less pressor. SSC 2026 suggests **60–65 mmHg at 65 years or older**.\nd **Transfuse below Hb 7 g/dL** (restrictive, strong). **TRISS**: 7 vs 9 g/dL in septic shock, same 90-day mortality, half the blood. Exceptions: acute myocardial ischaemia, active bleeding.\ne Stored red cells have **low 2,3-DPG**, so their haemoglobin holds oxygen tightly (curve shifted left) and releases little until it regenerates over about a day.",
+       "why": "Raising pressure above the autoregulation range does not raise flow to most organs but does raise catecholamine dose, which is where the arrhythmias come from.",
+       "plus": false,
+       "trap": [
+        {
+         "text": "SEPSISPAM: a higher MAP (80–85) in septic shock did not lower mortality but raised atrial fibrillation.",
+         "from": "Real NEET 2025 M10-Q10"
+        },
+        {
+         "text": "In an 80-year-old hypertensive at MAP 65 who is still oliguric, target a higher MAP only if there is evidence of ongoing hypoperfusion; not routinely.",
+         "from": "DocT GT9 Q109 · HT guessed it right"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "V4",
+    "title": "The drugs: pressors, inotropes and steroids",
+    "short": "Pressors and steroids",
+    "foundation": "Septic shock is loose vessels first and a weak heart second. So the first drug tightens the vessels (noradrenaline), the second adds a different constrictor so the first need not climb (vasopressin), and an inotrope comes in only when the heart itself is failing. Each drug's side effects follow from the receptor chain it drives.",
+    "why_here": "Real NEET asked noradrenaline then vasopressin (2024), noradrenaline after 3 L (2025), shock on a beta-blocker (2024), the pressor in pregnancy (2025) and hydrocortisone (2024). About 35 library questions test pressors, inotropes and steroids. You lost or guessed four of the GT7 receptor questions, and HT guessed peripheral noradrenaline and angiotensin II.",
+    "inside": [
+     "Noradrenaline first, and in special patients",
+     "Vasopressin, adrenaline, angiotensin II and the rest",
+     "The failing septic heart",
+     "The receptor chains",
+     "Steroids in septic shock"
+    ],
+    "facts_line": "6 real NEET items · about 35 library questions · you lost 4 receptor questions"
+   },
+   "blocks": [
+    {
+     "title": "Vasopressors",
+     "cards": [
+      {
+       "id": "V4-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Noradrenaline first, and in special patients",
+       "count": 6,
+       "anchor": "Noradrenaline is the first pressor in almost every shock, started early and even through a peripheral vein; what changes in special patients is the second drug, not the first.",
+       "q": "How do you start a vasopressor?\na The first drug, and why not dopamine\nb When and through which line\nc Pregnancy\nd Children: warm and cold shock\ne Shock on a beta-blocker, and beta-blocker or calcium channel blocker poisoning\nf Hypotension with fast AF or stroke",
+       "a": "a **Noradrenaline** (strong recommendation, SSC 2021 and 2026): mostly alpha-1 with some beta-1, so it raises resistance with little rise in rate. **Dopamine** causes more **arrhythmia** (SOAP II). After 3 L with a normal EF and MAP 58: **noradrenaline**.\nb After the first bolus if MAP stays below 65, or **alongside fluid** in profound shock. **Start peripherally** in a large proximal vein rather than wait for a central line, then move it central.\nc Septic shock in pregnancy, and shock from HELLP: **noradrenaline**. Hypotension after spinal anaesthesia: **phenylephrine** (a DocT recall item keyed phenylephrine as 'the pressor of choice in pregnancy').\nd **Warm shock: noradrenaline**; cold shock: adrenaline.\ne **Shock in a patient taking a beta-blocker: treat the shock, noradrenaline.** **Glucagon and high-dose insulin** are for beta-blocker **poisoning**. Amlodipine poisoning is warm vasodilatory shock: noradrenaline (T5-03).\nf **Phenylephrine** (pure alpha-1) when beta stimulation would worsen fast AF; noradrenaline otherwise.",
+       "why": "Septic vessels are dilated and unresponsive, so the drug must constrict them; noradrenaline does this with the least added heart rate, which is what kills on dopamine.",
+       "plus": false,
+       "trap": [
+        {
+         "text": "Septic shock after 3 L with a normal EF: start noradrenaline; the second drug is vasopressin.",
+         "from": "Real NEET 2025 M3-Q1 and 2024 M4-Q6"
+        },
+        {
+         "text": "Shock in a patient on a beta-blocker is treated as shock, with noradrenaline; glucagon is for beta-blocker toxicity. Septic shock in pregnancy also starts with noradrenaline.",
+         "from": "Real NEET 2024 M3-Q6 and 2025 M7-Q1"
+        }
+       ]
+      },
+      {
+       "id": "V4-02",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "The second-line drugs",
+       "count": 7,
+       "anchor": "When noradrenaline climbs, add a drug that constricts by a different route: vasopressin through V1, then adrenaline; angiotensin II and methylene blue are rescue, not routine.",
+       "q": "What do you add when noradrenaline is not enough?\na Vasopressin: when, dose, trial\nb Selepressin and terlipressin\nc Adrenaline\nd Angiotensin II\ne Methylene blue\nf Midodrine\ng De-escalation",
+       "a": "a **Vasopressin 0.03 U/min, fixed**, added when noradrenaline **escalates** (SSC 2021: at 0.25–0.5 µg/kg/min). Septic shock has a **relative vasopressin deficiency**; it acts on **V1** (Gq) and spares noradrenaline. **VASST**: no overall mortality benefit; possible benefit in less severe shock.\nb **Selepressin** is a **selective V1a** agonist, made to avoid V2 (water retention, von Willebrand release); no benefit (SEPSIS-ACT). **Terlipressin: suggested against** (SSC 2026).\nc **Adrenaline** third, if MAP stays low on noradrenaline and vasopressin. It raises **lactate** through beta-2, so lactate no longer tracks perfusion.\nd **Angiotensin II** (ATHOS-3): MAP response in **70% vs 23%** with a **noradrenaline-sparing effect**; no clear survival benefit. Risk of **thrombosis**. Best in high-renin shock.\ne **Methylene blue** blocks **nitric oxide synthase and guanylate cyclase**; 1–2 mg/kg. **Insufficient evidence** (SSC 2026). Avoid in G6PD deficiency and with serotonergic drugs. **Hydroxocobalamin** is the other rescue for vasoplegia (it scavenges nitric oxide).\nf **Midodrine**: oral **direct alpha-1 agonist** (prodrug) to wean low-dose IV noradrenaline; **insufficient evidence**.\ng As MAP holds and lactate falls, **wean the pressors**.",
+       "why": "Vasopressin works through a receptor that acidosis and catecholamine exhaustion do not blunt, so it still constricts when alpha receptors have stopped responding.",
+       "plus": false,
+       "trap": {
+        "text": "The finding from recent trials that supports angiotensin II as an adjunct is a significant noradrenaline-sparing effect with a better MAP response, not a survival benefit.",
+        "from": "DocT GT8 Q89 · HT guessed it right; Mock 2 Q48 selepressin, Q49 midodrine"
+       }
+      },
+      {
+       "id": "V4-03",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "The failing septic heart",
+       "count": 5,
+       "anchor": "Sepsis depresses both ventricles reversibly through nitric oxide and cytokines; add an inotrope only when output stays low with hypoperfusion despite fluid and pressure, and never instead of the pressor.",
+       "q": "What do you do when the septic heart fails?\na Septic cardiomyopathy: picture and cause\nb When to give an inotrope, and which\nc Drugs the guideline advises against\nd New fast AF in septic shock\ne Troponin and type 2 MI",
+       "a": "a **Biventricular**, often dilated, low EF, **reversible within 7–10 days**. The cause is **cardiomyocyte nitric oxide**, cytokines (TNF, IL-1) and mitochondrial failure, not coronary occlusion.\nb **Persistent hypoperfusion with cardiac dysfunction despite adequate fluid and MAP**: **add dobutamine to noradrenaline, or use adrenaline alone** (SSC 2026). Inotropes go **with** the pressor, never instead. New in 2026: with cardiac dysfunction, **noradrenaline or adrenaline** may be the first pressor (noradrenaline if tachycardic, adrenaline if bradycardic). Evidence between dobutamine and milrinone is insufficient. After 30 mL/kg with a **plethoric IVC**, MAP 65 on noradrenaline, lactate still high and low urine: more fluid will not help, and DocT keys **dobutamine**.\nc **Levosimendan: against** (LeoPARDS: no benefit, more arrhythmia). **Esmolol and landiolol: against** as septic shock treatment.\nd **Unstable: synchronised cardioversion.** Rate control: **amiodarone** or a cautious beta-blocker. **Avoid verapamil and diltiazem with LV dysfunction** (negative inotropes).\ne Raised troponin with no thrombus at angiography in a septic, anaemic patient in fast AF is a **type 2 MI** (supply–demand).",
+       "why": "In septic cardiomyopathy the ventricle dilates to keep stroke volume, which is why the EF falls but output can still be normal, and why the inotrope is kept for proven low output with hypoperfusion.",
+       "plus": false,
+       "trap": {
+        "text": "In septic shock with rapid AF, severe LV dysfunction and borderline pressure, verapamil is the least suitable drug for rate control: it is a negative inotrope and vasodilator.",
+        "from": "DocT GT7 Q123 · you guessed it right"
+       }
+      },
+      {
+       "id": "V4-04",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "The receptor chains",
+       "count": 6,
+       "anchor": "Beta receptors run through Gs and cAMP, alpha-1 and V1 through Gq and phospholipase C, and every pressor's effect and side effect follows from which chain it drives.",
+       "q": "How do the pressors and inotropes work inside the cell?\na The beta-1 chain: contraction and relaxation\nb The alpha-1 chain\nc V1 and V2\nd Why the pulse falls on noradrenaline\ne Isoprenaline: what limits it\nf Drugs that bypass the beta receptor",
+       "a": "a Beta-1 → **Gs** → adenylate cyclase → **cAMP** → **protein kinase A**. PKA phosphorylates the **ryanodine receptor** and L-type calcium channel: more calcium, **stronger contraction**. It phosphorylates **phospholamban**, which frees the SERCA pump: **faster relaxation** (lusitropy).\nb Alpha-1 → **Gq** → **phospholipase C** → **inositol triphosphate** (releases calcium from the sarcoplasmic reticulum) and diacylglycerol: the vessel constricts.\nc **V1**: Gq and phospholipase C in vessels, constriction. **V2**: Gs and cAMP in the collecting duct, **aquaporin-2**, water retention.\nd The pressure rise triggers the **baroreflex**, and vagal tone slows the heart despite beta-1 stimulation.\ne Pure beta-1 and beta-2: rate and contractility rise while diastolic pressure falls, so **myocardial ischaemia** limits it.\nf **Milrinone** (PDE3, raises cAMP), **levosimendan** (calcium sensitiser) and **glucagon** (its own receptor) work in a beta-blocked patient (C4-05, C4-09).",
+       "why": "Phospholamban is a brake on the pump that returns calcium to its store, so phosphorylating it removes the brake and the muscle relaxes faster.",
+       "plus": false,
+       "trap": [
+        {
+         "text": "Faster relaxation after a beta-1 agonist is phospholamban phosphorylation and stronger contraction is ryanodine receptor phosphorylation, not a myosin step. Noradrenaline constricts through phospholipase C, not cAMP.",
+         "from": "DocT GT7 Q83, Q84, Q85 · you picked myosin ATPase, myosin kinase inhibition and cAMP; HT also lost Q84"
+        },
+        {
+         "text": "The adverse effect that limits isoprenaline is myocardial ischaemia, not coronary vasospasm.",
+         "from": "DocT GT7 Q89 · you guessed coronary vasospasm"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Steroids",
+     "cards": [
+      {
+       "id": "V4-05",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Steroids in septic shock",
+       "count": 5,
+       "anchor": "Hydrocortisone shortens shock by restoring vascular response to catecholamines; give it to shock that needs rising pressor doses, without testing cortisol, and expect faster reversal rather than a clear survival gain.",
+       "q": "How are steroids used in septic shock?\na Who gets them and when\nb Drug and dose\nc The trials\nd Testing cortisol\ne Side effects and where else they are used",
+       "a": "a Septic shock needing **noradrenaline or adrenaline at 0.25 µg/kg/min or more for at least 4 hours** (SSC 2021). SSC 2026 keeps a conditional suggestion for IV corticosteroids in septic shock but **sets no dose or pressor threshold**; most of its panel give 200 mg/day hydrocortisone and start at noradrenaline 0.2–0.3 µg/kg/min or less.\nb **Hydrocortisone 200 mg/day**, as **50 mg every 6 hours** or a continuous infusion. Fludrocortisone 50 µg is optional. Stop when pressors are off.\nc **ADRENAL** (3,800 patients, infusion): **no difference in 90-day mortality**, but **faster shock reversal**, shorter ventilation, fewer transfusions. **APROCCHSS** (hydrocortisone plus **fludrocortisone**): **lower 90-day mortality**. CORTICUS: no benefit, more superinfection.\nd **Do not** use a random cortisol or ACTH stimulation test to decide. The old teaching (Annane 2002) gave steroids to non-responders: an exam key that favours a baseline cortisol below 10 µg/dL reflects that, not current guidance. CIRCI and adrenal crisis are on E1-09.\ne **Hyperglycaemia**, hypernatraemia, weakness. Also severe pneumonia (CAPE COD, I-deck PN-08), refractory shock in acute liver failure and pancreatitis with low cortisol.",
+       "why": "Inflammation down-regulates adrenergic receptors and cortisol restores them, which is why steroids shorten vasopressor need even where they do not change survival.",
+       "plus": false,
+       "trap": {
+        "text": "The steroid for septic shock is hydrocortisone, 200 mg a day. The exam keys mortality benefit 'in patients with baseline cortisol below 10'; current guidance gives it without testing cortisol.",
+        "from": "Real NEET 2024 M4-Q5; DocT Adrenal module Q20 · cohort 43%"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "V5",
+    "title": "Every other shock",
+    "short": "Every shock",
+    "foundation": "Every shock is one of four faults: an empty tank, a failed pump, a blocked pipe or loose vessels. The numbers follow from the fault, and so does the treatment: blood and haemorrhage control for the bleeding patient, pressure with heart-rate support for the cut cord, adrenaline for the allergic one.",
+    "why_here": "Real NEET asked the hypovolaemic profile, hypovolaemic against cardiogenic numbers, the shock index (also in pregnancy), traumatic tamponade, massive transfusion, fibrinogen, REBOA, the lethal triad, cryoprecipitate and three anaphylaxis items. These cards replace Special Topics S3-02 to S3-05, S3-07 and S8-01, so skip those there.",
+    "inside": [
+     "Shock profiles by the numbers",
+     "Haemorrhagic shock: the classes",
+     "Lethal triad, damage control and TXA",
+     "Massive transfusion",
+     "FAST, REBOA, the pelvis and IO access",
+     "Neurogenic shock",
+     "Anaphylaxis"
+    ],
+    "facts_line": "17 real NEET items · about 120 library questions · you both lost IO lidocaine and the cord MAP"
+   },
+   "blocks": [
+    {
+     "title": "Which shock is it?",
+     "cards": [
+      {
+       "id": "V5-01",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "Shock profiles by the numbers",
+       "count": 5,
+       "anchor": "Find the one primary fault and let the other numbers follow: an empty tank, a failed pump and a blocked pipe all cut output so the vessels clamp down; only loose vessels give high output.",
+       "q": "**How do filling pressures, cardiac output, SvO2 and SVR differ?**\na Hypovolaemic\nb Cardiogenic (LV)\nc Obstructive\nd Distributive\ne The shock index",
+       "a": {
+        "cols": [
+         "",
+         "Filling pressures (CVP, PCWP)",
+         "Output and SvO2",
+         "SVR"
+        ],
+        "same": "Three shocks have low output with high SVR, so the filling pressures separate them. **CVP equal to the diastolic pressures** after an arrest means **tamponade or massive PE**. **Sepsis is the commonest cause of high-output hypotension**; a hyperdynamic LV with normal filling means **low SVR**. A massive pleural effusion can be obstructive. Full table on cardio C5-01.",
+        "rows": [
+         [
+          "a Hypovolaemic",
+          "Both **low**: CVP below 5, PCWP below 8",
+          "**Low**",
+          "**High**"
+         ],
+         [
+          "b Cardiogenic",
+          "Both **high**: CVP above 15, PCWP above 18",
+          "**Low**; cardiac index below 2.2",
+          "**High**"
+         ],
+         [
+          "c Obstructive",
+          "CVP **high**; tamponade equalises it with PCWP; PE and tension pneumothorax leave PCWP low",
+          "**Low**",
+          "**High**"
+         ],
+         [
+          "d Distributive",
+          "Low or normal",
+          "**High**; SvO2 can reach 80%",
+          "**Low**: warm skin, wide pulse pressure"
+         ],
+         [
+          "e Shock index",
+          "**Heart rate ÷ systolic**: normal **0.5–0.7**; above **0.9–1** is shock; 120/90 = **1.33, severe**",
+          "Obstetric: above **0.9–1** predicts transfusion; BP falls late",
+          "Raised before the BP falls"
+         ]
+        ]
+       },
+       "why": "Cardiogenic shock is the only low-output state where the wedge is high without the two sides being equal, because blood dams up behind the left ventricle.",
+       "plus": false,
+       "trap": {
+        "text": "After blunt chest trauma with equal air entry and hypotension that does not respond to fluid, think cardiac tamponade (obstructive shock), not haemorrhage.",
+        "from": "Real NEET 2024 M3-Q1; 2025 M3-Q2, Q3, Q4, Q19 and M7-Q8"
+       }
+      },
+      {
+       "id": "V5-02",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "Haemorrhagic shock: the four classes",
+       "count": 4,
+       "anchor": "The body defends the pressure until about a third of the blood is gone, so the pulse, pulse pressure and mind change first and the systolic falls only in class III.",
+       "q": "Place a bleeding patient in an ATLS class.\na Blood lost\nb Heart rate and blood pressure\nc Breathing, urine and mind\nd Base deficit and blood needed",
+       "a": {
+        "cols": [
+         "",
+         "Class I",
+         "Class II",
+         "Class III",
+         "Class IV"
+        ],
+        "same": "A **beta-blocker hides the tachycardia**, so look for a **narrow pulse pressure** and cold skin: a normal pulse with BP 126/98 is compensated shock. Response to a bolus: **rapid** (bleeding stopped), **transient** (still bleeding: blood and source control), **none** (massive bleeding or another shock).",
+        "rows": [
+         [
+          "a Blood lost",
+          "Below 15%",
+          "15–30%",
+          "31–40%",
+          "Above 40%"
+         ],
+         [
+          "b Pulse, systolic",
+          "Normal, normal",
+          "Raised, normal",
+          "**Raised, falls**",
+          "Very high, very low"
+         ],
+         [
+          "Pulse pressure",
+          "Normal",
+          "Narrow",
+          "Narrow",
+          "Narrow"
+         ],
+         [
+          "c Breathing",
+          "Normal",
+          "Normal",
+          "Raised",
+          "Very raised"
+         ],
+         [
+          "Urine",
+          "Normal",
+          "Normal",
+          "Falls",
+          "Almost none"
+         ],
+         [
+          "Mind",
+          "Slightly anxious",
+          "Anxious",
+          "**Anxious, confused**",
+          "Lethargic"
+         ],
+         [
+          "d Base deficit",
+          "0 to −2",
+          "−2 to −6",
+          "**−6 to −10**",
+          "Beyond −10"
+         ],
+         [
+          "Blood",
+          "Monitor",
+          "Possible",
+          "**Yes**",
+          "**Massive transfusion**"
+         ]
+        ]
+       },
+       "why": "Vasoconstriction keeps the systolic up while the pulse pressure narrows and the brain gets less flow, so confusion with a fast pulse means class III before the pressure falls.",
+       "plus": false,
+       "trap": {
+        "text": "An anxious, confused patient with a pulse of 130, breathing 30 and urine 10 mL/h after a crash is class III, not class II.",
+        "from": "Real NEET 2025 recall (DocT Recall25)"
+       }
+      }
+     ]
+    },
+    {
+     "title": "The bleeding patient",
+     "cards": [
+      {
+       "id": "V5-03",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Lethal triad, damage control and tranexamic acid",
+       "count": 5,
+       "anchor": "Cold, acid and coagulopathy each worsen the others, so damage control warms, buffers with blood, replaces calcium and accepts a lower pressure until the bleeding stops.",
+       "q": "What drives trauma coagulopathy, and how do you stop it?\na The lethal triad, the fourth member and the first factor to fall\nb What shock does to the endothelium\nc Damage control resuscitation\nd Tranexamic acid: dose and window\ne Citrate from transfusion",
+       "a": "a **Hypothermia, acidosis and coagulopathy.** The **lethal diamond** adds **hypocalcaemia** (ionised calcium below 1.1 mmol/L). The first factor to reach a critical level is **fibrinogen**.\nb Shock sheds the **endothelial glycocalyx**: capillary leak and auto-anticoagulation; **activated protein C** drives **hyperfibrinolysis**. This coagulopathy is present on arrival, before much crystalloid; **factor V** is the factor most consistently low. **Plasma** helps restore the glycocalyx.\nc Damage control resuscitation:\n- **permissive hypotension**, systolic **80–90** until bleeding is controlled, **not in head injury** (systolic 100–110)\n- early **balanced blood**, little crystalloid\n- warming, calcium, tranexamic acid\n- damage control surgery\nd **1 g over 10 minutes within 3 hours of injury, then 1 g over 8 hours** (CRASH-2). **After 3 hours it raises bleeding deaths.** CRASH-3: benefit in mild to moderate head injury. A **high LY30 on TEG** (hyperfibrinolysis) is treated with **tranexamic acid**.\ne Citrate binds calcium (**hypocalcaemia**, give calcium); later the liver turns it into **bicarbonate** (**metabolic alkalosis**).",
+       "why": "Clotting enzymes slow about 10% per degree of cooling, and the laboratory warms the sample to 37 °C, so routine tests miss it.",
+       "plus": false,
+       "trap": {
+        "text": "The lethal triad is hypothermia, acidosis and coagulopathy, and the first factor to fall to a critical level in trauma is fibrinogen.",
+        "from": "Real NEET 2025 M6-Q9 and 2024 M6-Q3"
+       }
+      },
+      {
+       "id": "V5-04",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Massive transfusion",
+       "count": 6,
+       "anchor": "Predict who needs it before the counts fall, then give blood in the ratio it was lost and keep fibrinogen, calcium and temperature up while you do.",
+       "q": "How do you run a massive transfusion?\na The definitions\nb Predicting the need\nc The ratio and the trial\nd The targets while it runs\ne Cryoprecipitate and emergency blood\nf When to stop",
+       "a": "a Classic: **10 or more units of red cells in 24 hours**. Others: **4 or more in 1 hour**, or half the blood volume in 3 hours.\nb **ABC score**: 1 point each for a **penetrating injury**, **systolic 90 or less**, **pulse 120 or more** and a **positive FAST**; **2 or more activates the protocol.**\nc **Plasma, platelets and red cells 1:1:1** (PROPPR): no difference in 24-hour or 30-day mortality against 1:1:2, but **fewer deaths from bleeding at 24 hours**.\nd Fibrinogen **above 1.5–2 g/L**; ionised calcium **above 1.1 mmol/L**; platelets **above 50,000** (100,000 in head injury); temperature above 35 °C, pH above 7.2. A low FIBTEM on ROTEM means **fibrinogen concentrate or cryoprecipitate**.\ne **Cryoprecipitate needs no crossmatch** (ABO-compatible preferred): fibrinogen, VIII, von Willebrand factor, XIII. Uncrossmatched **O-negative** (O-positive acceptable in men); once group O has been given in large amounts, carry on with O rather than switch.\nf When bleeding is controlled; follow **lactate clearance**.",
+       "why": "Blood is lost as whole blood, so replacing it with red cells and crystalloid alone dilutes factors and platelets and deepens the coagulopathy.",
+       "plus": false,
+       "trap": [
+        {
+         "text": "Massive transfusion is classically 10 or more units of red cells in 24 hours, and cryoprecipitate needs no crossmatch.",
+         "from": "Real NEET 2024 M6-Q2 and 2025 M6-Q8"
+        },
+        {
+         "text": "The tool that predicts the need for massive transfusion is the ABC score. TEG and ROTEM guide products once bleeding is under way.",
+         "from": "DocT GT9 Q43 · HT guessed TEG (asked in 6 papers)"
+        }
+       ]
+      },
+      {
+       "id": "V5-05",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "FAST, REBOA, the pelvis and IO access",
+       "count": 6,
+       "anchor": "FAST tells you whether the blood is in the belly; if not, look at the pelvis, chest and long bones, and stop pelvic bleeding with a binder, packing or a balloon.",
+       "q": "Where is the blood, and how do you reach and stop it?\na The FAST windows and what eFAST adds\nb What a positive or negative FAST means\nc REBOA: the zones\nd The pelvic binder and the unstable pelvis\ne Access when veins fail\nf Pain during IO infusion",
+       "a": "a **Right upper quadrant** (Morison pouch), **left upper quadrant** (splenorenal), **pelvis**, **subxiphoid pericardium**. eFAST adds both **pleural spaces**. The **brain is never in FAST**; it misses the retroperitoneum.\nb **Unstable with a positive FAST: laparotomy.** Stable: CT. Unstable with a negative FAST: pelvis, chest, long bones.\nc **REBOA** through the **common femoral artery**: **zone 1** (thoracic aorta to coeliac) for **abdominal** bleeding; **zone 2** (coeliac to renals) is the **no-occlusion zone**; **zone 3** (below the renals) for **pelvic** bleeding, the best zone in the recall item.\nd Binder over the **greater trochanters**. Still unstable: **preperitoneal packing** (venous) or **angioembolisation** (arterial, internal iliac).\ne Two failed peripheral attempts: **intraosseous** needle (proximal tibia or humerus).\nf In an awake patient give **40 mg of preservative-free 2% lidocaine slowly through the IO needle** before flushing.",
+       "why": "Most pelvic bleeding is venous from the sacral plexus, which a binder or packing can compress; only the arterial part needs embolisation.",
+       "plus": false,
+       "trap": [
+        {
+         "text": "The best REBOA deployment zone for pelvic bleeding is zone 3, below the renal arteries.",
+         "from": "Real NEET 2024 M6-Q5"
+        },
+        {
+         "text": "An awake patient with severe pain on IO infusion needs 40 mg of preservative-free lidocaine through the needle; do not remove or reposition it.",
+         "from": "DocT GT8 Q2 · you guessed stop and remove; HT picked reposition"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "The cord and the allergy",
+     "cards": [
+      {
+       "id": "V5-06",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Neurogenic shock",
+       "count": 4,
+       "anchor": "A cord injury above T6 cuts the sympathetic outflow, so the patient is hypotensive with a slow pulse and warm skin, and needs a pressor with heart-rate support.",
+       "q": "How do you recognise and treat neurogenic shock?\na The picture\nb Treatment and the MAP target\nc Neurogenic shock against spinal shock\nd What not to give",
+       "a": "a Injury **above T6**: **hypotension with bradycardia and warm, dry skin** (vasodilated below the lesion). Haemorrhage must be excluded first: bradycardia does not rule it out.\nb Fluid, then **noradrenaline** (alpha with some beta-1), **atropine** for bradycardia. **MAP 85–90 mmHg for 7 days**: the exam keys this (AANS/CNS 2013); current guidance (AO Spine 2024) suggests **75–80 up to 90–95 mmHg for 3–7 days**.\nc **Spinal shock** is loss of all reflexes below the lesion, flaccid and areflexic, for days to weeks; the **bulbocavernosus reflex** returns first. It is not a circulatory state.\nd **High-dose methylprednisolone is not recommended.** Avoid **suxamethonium** from about **72 hours** (hyperkalaemia). Full cord care on Special S3-07.",
+       "why": "The cord carries the sympathetic chain from T1 to L2; cut it high and the heart loses its accelerator while the vagus still brakes it.",
+       "plus": false,
+       "trap": {
+        "text": "After an isolated spinal cord injury with neurogenic shock, the MAP target is 85–90 mmHg, not 70–75.",
+        "from": "DocT 1 Dec paper (Mock 3) Q5 · you and HT both guessed (you picked 70–75)"
+       }
+      },
+      {
+       "id": "V5-07",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Anaphylaxis: the ladder",
+       "count": 6,
+       "anchor": "Adrenaline into the thigh first and again every 5 minutes; then fluid, then IV adrenaline by infusion, and glucagon if a beta-blocker blocks it.",
+       "q": "How do you treat anaphylaxis step by step?\na The IM dose and site\nb Fluids\nc Refractory: IV adrenaline\nd On a beta-blocker\ne Antihistamines and steroids\nf Tryptase and observation",
+       "a": "a **Adrenaline 1 mg/mL (1:1,000), 0.5 mg IM** in an adult (0.01 mg/kg, maximum 0.5 mg; 0.3 mg auto-injector) into the **anterolateral thigh**, repeated **every 5 minutes**.\nb Lie flat, legs raised, **1–2 L of crystalloid** fast.\nc After two IM doses without response, **IV adrenaline**: **50–100 µg bolus** slowly in peri-arrest, or better an **infusion of 0.05–0.1 µg/kg/min**, titrated.\nd **Glucagon 1–5 mg IV over 5 minutes**, then 5–15 µg/min. It raises cAMP without the beta receptor.\ne **H1 antihistamines** treat skin and itch only; **steroids** may shorten a protracted reaction. Neither treats airway or shock.\nf **Tryptase** peaks at **1–2 hours**: sample after resuscitation starts, again within 2 hours, baseline after 24 hours. **Biphasic reaction** usually within 12 hours. Observe **2 h** after one IM dose with full recovery; **6 h after symptoms resolve** if two doses were needed; **12 h** if more than two, severe asthma or breathing difficulty.",
+       "why": "The thigh muscle has a rich blood supply, so adrenaline there peaks faster and more reliably than under the skin or in the deltoid.",
+       "plus": false,
+       "trap": [
+        {
+         "text": "IM adrenaline 0.3–0.5 mg of 1:1,000 into the anterolateral thigh; refractory: IV 50–100 µg slowly or an infusion.",
+         "from": "Real NEET 2024 M1-Q6, M1-Q7 and 2025 M1-Q12"
+        },
+        {
+         "text": "Anaphylaxis on a beta-blocker refractory to adrenaline: glucagon 1–5 mg IV. 0.5–0.8 mg is too small.",
+         "from": "DocT Mock 2 Q30 · you picked 0.5–0.8 mg"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": {
+    "code": "V6",
+    "title": "Why sepsis does this, and what failed",
+    "short": "Mechanisms and trials",
+    "foundation": "Sepsis is the host's own response gone too far and then too little: vessels dilate and leak, clotting runs in the microcirculation, the cells stop using oxygen, and later the immune system shuts down. Treatments aimed at single mediators have failed one after another, which is why the trials matter as much as the mechanisms.",
+    "why_here": "No real NEET item yet, but this is where you both lose most: on GT8 and the 1 Dec paper you lost or guessed NETs twice, CARS and the superantigen, and HT lost complement and NETs. About 40 library questions test mechanisms, adjuncts and trials.",
+    "inside": [
+     "Vasoplegia, leak and the failing cell",
+     "The immune storm and immunoparalysis",
+     "The trials that set the rules"
+    ],
+    "facts_line": "0 real NEET items · about 40 library questions · you lost 5, HT lost 8"
+   },
+   "blocks": [
+    {
+     "title": "Mechanisms",
+     "cards": [
+      {
+       "id": "V6-01",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "Vasoplegia, leak and the failing cell",
+       "count": 6,
+       "anchor": "Nitric oxide opens the vessels, a shed glycocalyx lets fluid out, and failing mitochondria leave oxygen unused, so a septic patient can have high flow, high SvO2 and a high lactate at once.",
+       "q": "Why is septic shock warm, leaky and still hypoxic?\na The main vasodilator\nb Other causes of vasoplegia\nc The glycocalyx\nd Maldistribution and cytopathic hypoxia\ne The heart and the kidney\nf Venous return",
+       "a": "a **Nitric oxide** from **inducible NO synthase**, switched on by endotoxin and cytokines: low SVR and warm skin despite high catecholamines.\nb **ATP-sensitive potassium channels** open (hyperpolarised muscle), **relative vasopressin deficiency**, and **adrenergic receptor down-regulation**.\nc The **endothelial glycocalyx** regulates permeability and inflammation. Shedding it causes **capillary leak**, oedema and **hyperfibrinolysis**; aggressive fluid speeds the shedding.\nd **Maldistributed flow** (shunting past closed capillaries) and **mitochondrial failure** (cytopathic hypoxia): high cardiac index, high SvO2, high lactate. Handheld microscopy views the **sublingual** microcirculation.\ne The heart: **cardiomyocyte nitric oxide** depresses both ventricles (V4-03). The kidney: **neutrophil activation and endothelial injury**, not simple ischaemia (K1-05).\nf **Mean systemic filling pressure** drives venous return (Guyton); venodilation lowers it, which is why pressors also raise preload.",
+       "why": "Nitric oxide acts through cGMP to relax vascular smooth muscle, which is why methylene blue, by blocking guanylate cyclase, can raise pressure.",
+       "plus": false,
+       "trap": {
+        "text": "Persistent capillary leak and hyperfibrinolysis after shock come from loss of the endothelial glycocalyx (asked in 4 papers).",
+        "from": "DocT 1 Dec paper (Mock 3) Q33 · you guessed it right"
+       }
+      },
+      {
+       "id": "V6-02",
+       "type": "qa",
+       "verb": "RECALL ALL",
+       "title": "The immune storm and immunoparalysis",
+       "count": 6,
+       "anchor": "Sepsis starts as an innate storm that damages vessels and clots the microcirculation, and many survivors then pass into an immune shutdown that lets second infections in.",
+       "q": "What does the immune system do in sepsis?\na How it starts\nb The complement mediators\nc Neutrophil extracellular traps\nd The superantigen\ne CARS and immunoparalysis\nf Subphenotypes and IL-6",
+       "a": "a Bacterial products (**PAMPs**, such as LPS on **TLR4**) and damaged-cell signals (**DAMPs**) activate **NF-κB**: **TNF, IL-1, IL-6**. Uncontrolled innate activation, not the germ, injures the organs.\nb **C3a and C5a** (anaphylatoxins): permeability, neutrophil recruitment and **platelet activation**.\nc **NETs**: activated neutrophils throw out DNA nets with histones that trap platelets and injure endothelium (**immunothrombosis**), linking inflammation to coagulopathy and DIC.\nd In toxic shock, the toxin binds **MHC class II and the T-cell receptor outside the groove**, activating up to 20% of T cells.\ne **CARS**: **lymphocyte apoptosis, IL-10**, low monocyte HLA-DR and endotoxin tolerance. The result: secondary infections, CMV reactivation, late deaths.\nf **SRS1** is the transcriptomic subtype with immunosuppression, endotoxin tolerance and T-cell exhaustion, and a worse outcome. ARDS and sepsis also split into **hyper- and hypo-inflammatory** phenotypes. **IL-6** independently predicts AKI and death.",
+       "why": "The early storm and the later shutdown overlap in time, which is why drugs that block one mediator have failed: they treat a phase the patient may already have left.",
+       "plus": false,
+       "trap": [
+        {
+         "text": "The neutrophil product that links inflammation with endothelial injury and coagulopathy is neutrophil extracellular traps, not myeloperoxidase granules.",
+         "from": "DocT GT8 Q130 and 1 Dec paper (Mock 3) Q63 · you picked myeloperoxidase granules twice; HT also on GT8"
+        },
+        {
+         "text": "The CARS phenotype is lymphocyte apoptosis with IL-10; the complement mediators of leak and platelet activation are C3a and C5a.",
+         "from": "DocT GT8 Q135 · you picked TNF and cytokine excess; GT8 Q131 · HT picked myeloperoxidase and lactoferrin"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "The trials",
+     "cards": [
+      {
+       "id": "V6-03",
+       "type": "compare",
+       "verb": "RECALL ALL",
+       "title": "The trials that set the rules",
+       "count": 6,
+       "anchor": "Protocols, single mediators and high targets have repeatedly failed; what survived is early antibiotics, measured fluid, noradrenaline at MAP 65 and hydrocortisone for refractory shock.",
+       "q": "For each question, name the trials and what they found.\na Early goal-directed therapy\nb Fluid type and amount\nc Pressors and MAP\nd Steroids\ne Vitamin C and HAT\nf Blood purification and beta-blockers",
+       "a": {
+        "cols": [
+         "",
+         "Trials",
+         "Result"
+        ],
+        "same": "**SSC 2026 suggests against** vitamin C, polymyxin B haemoperfusion, other blood purification, immunoglobulin, levosimendan, esmolol or landiolol, terlipressin and gelatin; new in 2026: **antipyretics** to improve outcome, high-dose **vitamin D** and **probiotics**.",
+        "rows": [
+         [
+          "a EGDT",
+          "Rivers 2001; **ProCESS, ARISE, ProMISe** (2014–15)",
+          "Rivers: mortality 31% vs 47% with ScvO2 70% targets; the three later trials: **no benefit**"
+         ],
+         [
+          "b Fluids",
+          "**SAFE, ALBIOS**; 6S, CHEST; SMART, BaSICS, PLUS; **CLOVERS, CLASSIC**",
+          "Albumin no better; **starch harms**; balanced at least as good; liberal = restrictive"
+         ],
+         [
+          "c Pressors, MAP",
+          "SOAP II; **VASST**; **ATHOS-3**; **SEPSISPAM**; **65**",
+          "Dopamine more arrhythmia; vasopressin NE-sparing; angiotensin II raises MAP; high MAP more AF; permissive in the old safe"
+         ],
+         [
+          "d Steroids",
+          "Annane 2002; CORTICUS; **ADRENAL**; **APROCCHSS**",
+          "Faster shock reversal; lower mortality in Annane 2002 (non-responders) and APROCCHSS, both with fludrocortisone; none in CORTICUS or ADRENAL"
+         ],
+         [
+          "e Vitamin C, HAT",
+          "VICTAS; **LOVIT**",
+          "No benefit; LOVIT: **more death or persistent organ failure**"
+         ],
+         [
+          "f Purification, beta-blockers",
+          "**EUPHRATES** (polymyxin B); CytoSorb; STRESS-L (landiolol)",
+          "No benefit; CytoSorb adsorbs mid-sized hydrophobic cytokines (IL-6) without proven outcome gain"
+         ]
+        ]
+       },
+       "why": "The positive single-centre trials (Rivers, Annane, vitamin C before) shared a high control mortality and one protocol; larger pragmatic trials with modern usual care erased the gap.",
+       "plus": false,
+       "trap": {
+        "text": "A key asking 'which trial supports early goal-directed therapy' expects Rivers; ProCESS, ARISE and ProMISe later found no benefit, and HAT (hydrocortisone, ascorbic acid, thiamine) is not recommended.",
+        "from": "DocT Acute abdomen module Q4 · cohort 68%; GT4 Q91"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

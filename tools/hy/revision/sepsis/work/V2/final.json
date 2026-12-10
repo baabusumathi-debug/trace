@@ -1,0 +1,98 @@
+{
+ "section": {
+  "code": "V2",
+  "title": "Fluids: how much, which, and will it help",
+  "short": "Fluids",
+  "foundation": "Fluid helps only while the heart is on the steep part of its Frank-Starling curve; beyond that it adds oedema, not output. So give a measured first bolus, test before each further one with a dynamic measure, choose a balanced crystalloid, and take the fluid off again once the shock is over.",
+  "why_here": "Real NEET 2024 asked fluids for oliguric septic shock, fluids without a pressor in sepsis without shock, the passive leg raise and the next step when it fails; 2025 asked Ringer's lactate for low potassium with acidosis. About 40 library questions test fluids and fluid responsiveness. You and HT both lost GT8 Q3 (a 13% rise in stroke volume) and you lost 4% albumin.",
+  "inside": [
+   "How much, and when to stop",
+   "Which fluid: crystalloid, albumin, starch",
+   "The passive leg raise",
+   "The other dynamic tests"
+  ],
+  "facts_line": "5 real NEET items · about 40 library questions · both lost the PLR question"
+ },
+ "blocks": [
+  {
+   "title": "Giving fluid",
+   "cards": [
+    {
+     "id": "V2-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "How much fluid, and when to stop",
+     "count": 5,
+     "anchor": "Give 30 mL/kg in the first 3 hours to the hypotensive or hypoperfused, then give more only if a dynamic test says it will help, and remove it once shock resolves.",
+     "q": "How much fluid does a septic patient get?\na The first bolus and its weight\nb Sepsis without shock\nc After the first 30 mL/kg\nd After the shock is over\ne Where 30 mL/kg does not apply",
+     "a": "a **At least 30 mL/kg of crystalloid in the first 3 hours** for hypotension or lactate 4 or more: **2.4 L for 80 kg**. With a BMI above 30 use **adjusted or ideal weight**. Then pressors if MAP stays below 65; in profound shock both can start together.\nb **Sepsis without shock that is fluid responsive gets fluid, not a vasopressor.** Septic shock with oliguria: fluids first.\nc Reassess before each bolus with a **dynamic test** (V2-03, V2-04). Liberal and restrictive strategies after the first 30 mL/kg gave **the same mortality** (CLOVERS, CLASSIC), so either is acceptable.\nd **De-resuscitation**: once shock resolves, **actively remove fluid**, diuretics first, then ultrafiltration (SSC 2026). A positive balance means more ventilator days; in ARDS a conservative strategy gives more ventilator-free days without a mortality difference (FACTT).\ne 30 mL/kg is a **sepsis** rule: not for pancreatitis (G4-03), heart failure or burns (Parkland). In TBI use **0.9% saline**.",
+     "why": "Fluid that does not raise stroke volume still raises venous pressure and capillary leak, so every litre beyond the responsive phase moves into the lungs, gut and kidney.",
+     "plus": false,
+     "trap": {
+      "text": "Sepsis from cholecystitis without shock that is volume responsive needs fluid, not a vasopressor; septic shock with oliguria also starts with fluid.",
+      "from": "Real NEET 2024 M4-Q7 and M4-Q8"
+     }
+    },
+    {
+     "id": "V2-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Which fluid: balanced, saline, albumin, starch",
+     "count": 5,
+     "anchor": "Use a balanced crystalloid; saline only when chloride is low or the brain is injured; albumin only after large volumes or in cirrhosis; never starch.",
+     "q": "Which fluid, and which not?\na Balanced crystalloid against saline, and the trials\nb When saline is right\nc Albumin: strengths, trials, guideline\nd Starch and gelatin\ne Low potassium with acidosis",
+     "a": "a **Balanced crystalloids** (Ringer's lactate, Plasma-Lyte) are suggested over **0.9% saline** (SSC 2026, moderate certainty). Saline's chloride of 154 causes **hyperchloraemic metabolic acidosis** and renal vasoconstriction. SMART: fewer major kidney events with balanced fluid; BaSICS and PLUS: no mortality difference.\nb **Head injury** (Ringer's is slightly hypotonic) and **chloride depletion** after days of vomiting (hypochloraemic alkalosis).\nc **4–5% albumin is iso-oncotic**: it expands the plasma by about its own volume. 20% is hyperoncotic and pulls water in. **SAFE**: 4% albumin equal to saline overall, **worse in TBI**. **ALBIOS**: albumin to 30 g/L no better at 90 days. SSC 2026 suggests **crystalloid alone**; albumin may fit after large volumes or in **cirrhosis**.\nd **Hydroxyethyl starch: recommended against** (6S, CHEST: more AKI, RRT and death). Gelatin: suggested against.\ne **Ringer's lactate**: it carries potassium 4 and its lactate becomes bicarbonate, while saline deepens the acidosis.",
+     "why": "Saline's chloride is 50% above plasma, and every litre lowers the strong ion difference, which is why the acidosis follows the volume given.",
+     "plus": false,
+     "trap": {
+      "text": "4% albumin expands volume because it is iso-oncotic with plasma. It is not a hypertonic crystalloid effect, and it draws no extra water in.",
+      "from": "DocT GT8 Q86 · you picked hypertonic crystalloid effect; HT guessed"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Will fluid help?",
+   "cards": [
+    {
+     "id": "V2-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The passive leg raise",
+     "count": 6,
+     "anchor": "Raising the legs gives a reversible 300 mL bolus from the legs and gut; if stroke volume rises 10% within a minute, the heart is on the steep part of the curve.",
+     "q": "How do you do and read a passive leg raise?\na The positions\nb What it does\nc What you measure and the cut-off\nd The timing\ne Its advantages and limits\nf No response but still in shock",
+     "a": "a Start **semi-recumbent at 45°**; tilt the bed so the **trunk is flat and the legs rise to 45°**. Do not lift the legs alone or press on the abdomen.\nb About **300 mL** of venous blood returns from the legs and splanchnic bed: a **reversible, self-made fluid challenge**.\nc Measure **cardiac output or stroke volume in real time** (LVOT VTI on echo, pulse contour, end-tidal CO2), not blood pressure alone. **A rise of 10% or more = fluid responsive.** Stroke volume **60 to 68 mL is 13%: responsive.**\nd The peak comes within **30–90 seconds**, and the effect fades in a few minutes.\ne It works with **spontaneous breathing, arrhythmia and low tidal volume**, unlike pulse pressure variation. It fails with **intra-abdominal hypertension**, and pain or coughing can give a false rise.\nf **Negative or uncertain with ongoing shock: bedside echo** for LV and RV function, the IVC and tamponade, before more fluid.",
+     "why": "The test borrows the patient's own blood and gives it back, so it answers the fluid question without leaving a litre behind if the answer is no.",
+     "plus": false,
+     "trap": [
+      {
+       "text": "Stroke volume rising from 60 to 68 mL after a leg raise is a 13% rise: fluid responsive. It is not a tachycardia artefact and not unresponsiveness.",
+       "from": "DocT GT8 Q3 · you picked tachycardia artefact; HT picked fluid unresponsive"
+      },
+      {
+       "text": "The passive leg raise is the best way to guide a fluid bolus; a CVP that does not respond is followed by bedside echo.",
+       "from": "Real NEET 2024 M3-Q16 and M3-Q17"
+      }
+     ]
+    },
+    {
+     "id": "V2-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The other dynamic tests, and the static ones that mislead",
+     "count": 6,
+     "anchor": "A breath on the ventilator is a small preload test: if stroke volume swings with each breath, the heart is preload dependent, but only when the breath is big, passive and regular.",
+     "q": "How else do you test for fluid responsiveness?\na Pulse pressure and stroke volume variation\nb When they cannot be used\nc Tidal volume challenge\nd End-expiratory occlusion test\ne The IVC and the echo signs\nf Wasted preload and the CVP",
+     "a": "a **Pulse pressure variation above 12–13%** or **stroke volume variation above 10–12%** predicts a response.\nb Only with **controlled ventilation, tidal volume 8 mL/kg or more, sinus rhythm, no breathing effort and a closed chest**; low compliance, raised abdominal pressure and right heart failure mislead.\nc **Tidal volume challenge**: raise tidal volume from 6 to **8 mL/kg for 1 minute**; a rise in PPV of **3.5% or more** (absolute) means responsive. It rescues PPV at low tidal volume.\nd **End-expiratory occlusion**: hold at end-expiration for **15 seconds**; a rise in cardiac output of **5% or more** means responsive. Mini-fluid challenge: 100 mL over 1 minute, VTI up 10%.\ne An **IVC above 2.1 cm that collapses less than 50%** means a high right atrial pressure. A small collapsing IVC with a **hyperdynamic LV and kissing papillary muscles** is hypovolaemia.\nf CVP and wedge pressure do **not** predict a response. **CVP rising (8 to 10) with no rise in output** after a bolus is **wasted preload**: the heart is on the flat part of the curve, so stop.",
+     "why": "Each test changes preload by a small known amount and watches output, which is the definition of preload responsiveness; a static pressure says nothing about the slope of the curve.",
+     "plus": false,
+     "trap": {
+      "text": "A 500 mL bolus that raises CVP from 8 to 10 without raising cardiac output is wasted preload: the ventricle is on the flat part of the Frank-Starling curve, so more fluid will not help.",
+      "from": "DocT GT9 Q131 · HT guessed it right; GT8 Q94"
+     }
+    }
+   ]
+  }
+ ]
+}

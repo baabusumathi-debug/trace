@@ -1,0 +1,120 @@
+{
+ "section": {
+  "code": "V6",
+  "title": "Why sepsis does this, and what failed",
+  "short": "Mechanisms and trials",
+  "foundation": "Sepsis is the host's own response gone too far and then too little: vessels dilate and leak, clotting runs in the microcirculation, the cells stop using oxygen, and later the immune system shuts down. Treatments aimed at single mediators have failed one after another, which is why the trials matter as much as the mechanisms.",
+  "why_here": "No real NEET item yet, but this is where you both lose most: on GT8 and the 1 Dec paper you lost or guessed NETs twice, CARS and the superantigen, and HT lost complement and NETs. About 40 library questions test mechanisms, adjuncts and trials.",
+  "inside": [
+   "Vasoplegia, leak and the failing cell",
+   "The immune storm and immunoparalysis",
+   "The trials that set the rules"
+  ],
+  "facts_line": "0 real NEET items · about 40 library questions · you lost 5, HT lost 8"
+ },
+ "blocks": [
+  {
+   "title": "Mechanisms",
+   "cards": [
+    {
+     "id": "V6-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Vasoplegia, leak and the failing cell",
+     "count": 6,
+     "anchor": "Nitric oxide opens the vessels, a shed glycocalyx lets fluid out, and failing mitochondria leave oxygen unused, so a septic patient can have high flow, high SvO2 and a high lactate at once.",
+     "q": "Why is septic shock warm, leaky and still hypoxic?\na The main vasodilator\nb Other causes of vasoplegia\nc The glycocalyx\nd Maldistribution and cytopathic hypoxia\ne The heart and the kidney\nf Venous return",
+     "a": "a **Nitric oxide** from **inducible NO synthase**, switched on by endotoxin and cytokines: low SVR and warm skin despite high catecholamines.\nb **ATP-sensitive potassium channels** open (hyperpolarised muscle), **relative vasopressin deficiency**, and **adrenergic receptor down-regulation**.\nc The **endothelial glycocalyx** regulates permeability and inflammation. Shedding it causes **capillary leak**, oedema and **hyperfibrinolysis**; aggressive fluid speeds the shedding.\nd **Maldistributed flow** (shunting past closed capillaries) and **mitochondrial failure** (cytopathic hypoxia): high cardiac index, high SvO2, high lactate. Handheld microscopy views the **sublingual** microcirculation.\ne The heart: **cardiomyocyte nitric oxide** depresses both ventricles (V4-03). The kidney: **neutrophil activation and endothelial injury**, not simple ischaemia (K1-05).\nf **Mean systemic filling pressure** drives venous return (Guyton); venodilation lowers it, which is why pressors also raise preload.",
+     "why": "Nitric oxide acts through cGMP to relax vascular smooth muscle, which is why methylene blue, by blocking guanylate cyclase, can raise pressure.",
+     "plus": false,
+     "trap": {
+      "text": "Persistent capillary leak and hyperfibrinolysis after shock come from loss of the endothelial glycocalyx (asked in 4 papers).",
+      "from": "DocT 1 Dec paper (Mock 3) Q33 · you guessed it right"
+     }
+    },
+    {
+     "id": "V6-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The immune storm and immunoparalysis",
+     "count": 6,
+     "anchor": "Sepsis starts as an innate storm that damages vessels and clots the microcirculation, and many survivors then pass into an immune shutdown that lets second infections in.",
+     "q": "What does the immune system do in sepsis?\na How it starts\nb The complement mediators\nc Neutrophil extracellular traps\nd The superantigen\ne CARS and immunoparalysis\nf Subphenotypes and IL-6",
+     "a": "a Bacterial products (**PAMPs**, such as LPS on **TLR4**) and damaged-cell signals (**DAMPs**) activate **NF-κB**: **TNF, IL-1, IL-6**. Uncontrolled innate activation, not the germ, injures the organs.\nb **C3a and C5a** (anaphylatoxins): permeability, neutrophil recruitment and **platelet activation**.\nc **NETs**: activated neutrophils throw out DNA nets with histones that trap platelets and injure endothelium (**immunothrombosis**), linking inflammation to coagulopathy and DIC.\nd In toxic shock, the toxin binds **MHC class II and the T-cell receptor outside the groove**, activating up to 20% of T cells.\ne **CARS**: **lymphocyte apoptosis, IL-10**, low monocyte HLA-DR and endotoxin tolerance. The result: secondary infections, CMV reactivation, late deaths.\nf **SRS1** is the transcriptomic subtype with immunosuppression, endotoxin tolerance and T-cell exhaustion, and a worse outcome. ARDS and sepsis also split into **hyper- and hypo-inflammatory** phenotypes. **IL-6** independently predicts AKI and death.",
+     "why": "The early storm and the later shutdown overlap in time, which is why drugs that block one mediator have failed: they treat a phase the patient may already have left.",
+     "plus": false,
+     "trap": [
+      {
+       "text": "The neutrophil product that links inflammation with endothelial injury and coagulopathy is neutrophil extracellular traps, not myeloperoxidase granules.",
+       "from": "DocT GT8 Q130 and 1 Dec paper (Mock 3) Q63 · you picked myeloperoxidase granules twice; HT also on GT8"
+      },
+      {
+       "text": "The CARS phenotype is lymphocyte apoptosis with IL-10; the complement mediators of leak and platelet activation are C3a and C5a.",
+       "from": "DocT GT8 Q135 · you picked TNF and cytokine excess; GT8 Q131 · HT picked myeloperoxidase and lactoferrin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The trials",
+   "cards": [
+    {
+     "id": "V6-03",
+     "type": "compare",
+     "verb": "RECALL ALL",
+     "title": "The trials that set the rules",
+     "count": 6,
+     "anchor": "Protocols, single mediators and high targets have repeatedly failed; what survived is early antibiotics, measured fluid, noradrenaline at MAP 65 and hydrocortisone for refractory shock.",
+     "q": "For each question, name the trials and what they found.\na Early goal-directed therapy\nb Fluid type and amount\nc Pressors and MAP\nd Steroids\ne Vitamin C and HAT\nf Blood purification and beta-blockers",
+     "a": {
+      "cols": [
+       "",
+       "Trials",
+       "Result"
+      ],
+      "same": "**SSC 2026 suggests against** vitamin C, polymyxin B haemoperfusion, other blood purification, immunoglobulin, levosimendan, esmolol or landiolol, terlipressin and gelatin; new in 2026: **antipyretics** to improve outcome, high-dose **vitamin D** and **probiotics**.",
+      "rows": [
+       [
+        "a EGDT",
+        "Rivers 2001; **ProCESS, ARISE, ProMISe** (2014–15)",
+        "Rivers: mortality 31% vs 47% with ScvO2 70% targets; the three later trials: **no benefit**"
+       ],
+       [
+        "b Fluids",
+        "**SAFE, ALBIOS**; 6S, CHEST; SMART, BaSICS, PLUS; **CLOVERS, CLASSIC**",
+        "Albumin no better; **starch harms**; balanced at least as good; liberal = restrictive"
+       ],
+       [
+        "c Pressors, MAP",
+        "SOAP II; **VASST**; **ATHOS-3**; **SEPSISPAM**; **65**",
+        "Dopamine more arrhythmia; vasopressin NE-sparing; angiotensin II raises MAP; high MAP more AF; permissive in the old safe"
+       ],
+       [
+        "d Steroids",
+        "Annane 2002; CORTICUS; **ADRENAL**; **APROCCHSS**",
+        "Faster shock reversal; lower mortality in Annane 2002 (non-responders) and APROCCHSS, both with fludrocortisone; none in CORTICUS or ADRENAL"
+       ],
+       [
+        "e Vitamin C, HAT",
+        "VICTAS; **LOVIT**",
+        "No benefit; LOVIT: **more death or persistent organ failure**"
+       ],
+       [
+        "f Purification, beta-blockers",
+        "**EUPHRATES** (polymyxin B); CytoSorb; STRESS-L (landiolol)",
+        "No benefit; CytoSorb adsorbs mid-sized hydrophobic cytokines (IL-6) without proven outcome gain"
+       ]
+      ]
+     },
+     "why": "The positive single-centre trials (Rivers, Annane, vitamin C before) shared a high control mortality and one protocol; larger pragmatic trials with modern usual care erased the gap.",
+     "plus": false,
+     "trap": {
+      "text": "A key asking 'which trial supports early goal-directed therapy' expects Rivers; ProCESS, ARISE and ProMISe later found no benefit, and HAT (hydrocortisone, ascorbic acid, thiamine) is not recommended.",
+      "from": "DocT Acute abdomen module Q4 · cohort 68%; GT4 Q91"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "section": {
+  "code": "V4",
+  "title": "The drugs: pressors, inotropes and steroids",
+  "short": "Pressors and steroids",
+  "foundation": "Septic shock is loose vessels first and a weak heart second. So the first drug tightens the vessels (noradrenaline), the second adds a different constrictor so the first need not climb (vasopressin), and an inotrope comes in only when the heart itself is failing. Each drug's side effects follow from the receptor chain it drives.",
+  "why_here": "Real NEET asked noradrenaline then vasopressin (2024), noradrenaline after 3 L (2025), shock on a beta-blocker (2024), the pressor in pregnancy (2025) and hydrocortisone (2024). About 35 library questions test pressors, inotropes and steroids. You lost or guessed four of the GT7 receptor questions, and HT guessed peripheral noradrenaline and angiotensin II.",
+  "inside": [
+   "Noradrenaline first, and in special patients",
+   "Vasopressin, adrenaline, angiotensin II and the rest",
+   "The failing septic heart",
+   "The receptor chains",
+   "Steroids in septic shock"
+  ],
+  "facts_line": "6 real NEET items · about 35 library questions · you lost 4 receptor questions"
+ },
+ "blocks": [
+  {
+   "title": "Vasopressors",
+   "cards": [
+    {
+     "id": "V4-01",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Noradrenaline first, and in special patients",
+     "count": 6,
+     "anchor": "Noradrenaline is the first pressor in almost every shock, started early and even through a peripheral vein; what changes in special patients is the second drug, not the first.",
+     "q": "How do you start a vasopressor?\na The first drug, and why not dopamine\nb When and through which line\nc Pregnancy\nd Children: warm and cold shock\ne Shock on a beta-blocker, and beta-blocker or calcium channel blocker poisoning\nf Hypotension with fast AF or stroke",
+     "a": "a **Noradrenaline** (strong recommendation, SSC 2021 and 2026): mostly alpha-1 with some beta-1, so it raises resistance with little rise in rate. **Dopamine** causes more **arrhythmia** (SOAP II). After 3 L with a normal EF and MAP 58: **noradrenaline**.\nb After the first bolus if MAP stays below 65, or **alongside fluid** in profound shock. **Start peripherally** in a large proximal vein rather than wait for a central line, then move it central.\nc Septic shock in pregnancy: **noradrenaline**. Hypotension after spinal anaesthesia: **phenylephrine** (a DocT recall item keyed phenylephrine as 'the pressor of choice in pregnancy').\nd **Warm shock: noradrenaline**; cold shock: adrenaline.\ne **Shock in a patient taking a beta-blocker: treat the shock, noradrenaline.** **Glucagon and high-dose insulin** are for beta-blocker **poisoning**. Amlodipine poisoning is warm vasodilatory shock: noradrenaline (T5-03).\nf **Phenylephrine** (pure alpha-1) when beta stimulation would worsen fast AF; noradrenaline otherwise.",
+     "why": "Septic vessels are dilated and unresponsive, so the drug must constrict them; noradrenaline does this with the least added heart rate, which is what kills on dopamine.",
+     "plus": false,
+     "trap": [
+      {
+       "text": "Septic shock after 3 L with a normal EF: start noradrenaline; the second drug is vasopressin.",
+       "from": "Real NEET 2025 M3-Q1 and 2024 M4-Q6"
+      },
+      {
+       "text": "Shock in a patient on a beta-blocker is treated as shock, with noradrenaline; glucagon is for beta-blocker toxicity. Septic shock in pregnancy also starts with noradrenaline.",
+       "from": "Real NEET 2024 M3-Q6 and 2025 M7-Q1"
+      }
+     ]
+    },
+    {
+     "id": "V4-02",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The second-line drugs",
+     "count": 7,
+     "anchor": "When noradrenaline climbs, add a drug that constricts by a different route: vasopressin through V1, then adrenaline; angiotensin II and methylene blue are rescue, not routine.",
+     "q": "What do you add when noradrenaline is not enough?\na Vasopressin: when, dose, trial\nb Selepressin and terlipressin\nc Adrenaline\nd Angiotensin II\ne Methylene blue\nf Midodrine\ng De-escalation",
+     "a": "a **Vasopressin 0.03 U/min, fixed**, added when noradrenaline **escalates** (SSC 2021: at 0.25–0.5 µg/kg/min). Septic shock has a **relative vasopressin deficiency**; it acts on **V1** (Gq) and spares noradrenaline. **VASST**: no overall mortality benefit; possible benefit in less severe shock.\nb **Selepressin** is a **selective V1a** agonist, made to avoid V2 (water retention, von Willebrand release); no benefit (SEPSIS-ACT). **Terlipressin: suggested against** (SSC 2026).\nc **Adrenaline** third, if MAP stays low on noradrenaline and vasopressin. It raises **lactate** through beta-2, so lactate no longer tracks perfusion.\nd **Angiotensin II** (ATHOS-3): MAP response in **70% vs 23%** with a **noradrenaline-sparing effect**; no clear survival benefit. Risk of **thrombosis**. Best in high-renin shock.\ne **Methylene blue** blocks **nitric oxide synthase and guanylate cyclase**; 1–2 mg/kg. **Insufficient evidence** (SSC 2026). Avoid in G6PD deficiency and with serotonergic drugs.\nf **Midodrine**: oral **direct alpha-1 agonist** (prodrug) to wean low-dose IV noradrenaline; **insufficient evidence**.\ng As MAP holds and lactate falls, **wean the pressors**.",
+     "why": "Vasopressin works through a receptor that acidosis and catecholamine exhaustion do not blunt, so it still constricts when alpha receptors have stopped responding.",
+     "plus": false,
+     "trap": {
+      "text": "The finding from recent trials that supports angiotensin II as an adjunct is a significant noradrenaline-sparing effect with a better MAP response, not a survival benefit.",
+      "from": "DocT GT8 Q89 · HT guessed it right; Mock 2 Q48 selepressin, Q49 midodrine"
+     }
+    },
+    {
+     "id": "V4-03",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The failing septic heart",
+     "count": 5,
+     "anchor": "Sepsis depresses both ventricles reversibly through nitric oxide and cytokines; add an inotrope only when output stays low with hypoperfusion despite fluid and pressure, and never instead of the pressor.",
+     "q": "What do you do when the septic heart fails?\na Septic cardiomyopathy: picture and cause\nb When to give an inotrope, and which\nc Drugs the guideline advises against\nd New fast AF in septic shock\ne Troponin and type 2 MI",
+     "a": "a **Biventricular**, often dilated, low EF, **reversible within 7–10 days**. The cause is **cardiomyocyte nitric oxide**, cytokines (TNF, IL-1) and mitochondrial failure, not coronary occlusion.\nb **Persistent hypoperfusion with cardiac dysfunction despite adequate fluid and MAP**: **add dobutamine to noradrenaline, or use adrenaline alone** (SSC 2026). Inotropes go **with** the pressor, never instead. Evidence between dobutamine and milrinone is insufficient. Lactate 4 and low urine despite MAP 65 on noradrenaline with a poor heart: add dobutamine.\nc **Levosimendan: against** (LeoPARDS: no benefit, more arrhythmia). **Esmolol and landiolol: against** as septic shock treatment.\nd **Unstable: synchronised cardioversion.** Rate control: **amiodarone** or a cautious beta-blocker. **Avoid verapamil and diltiazem with LV dysfunction** (negative inotropes).\ne Raised troponin with no thrombus at angiography in a septic, anaemic patient in fast AF is a **type 2 MI** (supply–demand).",
+     "why": "In septic cardiomyopathy the ventricle dilates to keep stroke volume, which is why the EF falls but output can still be normal, and why the inotrope is kept for proven low output with hypoperfusion.",
+     "plus": false,
+     "trap": {
+      "text": "In septic shock with rapid AF, severe LV dysfunction and borderline pressure, verapamil is the least suitable drug for rate control: it is a negative inotrope and vasodilator.",
+      "from": "DocT GT7 Q123 · you guessed it right"
+     }
+    },
+    {
+     "id": "V4-04",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "The receptor chains",
+     "count": 6,
+     "anchor": "Beta receptors run through Gs and cAMP, alpha-1 and V1 through Gq and phospholipase C, and every pressor's effect and side effect follows from which chain it drives.",
+     "q": "How do the pressors and inotropes work inside the cell?\na The beta-1 chain: contraction and relaxation\nb The alpha-1 chain\nc V1 and V2\nd Why the pulse falls on noradrenaline\ne Isoprenaline: what limits it\nf Drugs that bypass the beta receptor",
+     "a": "a Beta-1 → **Gs** → adenylate cyclase → **cAMP** → **protein kinase A**. PKA phosphorylates the **ryanodine receptor** and L-type calcium channel: more calcium, **stronger contraction**. It phosphorylates **phospholamban**, which frees the SERCA pump: **faster relaxation** (lusitropy).\nb Alpha-1 → **Gq** → **phospholipase C** → **inositol triphosphate** (releases calcium from the sarcoplasmic reticulum) and diacylglycerol: the vessel constricts.\nc **V1**: Gq and phospholipase C in vessels, constriction. **V2**: Gs and cAMP in the collecting duct, **aquaporin-2**, water retention.\nd The pressure rise triggers the **baroreflex**, and vagal tone slows the heart despite beta-1 stimulation.\ne Pure beta-1 and beta-2: rate and contractility rise while diastolic pressure falls, so **myocardial ischaemia** limits it.\nf **Milrinone** (PDE3, raises cAMP), **levosimendan** (calcium sensitiser) and **glucagon** (its own receptor) work in a beta-blocked patient (C4-05, C4-09).",
+     "why": "Phospholamban is a brake on the pump that returns calcium to its store, so phosphorylating it removes the brake and the muscle relaxes faster.",
+     "plus": false,
+     "trap": [
+      {
+       "text": "Faster relaxation after a beta-1 agonist is phospholamban phosphorylation and stronger contraction is ryanodine receptor phosphorylation, not a myosin step. Noradrenaline constricts through phospholipase C, not cAMP.",
+       "from": "DocT GT7 Q83, Q84, Q85 · you picked myosin ATPase, myosin kinase inhibition and cAMP; HT also lost Q84"
+      },
+      {
+       "text": "The adverse effect that limits isoprenaline is myocardial ischaemia, not coronary vasospasm.",
+       "from": "DocT GT7 Q89 · you guessed coronary vasospasm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Steroids",
+   "cards": [
+    {
+     "id": "V4-05",
+     "type": "qa",
+     "verb": "RECALL ALL",
+     "title": "Steroids in septic shock",
+     "count": 5,
+     "anchor": "Hydrocortisone shortens shock by restoring vascular response to catecholamines; give it to shock that needs rising pressor doses, without testing cortisol, and expect faster reversal rather than a clear survival gain.",
+     "q": "How are steroids used in septic shock?\na Who gets them and when\nb Drug and dose\nc The trials\nd Testing cortisol\ne Side effects and where else they are used",
+     "a": "a Septic shock needing **noradrenaline or adrenaline at 0.25 µg/kg/min or more for at least 4 hours** (SSC 2021). SSC 2026 keeps a conditional suggestion for IV corticosteroids in septic shock.\nb **Hydrocortisone 200 mg/day**, as **50 mg every 6 hours** or a continuous infusion. Fludrocortisone 50 µg is optional. Stop when pressors are off.\nc **ADRENAL** (3,800 patients, infusion): **no difference in 90-day mortality**, but **faster shock reversal**, shorter ventilation, fewer transfusions. **APROCCHSS** (hydrocortisone plus **fludrocortisone**): **lower 90-day mortality**. CORTICUS: no benefit, more superinfection.\nd **Do not** use a random cortisol or ACTH stimulation test to decide. The old teaching (Annane 2002) gave steroids to non-responders: an exam key that favours a baseline cortisol below 10 µg/dL reflects that, not current guidance. CIRCI and adrenal crisis are on E1-09.\ne **Hyperglycaemia**, hypernatraemia, weakness. Also severe pneumonia (CAPE COD, I-deck PN-08), refractory shock in acute liver failure and pancreatitis with low cortisol.",
+     "why": "Inflammation down-regulates adrenergic receptors and cortisol restores them, which is why steroids shorten vasopressor need even where they do not change survival.",
+     "plus": false,
+     "trap": {
+      "text": "The steroid for septic shock is hydrocortisone, 200 mg a day. The exam keys mortality benefit 'in patients with baseline cortisol below 10'; current guidance gives it without testing cortisol.",
+      "from": "Real NEET 2024 M4-Q5; DocT Adrenal module Q20 · cohort 43%"
+     }
+    }
+   ]
+  }
+ ]
+}
