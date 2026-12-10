@@ -2,7 +2,7 @@
 
 Changelog format: 2 (stable entry IDs `T-NNN`, newest first). The rules for reading and writing this file are in `AGENTS.md` §11–§12.
 
-In progress: none
+In progress: Claude — Sepsis and Shock revision deck (tools/hy/revision/sepsis, timer preset) — 2026-12-10 12:40 IST
 
 ## State (as of entry T-205; timer row as of T-220)
 
