@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ICU Scoring Systems — NEET-SS CCM</title>
+<style>
+@page { size: A4; margin: 9mm 9mm 10mm 9mm; }
+* { box-sizing: border-box; }
+body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 7.9pt; line-height: 1.28; color: #111; margin: 0; }
+h1 { font-size: 13pt; margin: 0 0 1.5mm; }
+.sub { font-size: 7.6pt; margin: 0 0 2mm; color: #333; }
+h2 { font-size: 9.6pt; margin: 3mm 0 1mm; padding: 0.8mm 2mm; background: #222; color: #fff; break-after: avoid; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+th { font-size: 7.2pt; text-align: left; background: #ddd; padding: 0.8mm 1.2mm; border: 0.3pt solid #888; }
+td { vertical-align: top; padding: 0.9mm 1.2mm; border: 0.3pt solid #999; }
+tr { break-inside: avoid; }
+col.c1 { width: 15%; } col.c2 { width: 37%; } col.c3 { width: 27%; } col.c4 { width: 21%; }
+.name { font-weight: bold; font-size: 8.4pt; }
+.use { display: block; font-size: 7.2pt; color: #333; margin-top: 0.5mm; }
+.tag { display: inline-block; font-size: 6.4pt; font-weight: bold; padding: 0.2mm 1mm; margin: 0.6mm 0.6mm 0 0; border: 0.8pt solid #000; }
+.t24 { background: #ffe08a; }            /* label carries meaning; colour is extra */
+.t25 { background: #9fd3ff; border-style: dashed; }
+.lib { font-size: 6.4pt; color: #444; display: block; margin-top: 0.6mm; }
+.watch { background: #f3f3f3; }
+.watch b:first-child { font-size: 6.8pt; }
+ul { margin: 0; padding-left: 3mm; }
+li { margin: 0; }
+.pts { font-weight: bold; }
+.key { border: 0.6pt solid #000; padding: 1.2mm 2mm; margin-bottom: 2mm; font-size: 7.4pt; }
+.rank { columns: 2; column-gap: 6mm; font-size: 7.3pt; margin: 0; padding-left: 4mm; }
+.both { font-style: italic; }
+</style>
+</head>
+<body>
+
+<h1>ICU scoring systems — NEET-SS DM Critical Care</h1>
+<p class="sub">Grouped by system. Columns: what and when · parts (points) · cut-offs · the exam trap. Built 11 Dec 2026 from the NEET 2024/2025 recall maps and the DocT question library (3,462 Qs).</p>
+
+<div class="key">
+<b>Tags:</b> <span class="tag t24">REAL NEET 2024</span> = asked in the 2024 paper. <span class="tag t25">REAL NEET 2025</span> = asked in 2025 (dashed box). "Library ×n" = how many library questions name the score.
+<b>"Taught vs original"</b> lines show both numbers where textbooks differ from the source paper.
+<br><b>Priority order (real NEET first, then library count):</b>
+<ol class="rank">
+<li>APACHE II (+III/IV) — 2024 + 2025</li>
+<li>MACOCHA — 2024 + 2025</li>
+<li>GCS (M3) — 2024</li>
+<li>qSOFA (+ SOFA) — 2024</li>
+<li>Child-Pugh / MELD — 2024</li>
+<li>KDIGO AKI — 2024</li>
+<li>Berlin ARDS — 2024</li>
+<li>RASS — 2024</li>
+<li>RSBI — 2024</li>
+<li>Light's criteria — 2024</li>
+<li>CURB-65 — 2025</li>
+<li>Wells PE — 2025</li>
+<li>Shock index + obstetric SI — 2025</li>
+<li>SOFA (×32), ISTH DIC (×10), King's (×8), SAPS (×8)</li>
+<li>NIHSS, West Haven (×7); 4Ts (×6); BISAP, IDSA/ATS (×5)</li>
+<li>Ranson, ICE (×4); CAM-ICU, CPOT, WFNS, Hunt-Hess, Forrest, NUTRIC, RIFLE/AKIN (×3)</li>
+<li>Geneva, Murray, Atlanta, Marshall, CTSI, Parkland, Mallampati, ICH score (×2)</li>
+</ol>
+</div>
+
+<!-- ================= GENERAL SEVERITY ================= -->
+<h2>1 · General severity and sepsis</h2>
+<table>
+<colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
+<tr><th>Score</th><th>Parts (points)</th><th>Cut-offs and meaning</th><th>Watch</th></tr>
+
+<tr><td><span class="name">APACHE II</span><span class="use">Predicts hospital death of an ICU admission. Worst value in the first 24 h of ICU.</span>
+<span class="tag t24">REAL NEET 2024</span><span class="tag t25">REAL NEET 2025</span><span class="lib">Library ×22</span></td>
+<td><b>A. Acute physiology (12 variables, 0–4 each, max 60):</b> temperature, MAP, heart rate, resp rate, oxygenation (A–a gradient if FiO₂ ≥0.5, else PaO₂), arterial pH (or HCO₃), Na, K, creatinine (double points if acute kidney failure), haematocrit, WBC, GCS (scored as 15 − GCS).
+<br><b>B. Age:</b> ≤44 = 0, 45–54 = 2, 55–64 = 3, 65–74 = 5, ≥75 = 6.
+<br><b>C. Chronic health</b> (severe organ failure or immunocompromise): 5 if non-operative or emergency surgery, 2 if elective surgery.</td>
+<td>Total <b>0–71</b>. Higher = higher death risk. Knaus 1985 (non-operative): 25–29 ≈ 55% · 30–34 ≈ 75% · &gt;34 ≈ 85% death; varies by diagnosis.
+<br>Validated for adults; not for burns, CABG, or under-16s.</td>
+<td class="watch"><b>Trap:</b> 12 physiology + age + chronic health. First 24 h only — not a daily score. Bilirubin, platelets, lactate, urine output are NOT in APACHE II.</td></tr>
+
+<tr><td><span class="name">APACHE III / IV</span><span class="use">Later versions of the same idea.</span>
+<span class="tag t24">REAL NEET 2024</span></td>
+<td><b>III (1991):</b> more physiology variables (adds urine output, BUN, bilirubin, albumin, glucose; GCS replaced by a neuro grid), age, 7 comorbidities. <b>IV (2006):</b> III's variables plus admission diagnosis (116 groups), source of admission, days in hospital before ICU, emergency surgery, ventilation on day 1, thrombolysis.</td>
+<td><b>III range 0–299.</b> IV uses the APACHE III physiology score; output is a predicted mortality and ICU length of stay.</td>
+<td class="watch"><b>Trap:</b> II = 0–71; III = 0–299; IV = adds diagnosis + ventilation coefficients. II is the most used. III/IV are proprietary.</td></tr>
+
+<tr><td><span class="name">SAPS II / SAPS 3</span><span class="use">Mortality prediction, like APACHE.</span><span class="lib">Library ×8</span></td>
+<td><b>SAPS II (1993):</b> 17 variables — 12 physiology, age, type of admission (scheduled surgical, unscheduled surgical, medical), 3 chronic diseases (AIDS, metastatic cancer, haematological cancer). Worst value in first 24 h.
+<br><b>SAPS 3 (2005):</b> 20 variables taken within 1 h of ICU admission.</td>
+<td>SAPS II: 0–163. SAPS 3: 16–217.</td>
+<td class="watch"><b>Trap:</b> SAPS II = first 24 h; SAPS 3 = first hour of ICU. No diagnosis input in SAPS II (unlike APACHE IV).</td></tr>
+
+<tr><td><span class="name">SOFA</span><span class="use">Organ dysfunction, repeated daily. Defines sepsis (Sepsis-3).</span><span class="lib">Library ×32</span></td>
+<td>6 organs, 0–4 each:
+<ul>
+<li><b>Resp</b> PaO₂/FiO₂: &lt;400 = 1; &lt;300 = 2; &lt;200 with resp support = 3; &lt;100 with support = 4</li>
+<li><b>Coag</b> platelets ×10³: &lt;150 = 1; &lt;100 = 2; &lt;50 = 3; &lt;20 = 4</li>
+<li><b>Liver</b> bilirubin mg/dL: 1.2–1.9 = 1; 2.0–5.9 = 2; 6.0–11.9 = 3; ≥12 = 4</li>
+<li><b>CVS</b>: MAP &lt;70 = 1; dopamine ≤5 or any dobutamine = 2; dopamine &gt;5 or NE/epi ≤0.1 = 3; dopamine &gt;15 or NE/epi &gt;0.1 µg/kg/min = 4</li>
+<li><b>CNS</b> GCS: 13–14 = 1; 10–12 = 2; 6–9 = 3; &lt;6 = 4</li>
+<li><b>Renal</b> creatinine mg/dL: 1.2–1.9 = 1; 2.0–3.4 = 2; 3.5–4.9 or UO &lt;500 mL/d = 3; ≥5 or UO &lt;200 = 4</li>
+</ul></td>
+<td>Total 0–24. <b>Sepsis = infection + acute rise in SOFA ≥2</b> (baseline assumed 0) ≈ 10% hospital death.
+<br>Septic shock = vasopressor for MAP ≥65 + lactate &gt;2 mmol/L despite fluids.</td>
+<td class="watch"><b>Trap:</b> lactate is NOT a SOFA part. Vasopressor doses in µg/kg/min for ≥1 h. <b>SOFA-2</b> (JAMA, Oct/Dec 2025) revised thresholds and variables for the same 6 organs; exams still key the 1996 table.</td></tr>
+
+<tr><td><span class="name">qSOFA</span><span class="use">Bedside prompt outside ICU for infected patients at risk of death.</span>
+<span class="tag t24">REAL NEET 2024</span><span class="lib">Library ×7</span></td>
+<td>1 point each: <b>resp rate ≥22</b>; <b>altered mentation</b> (GCS &lt;15); <b>systolic BP ≤100</b>.</td>
+<td>0–3. <b>≥2</b> = higher risk of death / long ICU stay → look for organ failure.</td>
+<td class="watch"><b>Trap:</b> procalcitonin, lactate, temperature, heart rate, WBC are NOT in qSOFA. It is prognostic; SSC 2021 advises against qSOFA alone as a screening tool (vs SIRS, NEWS, MEWS).</td></tr>
+
+<tr><td><span class="name">SIRS</span><span class="use">Old (Sepsis-1) inflammation criteria.</span><span class="lib">Library ×13</span></td>
+<td>Temp &gt;38 or &lt;36 °C · HR &gt;90 · RR &gt;20 or PaCO₂ &lt;32 mmHg · WBC &gt;12,000 or &lt;4,000 or &gt;10% bands.</td>
+<td>≥2 = SIRS. SIRS + infection = old "sepsis".</td>
+<td class="watch"><b>Trap:</b> heart rate and WBC are in SIRS but not in qSOFA. Sepsis-3 dropped SIRS from the definition.</td></tr>
+
+<tr><td><span class="name">NUTRIC</span><span class="use">Who benefits most from aggressive ICU nutrition.</span><span class="lib">Library ×3</span></td>
+<td>Age (&lt;50 = 0, 50–74 = 1, ≥75 = 2) · APACHE II (&lt;15 = 0, 15–19 = 1, 20–27 = 2, ≥28 = 3) · SOFA (&lt;6 = 0, 6–9 = 1, ≥10 = 2) · comorbidities ≥2 = 1 · days in hospital before ICU ≥1 = 1 · IL-6 ≥400 = 1.</td>
+<td>Full 0–10: <b>≥6 high risk</b>. Modified (no IL-6) 0–9: <b>≥5 high risk</b>.</td>
+<td class="watch"><b>Trap:</b> has no weight, BMI or intake variable — it measures illness severity, not nutrition status (that is NRS-2002).</td></tr>
+</table>
+
+<!-- ================= INFECTION ================= -->
+<h2>2 · Pneumonia</h2>
+<table>
+<colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
+<tr><td><span class="name">CURB-65</span><span class="use">Severity of community-acquired pneumonia → where to treat.</span>
+<span class="tag t25">REAL NEET 2025</span><span class="lib">Library ×5</span></td>
+<td>1 point each: <b>C</b>onfusion · <b>U</b>rea &gt;7 mmol/L (BUN &gt;19 mg/dL; often taught as &gt;20) · <b>R</b>esp rate ≥30 · <b>B</b>P systolic &lt;90 or diastolic ≤60 · age <b>≥65</b>.
+<br>CRB-65 = same without urea (for clinics).</td>
+<td>0–1 = home (death &lt;3%). 2 = admit (≈9%). 3–5 = severe, consider ICU at 4–5 (≈15–57%). Lim 2003: 0 = 0.7%, 1 = 2.1%, 2 = 9.2%, 3 = 14.5%, 4 = 40%, 5 = 57%.</td>
+<td class="watch"><b>Trap:</b> <b>heart rate is NOT in CURB-65</b>; nor SpO₂ or temperature. Age is ≥65 (not &gt;65). For ICU decision the guidelines use IDSA/ATS, not CURB-65.</td></tr>
+
+<tr><td><span class="name">IDSA/ATS severe CAP</span><span class="use">Who needs ICU (2007, kept in 2019).</span><span class="lib">Library ×5</span></td>
+<td><b>Major:</b> septic shock needing vasopressors; respiratory failure needing mechanical ventilation.
+<br><b>Minor:</b> RR ≥30 · PaO₂/FiO₂ ≤250 · multilobar infiltrates · confusion · BUN ≥20 mg/dL · WBC &lt;4,000 · platelets &lt;100,000 · temp &lt;36 °C · hypotension needing aggressive fluids.</td>
+<td><b>Severe CAP = 1 major or ≥3 minor</b> → ICU.</td>
+<td class="watch"><b>Trap:</b> leukopenia (not leukocytosis) is a minor criterion. PSI/CURB-65 decide admission, not ICU.</td></tr>
+</table>
+
+<!-- ================= AIRWAY & LUNG ================= -->
+<h2>3 · Airway, lung and weaning</h2>
+<table>
+<colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
+<tr><td><span class="name">MACOCHA</span><span class="use">Predicts difficult intubation in the ICU (De Jong 2013).</span>
+<span class="tag t24">REAL NEET 2024</span><span class="tag t25">REAL NEET 2025</span><span class="lib">Library ×2</span></td>
+<td><b>Patient:</b> <b>M</b>allampati III–IV <span class="pts">= 5</span> · <b>O</b>bstructive sleep apnoea <span class="pts">= 2</span> · reduced <b>C</b>-spine mobility <span class="pts">= 1</span> · mouth <b>O</b>pening &lt;3 cm <span class="pts">= 1</span>.
+<br><b>Pathology:</b> <b>C</b>oma <span class="pts">= 1</span> · severe <b>H</b>ypoxaemia SpO₂ &lt;80% <span class="pts">= 1</span>.
+<br><b>Operator:</b> non-<b>A</b>naesthetist <span class="pts">= 1</span>.</td>
+<td>0–12. <b>≥3 = difficult intubation</b> (i.e. "&gt;2"). 0 = very low risk.</td>
+<td class="watch"><b>Trap:</b> Mallampati carries the most points (5); every item except OSA (2) is 1. <b>Beard is NOT in MACOCHA</b> — beard belongs to MOANS (mask ventilation). Obesity, neck circumference and age are not in it.</td></tr>
+
+<tr><td><span class="name">Mallampati / Cormack-Lehane</span><span class="use">Airway view before (MP) and at laryngoscopy (CL).</span><span class="lib">Library ×2 / ×1</span></td>
+<td><b>Mallampati</b> (sitting, mouth open, tongue out, no phonation): I = soft palate, fauces, whole uvula, pillars; II = soft palate, fauces, uvula; III = soft palate, base of uvula; IV = hard palate only.
+<br><b>Cormack-Lehane:</b> 1 = most of glottis; 2 = posterior glottis / arytenoids; 3 = epiglottis only; 4 = no epiglottis.</td>
+<td>MP III–IV and CL 3–4 = difficult.</td>
+<td class="watch"><b>Original vs taught:</b> Mallampati 1985 had 3 classes; Samsoon &amp; Young 1987 added class IV. CL 2 is often split 2a/2b (Yentis).</td></tr>
+
+<tr><td><span class="name">Berlin ARDS (2012)</span><span class="use">Defines and grades ARDS.</span>
+<span class="tag t24">REAL NEET 2024</span><span class="lib">Library ×9</span></td>
+<td><b>Timing:</b> within 1 week of a known insult or new/worse symptoms. <b>Imaging:</b> bilateral opacities not fully explained by effusion, collapse or nodules. <b>Origin:</b> not fully explained by heart failure or fluid overload (echo if no risk factor). <b>Oxygenation:</b> on PEEP or CPAP <b>≥5 cmH₂O</b>.</td>
+<td>PaO₂/FiO₂: <b>mild 201–300</b>; <b>moderate 101–200</b>; <b>severe ≤100</b>. Death ≈27% / 32% / 45%.</td>
+<td class="watch"><b>Trap:</b> P/F 100–200 is moderate, NOT severe. No PCWP or "acute lung injury" in Berlin (both were AECC 1994). <b>2023 global definition</b> adds HFNC ≥30 L/min, SpO₂/FiO₂ ≤315 (if SpO₂ ≤97%) and lung ultrasound.</td></tr>
+
+<tr><td><span class="name">Murray (Lung Injury Score)</span><span class="use">Lung injury severity; ECMO referral.</span><span class="lib">Library ×2</span></td>
+<td>4 parts, each 0–4: CXR quadrants involved · PaO₂/FiO₂ · PEEP · static compliance. <b>Score = sum ÷ number of parts used (mean).</b></td>
+<td>0 = none; 0.1–2.5 = mild–moderate; <b>&gt;2.5 = severe</b>. CESAR referral: LIS ≥3 or pH &lt;7.20 from uncompensated hypercapnia.</td>
+<td class="watch"><b>Trap:</b> it is the mean of 4 variables, not P/F alone.</td></tr>
+
+<tr><td><span class="name">RSBI (Tobin index)</span><span class="use">Weaning readiness on a spontaneous breath.</span>
+<span class="tag t24">REAL NEET 2024</span><span class="lib">Library ×7</span></td>
+<td>Resp rate ÷ tidal volume <b>in litres</b>, measured over 1 min of unsupported breathing (Yang &amp; Tobin 1991).</td>
+<td><b>&lt;105</b> breaths/min/L predicts weaning success; ≥105 predicts failure.</td>
+<td class="watch"><b>Trap:</b> Vt in litres (RR 30, Vt 0.3 L → 100). Pressure support or CPAP falsely lowers RSBI. Other weaning readiness: P/F &gt;150–200, PEEP ≤8, FiO₂ ≤0.4, stable.</td></tr>
+
+<tr><td><span class="name">Light's criteria</span><span class="use">Exudate vs transudate pleural effusion.</span>
+<span class="tag t24">REAL NEET 2024</span><span class="lib">Library ×3</span></td>
+<td>Exudate if <b>any one</b>: pleural/serum protein <b>&gt;0.5</b> · pleural/serum LDH <b>&gt;0.6</b> · pleural LDH <b>&gt;2/3 of the serum upper limit</b>.</td>
+<td>None met = transudate.</td>
+<td class="watch"><b>Trap:</b> labels ~25% of transudates (on diuretics) as exudates → check serum–pleural albumin gradient <b>&gt;1.2 g/dL</b> (or protein gradient &gt;3.1) = transudate.</td></tr>
+</table>
+
+<!-- ================= NEURO ================= -->
+<h2>4 · Neuro: consciousness, stroke, SAH, sedation, delirium</h2>
+<table>
+<colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
+<tr><td><span class="name">GCS</span><span class="use">Level of consciousness (Teasdale &amp; Jennett 1974).</span>
+<span class="tag t24">REAL NEET 2024</span><span class="lib">Library ×67</span></td>
+<td><b>Eye 4:</b> 4 spontaneous · 3 to sound · 2 to pressure · 1 none.
+<br><b>Verbal 5:</b> 5 oriented · 4 confused · 3 words · 2 sounds · 1 none.
+<br><b>Motor 6:</b> 6 obeys · 5 localises · 4 normal flexion (withdraws) · <b>3 abnormal flexion (decorticate)</b> · 2 extension (decerebrate) · 1 none.</td>
+<td>3–15. <b>≤8 severe</b> (coma; protect airway) · 9–12 moderate · 13–15 mild (TBI).
+<br>GCS-P = GCS − pupil score (0–2) → range 1–15.</td>
+<td class="watch"><b>Trap:</b> M3 = decorticate, M2 = decerebrate. Intubated: verbal written "T" (e.g. E2VTM4). Use best motor response; the motor score predicts outcome best.</td></tr>
+
+<tr><td><span class="name">NIHSS</span><span class="use">Stroke deficit severity.</span><span class="lib">Library ×7</span></td>
+<td>11 items (15 entries): LOC (alertness, 2 questions — month and age, 2 commands) · best gaze · visual fields · facial palsy · motor arm L/R (0–4) · motor leg L/R (0–4) · limb ataxia · sensory · language · dysarthria · extinction/inattention.</td>
+<td><b>0–42.</b> 0 none; 1–4 minor; 5–15 moderate; 16–20 moderate–severe; 21–42 severe. <b>≥6</b> → suspect large-vessel occlusion (thrombectomy trials).</td>
+<td class="watch"><b>Trap:</b> gait, distal hand power and memory are NOT tested — posterior-circulation strokes score low. Disabling deficit, not the number, decides thrombolysis.</td></tr>
+
+<tr><td><span class="name">Hunt-Hess / WFNS</span><span class="use">Clinical grade of aneurysmal SAH.</span><span class="lib">Library ×3 / ×3</span></td>
+<td><b>Hunt-Hess:</b> I none/mild headache, slight neck stiffness · II moderate–severe headache, neck stiffness, only a cranial-nerve palsy · III drowsy/confused, mild focal deficit · IV stupor, moderate–severe hemiparesis · V deep coma, decerebrate.
+<br><b>WFNS (GCS-based):</b> I GCS 15 · II 13–14, no motor deficit · III 13–14 <i>with</i> motor deficit · IV 7–12 · V 3–6.</td>
+<td>Higher grade = worse outcome. Grade IV–V = "poor grade" SAH.</td>
+<td class="watch"><b>Trap:</b> in WFNS a motor deficit only matters at GCS 13–14 (II vs III). Hunt-Hess is subjective; WFNS uses GCS.</td></tr>
+
+<tr><td><span class="name">Modified Fisher</span><span class="use">CT blood load in SAH → vasospasm risk.</span><span class="lib">Library ×1 (kept with SAH set)</span></td>
+<td>0 no SAH/IVH · 1 thin SAH, no IVH · 2 thin SAH + IVH · 3 thick SAH, no IVH · 4 thick SAH + IVH.</td>
+<td>Vasospasm risk rises with grade (4 highest).</td>
+<td class="watch"><b>Original vs modified:</b> in the original Fisher (1980) group 3 (thick clot) had the highest risk and group 4 (ICH/IVH only) less. The modified scale makes 4 the highest.</td></tr>
+
+<tr><td><span class="name">ICH score</span><span class="use">30-day death after spontaneous ICH (Hemphill 2001).</span><span class="lib">Library ×2</span></td>
+<td>GCS 3–4 = 2, 5–12 = 1 · volume ≥30 mL = 1 · IVH = 1 · infratentorial = 1 · age ≥80 = 1.</td>
+<td>0–6. Death: 0 = 0%, 1 = 13%, 2 = 26%, 3 = 72%, 4 = 97%, 5 = 100%.</td>
+<td class="watch"><b>Trap:</b> BP and anticoagulation are not in it. Volume by ABC/2.</td></tr>
+
+<tr><td><span class="name">RASS</span><span class="use">Sedation–agitation level; PADIS-preferred with SAS.</span>
+<span class="tag t24">REAL NEET 2024</span><span class="lib">Library ×5</span></td>
+<td>+4 combative · +3 very agitated (pulls tubes) · +2 agitated · +1 restless · <b>0 alert and calm</b> · −1 drowsy (eye contact to voice ≥10 s) · −2 light sedation (&lt;10 s) · −3 moderate (moves/opens eyes to voice, no eye contact) · −4 deep (no response to voice, moves to physical stimulus) · −5 unrousable.</td>
+<td>10 levels, +4 to −5. <b>Light sedation target 0 to −2</b> (PADIS 2018).</td>
+<td class="watch"><b>Trap:</b> RASS is the best-validated ICU scale (keyed over SAS). RASS −4/−5 → CAM-ICU cannot be done. SAS (Riker) runs 1–7 with 4 = calm; Ramsay 1–6 is the oldest.</td></tr>
+
+<tr><td><span class="name">CAM-ICU</span><span class="use">Delirium screen (also for ventilated patients).</span><span class="lib">Library ×3</span></td>
+<td><b>1</b> acute change or fluctuating mental status · <b>2</b> inattention (letters test "SAVEAHAART"; &gt;2 errors) · <b>3</b> altered level of consciousness (RASS ≠ 0) · <b>4</b> disorganised thinking.</td>
+<td><b>Delirium = 1 + 2 + (3 or 4).</b></td>
+<td class="watch"><b>Trap:</b> features 1 and 2 are both required. ICDSC is the alternative: 8 items, <b>≥4 = delirium</b>.</td></tr>
+
+<tr><td><span class="name">CPOT / BPS</span><span class="use">Pain in patients who cannot self-report.</span><span class="lib">Library ×3</span></td>
+<td><b>CPOT:</b> facial expression · body movements · muscle tension · ventilator compliance (or vocalisation if extubated); each 0–2.
+<br><b>BPS:</b> facial expression · upper limbs · ventilator compliance; each 1–4.</td>
+<td>CPOT 0–8, <b>&gt;2 = significant pain</b>. BPS 3–12, <b>&gt;5 = pain</b>.</td>
+<td class="watch"><b>Trap:</b> vital signs (HR, BP) are NOT in CPOT or BPS — PADIS says not to use vitals alone for pain.</td></tr>
+
+<tr><td><span class="name">ICE score</span><span class="use">CAR-T neurotoxicity (ICANS), ASTCT 2019.</span><span class="lib">Library ×4</span></td>
+<td>10 points: orientation (year, month, city, hospital) <span class="pts">4</span> · name 3 objects <span class="pts">3</span> · follow commands <span class="pts">1</span> · write a standard sentence <span class="pts">1</span> · count back from 100 by 10 <span class="pts">1</span>.</td>
+<td>10 normal · 7–9 = ICANS grade 1 · 3–6 = grade 2 · 0–2 = grade 3 · 0 because unrousable = grade 4.</td>
+<td class="watch"><b>Trap:</b> ICANS grade also uses level of consciousness, seizures, motor signs and cerebral oedema — worst one sets the grade.</td></tr>
+</table>
+
+<!-- ================= CVS / CLOT / BLOOD ================= -->
+<h2>5 · Clot and blood: PE, DVT, HIT, DIC</h2>
+<table>
+<colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
+<tr><td><span class="name">Wells — PE</span><span class="use">Pre-test probability of PE.</span>
+<span class="tag t25">REAL NEET 2025</span><span class="lib">Library ×6</span></td>
+<td>Clinical signs of DVT <span class="pts">3</span> · PE the most likely diagnosis <span class="pts">3</span> · HR &gt;100 <span class="pts">1.5</span> · immobilisation ≥3 days or surgery within 4 weeks <span class="pts">1.5</span> · previous DVT/PE <span class="pts">1.5</span> · haemoptysis <span class="pts">1</span> · active cancer <span class="pts">1</span>.</td>
+<td>Two-tier: <b>&gt;4 = PE likely</b> → CTPA; <b>≤4 = unlikely</b> → D-dimer first.
+<br>Three-tier: &lt;2 low · 2–6 moderate · &gt;6 high.</td>
+<td class="watch"><b>Trap:</b> age, oestrogen, SpO₂ and RR are NOT in Wells (age is in Geneva and PERC). "PE most likely" is the subjective item.</td></tr>
+
+<tr><td><span class="name">Wells — DVT</span><span class="use">Pre-test probability of leg DVT.</span></td>
+<td>1 each: active cancer · paralysis/recent cast · bedridden ≥3 d or major surgery within 12 wk · tenderness along deep veins · whole leg swollen · calf &gt;3 cm bigger · pitting oedema (symptomatic leg) · collateral superficial veins · previous DVT. <b>−2</b> if another diagnosis is as likely.</td>
+<td><b>≥2 = DVT likely</b> → ultrasound. &lt;2 unlikely → D-dimer.</td>
+<td class="watch"><b>Trap:</b> the only negative item is "alternative diagnosis as likely" (−2).</td></tr>
+
+<tr><td><span class="name">Revised Geneva</span><span class="use">PE probability, fully objective.</span><span class="lib">Library ×2</span></td>
+<td>Age &gt;65 <span class="pts">1</span> · previous DVT/PE <span class="pts">3</span> · surgery or fracture within 1 month <span class="pts">2</span> · active cancer <span class="pts">2</span> · unilateral leg pain <span class="pts">3</span> · haemoptysis <span class="pts">2</span> · HR 75–94 <span class="pts">3</span>, ≥95 <span class="pts">5</span> · pain on deep vein palpation + unilateral oedema <span class="pts">4</span>.</td>
+<td>0–3 low · 4–10 intermediate · ≥11 high. (Simplified version: 1 point each, &gt;2 = likely.)</td>
+<td class="watch"><b>Trap:</b> no subjective "PE most likely" item (that is Wells). Age counts here.</td></tr>
+
+<tr><td><span class="name">4Ts</span><span class="use">Pre-test probability of HIT.</span><span class="lib">Library ×6</span></td>
+<td><b>Thrombocytopenia:</b> fall &gt;50% and nadir ≥20k = 2; 30–50% or nadir 10–19k = 1; &lt;30% or &lt;10k = 0.
+<br><b>Timing:</b> day 5–10, or ≤1 day if heparin in past 30 d = 2; unclear / after day 10 / ≤1 day with heparin 30–100 d ago = 1; ≤4 days with no recent heparin = 0.
+<br><b>Thrombosis:</b> new proven clot, skin necrosis, reaction after IV bolus = 2; progressive/suspected = 1; none = 0.
+<br><b>oTher cause:</b> none = 2; possible = 1; definite = 0.</td>
+<td>0–8. <b>0–3 low</b> (negative predictive value ~99% → no testing, continue heparin) · 4–5 intermediate · 6–8 high → stop all heparin, start non-heparin anticoagulant, send PF4 test.</td>
+<td class="watch"><b>Trap:</b> nadir in HIT is usually 20–150k — very low counts (&lt;20k) point away from HIT. Platelet transfusion is avoided.</td></tr>
+
+<tr><td><span class="name">ISTH overt DIC</span><span class="use">Diagnoses overt DIC (only with an underlying cause).</span><span class="lib">Library ×10</span></td>
+<td>Platelets ×10⁹/L: &gt;100 = 0; 50–100 = 1; &lt;50 = 2 · D-dimer/fibrin marker: no rise = 0; moderate = 2; strong = 3 · PT prolonged: &lt;3 s = 0; 3–6 s = 1; &gt;6 s = 2 · fibrinogen: &gt;1 g/L = 0; &lt;1 g/L = 1.</td>
+<td>0–8. <b>≥5 = overt DIC</b> → repeat daily. &lt;5 = suggestive, repeat in 1–2 days.</td>
+<td class="watch"><b>Trap:</b> aPTT is NOT in the ISTH score. In sepsis, ISTH's SIC score (platelets, INR, SOFA; ≥4) flags earlier "sepsis-induced coagulopathy".</td></tr>
+</table>
+
+<!-- ================= LIVER & GUT ================= -->
+<h2>6 · Liver, GI bleed, pancreatitis</h2>
+<table>
+<colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
+<tr><td><span class="name">Child-Pugh</span><span class="use">Cirrhosis severity, prognosis, drug dosing, surgical risk.</span>
+<span class="tag t24">REAL NEET 2024</span><span class="lib">Library ×8</span></td>
+<td>Each 1 / 2 / 3 points:
+<ul><li><b>Bilirubin</b> mg/dL: &lt;2 / 2–3 / &gt;3</li>
+<li><b>Albumin</b> g/dL: &gt;3.5 / 2.8–3.5 / &lt;2.8</li>
+<li><b>INR</b>: &lt;1.7 / 1.7–2.3 / &gt;2.3 (or PT prolonged &lt;4 / 4–6 / &gt;6 s)</li>
+<li><b>Ascites</b>: none / mild or controlled / moderate–severe</li>
+<li><b>Encephalopathy</b>: none / grade 1–2 / grade 3–4</li></ul></td>
+<td>5–15. <b>A 5–6 · B 7–9 · C 10–15.</b> 1-year survival ≈100% / 80% / 45%.</td>
+<td class="watch"><b>Trap:</b> INR (PT) is the one lab in both Child-Pugh and MELD; AST, ALT, ALP and creatinine are NOT in Child-Pugh. Original Child-Turcotte (1964) used nutrition; Pugh (1973) replaced it with PT.</td></tr>
+
+<tr><td><span class="name">MELD</span><span class="use">90-day death in cirrhosis; transplant priority (first built for TIPS).</span>
+<span class="tag t24">REAL NEET 2024</span><span class="lib">Library ×11</span></td>
+<td>3.78 ln(bilirubin mg/dL) + 11.2 ln(INR) + 9.57 ln(creatinine mg/dL) + 6.43. Values &lt;1 set to 1; creatinine capped at 4 (set to 4 if dialysis ≥2×/week).
+<br><b>MELD-Na</b> adds Na (bounded 125–137). <b>MELD 3.0</b> adds female sex and albumin.</td>
+<td>6–40. 90-day death: &lt;10 ≈2% · 10–19 ≈6% · 20–29 ≈20% · 30–39 ≈53% · ≥40 ≈71%.</td>
+<td class="watch"><b>Trap:</b> MELD = bilirubin + INR + creatinine (± Na). Albumin, ascites and HE are NOT in classic MELD (albumin enters only in MELD 3.0).</td></tr>
+
+<tr><td><span class="name">King's College criteria</span><span class="use">Acute liver failure → list for urgent transplant.</span><span class="lib">Library ×8</span></td>
+<td><b>Paracetamol:</b> arterial pH <b>&lt;7.30</b> after fluid resuscitation, OR all 3 within 24 h: INR <b>&gt;6.5</b> (PT &gt;100 s) + creatinine <b>&gt;3.4 mg/dL</b> (300 µmol/L) + HE grade 3–4. (Modified: lactate &gt;3.5 at 4 h or &gt;3.0 after fluids.)
+<br><b>Non-paracetamol:</b> INR &gt;6.5 alone, OR any 3 of: age &lt;10 or &gt;40 · non-A non-B/drug/halothane cause · jaundice-to-HE &gt;7 days · INR &gt;3.5 · bilirubin &gt;17.5 mg/dL (300 µmol/L).</td>
+<td>Criteria met → poor survival without transplant.</td>
+<td class="watch"><b>Trap:</b> pH &lt;7.30 alone is enough in paracetamol ALF. High specificity, lower sensitivity.</td></tr>
+
+<tr><td><span class="name">West Haven</span><span class="use">Grades hepatic encephalopathy.</span><span class="lib">Library ×7</span></td>
+<td>Minimal: tests only · 1: short attention, euphoria/anxiety, sleep change · 2: lethargy, disoriented to time, <b>asterixis</b>, odd behaviour · 3: somnolent but rousable, confused, grossly disoriented · 4: coma.</td>
+<td>Covert = minimal + grade 1. Overt = grades 2–4.</td>
+<td class="watch"><b>Trap:</b> asterixis first clearly appears at grade 2. Grade 3–4 counts in Child-Pugh (3 pts) and King's.</td></tr>
+
+<tr><td><span class="name">Forrest</span><span class="use">Endoscopic stigmata of peptic ulcer bleed → rebleed risk.</span><span class="lib">Library ×3</span></td>
+<td>Ia spurting · Ib oozing · IIa non-bleeding visible vessel · IIb adherent clot · IIc flat pigmented spot · III clean base.</td>
+<td>Rebleed without therapy ≈ Ia–Ib 55% (Ia up to 90%) · IIa 43% · IIb 22% · IIc 10% · III 5%. <b>Endotherapy: Ia, Ib, IIa</b> (consider IIb after clot removal).</td>
+<td class="watch"><b>Trap:</b> IIc and III need no endotherapy. Glasgow-Blatchford (pre-endoscopy; 0 = outpatient) and Rockall (post-endoscopy) were asked &lt;2 times in the library.</td></tr>
+
+<tr><td><span class="name">Ranson</span><span class="use">Severity of acute pancreatitis (1974).</span><span class="lib">Library ×4</span></td>
+<td><b>On admission (non-gallstone):</b> age &gt;55 · WBC &gt;16,000 · glucose &gt;200 mg/dL · LDH &gt;350 IU/L · AST &gt;250 IU/L.
+<br><b>At 48 h:</b> Hct fall &gt;10% · BUN rise &gt;5 mg/dL · Ca &lt;8 mg/dL · PaO₂ &lt;60 · base deficit &gt;4 · fluid sequestration &gt;6 L.</td>
+<td><b>≥3 = severe.</b> 0–2 ≈ 0–3% death; ≥6 ≈ 40–100%.</td>
+<td class="watch"><b>Trap:</b> <b>amylase/lipase are NOT in Ranson</b>. Needs 48 h. Gallstone version: age &gt;70, WBC &gt;18k, glucose &gt;220, LDH &gt;400; 48 h BUN &gt;2, deficit &gt;5, fluid &gt;4 L.</td></tr>
+
+<tr><td><span class="name">BISAP</span><span class="use">Early (first 24 h) pancreatitis death risk.</span><span class="lib">Library ×5</span></td>
+<td>1 each: <b>B</b>UN &gt;25 mg/dL · <b>I</b>mpaired mental status · <b>S</b>IRS · <b>A</b>ge &gt;60 · <b>P</b>leural effusion.</td>
+<td>0–5. <b>≥3 = higher death risk</b> (≈5–20%).</td>
+<td class="watch"><b>Trap:</b> usable within 24 h (Ranson needs 48 h). No enzymes, no CT.</td></tr>
+
+<tr><td><span class="name">Revised Atlanta (2012)</span><span class="use">Diagnosis and severity of pancreatitis.</span><span class="lib">Library ×2</span></td>
+<td><b>Diagnosis = 2 of 3:</b> typical pain · lipase/amylase &gt;3× ULN · typical imaging.
+<br><b>Collections:</b> &lt;4 wk APFC (interstitial) / ANC (necrotic); &gt;4 wk pseudocyst / walled-off necrosis.</td>
+<td><b>Mild:</b> no organ failure, no complications. <b>Moderately severe:</b> transient organ failure &lt;48 h and/or local/systemic complications. <b>Severe:</b> persistent organ failure &gt;48 h.</td>
+<td class="watch"><b>Trap:</b> organ failure = modified Marshall ≥2 in any system. Duration (48 h) separates moderately severe from severe.</td></tr>
+
+<tr><td><span class="name">Modified Marshall</span><span class="use">Organ failure in pancreatitis.</span><span class="lib">Library ×2</span></td>
+<td><b>Resp</b> P/F: &gt;400 = 0; 301–400 = 1; 201–300 = 2; 101–200 = 3; ≤101 = 4 · <b>Renal</b> creatinine mg/dL: &lt;1.4 = 0; 1.4–1.8 = 1; 1.9–3.6 = 2; 3.6–4.9 = 3; &gt;4.9 = 4 · <b>CVS</b> SBP &lt;90: fluid responsive = 1; not responsive = 2; pH &lt;7.3 = 3; pH &lt;7.2 = 4.</td>
+<td><b>≥2 in any one system = organ failure.</b></td>
+<td class="watch"><b>Trap:</b> only 3 systems (resp, renal, CVS) — unlike SOFA's 6.</td></tr>
+
+<tr><td><span class="name">CT severity index (Balthazar)</span><span class="use">CT grade of pancreatitis; best at 72–96 h.</span><span class="lib">Library ×2</span></td>
+<td>Balthazar grade A normal 0 · B enlarged 1 · C peripancreatic inflammation 2 · D one collection 3 · E ≥2 collections or gas 4, <b>plus</b> necrosis: none 0 · ≤30% 2 · 30–50% 4 · &gt;50% 6.</td>
+<td>0–10: 0–3 mild · 4–6 moderate · 7–10 severe.</td>
+<td class="watch"><b>Original vs modified (Mortele 2004):</b> inflammation 0/2/4, necrosis 0/2/4 (none / ≤30% / &gt;30%), +2 for extrapancreatic complications; also 0–10.</td></tr>
+</table>
+
+<!-- ================= TRAUMA / BURNS / OBS ================= -->
+<h2>7 · Shock, trauma, burns, obstetrics</h2>
+<table>
+<colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
+<tr><td><span class="name">Shock index</span><span class="use">Early sign of blood loss / occult shock.</span>
+<span class="tag t25">REAL NEET 2025</span><span class="lib">Library ×6</span></td>
+<td><b>Heart rate ÷ systolic BP.</b></td>
+<td>Normal <b>0.5–0.7</b>. <b>≥1.0</b> = occult shock, likely transfusion. <b>≥1.4</b> = severe (massive transfusion risk).</td>
+<td class="watch"><b>Trap:</b> rises before BP falls. Beta-blockers, pacing and old age blunt it.</td></tr>
+
+<tr><td><span class="name">Obstetric shock index</span><span class="use">Same ratio in pregnancy / postpartum haemorrhage.</span>
+<span class="tag t25">REAL NEET 2025</span></td>
+<td>Heart rate ÷ systolic BP.</td>
+<td>Normal <b>0.7–0.9</b> (Le Bas 2014). <b>≥0.9</b> = refer / alert; <b>≥1.1</b> = intervene, transfusion likely; ≥1.4–1.7 = severe.</td>
+<td class="watch"><b>Trap:</b> normal range is higher than outside pregnancy (0.5–0.7) because of physiological tachycardia.</td></tr>
+
+<tr><td><span class="name">Parkland + rule of nines</span><span class="use">Burn size and first-24-h fluid.</span><span class="lib">Library ×2</span></td>
+<td><b>Parkland:</b> <b>4 mL × kg × %TBSA</b> Ringer's lactate over 24 h — <b>half in the first 8 h from the time of burn</b>, half over the next 16 h.
+<br><b>Rule of nines (adult):</b> head+neck 9 · each arm 9 · front of trunk 18 · back of trunk 18 · each leg 18 · perineum 1. Patient's palm with fingers ≈ 1%.</td>
+<td>Formal fluids for burns &gt;20% TBSA adults. Titrate to urine output <b>0.5 mL/kg/h</b> (adult); 1–1.5 mL/kg/h in electrical burns with myoglobinuria.</td>
+<td class="watch"><b>Trap:</b> count only partial + full thickness — not erythema (superficial). Clock starts at burn, not at arrival. ABA/ATLS now start at 2 mL/kg/%TBSA (modified Brooke); Parkland 4 is the classic exam answer.</td></tr>
+</table>
+
+<!-- ================= KIDNEY ================= -->
+<h2>8 · Kidney</h2>
+<table>
+<colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
+<tr><td><span class="name">KDIGO AKI (2012)</span><span class="use">Defines and stages AKI.</span>
+<span class="tag t24">REAL NEET 2024</span><span class="lib">Library ×10</span></td>
+<td><b>AKI = any one:</b> creatinine rise <b>≥0.3 mg/dL within 48 h</b> · rise to <b>≥1.5× baseline within 7 days</b> · urine output <b>&lt;0.5 mL/kg/h for 6 h</b>.</td>
+<td><b>Stage 1:</b> 1.5–1.9× or ≥0.3 rise; UO &lt;0.5 for 6–12 h.
+<br><b>Stage 2:</b> 2.0–2.9×; UO &lt;0.5 for ≥12 h.
+<br><b>Stage 3:</b> 3×, or creatinine ≥4.0 mg/dL, or start of RRT; UO &lt;0.3 for ≥24 h or anuria ≥12 h.</td>
+<td class="watch"><b>Trap:</b> 0.3 in 48 h vs 1.5× in 7 days — two different time windows. Starting RRT = stage 3 regardless of creatinine.</td></tr>
+
+<tr><td><span class="name">RIFLE / AKIN</span><span class="use">Older AKI systems KDIGO merged.</span><span class="lib">Library ×3</span></td>
+<td><b>RIFLE (2004):</b> Risk 1.5× / GFR fall &gt;25% / UO &lt;0.5 for 6 h · Injury 2× / &gt;50% / 12 h · Failure 3× / &gt;75% / creatinine ≥4 (with acute rise ≥0.5) / UO &lt;0.3 for 24 h or anuria 12 h · <b>Loss</b> &gt;4 weeks · <b>ESKD</b> &gt;3 months.
+<br><b>AKIN (2007):</b> stages 1–3, 48-h window, added the ≥0.3 mg/dL rise; RRT = stage 3.</td>
+<td>RIFLE R/I/F ≈ KDIGO stages 1/2/3.</td>
+<td class="watch"><b>Trap:</b> Loss and ESKD are outcomes, not severity grades. AKIN introduced 0.3 mg/dL; RIFLE uses a 7-day window.</td></tr>
+</table>
+
+<p class="sub" style="margin-top:2.5mm">Left out (asked &lt;2 times in the library and not in a real paper): PSI, CPIS, NRS-2002, ROX, HACOR, FOUR, Glasgow-Blatchford, Rockall, PESI/sPESI, CHA₂DS₂-VASc, HAS-BLED, Caprini, Padua, Burch–Wartofsky, ISS, RTS, MEOWS, MODS score. Paediatric-only scores excluded.</p>
+
+</body>
+</html>
