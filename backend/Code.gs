@@ -1,11 +1,11 @@
 /**
  * Trace backend — a small private bridge between the Trace app and your Google Drive / War Map Sheet.
- * Paste this whole file into a new Apps Script project, then Deploy › New deployment › Web app:
+ * Deployed from this repo by the "Deploy bridge" GitHub workflow (AGENTS.md §7), as a web app:
  *   Execute as: Me    ·    Who has access: Anyone
- * Only requests carrying the KEY below are answered. It can only read and write inside the
- * "Trace" folder, and only touch the Sheet tabs listed in TABS.
+ * Only requests carrying the bridge key are answered. The key lives only in the Script Property
+ * TRACE_KEY (Project Settings › Script Properties), never in this file. It can only read and write
+ * inside the "Trace" folder, and only touch the Sheet tabs listed in TABS.
  */
-var KEY = '__TRACE_KEY__';
 var TRACE_FOLDER_ID = '1e_lx6kl_MhG4aOracgTr_HG3NUp7OsYs';
 var SHEET_ID = '150OxumS0XPBlPfmiNP9HLxwPrjUGEzbmmIBknvNJssk';
 var TABS = {            // what the app may do with each tab
@@ -16,16 +16,21 @@ var TABS = {            // what the app may do with each tab
   Decks: 'r',
   Signals: 'r'
 };
-var VERSION = 8;          // 8: OpenAI voices counted apart from the Google voice limit (OA_LIMIT_SEC) · 7: lessons (voice align, word timings) · 3: visual decks (visualIndex, readBinary) · 4: notifyJournal (test only, off by default) · 5: calendar reminders (5.1: HT events carry no owner reminder) · 6: card voice (Voice.gs)
+var VERSION = 9;          // 9: key read from the Script Property TRACE_KEY (no key in code); doGet says whether it is set · 8: OpenAI voices counted apart from the Google voice limit (OA_LIMIT_SEC) · 7: lessons (voice align, word timings) · 3: visual decks (visualIndex, readBinary) · 4: notifyJournal (test only, off by default) · 5: calendar reminders (5.1: HT events carry no owner reminder) · 6: card voice (Voice.gs)
+
+// The bridge key, from Script Properties only. Empty means every request is refused.
+function key_() { return PropertiesService.getScriptProperties().getProperty('TRACE_KEY') || ''; }
 
 function doGet() {
-  return out_({ ok: true, app: 'trace-backend', version: VERSION });
+  return out_({ ok: true, app: 'trace-backend', version: VERSION, keySet: !!key_() });   // keySet: yes/no only, never the key
 }
 
 function doPost(e) {
   var req;
   try { req = JSON.parse(e.postData.contents); } catch (err) { return out_({ ok: false, error: 'bad json' }); }
-  if (!req || req.key !== KEY) return out_({ ok: false, error: 'not allowed' });
+  var key = key_();
+  if (!key) return out_({ ok: false, error: 'bridge key not set (Script Property TRACE_KEY)' });
+  if (!req || req.key !== key) return out_({ ok: false, error: 'not allowed' });
   try {
     if (req.op === 'batch') {
       return out_({ ok: true, results: (req.ops || []).map(function (o) {
