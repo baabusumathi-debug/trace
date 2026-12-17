@@ -152,6 +152,7 @@ jobs:
           ver=$(printf '%s' "$r" | jq -r '.version // empty' 2>/dev/null || true)
           ks=$(printf '%s' "$r" | jq -r 'if has("keySet") then .keySet else "unknown" end' 2>/dev/null || echo unknown)
           echo "::notice title=live answer::version ${ver:-none}, key set: $ks"
+          if [ -z "$ver" ] && [ "${code%% *}" = 403 ] && [ "$kind" = html ]; then echo "::warning title=live check::Google refused this runner (403 page), so the live answer can't be read from here; check the app's sync instead"; exit 0; fi
           [ -n "$ver" ] || { echo "::error::No answer from the live bridge"; exit 1; }
           if [ -n "$EXPECT" ] && [ "$ver" != "$EXPECT" ]; then echo "::error::Expected version $EXPECT"; exit 1; fi
           if [ "$ks" = false ]; then echo "::error::TRACE_KEY is not set in Script Properties: the app cannot sync until it is (or roll back to $PREV)"; exit 1; fi
