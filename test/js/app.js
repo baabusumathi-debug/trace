@@ -91,9 +91,11 @@ async function boot() {
     if (/#setup=/.test(location.hash) && !isDemo()) { if (await trySetup(location.href)) { await countPending(); startAutoSync(); } }
     route();
   });
-  // T-223: a fresh open (no route in the address, as the installed app starts) lands on the study shelf.
-  // Every route inside Critical Care, its palace at #/ included, opens exactly as before.
-  if (!location.hash || location.hash === '#') history.replaceState(null, '', location.pathname + location.search + '#/home');
+  // T-223/T-224: every new open of the app lands on the study shelf, even when the browser brings back the palace (#/)
+  // from last time. Within one open (an update reload, a refresh) Trace stays where it was. Deep links (#/deck/…) open as before.
+  const LKEY = (CHANNEL === 'test' ? 'trace-test.' : 'trace.') + 'launched';
+  let launched = false; try { launched = sessionStorage.getItem(LKEY) === '1'; sessionStorage.setItem(LKEY, '1'); } catch (e) { /* private mode */ }
+  if (!launched && (!location.hash || location.hash === '#' || location.hash === '#/')) history.replaceState(null, '', location.pathname + location.search + '#/home');
   route();
   if (hasBackend()) { await countPending(); startAutoSync(); }
   registerSW();
