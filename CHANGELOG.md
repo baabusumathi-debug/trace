@@ -28,6 +28,7 @@ This summary helps you orient. It **does not prove** that content is unchanged; 
 - New `test/js/home.js` and route `#/home`. A fresh open (no route in the address, as the installed app starts) lands there. Critical Care opens the palace at `#/`, and every route inside it is unchanged, so links, sync, saved data, databases and caches are untouched.
 - The DK subject shows as "Coming next" (◇) and does not open yet; Critical Care shows "Open" (●). States carry a symbol and words, never colour alone.
 - Every page with the Trace top bar gains a "Studies" button (left of the brand) back to the shelf.
+- On screens 420 px wide or less, the top bar hides the brand subtitle and the exam countdown (it now reads "Exam") to make room for the Studies button.
 - Phone: one column, subject cards at least 104 px tall and placed low on the screen. 840 px and wider (the tab): a two-column shelf with an "On the shelf" side panel.
 - `test/sw.js` caches `js/home.js`; versions bumped to 1.3.171.
 
