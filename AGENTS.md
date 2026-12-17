@@ -23,7 +23,7 @@ Trace is Naven's (Dr. Harish's) offline card app for the **NEET-SS DM Critical C
 | App code, card text, Drive layout, sync, Sheet integration | **Any assistant** Naven assigns that task to |
 | **Visual decks** (images, stories, cues, hotspots, correction notes) | **ChatGPT only**, as producer (§9) |
 | **Meditation scripts and audio** (planned) | An **automated producer bot** chosen by Naven. Not active (§10). |
-| Changing and deploying the Apps Script bridge | **Claude**, when Naven asks for the change, through the "Deploy bridge" workflow (§7). Naven adds the secrets once and keeps the bridge key. |
+| Changing and deploying the Apps Script bridge | **Claude**, when Naven asks for the change: a push to `main` deploys it through the "Deploy bridge" workflow (§7). Naven added the secrets once and keeps the bridge key. |
 | What ships to the live app; product decisions | **Naven** |
 
 **One assistant edits the app or its shared docs at a time.**
@@ -46,7 +46,7 @@ Trace is Naven's (Dr. Harish's) offline card app for the **NEET-SS DM Critical C
    - This covers the bridge key and the setup link (`#setup=…`).
    - The bridge key lives only in the Script Property `TRACE_KEY`. `backend/Code.gs` reads it and holds no key; the deploy workflow refuses a `var KEY = …` line.
    - The deploy secrets (`CLASPRC_JSON`, `SCRIPT_ID`, `DEPLOYMENT_ID`) live only in the repo's Actions secrets. Never print, copy or ask for them.
-5. **Nothing that can rewrite running code from a request:** no self-updating bridge, no `eval` of fetched code, no remote script loaders. Bridge code reaches the live script only from `main` through the "Deploy bridge" workflow, run by hand after Naven asks for the change. Nothing deploys the bridge on a push, a schedule or a request from the app.
+5. **Nothing that can rewrite running code from a request:** no self-updating bridge, no `eval` of fetched code, no remote script loaders. Bridge code reaches the live script only from `main` through the "Deploy bridge" workflow, which deploys by itself on a push to `main` that changes `backend/` (Naven, 17 Dec 2026). So push bridge changes to `main` only after Naven asks for them. Nothing deploys the bridge on a schedule or a request from the app.
 6. **Keep card text as it is.** Naven's in-app edits are stored separately (`Trace/edits.json`).
 7. **Log what you did** in `CHANGELOG.md` (§11).
 
@@ -152,12 +152,11 @@ Plain JavaScript modules, with no build step and no framework. Fonts are self-ho
 
 **To change it** (Claude, when Naven asks):
 1. Edit `backend/` and bump `VERSION` in `Code.gs`. Never put a key in any file.
-2. Commit to `main` with a CHANGELOG entry (channel `bridge`).
-3. Run **Actions › Deploy bridge** with mode `compare` first. It prints only file names, line counts and function names, never code (the repo and its logs are public).
-4. Run it with mode `deploy`. It refuses if the live project has a file the repo lacks, pushes, makes a new version, moves the **existing** deployment to it (same link), and checks the live `doGet` answers the new version with `keySet: true`.
-5. If the change needs a new Google permission, Naven must open the editor once and authorise it; the workflow cannot. Say so before deploying.
-6. If anything is wrong, run mode `rollback` with the previous version number, then tell Naven.
-7. Verify with a sync, or with This device › Check visual decks now.
+2. Commit to `main` with a CHANGELOG entry (channel `bridge`). **That push deploys it:** the workflow compares, pushes, makes a new version, moves the **existing** deployment to it (same link), and checks the live `doGet` answers the new version with `keySet: true`. It refuses if the live project has a file the repo lacks.
+3. Read the result from the commit's "Deploy bridge" check run: its annotations give the version before and after and the live answer. Logs show no code (the repo is public).
+4. If the change needs a new Google permission, Naven must open the editor once and authorise it; the workflow cannot. Say so before pushing.
+5. **Rollback:** push `backend/ROLLBACK_TO` holding just the earlier version number (the check run's "before" annotation gives it). Delete that file in the next bridge change, or every push keeps rolling back. Naven can also run the workflow by hand (modes compare, deploy, rollback).
+6. Verify with a sync, or with This device › Check visual decks now.
 
 Keep bridge changes rare, and batch them.
 

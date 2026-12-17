@@ -1,21 +1,27 @@
 # Deploy bridge: sends backend/Code.gs, backend/Voice.gs and backend/appsscript.json to the live
 # Apps Script project "Trace Backend" and moves its existing web-app deployment to the new version
-# (same link). Runs only by hand (Actions › Deploy bridge › Run workflow, or the API), only from main.
+# (same link, so no device needs a new setup link).
+#
+# Runs by itself on a push to main that changes backend/ or this file (Naven, 17 Dec 2026), and by hand
+# from Actions › Deploy bridge › Run workflow.
 #
 # Modes:
+#   deploy   — (push default) compare, push, make a new version, point the deployment at it, check the live answer.
 #   compare  — reads the live project and says, file by file, whether it matches the repo. Changes nothing.
-#   deploy   — compare, then push, make a new version, point the deployment at it, and check the live answer.
 #   rollback — point the deployment back at an earlier version number. No code is pushed.
+#              On a push: put just the version number in backend/ROLLBACK_TO. Delete that file to deploy again.
 #
 # Repository secrets (Settings › Secrets and variables › Actions), added once by Naven:
-#   CLASPRC_JSON  — contents of ~/.clasprc.json after `clasp login` on his Mac
-#   SCRIPT_ID     — Project Settings › IDs › Script ID
-#   DEPLOYMENT_ID — Deploy › Manage deployments › the existing web-app deployment's ID
+#   CLASPRC_JSON, SCRIPT_ID, DEPLOYMENT_ID
 #
 # Nothing here prints source code: this repo is public, and so are its workflow logs.
+# Results are written as annotations (::notice::) so they can be read from the check run.
 name: Deploy bridge
 
 on:
+  push:
+    branches: [main]
+    paths: ['backend/**', '.github/workflows/deploy-bridge.yml']
   workflow_dispatch:
     inputs:
       mode:
@@ -46,9 +52,7 @@ jobs:
     timeout-minutes: 15
     env:
       CLASP: npx --yes @google/clasp@2.4.2
-      MODE: ${{ inputs.mode }}
       NOTE: ${{ inputs.note }}
-      ROLLBACK_TO: ${{ inputs.version }}
       SCRIPT_ID: ${{ secrets.SCRIPT_ID }}
       DEPLOYMENT_ID: ${{ secrets.DEPLOYMENT_ID }}
     steps:
@@ -57,6 +61,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+
+      - name: Choose the mode
+        env:
+          IN_MODE: ${{ inputs.mode }}
+          IN_VERSION: ${{ inputs.version }}
+        run: |
+          mode="${IN_MODE:-deploy}"; to="$IN_VERSION"
+          if [ "${{ github.event_name }}" = push ] && [ -s backend/ROLLBACK_TO ]; then mode=rollback; to=$(tr -dc 0-9 < backend/ROLLBACK_TO); fi
+          echo "MODE=$mode" >> "$GITHUB_ENV"; echo "ROLLBACK_TO=$to" >> "$GITHUB_ENV"
+          echo "::notice title=mode::$mode (${{ github.event_name }})"
 
       - name: Check the repo copy has no key in it
         run: |
@@ -67,39 +81,47 @@ jobs:
         env:
           CLASPRC_JSON: ${{ secrets.CLASPRC_JSON }}
         run: |
-          if [ -z "$CLASPRC_JSON" ] || [ -z "$SCRIPT_ID" ] || [ -z "$DEPLOYMENT_ID" ]; then
-            echo "::error::Add the CLASPRC_JSON, SCRIPT_ID and DEPLOYMENT_ID repository secrets first"; exit 1
-          fi
+          for n in CLASPRC_JSON SCRIPT_ID DEPLOYMENT_ID; do [ -n "${!n}" ] || { echo "::error title=secret $n::missing"; miss=1; }; done
+          [ -z "$miss" ] || exit 1
+          printf '%s' "$CLASPRC_JSON" | jq -e . > /dev/null || { echo "::error title=CLASPRC_JSON::not valid JSON"; exit 1; }
           umask 077
           printf '%s' "$CLASPRC_JSON" > "$HOME/.clasprc.json"
           printf '{"scriptId":"%s","rootDir":".","fileExtension":"gs"}' "$SCRIPT_ID" > backend/.clasp.json
+          echo "::notice title=secrets::all three set"
+
+      - name: Current deployment
+        run: |
+          out=$(cd backend && $CLASP deployments 2>/dev/null || true)
+          line=$(printf '%s\n' "$out" | grep -F -- "$DEPLOYMENT_ID" || true)
+          [ -n "$line" ] || { echo "::error title=deployment::DEPLOYMENT_ID not among the project's deployments (or clasp could not sign in)"; exit 1; }
+          prev=$(printf '%s' "$line" | grep -oE '@[0-9]+' | tr -d @)
+          echo "PREV=$prev" >> "$GITHUB_ENV"
+          echo "::notice title=before::deployment serves Apps Script version $prev"
 
       - name: Compare the live project with the repo
-        if: inputs.mode != 'rollback'
+        if: env.MODE != 'rollback'
         run: |
           live="$RUNNER_TEMP/live"; mkdir -p "$live"; cp backend/.clasp.json "$live/"
-          (cd "$live" && $CLASP pull > /dev/null)
-          # Redact any key line before comparing, and print only names and counts, never code.
+          (cd "$live" && $CLASP pull > /dev/null) || { echo "::error title=clasp::could not read the live project"; exit 1; }
           redact() { sed -E "s/^(\s*var\s+KEY\s*=).*/\1 <redacted>;/" "$1"; }
           extra=0
-          for f in $(cd "$live" && ls *.gs *.json 2>/dev/null | grep -v '^\.clasp.json$'); do
-            if [ ! -f "backend/$f" ]; then echo "LIVE ONLY: $f (a deploy would remove it)"; extra=1; continue; fi
+          for f in $(cd "$live" && ls *.gs *.json 2>/dev/null); do
+            if [ ! -f "backend/$f" ]; then echo "::warning title=$f::live only (a deploy would remove it)"; extra=1; continue; fi
             if [ "$f" = appsscript.json ]; then
-              a=$(jq -S . "$live/$f"); b=$(jq -S . "backend/$f")
-              [ "$a" = "$b" ] && echo "same: $f" || echo "differs: $f (manifest)"
+              [ "$(jq -S . "$live/$f")" = "$(jq -S . "backend/$f")" ] && echo "::notice title=$f::same" || echo "::notice title=$f::differs (manifest)"
               continue
             fi
             d=$(diff -U0 -F '^function' <(redact "$live/$f") <(redact "backend/$f") || true)
-            if [ -z "$d" ]; then echo "same: $f"; continue; fi
+            if [ -z "$d" ]; then echo "::notice title=$f::same"; continue; fi
             add=$(printf '%s\n' "$d" | grep -c '^+[^+]' || true); del=$(printf '%s\n' "$d" | grep -c '^-[^-]' || true)
             fns=$( { printf '%s\n' "$d" | grep -oE '^@@.*@@ function [A-Za-z0-9_]+' || true; } | sed -E 's/.*function //' | sort -u | tr '\n' ' ')
-            echo "differs: $f (+$add / -$del lines; in: ${fns:-top of file})"
+            echo "::notice title=$f::differs, +$add / -$del lines, in: ${fns:-top of file}"
           done
-          for f in Code.gs Voice.gs appsscript.json; do [ -f "$live/$f" ] || echo "REPO ONLY: $f (a deploy would add it)"; done
+          for f in Code.gs Voice.gs appsscript.json; do [ -f "$live/$f" ] || echo "::notice title=$f::repo only (a deploy would add it)"; done
           echo "LIVE_EXTRA=$extra" >> "$GITHUB_ENV"
 
       - name: Deploy
-        if: inputs.mode == 'deploy'
+        if: env.MODE == 'deploy'
         run: |
           [ "$LIVE_EXTRA" = 0 ] || { echo "::error::The live project has a file the repo lacks; add it to backend/ first"; exit 1; }
           v=$(grep -oE "^var VERSION = [0-9]+" backend/Code.gs | grep -oE "[0-9]+$")
@@ -108,28 +130,29 @@ jobs:
           $CLASP push --force > /dev/null
           made=$($CLASP version "$desc" | grep -oE "[0-9]+" | tail -1)
           $CLASP deploy --deploymentId "$DEPLOYMENT_ID" --versionNumber "$made" --description "$desc" > /dev/null
-          echo "Deployed Apps Script version $made ($desc) on the existing link."
+          echo "::notice title=deployed::Apps Script version $made ($desc) on the existing link; previous was $PREV"
           echo "EXPECT=$v" >> "$GITHUB_ENV"
 
       - name: Roll back
-        if: inputs.mode == 'rollback'
+        if: env.MODE == 'rollback'
         run: |
           echo "$ROLLBACK_TO" | grep -qE '^[0-9]+$' || { echo "::error::Give the version number to go back to"; exit 1; }
           cd backend
           $CLASP deploy --deploymentId "$DEPLOYMENT_ID" --versionNumber "$ROLLBACK_TO" --description "rollback to version $ROLLBACK_TO" > /dev/null
-          echo "Deployment now serves Apps Script version $ROLLBACK_TO."
+          echo "::notice title=rolled back::deployment now serves Apps Script version $ROLLBACK_TO (was $PREV)"
 
       - name: Check the live bridge answers
-        if: inputs.mode != 'compare'
+        if: env.MODE != 'compare'
         run: |
           sleep 5
-          r=$(curl -sSL --max-time 60 "https://script.google.com/macros/s/$DEPLOYMENT_ID/exec")
-          ver=$(printf '%s' "$r" | jq -r '.version // empty'); ks=$(printf '%s' "$r" | jq -r 'if has("keySet") then .keySet else "unknown" end')
-          echo "Live bridge answers: version ${ver:-none}, key set: $ks"
+          r=$(curl -sSL --max-time 60 "https://script.google.com/macros/s/$DEPLOYMENT_ID/exec" || true)
+          ver=$(printf '%s' "$r" | jq -r '.version // empty' 2>/dev/null || true)
+          ks=$(printf '%s' "$r" | jq -r 'if has("keySet") then .keySet else "unknown" end' 2>/dev/null || echo unknown)
+          echo "::notice title=live answer::version ${ver:-none}, key set: $ks"
           [ -n "$ver" ] || { echo "::error::No answer from the live bridge"; exit 1; }
           if [ -n "$EXPECT" ] && [ "$ver" != "$EXPECT" ]; then echo "::error::Expected version $EXPECT"; exit 1; fi
-          if [ "$ks" = false ]; then echo "::error::TRACE_KEY is not set in Script Properties: the app cannot sync until it is (or roll back)"; exit 1; fi
+          if [ "$ks" = false ]; then echo "::error::TRACE_KEY is not set in Script Properties: the app cannot sync until it is (or roll back to $PREV)"; exit 1; fi
 
       - name: Forget the sign-in
         if: always()
-        run: rm -f "$HOME/.clasprc.json" backend/.clasp.json
+        run: rm -f "$HOME/.clasprc.json" backend/.clasp.json "$RUNNER_TEMP/live/.clasp.json"

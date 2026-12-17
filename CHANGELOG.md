@@ -23,11 +23,11 @@ This summary helps you orient. It **does not prove** that content is unchanged; 
 
 ---
 
-## T-222 — 2026-12-17 — Claude — bridge — v9 (prepared, not deployed)
+## T-222 — 2026-12-17 — Claude — bridge — v9
 - **Bridge key out of the code** (Naven, 17 Dec: Claude should change and deploy the bridge end to end after a one-time setup). `Code.gs` VERSION 9 reads the key from the Script Property `TRACE_KEY`; with it unset every request is refused. `doGet` adds `keySet` (yes/no only).
-- **Deploy from the repo:** `.github/workflows/deploy-bridge.yml` (hand-run only, from `main`; modes compare, deploy, rollback) with `backend/.claspignore`. Uses clasp 2.4.2 and three repo secrets Naven adds once. Logs show no code.
+- **Deploy from the repo:** `.github/workflows/deploy-bridge.yml` (deploys by itself on a push to `main` that changes `backend/`, Naven's choice on 17 Dec; also hand-run with modes compare, deploy, rollback; rollback on a push via `backend/ROLLBACK_TO`) with `backend/.claspignore`. Uses clasp 2.4.2 and three repo secrets Naven adds once. Logs show no code.
 - **AGENTS.md guidance version 7:** §2, §3 rules 4–5, §4, §5, §7 and §13 now say Claude deploys the bridge through the workflow; Naven no longer pastes it.
-- Not deployed. The first deploy also carries v8 (OpenAI voice counted apart from the Google voice limit), which was never deployed; live is v7 per the State block.
+- Deployed by the merge of this change. It also carries v8 (OpenAI voice counted apart from the Google voice limit), which was never deployed; live is v7 per the State block.
 
 ## T-221 — 2026-12-10 — Claude — live + test — timer (standalone, no app version) + tools
 - New deck preset **Revision Sepsis & Shock (25)** in `timer/` and `test/timer/` (same file): sections V1–V6 (3, 4, 3, 5, 7, 3 cards), card IDs V1-01… matching `tools/hy/revision/sepsis/Sepsis and Shock Revision.pdf`.
