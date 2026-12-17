@@ -1,6 +1,6 @@
 # AGENTS.md — working on Trace
 
-**Guidance version: 6 (2026-11-02).** Raise this number with every change to the rules. A higher number means every assistant must read this file again in full.
+**Guidance version: 7 (2026-12-17).** Raise this number with every change to the rules. A higher number means every assistant must read this file again in full.
 
 This file is written for **any AI assistant** working on this project (Claude, ChatGPT, Grok bots, Muse or others) and for Naven. Read it in full the first time, and whenever §12 says to. Keep it accurate when you finish a task.
 
@@ -23,7 +23,7 @@ Trace is Naven's (Dr. Harish's) offline card app for the **NEET-SS DM Critical C
 | App code, card text, Drive layout, sync, Sheet integration | **Any assistant** Naven assigns that task to |
 | **Visual decks** (images, stories, cues, hotspots, correction notes) | **ChatGPT only**, as producer (§9) |
 | **Meditation scripts and audio** (planned) | An **automated producer bot** chosen by Naven. Not active (§10). |
-| Pasting and redeploying the Apps Script bridge | **Naven**, using code an assistant prepares (§7) |
+| Changing and deploying the Apps Script bridge | **Claude**, when Naven asks for the change: a push to `main` deploys it through the "Deploy bridge" workflow (§7). Naven added the secrets once and keeps the bridge key. |
 | What ships to the live app; product decisions | **Naven** |
 
 **One assistant edits the app or its shared docs at a time.**
@@ -44,8 +44,9 @@ Trace is Naven's (Dr. Harish's) offline card app for the **NEET-SS DM Critical C
 3. **Bump the version on every release:** `CONFIG.appVersion` in `js/config.js` **and** `VERSION` in `sw.js`, in whichever copy (root or `test/`) you release. Otherwise devices keep their old cached files.
 4. **No secrets in any file, commit, issue or shared chat.**
    - This covers the bridge key and the setup link (`#setup=…`).
-   - `backend/Code.gs` carries the placeholder `__TRACE_KEY__`.
-5. **Nothing that can rewrite running code from a request:** no self-updating bridge, no `eval` of fetched code, no remote script loaders. Naven always pastes bridge updates himself.
+   - The bridge key lives only in the Script Property `TRACE_KEY`. `backend/Code.gs` reads it and holds no key; the deploy workflow refuses a `var KEY = …` line.
+   - The deploy secrets (`CLASPRC_JSON`, `SCRIPT_ID`, `DEPLOYMENT_ID`) live only in the repo's Actions secrets. Never print, copy or ask for them.
+5. **Nothing that can rewrite running code from a request:** no self-updating bridge, no `eval` of fetched code, no remote script loaders. Bridge code reaches the live script only from `main` through the "Deploy bridge" workflow, which deploys by itself on a push to `main` that changes `backend/` (Naven, 17 Dec 2026). So push bridge changes to `main` only after Naven asks for them. Nothing deploys the bridge on a schedule or a request from the app.
 6. **Keep card text as it is.** Naven's in-app edits are stored separately (`Trace/edits.json`).
 7. **Log what you did** in `CHANGELOG.md` (§11).
 
@@ -62,7 +63,7 @@ Trace is Naven's (Dr. Harish's) offline card app for the **NEET-SS DM Critical C
 | Visual decks | `Trace › decks › <DECKCODE> › visual ›` (§9) |
 | Naven's card edits | `Trace › edits.json` |
 | War Map Sheet | "CCM War Map Data", id `150OxumS0XPBlPfmiNP9HLxwPrjUGEzbmmIBknvNJssk` |
-| Bridge | Apps Script project **"Trace Backend"** in Naven's account, deployed as a web app |
+| Bridge | Apps Script project **"Trace Backend"** in Naven's account, deployed as a web app from `backend/` by `.github/workflows/deploy-bridge.yml` |
 | Shared docs mirror | `My Drive › Trace › docs` (folder id `1pLR9Ca8GteDnlRD6sYJkrEtbX21MSdA3`). It holds copies of `AGENTS.md`, `CHANGELOG.md` and `visual-deck-contract.md`. |
 | Validator | Download https://baabusumathi-debug.github.io/trace/backend/trace_validate.py. There is **one copy only**, and it isn't mirrored to Drive. |
 
@@ -105,7 +106,7 @@ Plain JavaScript modules, with no build step and no framework. Fonts are self-ho
 | `js/app.js` | router and screens | yes |
 | `js/palace.js` | palace home; meditation alcove and player (recording pilot shows only in test) | yes (since 1.4.0) |
 | `js/visuals.js` | visual decks: download, validation, tappable phrases, viewer panel | yes (since 1.4.0) |
-| `backend/Code.gs` | the bridge (placeholder key) | n/a |
+| `backend/Code.gs` | the bridge (key read from the Script Property `TRACE_KEY`) | n/a |
 | `backend/trace_validate.py` | visual-deck validator | n/a |
 
 **Routes:**
@@ -144,16 +145,18 @@ Plain JavaScript modules, with no build step and no framework. Fonts are self-ho
 
 ## 7. The bridge (Apps Script)
 
-- **Version: 4.**
+- **Version:** see `VERSION` in `backend/Code.gs` and the CHANGELOG State block (the live version can lag the repo).
 - **Operations:** `ping, readFile, listFolder, findFile, writeFile, sheetRead, sheetAppend (dedupe), sheetUpdate, visualIndex, readBinary, notifyJournal, batch`.
-- **Private Script Properties:** `JOURNAL_ENABLED` (kill switch, `false` by default), `JOURNAL_WEBHOOK_URL` and `JOURNAL_WEBHOOK_KEY`. Naven enters these himself. **Never read, copy or ask for their values.** `JOURNAL_LAST_SENT` is a timestamp the code writes itself.
+- **Private Script Properties:** `TRACE_KEY` (the bridge key), `JOURNAL_ENABLED` (kill switch, `false` by default), `JOURNAL_WEBHOOK_URL` and `JOURNAL_WEBHOOK_KEY`. Naven enters these himself. **Never read, copy or ask for their values.** `JOURNAL_LAST_SENT` is a timestamp the code writes itself.
 - **Reach:** Drive files only inside `My Drive › Trace`, and only the Sheet tabs in §4.
 
-**To change it:**
-1. Edit `backend/Code.gs` and bump `VERSION`.
-2. Give Naven a **secret-free patch**: small insertions with exact anchor lines, plus a short guide. His existing `var KEY = '…';` line stays untouched. **Never produce, send or store a file with any key filled in**, even privately.
-3. Naven applies the patch in his editor. If new Google permissions are needed, he runs a helper that sends nothing to grant them. Then he goes to Deploy › Manage deployments › pencil › Version: **New version** › Deploy. **Not** "New deployment", which would change the link.
-4. Verify with a sync, or with This device › Check visual decks now.
+**To change it** (Claude, when Naven asks):
+1. Edit `backend/` and bump `VERSION` in `Code.gs`. Never put a key in any file.
+2. Commit to `main` with a CHANGELOG entry (channel `bridge`). **That push deploys it:** the workflow compares, pushes, makes a new version, moves the **existing** deployment to it (same link), and checks the live `doGet` answers the new version with `keySet: true`. It refuses if the live project has a file the repo lacks.
+3. Read the result from the commit's "Deploy bridge" check run: its annotations give the version before and after and the live answer. Logs show no code (the repo is public).
+4. If the change needs a new Google permission, Naven must open the editor once and authorise it; the workflow cannot. Say so before pushing.
+5. **Rollback:** push `backend/ROLLBACK_TO` holding just the earlier version number (the check run's "before" annotation gives it). Delete that file in the next bridge change, or every push keeps rolling back. Naven can also run the workflow by hand (modes compare, deploy, rollback).
+6. Verify with a sync, or with This device › Check visual decks now.
 
 Keep bridge changes rare, and batch them.
 
@@ -276,6 +279,6 @@ The aim is to read only what changed, **without ever trusting a label in place o
 ## 13. Talking to Naven
 
 - Be direct and efficient. Give one step at a time when he has to act, and explain why.
-- He shouldn't have to deploy or fix things, except pasting the bridge.
+- He shouldn't have to deploy or fix things, the bridge included.
 - Say plainly what is in test and what is live.
 - Product decisions are his: bring him real choices, and don't treat silence as approval.
