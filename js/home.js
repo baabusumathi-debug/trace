@@ -15,10 +15,16 @@ const ART = {
 };
 
 // The shelf. state: 'open' (tap to enter) or 'next' (being built; shown so the shelf has its shape).
+// shared: true only for Critical Care, the one section HT's profile uses (T-226, Naven 17 Dec). Every other section,
+// now and later, is Naven's alone: leave `shared` off and it never shows on HT's profile. A section with its own routes
+// must also check canOpen(id) before it draws, so a typed link does not open it on HT's profile.
 export const SUBJECTS = [
-  { id: 'ccm', name: 'Critical Care', kick: 'NEET-SS · DM CCM', blurb: 'Your cards, Flow, the Loft, the Plan, GTs and viva, exactly as before.', href: '#/', state: 'open' },
+  { id: 'ccm', name: 'Critical Care', kick: 'NEET-SS · DM CCM', blurb: 'Your cards, Flow, the Loft, the Plan, GTs and viva, exactly as before.', href: '#/', state: 'open', shared: true },
   { id: 'dk', name: 'Encyclopedia of Everything', kick: 'DK Eyewitness · 16 sections', blurb: 'The next study space: the same engine, a new subject.', state: 'next' }
 ];
+// What this profile may see: everything on Naven's profile, only the shared sections on HT's.
+export const canOpen = id => { const s = SUBJECTS.find(x => x.id === id); return !!s && (!IS_HT || s.shared === true); };
+const shelf = () => SUBJECTS.filter(s => canOpen(s.id));
 const STATE = {
   open: { sym: '●', label: 'Open' },
   next: { sym: '◇', label: 'Coming next' }
@@ -56,13 +62,13 @@ export function renderHome(app, { facts = {}, toast = () => {} } = {}) {
       </section>
       <section class="home-shelf" aria-labelledby="shelf-h">
         <div class="rule-h"><span class="mono kick" id="shelf-h">STUDIES</span><span class="line"></span></div>
-        <div class="subj-list">${SUBJECTS.map(card).join('')}</div>
+        <div class="subj-list">${shelf().map(card).join('')}</div>
       </section>
       <aside class="home-side" aria-label="About the shelf">
         <div class="side-card">
           <span class="kick">ON THE SHELF</span>
-          <ul class="side-list">${SUBJECTS.map(s => `<li><span class="chip"><span aria-hidden="true">${STATE[s.state].sym}</span> ${STATE[s.state].label}</span><b>${esc(s.name)}</b><small class="muted">${esc(s.blurb)}</small></li>`).join('')}</ul>
-          <p class="muted small">New subjects join this shelf as they are built. Critical Care keeps all its data and sync as they are.</p>
+          <ul class="side-list">${shelf().map(s => `<li><span class="chip"><span aria-hidden="true">${STATE[s.state].sym}</span> ${STATE[s.state].label}</span><b>${esc(s.name)}</b><small class="muted">${esc(s.blurb)}</small></li>`).join('')}</ul>
+          <p class="muted small">${IS_HT ? 'Critical Care keeps all its data and sync as they are.' : 'New subjects join this shelf as they are built, on your profile only. Critical Care keeps all its data and sync as they are.'}</p>
         </div>
       </aside>
     </div>
