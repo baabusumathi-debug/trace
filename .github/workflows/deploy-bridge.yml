@@ -156,6 +156,26 @@ jobs:
           if [ -n "$EXPECT" ] && [ "$ver" != "$EXPECT" ]; then echo "::error::Expected version $EXPECT"; exit 1; fi
           if [ "$ks" = false ]; then echo "::error::TRACE_KEY is not set in Script Properties: the app cannot sync until it is (or roll back to $PREV)"; exit 1; fi
 
+      - name: Diagnose the web app (settings and answer, no secrets)
+        if: always()
+        run: |
+          set +e
+          tok=$(jq -r '.token.refresh_token // empty' "$HOME/.clasprc.json"); cid=$(jq -r '.oauth2ClientSettings.clientId // empty' "$HOME/.clasprc.json"); cs=$(jq -r '.oauth2ClientSettings.clientSecret // empty' "$HOME/.clasprc.json")
+          at=$(curl -s https://oauth2.googleapis.com/token --data-urlencode "client_id=$cid" --data-urlencode "client_secret=$cs" --data-urlencode "refresh_token=$tok" --data-urlencode grant_type=refresh_token | jq -r '.access_token // empty')
+          echo "::add-mask::$at"
+          [ -n "$at" ] || { echo "::warning title=diagnose::could not get an API token"; exit 0; }
+          d=$(curl -s -H "Authorization: Bearer $at" "https://script.googleapis.com/v1/projects/$SCRIPT_ID/deployments/$DEPLOYMENT_ID")
+          echo "::notice title=deployment config::version $(printf '%s' "$d" | jq -r '.deploymentConfig.versionNumber // "?"'), entry points: $(printf '%s' "$d" | jq -c '[.entryPoints[]? | {t:.entryPointType, a:(.webApp.entryPointConfig.access // null), x:(.webApp.entryPointConfig.executeAs // null)}]'), error: $(printf '%s' "$d" | jq -r '.error.message // "none"')"
+          all=$(curl -s -H "Authorization: Bearer $at" "https://script.googleapis.com/v1/projects/$SCRIPT_ID/deployments")
+          echo "::notice title=all deployments::$(printf '%s' "$all" | jq -c '[.deployments[]? | {v:.deploymentConfig.versionNumber, d:.deploymentConfig.description, web:([.entryPoints[]?|select(.entryPointType=="WEB_APP")|.webApp.entryPointConfig.access]|first), mine:(.deploymentId==env.DEPLOYMENT_ID)}]')"
+          for v in 13 14; do
+            m=$(curl -s -H "Authorization: Bearer $at" "https://script.googleapis.com/v1/projects/$SCRIPT_ID/content?versionNumber=$v" | jq -r '.files[]? | select(.name=="appsscript") | .source' | jq -c '.webapp // "none"' 2>/dev/null)
+            echo "::notice title=manifest webapp v$v::${m:-unreadable}"
+          done
+          body=$(curl -sSL --max-time 60 "https://script.google.com/macros/s/$DEPLOYMENT_ID/exec")
+          echo "::notice title=live page title::$(printf '%s' "$body" | grep -oiE '<title>[^<]*</title>' | head -1 | sed -E 's/<[^>]+>//g')"
+          echo "::notice title=live page text::$(printf '%s' "$body" | sed -E 's/<[^>]+>/ /g' | tr -s ' \n' ' ' | grep -oiE '(sorry|unable|authori[sz]|access|permission|not found|error)[^.]{0,80}' | head -3 | tr '\n' '|')"
+
       - name: Forget the sign-in
         if: always()
         run: rm -f "$HOME/.clasprc.json" backend/.clasp.json "$RUNNER_TEMP/live/.clasp.json"
