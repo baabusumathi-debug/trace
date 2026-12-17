@@ -24,6 +24,7 @@ import * as DESK from './desk.js';
 import { lessonOf, lessonHtml, mountLesson, hasLessons, allLessonParts, makeLessons, makingLessons, makeKokoro, makingKokoro, lessonDeck, estMin as lessonMin } from './lesson.js';
 import { voiceOn, kIdxNow as vKidx, lvoice as vLvoice, setLvoice as vSetLvoice, partsOf, deckIndex, hasClip, makingDeck, makeDeck, play as vPlay, stop as vStop, nowPlaying as vNow, speed as vSpeed, setSpeed as vSetSpeed, pos as vPos, total as vTotal, seek as vSeek, skip as vSkip, pause as vPause, resume as vResume, isPaused as vPaused } from './voice.js';
 import { V, loadVisuals, syncVisuals, linkCard, hasVisual, drawPanel, panelKey, releaseUrls } from './visuals.js';
+import { renderHome, homeButton } from './home.js';
 
 const $ = (sel, el = document) => el.querySelector(sel);
 const app = $('#app');
@@ -90,6 +91,11 @@ async function boot() {
     if (/#setup=/.test(location.hash) && !isDemo()) { if (await trySetup(location.href)) { await countPending(); startAutoSync(); } }
     route();
   });
+  // T-223/T-224: every new open of the app lands on the study shelf, even when the browser brings back the palace (#/)
+  // from last time. Within one open (an update reload, a refresh) Trace stays where it was. Deep links (#/deck/…) open as before.
+  const LKEY = (CHANNEL === 'test' ? 'trace-test.' : 'trace.') + 'launched';
+  let launched = false; try { launched = sessionStorage.getItem(LKEY) === '1'; sessionStorage.setItem(LKEY, '1'); } catch (e) { /* private mode */ }
+  if (!launched && (!location.hash || location.hash === '#' || location.hash === '#/')) history.replaceState(null, '', location.pathname + location.search + '#/home');
   route();
   if (hasBackend()) { await countPending(); startAutoSync(); }
   registerSW();
@@ -129,9 +135,10 @@ function route() {
   if (same && y) { const s2 = app.querySelector('.scroll'); if (s2) s2.scrollTop = y; }
 }
 function routeInner() {
-  if (!hasBackend()) return renderWelcome();
   const h = location.hash.replace(/^#\/?/, '');
   const [page, arg] = h.split('/');
+  if (page === 'home') return renderHome(app, { facts: homeFacts(), toast });   // the shelf opens even before this device is connected
+  if (!hasBackend()) return renderWelcome();
   if (page === 'deck' && arg) return renderDeck(decodeURIComponent(arg));
   if (page === 'sys' && arg) return renderSystem(arg);
   if (page === 'flow') return renderFlowTab();
@@ -152,6 +159,14 @@ function routeInner() {
   bindGo(); bindGoingOut();
 }
 const go = h => { location.hash = h; };
+function homeFacts() {
+  try {
+    const decks = [...S.decks.values()].filter(d => !d.virtual).length;
+    const days = allDays(), last = days[days.length - 1];
+    const lastDay = /^\d{4}-\d{2}-\d{2}$/.test(last || '') ? (last === today() ? 'today' : new Date(last + 'T12:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })) : '';
+    return { ccm: { decks, lastDay } };
+  } catch (e) { return {}; }
+}
 
 function syncPill() {
   const p = status.pending;
@@ -211,7 +226,7 @@ function renderWelcome() {
 }
 function topBar(goOut = false) {
   return `<header class="top">
-      <a class="brand" href="#/" aria-label="The palace">${brandMark()}<span class="brand-t"><span class="b1">TRACE${CHANNEL === 'test' ? ' <i class="testpill">TEST</i>' : ''}${IS_HT ? ' <i class="testpill htpill">HT</i>' : ''}</span><span class="b2">THE MAGICIAN’S CABINET</span></span></a>
+      <div class="top-l">${homeButton()}<a class="brand" href="#/" aria-label="The palace">${brandMark()}<span class="brand-t"><span class="b1">TRACE${CHANNEL === 'test' ? ' <i class="testpill">TEST</i>' : ''}${IS_HT ? ' <i class="testpill htpill">HT</i>' : ''}</span><span class="b2">THE MAGICIAN’S CABINET</span></span></a></div>
       <div class="top-r">${syncPill()}<span class="exam mono"><span class="gold">${CONFIG.exam.name}</span>${daysLeft()}</span>${goOut ? goingOutButton('sm') : ''}</div>
     </header>`;
 }
