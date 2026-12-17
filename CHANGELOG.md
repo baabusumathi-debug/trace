@@ -23,6 +23,14 @@ This summary helps you orient. It **does not prove** that content is unchanged; 
 
 ---
 
+## T-223 — 2026-12-17 — Claude — test — 1.3.171
+- **Study shelf (home screen)** in the test build only, on a branch with a draft PR (Naven, 17 Dec, by voice: the whole of Trace behind one Critical Care button, room for more subjects such as the DK Encyclopedia of Everything, phone first, wider on the tab). Not promoted; the live app is unchanged.
+- New `test/js/home.js` and route `#/home`. A fresh open (no route in the address, as the installed app starts) lands there. Critical Care opens the palace at `#/`, and every route inside it is unchanged, so links, sync, saved data, databases and caches are untouched.
+- The DK subject shows as "Coming next" (◇) and does not open yet; Critical Care shows "Open" (●). States carry a symbol and words, never colour alone.
+- Every page with the Trace top bar gains a "Studies" button (left of the brand) back to the shelf.
+- Phone: one column, subject cards at least 104 px tall and placed low on the screen. 840 px and wider (the tab): a two-column shelf with an "On the shelf" side panel.
+- `test/sw.js` caches `js/home.js`; versions bumped to 1.3.171.
+
 ## T-222 — 2026-12-17 — Claude — bridge — v9
 - **Bridge key out of the code** (Naven, 17 Dec: Claude should change and deploy the bridge end to end after a one-time setup). `Code.gs` VERSION 9 reads the key from the Script Property `TRACE_KEY`; with it unset every request is refused. `doGet` adds `keySet` (yes/no only).
 - **Deploy from the repo:** `.github/workflows/deploy-bridge.yml` (deploys by itself on a push to `main` that changes `backend/`, Naven's choice on 17 Dec; also hand-run with modes compare, deploy, rollback; rollback on a push via `backend/ROLLBACK_TO`) with `backend/.claspignore`. Uses clasp 2.4.2 and three repo secrets Naven adds once. Logs show no code.
