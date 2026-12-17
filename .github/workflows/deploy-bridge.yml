@@ -145,7 +145,10 @@ jobs:
         if: env.MODE != 'compare'
         run: |
           sleep 5
-          r=$(curl -sSL --max-time 60 "https://script.google.com/macros/s/$DEPLOYMENT_ID/exec" || true)
+          code=$(curl -sSL --max-time 60 -o "$RUNNER_TEMP/ans" -w '%{http_code} %{content_type}' "https://script.google.com/macros/s/$DEPLOYMENT_ID/exec" || echo "curl-failed")
+          r=$(cat "$RUNNER_TEMP/ans" 2>/dev/null || true)
+          kind=$(printf '%s' "$r" | head -c 1); case "$kind" in '{') kind=json;; '<') kind=html;; '') kind=empty;; *) kind=other;; esac
+          echo "::notice title=live http::$code, body is $kind"
           ver=$(printf '%s' "$r" | jq -r '.version // empty' 2>/dev/null || true)
           ks=$(printf '%s' "$r" | jq -r 'if has("keySet") then .keySet else "unknown" end' 2>/dev/null || echo unknown)
           echo "::notice title=live answer::version ${ver:-none}, key set: $ks"
