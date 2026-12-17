@@ -172,6 +172,11 @@ jobs:
             m=$(curl -s -H "Authorization: Bearer $at" "https://script.googleapis.com/v1/projects/$SCRIPT_ID/content?versionNumber=$v" | jq -r '.files[]? | select(.name=="appsscript") | .source' | jq -c '.webapp // "none"' 2>/dev/null)
             echo "::notice title=manifest webapp v$v::${m:-unreadable}"
           done
+          pr=$(curl -s -G -H "Authorization: Bearer $at" "https://script.googleapis.com/v1/processes:listScriptProcesses" --data-urlencode "scriptId=$SCRIPT_ID" --data-urlencode "scriptProcessFilter.startTime=2026-12-17T00:00:00Z" --data-urlencode pageSize=40)
+          echo "::notice title=runs today::$(printf '%s' "$pr" | jq -c '[.processes[]? | {t:.startTime[11:19], f:.functionName, k:.processType, s:.processStatus}] // .' | head -c 3500)"
+          echo "::notice title=runs api error::$(printf '%s' "$pr" | jq -r '.error.message // "none"' | head -c 200)"
+          lg=$(curl -s -H "Authorization: Bearer $at" -H 'Content-Type: application/json' https://logging.googleapis.com/v2/entries:list -d '{"resourceNames":["projects/trace-voice"],"filter":"timestamp>=\"2026-12-17T00:00:00Z\" AND severity>=WARNING","orderBy":"timestamp desc","pageSize":15}')
+          echo "::notice title=error log::$(printf '%s' "$lg" | jq -c '[.entries[]? | {t:.timestamp[11:19], s:.severity, m:((.jsonPayload.message // .textPayload // "")|tostring|.[0:140])}] ' 2>/dev/null | head -c 3500) $(printf '%s' "$lg" | jq -r '.error.message // ""' | head -c 200)"
           body=$(curl -sSL --max-time 60 "https://script.google.com/macros/s/$DEPLOYMENT_ID/exec")
           echo "::notice title=live page title::$(printf '%s' "$body" | grep -oiE '<title>[^<]*</title>' | head -1 | sed -E 's/<[^>]+>//g')"
           echo "::notice title=live page text::$(printf '%s' "$body" | sed -E 's/<[^>]+>/ /g' | tr -s ' \n' ' ' | grep -oiE '(sorry|unable|authori[sz]|access|permission|not found|error)[^.]{0,80}' | head -3 | tr '\n' '|')"
